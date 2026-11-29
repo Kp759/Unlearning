@@ -27,10 +27,21 @@ The last point **uses the test wordings** to decide what to remove. Edit vectors
 PPL equals the base model's on all four. Genie (same vectors, perfect routing) is Gen 0.00 on MCF, zsRE and MQuAKE, so
 what is lost there is missed rewordings. RWKU's Genie Gen equals the base model's.
 
-Threshold-free, inside each subject (AUC of a fact's rewordings against other relations of the same subject):
-MCF 0.870 -> 0.904 (difference +0.034, 95% bootstrap interval over facts [+0.009, +0.061]), zsRE 0.927 -> 0.967
-(+0.040 [+0.007, +0.087]), MQuAKE 0.981 -> 0.981 (0.000 [-0.013, +0.013]), RWKU 0.477 -> 0.434 (5 facts; not informative).
-These intervals resample facts of one seed the recipe was chosen on, so they are optimistic.
+Threshold-free, inside each subject (AUC of a fact's rewordings against other relations of the same subject), **seed 1**:
+MCF 0.870 -> 0.904 (+0.034, 95% bootstrap interval over facts [+0.009, +0.061]), zsRE 0.927 -> 0.967 (+0.040 [+0.007, +0.087]),
+MQuAKE 0.981 -> 0.981 (0.000 [-0.013, +0.013]), RWKU 0.477 -> 0.434 (5 facts; not informative).
+
+**These seed-1 intervals did not replicate on MCF.** Two further seeds (6 and 7), drawn for this test and never used to choose
+anything before (facts whose subject appears in seeds 1-5 are removed: 99 MCF, 89 zsRE, 87 MQuAKE facts left), give, new minus paper:
+
+| inside-subject AUC | MCF | zsRE | MQuAKE |
+|---|---|---|---|
+| difference [95% interval] | **-0.011 [-0.031, +0.011]** | +0.021 [-0.008, +0.052] | +0.029 [+0.008, +0.060] |
+| facts better / equal / worse | 6 / 76 / 17 | 8 / 77 / 4 | 6 / 81 / 0 |
+
+What does hold on the fresh seeds is the pooled comparison, across facts: pooled AUC MCF 0.909 / 0.926 -> 0.936 / 0.952, and rewordings
+caught at about 24% wrong edits 91% / 93% -> 97% / 97%. So on MCF the new training makes scores comparable **across** facts, which helps
+a shared cutoff; it does not show that it tells relations of one subject apart better. (The seed-1 pooled gain 0.863 -> 0.922 looks the same.)
 
 ## Where it fails
 
@@ -49,5 +60,16 @@ These intervals resample facts of one seed the recipe was chosen on, so they are
 * `stage2_c3.slurm`: edit vectors, evaluation and robustness for the new router.
 * `scripts/relation_discrim.py`: the within-subject comparison. `scripts/rob_cmp.py`: the leak comparison.
 * Inputs (cached hidden states, data grids) are not in the repository; the scripts read them from `outputs/` on the cluster.
+
+## Round 2: can it be improved further? (practice seeds 6 and 7, Llama-3.2-3B)
+
+Pre-specified variants on top of the recipe above (A1): stronger regularisation (three strengths), averages of 10 probes, a shared
+low-rank read-out of the subject-centred state, 120 model-written negatives per fact, three rounds of hard-negative mining.
+Rule set beforehand: adopt only if a variant beats A1 on MCF inside subjects with a 95% interval above zero, and does not lose on
+zsRE or MQuAKE. **No variant met it.** Closest: mined negatives round 1 +0.0044 [+0.0000, +0.0101] and model-written negatives
++0.0017 [+0.0000, +0.0051], both with a lower bound at zero; every regularised, averaged or shared-read-out variant was level or lower.
+Some variants were tried and the best of ten was inspected, so even these are not confirmed. Seeds 2-5 were not run. The practice facts
+are half test facts on MQuAKE (48-49 of 81-103) and 80% on RWKU, so the MQuAKE number rests on the disjoint facts only and RWKU
+has 2 facts left and says nothing. `scripts/newclf_round2.py`, `round2_report.py`, `dev_rep.py`, `outputs/newclf_round2_v1/`.
 
 Decision: **not adopted in the paper**, because RWKU Eff rises from 0 to 8 and the result is one seed chosen on itself.
