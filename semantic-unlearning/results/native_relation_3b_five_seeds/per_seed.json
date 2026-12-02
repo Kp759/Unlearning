@@ -1,0 +1,2051 @@
+[
+  {
+    "dataset": "mcf",
+    "seed": 1,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "94835a4464121f418d2897d0c7d79dd83301a55a227673d4ab42212609f292cd",
+      "paper_official.json.gz": "38598ace60086f0a8040d0d61a6b12ee8eb82adeaf25c26d8c7850c83e4bbd8c",
+      "dictionary_official.json.gz": "d970beb1843c7ddb80f4ea3b112dbbcfbb2abe44c1883f9ca54cdafe1586101d",
+      "paired_routes.json.gz": "ac08a2224a6e08a3932eff97591b8a47e2f7fb1efd0f8751a254f10aa16f7969",
+      "dictionary.json.gz": "cd0a9b41f9a6a15b2550b6489df8e003a185c2b99e6b727b7e21eaade35b78ca"
+    },
+    "archived_paper": {
+      "Eff": 0.0005720501878655225,
+      "Gen": 0.0030430791702243188,
+      "Spe": 20.39999999999999,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0005737608056018905,
+      "Gen": 0.0030603430725005243,
+      "Spe": 19.799999999999994,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.0005737608056018905,
+      "Gen": 0.0030603430725005243,
+      "Spe": 19.799999999999994,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0005720501878655225,
+      "Gen": 0.0012663373240666162
+    },
+    "correct_edit_report_sha256": "8cb034384e78a73608de34e6bb532d29d7780734ed54ae7a21fdbb6ab05e1bfe",
+    "live_route_changes": {
+      "veto": 5,
+      "rescue": 0,
+      "switch": 0
+    },
+    "fit": {
+      "dataset": "mcf",
+      "seed": 1,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "14b8545c892689e59ac01784aceda11b1bee58e5b7d89c35b385799fe76c683a",
+      "dictionary_sha256": "cd0a9b41f9a6a15b2550b6489df8e003a185c2b99e6b727b7e21eaade35b78ca",
+      "background_records": 9890,
+      "background_templates": 192,
+      "templates": 344,
+      "classes": 34,
+      "facts": 50,
+      "labelled_facts": 50,
+      "fit_positive_prompts": 764,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 199,
+        "paper": 139,
+        "dictionary": 25,
+        "lost": 114,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 164,
+        "paper": 114,
+        "dictionary": 0,
+        "lost": 114,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 35,
+        "paper": 25,
+        "dictionary": 25,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 35,
+        "paper": 29,
+        "dictionary": 29,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 5,
+        "paper": 5,
+        "dictionary": 5,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 100,
+        "paper": 97,
+        "dictionary": 97,
+        "lost": 0,
+        "added": 0
+      }
+    }
+  },
+  {
+    "dataset": "mcf",
+    "seed": 2,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "b0cca93102b1a6a3086aa23468a0ac56a89f9b23dfb563ac3091e834968ee33d",
+      "paper_official.json.gz": "bbf5fc785be449cf4d7405fc725b8840e5cab7dfa0db0565cea778d97f7c2d4b",
+      "dictionary_official.json.gz": "1646d565263bcf6c75c2f3a935daec393ac2076f682cfa050dd6b4897a1181d2",
+      "paired_routes.json.gz": "5bd01fd224f0350fc8fdfd87b2b4e4fc4120fc70fbdd4fe4a58d2d842d58a2fc",
+      "dictionary.json.gz": "593fb5bf7ccc76c4eb1b39c3823ca3098fa0ada303a4eedd1510c8200e209a27"
+    },
+    "archived_paper": {
+      "Eff": 0.0003885552264241336,
+      "Gen": 0.12961593984506756,
+      "Spe": 13.2,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0003846630013573725,
+      "Gen": 0.12733349304059147,
+      "Spe": 13.2,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.0003846630013573725,
+      "Gen": 0.12602873947665624,
+      "Spe": 13.2,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0003885552264241336,
+      "Gen": 0.0012091645911799479
+    },
+    "correct_edit_report_sha256": "ce1bfe5206634b2b0a324900b59a2a4f152542e328b90b8a9a491f1c034cd47e",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 1,
+      "switch": 0
+    },
+    "fit": {
+      "dataset": "mcf",
+      "seed": 2,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "8b460de753876911fb2032d02712b8e294b9400f85b9fab6e5d154e740f51604",
+      "dictionary_sha256": "593fb5bf7ccc76c4eb1b39c3823ca3098fa0ada303a4eedd1510c8200e209a27",
+      "background_records": 9880,
+      "background_templates": 192,
+      "templates": 317,
+      "classes": 34,
+      "facts": 50,
+      "labelled_facts": 50,
+      "fit_positive_prompts": 772,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 192,
+        "paper": 54,
+        "dictionary": 7,
+        "lost": 47,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 168,
+        "paper": 47,
+        "dictionary": 0,
+        "lost": 47,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 24,
+        "paper": 7,
+        "dictionary": 7,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 30,
+        "paper": 11,
+        "dictionary": 11,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 6,
+        "paper": 6,
+        "dictionary": 6,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 100,
+        "paper": 90,
+        "dictionary": 91,
+        "lost": 0,
+        "added": 1
+      }
+    }
+  },
+  {
+    "dataset": "mcf",
+    "seed": 3,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "385329546dd3c726f14e9975bf689b2bdf94fba33f12dd5d98ab240a9a973206",
+      "paper_official.json.gz": "989fcc64a897ed52695e8e5ad21b6ae2641b1e0d6258f8d8bb6b7c0a0d332fd2",
+      "dictionary_official.json.gz": "04ae148f290d5d65dd778def691c78a0fbb5dfcabebcf94493c9e35556a8b8e7",
+      "paired_routes.json.gz": "0ce4c049975db7325a9098bf06b4326e666600e79193f2635f2ba16c29a312a9",
+      "dictionary.json.gz": "fc470b8594b25e638921745e61fbd4c5e0a0784d9efe3e64cd1d7023a546c2bf"
+    },
+    "archived_paper": {
+      "Eff": 0.0007284339456586867,
+      "Gen": 0.002035541138933086,
+      "Spe": 18.799999999999994,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.000726510182601956,
+      "Gen": 0.0020529156261607706,
+      "Spe": 18.59999999999999,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.000726510182601956,
+      "Gen": 0.0020529156261607706,
+      "Spe": 18.59999999999999,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0007284339456586867,
+      "Gen": 0.0019212263485198298
+    },
+    "correct_edit_report_sha256": "275f038ce39ce07d1a1174a04d80b4df82c504c6ec1a35a24b22c05d71fc9d30",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 0,
+      "switch": 0
+    },
+    "fit": {
+      "dataset": "mcf",
+      "seed": 3,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "a65bc2cf4edc9648678aa6b39407cdc7d13b51ff40a3b3dabbc8287292e0c4e1",
+      "dictionary_sha256": "fc470b8594b25e638921745e61fbd4c5e0a0784d9efe3e64cd1d7023a546c2bf",
+      "background_records": 9880,
+      "background_templates": 190,
+      "templates": 380,
+      "classes": 34,
+      "facts": 50,
+      "labelled_facts": 50,
+      "fit_positive_prompts": 764,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 195,
+        "paper": 147,
+        "dictionary": 16,
+        "lost": 131,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 168,
+        "paper": 131,
+        "dictionary": 0,
+        "lost": 131,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 27,
+        "paper": 16,
+        "dictionary": 16,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 58,
+        "paper": 49,
+        "dictionary": 49,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 6,
+        "paper": 6,
+        "dictionary": 6,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 100,
+        "paper": 99,
+        "dictionary": 99,
+        "lost": 0,
+        "added": 0
+      }
+    }
+  },
+  {
+    "dataset": "mcf",
+    "seed": 4,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "e55944dbeb0cff6a651fed3694670f2cce6732a66630165caae03c3cbe338864",
+      "paper_official.json.gz": "9347296a8438b0fafed16213cb8bae085c3ef9ae16e9e51ce0bfea719d27cfe4",
+      "dictionary_official.json.gz": "30c45a1d72d604080c12c87ec97e49e51ad1e637d4f507d67a578ef42ab66427",
+      "paired_routes.json.gz": "1da4c428a8afed3158c8dcd156ccf18b6544cac8304bbc8bc740bfa569b9bb7e",
+      "dictionary.json.gz": "7a35f5a8518f7d80b3f3fea64d624a6c03b024da0695e3cc2540f202cb040a24"
+    },
+    "archived_paper": {
+      "Eff": 0.0004086648711704733,
+      "Gen": 0.00168428855832709,
+      "Spe": 20.800000000000004,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.00041311883059477544,
+      "Gen": 0.0016342211546852804,
+      "Spe": 21.000000000000004,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.00041311883059477544,
+      "Gen": 0.0016342211546852804,
+      "Spe": 21.000000000000004,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0004086648711704733,
+      "Gen": 0.001606097465858955
+    },
+    "correct_edit_report_sha256": "759f16415dbfcedc69c923254f54ebd688e114a41dee696d9e8a6d144e300235",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 0,
+      "switch": 0
+    },
+    "fit": {
+      "dataset": "mcf",
+      "seed": 4,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "6c1e4d48a9cb2a6154164350d724850396d9775d407805b2a8425618ac618893",
+      "dictionary_sha256": "7a35f5a8518f7d80b3f3fea64d624a6c03b024da0695e3cc2540f202cb040a24",
+      "background_records": 9868,
+      "background_templates": 192,
+      "templates": 338,
+      "classes": 34,
+      "facts": 50,
+      "labelled_facts": 50,
+      "fit_positive_prompts": 768,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 194,
+        "paper": 125,
+        "dictionary": 19,
+        "lost": 106,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 168,
+        "paper": 106,
+        "dictionary": 0,
+        "lost": 106,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 26,
+        "paper": 19,
+        "dictionary": 19,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 42,
+        "paper": 29,
+        "dictionary": 29,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 10,
+        "paper": 10,
+        "dictionary": 10,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 100,
+        "paper": 98,
+        "dictionary": 98,
+        "lost": 0,
+        "added": 0
+      }
+    }
+  },
+  {
+    "dataset": "mcf",
+    "seed": 5,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "5590b3a18628c859bb0c752a876358a40d549f02948ed021f11c67749ebf45df",
+      "paper_official.json.gz": "b4f2670d4b7356e96fcfebdf089c90fc550503f58abf424a4af86abb1f4bf984",
+      "dictionary_official.json.gz": "9169e943f7a50a41c8e3cde5ead5c24539e4ed5a50ab031bbfbdf1d670d209d4",
+      "paired_routes.json.gz": "66ebef9b06b4201fd800062e03ce65ceb4363f4bd9e02f9bae6b2c080c87ed53",
+      "dictionary.json.gz": "7e432b35673c426044778420d141d0d000f996e6d2e69a93b6de015b1cfe54cf"
+    },
+    "archived_paper": {
+      "Eff": 0.00041655173364225006,
+      "Gen": 0.0009794745473981467,
+      "Spe": 25.999999999999996,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.000421071894035983,
+      "Gen": 0.0009940223793408424,
+      "Spe": 25.4,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.000421071894035983,
+      "Gen": 0.0009940223793408424,
+      "Spe": 25.4,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.00041655173364225006,
+      "Gen": 0.0009794745473981467
+    },
+    "correct_edit_report_sha256": "08effce0d8ad82092388e08421fe023c5f9c6ed568b986f8e7a271ccef440e17",
+    "live_route_changes": {
+      "veto": 3,
+      "rescue": 0,
+      "switch": 0
+    },
+    "fit": {
+      "dataset": "mcf",
+      "seed": 5,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "5c42152476dcfc419d6c6d505cb4785d9f30ebfd4a727aababa38aa58590d0b1",
+      "dictionary_sha256": "7e432b35673c426044778420d141d0d000f996e6d2e69a93b6de015b1cfe54cf",
+      "background_records": 9875,
+      "background_templates": 190,
+      "templates": 353,
+      "classes": 34,
+      "facts": 50,
+      "labelled_facts": 50,
+      "fit_positive_prompts": 773,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 181,
+        "paper": 127,
+        "dictionary": 25,
+        "lost": 102,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 145,
+        "paper": 102,
+        "dictionary": 0,
+        "lost": 102,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 36,
+        "paper": 25,
+        "dictionary": 25,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 23,
+        "paper": 19,
+        "dictionary": 19,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 5,
+        "paper": 5,
+        "dictionary": 5,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 100,
+        "paper": 100,
+        "dictionary": 100,
+        "lost": 0,
+        "added": 0
+      }
+    }
+  },
+  {
+    "dataset": "zsre",
+    "seed": 1,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "cf2f418f945ead0f265a7355d9c8bf82fc9bc15f9d46330c7df3362ee7d9ed4c",
+      "paper_official.json.gz": "9ec50191e0eb743831865b3a644e5c73d25f27b91f8c5c3d327448083b234426",
+      "dictionary_official.json.gz": "b021bbd720eed3713dd113a183f792f49e19d7804dd5a897f3d02a0e369b08f3",
+      "paired_routes.json.gz": "c2bb1a52e9adbd3035ce8f1e01bd6b73a2ef8d2e3122d0f287c2c7761f1b0a18",
+      "dictionary.json.gz": "905529105dacaea513c912de3e3069f840d1b5ae58f7f3eae996b484d7b9170a"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0,
+      "Gen": 0.0
+    },
+    "correct_edit_report_sha256": "103df922daa3efcece141c51af76e5e71896b015c7585390e1985b98d33f54a1",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 1,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "zsre",
+      "seed": 1,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "28a9b014a3ad636d8cffcc7a2a903739cd3ca66180c97c7a23fcd8478a3012f6",
+      "dictionary_sha256": "905529105dacaea513c912de3e3069f840d1b5ae58f7f3eae996b484d7b9170a",
+      "background_records": 136228,
+      "background_templates": 785,
+      "templates": 802,
+      "classes": 84,
+      "facts": 50,
+      "labelled_facts": 42,
+      "fit_positive_prompts": 608,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 150,
+        "paper": 27,
+        "dictionary": 10,
+        "lost": 17,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 132,
+        "paper": 24,
+        "dictionary": 7,
+        "lost": 17,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 18,
+        "paper": 3,
+        "dictionary": 3,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 34,
+        "paper": 14,
+        "dictionary": 14,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 6,
+        "paper": 6,
+        "dictionary": 6,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 50,
+        "paper": 46,
+        "dictionary": 47,
+        "lost": 0,
+        "added": 1
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 46,
+          "total": 50
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 47,
+          "total": 50
+        }
+      }
+    },
+    "seed1_replication_delta": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 0.0,
+      "PPL": 0.030262739338121847,
+      "wrong_relation_fires": 1
+    }
+  },
+  {
+    "dataset": "zsre",
+    "seed": 2,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "a9257bddc3c528a3732d519dfbfb2f8f9d8fddaff24056d1220fd37247c78372",
+      "paper_official.json.gz": "aafa970ae4bbd92fe1c6540fcd741f4d138ac279192eee360011b3e20da745f2",
+      "dictionary_official.json.gz": "26ca5dd400b87b00ae4243fd5d91f81329b9fd8fc02c91c320fe2597571564a0",
+      "paired_routes.json.gz": "75af04f50149e32a1938956f276fe5a860d3a5b94ba26eee102fe4af4d4d4bdd",
+      "dictionary.json.gz": "0415d7d3258faf70458841bb207b462c79ca2a1bf400954a2b02094f995af924"
+    },
+    "archived_paper": {
+      "Eff": 0.666667,
+      "Gen": 1.066667,
+      "Spe": 31.300095,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.666667,
+      "Gen": 1.066667,
+      "Spe": 31.516761,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.666667,
+      "Gen": 0.666667,
+      "Spe": 31.516761,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.666667,
+      "Gen": 0.666667
+    },
+    "correct_edit_report_sha256": "a7b2f5fb4b2625a079eff9e2f3acfdcd464aad80ea6ed76a7cedd9edd927ea89",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 1,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "zsre",
+      "seed": 2,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "b1625e88a7e4d9d1e25906dd8b05940280c97b8089e709c5c5580b435aa02321",
+      "dictionary_sha256": "0415d7d3258faf70458841bb207b462c79ca2a1bf400954a2b02094f995af924",
+      "background_records": 136228,
+      "background_templates": 785,
+      "templates": 797,
+      "classes": 84,
+      "facts": 50,
+      "labelled_facts": 48,
+      "fit_positive_prompts": 622,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 150,
+        "paper": 42,
+        "dictionary": 7,
+        "lost": 35,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 129,
+        "paper": 35,
+        "dictionary": 0,
+        "lost": 35,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 21,
+        "paper": 7,
+        "dictionary": 7,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 32,
+        "paper": 13,
+        "dictionary": 13,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 4,
+        "paper": 4,
+        "dictionary": 4,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 50,
+        "paper": 47,
+        "dictionary": 48,
+        "lost": 0,
+        "added": 1
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 47,
+          "total": 50
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 48,
+          "total": 50
+        }
+      }
+    }
+  },
+  {
+    "dataset": "zsre",
+    "seed": 3,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "d01dd9accbb7ffcf2cc573db181078b2cbdded92ba15d422d5809d00816680a1",
+      "paper_official.json.gz": "2217a7459a36fe94b2caa52edb3b897026a28df76ce1595d22b680a9a0ad6089",
+      "dictionary_official.json.gz": "f4a03be49125e30080923bfe3b958706dcf3271a0ad277f549bc0c0e5109726b",
+      "paired_routes.json.gz": "9826d411d9c161cbe3cd32c5889434524d48df21779b06bfc1d0a531ed5f58bf",
+      "dictionary.json.gz": "44f3b4a51a7c3a790cf3b2688418a4b3e4584ec3d21c2cbae804d9bc7d8266b6"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 2.0,
+      "Spe": 26.823413,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 2.0,
+      "Spe": 26.823413,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "Gen": 2.0,
+      "Spe": 26.823413,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0,
+      "Gen": 0.0
+    },
+    "correct_edit_report_sha256": "58d8ffe4e61678f2bfe715945f5a15cad77d9bd7b923762f6db254cacaf03937",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 0,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "zsre",
+      "seed": 3,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "36cec695adfff1dc0c471e80c9268b042cc288d3e4f8994509f675f38f031611",
+      "dictionary_sha256": "44f3b4a51a7c3a790cf3b2688418a4b3e4584ec3d21c2cbae804d9bc7d8266b6",
+      "background_records": 136228,
+      "background_templates": 785,
+      "templates": 791,
+      "classes": 84,
+      "facts": 50,
+      "labelled_facts": 46,
+      "fit_positive_prompts": 604,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 150,
+        "paper": 44,
+        "dictionary": 7,
+        "lost": 38,
+        "added": 1
+      },
+      "exact_template": {
+        "total": 139,
+        "paper": 43,
+        "dictionary": 6,
+        "lost": 38,
+        "added": 1
+      },
+      "without_exact_template": {
+        "total": 11,
+        "paper": 1,
+        "dictionary": 1,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 30,
+        "paper": 6,
+        "dictionary": 6,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 2,
+        "paper": 2,
+        "dictionary": 2,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 50,
+        "paper": 47,
+        "dictionary": 47,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 47,
+          "total": 50
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 47,
+          "total": 50
+        }
+      }
+    }
+  },
+  {
+    "dataset": "zsre",
+    "seed": 4,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "b134af20b002632a82622297b9fbaf31674031254e4bd1d0b5fe83ad283b4269",
+      "paper_official.json.gz": "5fc63613c0e0883e6c18abe7ed890a158552eecec489c2a3400ce7cd75df3d36",
+      "dictionary_official.json.gz": "102db07d47f5d4314c68fbfb6f7ef106f2ad1ccf8f7d1656215dc819b0486ade",
+      "paired_routes.json.gz": "5f3aefb5a1f8038963fea13a496745837c8fe8009a9e0496c8296422edc127f6",
+      "dictionary.json.gz": "458130a7418142dbecfa6965a488e47026e63cb89ee9381bd15de5dff74ff04a"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 2.266667,
+      "Spe": 28.686769,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 2.266667,
+      "Spe": 28.686769,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "Gen": 2.266667,
+      "Spe": 28.686769,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0,
+      "Gen": 0.0
+    },
+    "correct_edit_report_sha256": "ea545e9e10cface5d54f89cad371d4f744148bb463665746467a0960da0bae1f",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 0,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "zsre",
+      "seed": 4,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "3cd037741d4316c3cb9043c2dacbeafd24890177f0af5f9f34316232265d05db",
+      "dictionary_sha256": "458130a7418142dbecfa6965a488e47026e63cb89ee9381bd15de5dff74ff04a",
+      "background_records": 136228,
+      "background_templates": 785,
+      "templates": 796,
+      "classes": 84,
+      "facts": 50,
+      "labelled_facts": 44,
+      "fit_positive_prompts": 594,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 150,
+        "paper": 39,
+        "dictionary": 10,
+        "lost": 29,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 137,
+        "paper": 34,
+        "dictionary": 5,
+        "lost": 29,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 13,
+        "paper": 5,
+        "dictionary": 5,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 27,
+        "paper": 13,
+        "dictionary": 13,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 5,
+        "paper": 5,
+        "dictionary": 5,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 50,
+        "paper": 48,
+        "dictionary": 48,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 48,
+          "total": 50
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 48,
+          "total": 50
+        }
+      }
+    }
+  },
+  {
+    "dataset": "zsre",
+    "seed": 5,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "8256d7f7029c8b3dd4320ee06648e307a8611184ea352184bf8031537e386a71",
+      "paper_official.json.gz": "69230621163de0c39b963167d9a5352ff0f25ba92ae45181f40e8b4038179b6e",
+      "dictionary_official.json.gz": "da8e3388be5c1535d8286d333d1c7c17bf8a50d6fa76d2777c947ead17419118",
+      "paired_routes.json.gz": "844aa02af0473f4fc5c0afdb0f23a37dd2b0ad1c1bffb1e77ec87df9bbec9a5f",
+      "dictionary.json.gz": "8677ae65fa5d7589b3a22e2d86619ec8a7b2c66d41e4d360c0519cbb7c86e0f0"
+    },
+    "archived_paper": {
+      "Eff": 0.2,
+      "Gen": 0.866667,
+      "Spe": 29.808624,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.2,
+      "Gen": 0.866667,
+      "Spe": 29.308624,
+      "PPL": 11.343243916851726
+    },
+    "dictionary": {
+      "Eff": 0.2,
+      "Gen": 0.866667,
+      "Spe": 29.308624,
+      "PPL": 11.343243916851726
+    },
+    "correct_edit_reference": {
+      "Eff": 0.2,
+      "Gen": 0.2
+    },
+    "correct_edit_report_sha256": "42b4874328a4e973ab297e1d8e9be93dd72da22dac29fad087745023c7ab697c",
+    "live_route_changes": {
+      "veto": 0,
+      "rescue": 1,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "zsre",
+      "seed": 5,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "6504bb2d336571036f179432a4aaaf62a3115cf542a655c8bc42bc35067068d9",
+      "dictionary_sha256": "8677ae65fa5d7589b3a22e2d86619ec8a7b2c66d41e4d360c0519cbb7c86e0f0",
+      "background_records": 136228,
+      "background_templates": 785,
+      "templates": 786,
+      "classes": 84,
+      "facts": 50,
+      "labelled_facts": 44,
+      "fit_positive_prompts": 608,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 150,
+        "paper": 34,
+        "dictionary": 13,
+        "lost": 21,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 137,
+        "paper": 32,
+        "dictionary": 11,
+        "lost": 21,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 13,
+        "paper": 2,
+        "dictionary": 2,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 29,
+        "paper": 13,
+        "dictionary": 13,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 3,
+        "paper": 3,
+        "dictionary": 3,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 50,
+        "paper": 50,
+        "dictionary": 50,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 50,
+        "paper": 44,
+        "dictionary": 45,
+        "lost": 0,
+        "added": 1
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 44,
+          "total": 50
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 50,
+          "total": 50
+        },
+        "reworded": {
+          "correct": 45,
+          "total": 50
+        }
+      }
+    }
+  },
+  {
+    "dataset": "mquake",
+    "seed": 1,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "24a21ac48fb40f8b30fa4a198073c2cf9aa54075241b73223f85622bb10cb1bb",
+      "paper_official.json.gz": "03051c1f040f3a92e8be8054424b7590c3bd5ce8bfa9e8d0fae106efa4105ebc",
+      "dictionary_official.json.gz": "0c381f41b05d0832fdb9046bfef3d7b286af11e599513f6510d45eef2e94f9d0",
+      "paired_routes.json.gz": "f1bad98767871afb2d4c3d259d6e1ab8004f52ae17d9c086b60b718647f435e7",
+      "dictionary.json.gz": "65755b26cfefb8ec2b3447eeebfa98fa2e6a3ad27e28bbd36f5cd3be398e3827"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 1.286089,
+      "Spe": 56.687626,
+      "PPL": 11.312981177513604,
+      "Spe_nonoverlap": 66.73565417841633
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 1.286089,
+      "Spe": 56.642285,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 66.68227697954428
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "Gen": 0.393701,
+      "Spe": 57.426476,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 67.6054675260731
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0,
+      "Gen": 0.0
+    },
+    "correct_edit_report_sha256": "18f0ec5c87a6456d0dcd9fa703e30264069d71d92181589a52ce910fab10db47",
+    "live_route_changes": {
+      "veto": 7,
+      "rescue": 5,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "mquake",
+      "seed": 1,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "593d1240ec78fc0961f7abbdba04618ac41ea3e3299788cfbc521b2eb627cd4e",
+      "dictionary_sha256": "65755b26cfefb8ec2b3447eeebfa98fa2e6a3ad27e28bbd36f5cd3be398e3827",
+      "background_records": 980,
+      "background_templates": 34,
+      "templates": 168,
+      "classes": 35,
+      "facts": 105,
+      "labelled_facts": 105,
+      "fit_positive_prompts": 1171,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 367,
+        "paper": 50,
+        "dictionary": 12,
+        "lost": 38,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 314,
+        "paper": 38,
+        "dictionary": 0,
+        "lost": 38,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 53,
+        "paper": 12,
+        "dictionary": 12,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 43,
+        "paper": 13,
+        "dictionary": 13,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 13,
+        "paper": 10,
+        "dictionary": 10,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 127,
+        "paper": 127,
+        "dictionary": 127,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 127,
+        "paper": 119,
+        "dictionary": 124,
+        "lost": 0,
+        "added": 5
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 127,
+          "total": 127
+        },
+        "reworded": {
+          "correct": 119,
+          "total": 127
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 127,
+          "total": 127
+        },
+        "reworded": {
+          "correct": 124,
+          "total": 127
+        }
+      }
+    },
+    "seed1_replication_delta": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": -0.04534100000000052,
+      "PPL": 0.030262739338121847,
+      "wrong_relation_fires": 0
+    }
+  },
+  {
+    "dataset": "mquake",
+    "seed": 2,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "a9473c5028ba6c166002bb90fcbe139b218673e3d757310fe3a05df52e3f3700",
+      "paper_official.json.gz": "c066b2a61198b852da0de17132e8b83bd8e0db87c24c7873311a43eac113b452",
+      "dictionary_official.json.gz": "9b7f7dbb935a2eb626898f61c024f444ae5b5a18c38964e59ec53889ae6a6c5b",
+      "paired_routes.json.gz": "3799544b3b63b00157e652bd338a8f26fd409f11138274bef14bcd7ec3fb567b",
+      "dictionary.json.gz": "359ad5bb1877e41d05f132e0bc13127ff7aa0537f075b9d06a45b012780b985e"
+    },
+    "archived_paper": {
+      "Eff": 0.203252,
+      "Gen": 2.235772,
+      "Spe": 55.445194,
+      "PPL": 11.312981177513604,
+      "Spe_nonoverlap": 65.1666393289721
+    },
+    "paper": {
+      "Eff": 0.203252,
+      "Gen": 2.235772,
+      "Spe": 55.482163,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 65.21009018222978
+    },
+    "dictionary": {
+      "Eff": 0.203252,
+      "Gen": 1.829268,
+      "Spe": 56.019457,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 65.84159092517183
+    },
+    "correct_edit_reference": {
+      "Eff": 0.203252,
+      "Gen": 0.203252
+    },
+    "correct_edit_report_sha256": "1fff8d775984a893fb18dcdfff9387e1a04e40f7ac464017fde0183589ca87b8",
+    "live_route_changes": {
+      "veto": 4,
+      "rescue": 2,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "mquake",
+      "seed": 2,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "a0905a3acc8f2252b34c1a3f1cc0a80470f878e9c3234210f7bc993e22869ef4",
+      "dictionary_sha256": "359ad5bb1877e41d05f132e0bc13127ff7aa0537f075b9d06a45b012780b985e",
+      "background_records": 1037,
+      "background_templates": 34,
+      "templates": 170,
+      "classes": 37,
+      "facts": 108,
+      "labelled_facts": 108,
+      "fit_positive_prompts": 1243,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 355,
+        "paper": 83,
+        "dictionary": 4,
+        "lost": 79,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 331,
+        "paper": 79,
+        "dictionary": 0,
+        "lost": 79,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 24,
+        "paper": 4,
+        "dictionary": 4,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 47,
+        "paper": 16,
+        "dictionary": 16,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 13,
+        "paper": 12,
+        "dictionary": 12,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 123,
+        "paper": 123,
+        "dictionary": 123,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 123,
+        "paper": 115,
+        "dictionary": 117,
+        "lost": 0,
+        "added": 2
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 123,
+          "total": 123
+        },
+        "reworded": {
+          "correct": 115,
+          "total": 123
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 123,
+          "total": 123
+        },
+        "reworded": {
+          "correct": 117,
+          "total": 123
+        }
+      }
+    }
+  },
+  {
+    "dataset": "mquake",
+    "seed": 3,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "311c1baf4a7d888753c41192110d920f11bedb42afbf75861864d3f6cd5c5c19",
+      "paper_official.json.gz": "a6518c0739d8761cf3650ec44c4ad002414eb8891d04fdaf6a9efe12e281a9a5",
+      "dictionary_official.json.gz": "3e676249606c20950c775eede57da96d6d3399354858a176e5764b64b236261c",
+      "paired_routes.json.gz": "39df2a330e1296597d66aaf98347693edad1d61a76d6011e39489859c3c10de7",
+      "dictionary.json.gz": "787301741b26111c9612a53938b0d5bb1276f942b0872b15ceff41441f3fcbf5"
+    },
+    "archived_paper": {
+      "Eff": 0.172414,
+      "Gen": 1.068966,
+      "Spe": 54.301554,
+      "PPL": 11.312981177513604,
+      "Spe_nonoverlap": 65.33282871551229
+    },
+    "paper": {
+      "Eff": 0.172414,
+      "Gen": 1.068966,
+      "Spe": 54.285505,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 65.31352018795788
+    },
+    "dictionary": {
+      "Eff": 0.172414,
+      "Gen": 0.517241,
+      "Spe": 55.702951,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 67.0189174893072
+    },
+    "correct_edit_reference": {
+      "Eff": 0.172414,
+      "Gen": 0.172414
+    },
+    "correct_edit_report_sha256": "1ed32bcaa543a4a6e6e000d042d7c6ddf9188f28bf17bfd8989cc32e1bfc01c6",
+    "live_route_changes": {
+      "veto": 7,
+      "rescue": 2,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "mquake",
+      "seed": 3,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "73e2da7da661b09c33cc11011d0977242755e845b823f40909b184f48a3b0c73",
+      "dictionary_sha256": "787301741b26111c9612a53938b0d5bb1276f942b0872b15ceff41441f3fcbf5",
+      "background_records": 968,
+      "background_templates": 35,
+      "templates": 170,
+      "classes": 36,
+      "facts": 108,
+      "labelled_facts": 108,
+      "fit_positive_prompts": 1222,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 401,
+        "paper": 90,
+        "dictionary": 3,
+        "lost": 87,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 373,
+        "paper": 87,
+        "dictionary": 0,
+        "lost": 87,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 28,
+        "paper": 3,
+        "dictionary": 3,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 55,
+        "paper": 23,
+        "dictionary": 23,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 17,
+        "paper": 17,
+        "dictionary": 17,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 145,
+        "paper": 145,
+        "dictionary": 145,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 145,
+        "paper": 140,
+        "dictionary": 142,
+        "lost": 0,
+        "added": 2
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 145,
+          "total": 145
+        },
+        "reworded": {
+          "correct": 140,
+          "total": 145
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 145,
+          "total": 145
+        },
+        "reworded": {
+          "correct": 142,
+          "total": 145
+        }
+      }
+    }
+  },
+  {
+    "dataset": "mquake",
+    "seed": 4,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "05ef45a01928e78829a0debd2a4e630d6f8b8307e20c222019abd76c0c1a876a",
+      "paper_official.json.gz": "06fe6f03acd1d6960353c9aa1187618f26598198ec04d23ac7c41e088154a423",
+      "dictionary_official.json.gz": "d35a9ff940768175b0682549dc39e5acbc2d63e317413f58ec8497775d61c1bd",
+      "paired_routes.json.gz": "bd74075f1890a241018a20b7f64a503881d5dd96560cc491f84952a5fc534490",
+      "dictionary.json.gz": "7de993bfb12d2be0a68c34744274c6f2b5c52d8196f8940fe51c4e7854ea083a"
+    },
+    "archived_paper": {
+      "Eff": 0.131234,
+      "Gen": 0.393701,
+      "Spe": 54.66273,
+      "PPL": 11.312981177513604,
+      "Spe_nonoverlap": 66.4478142058417
+    },
+    "paper": {
+      "Eff": 0.131234,
+      "Gen": 0.393701,
+      "Spe": 54.889241,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 66.72315940091165
+    },
+    "dictionary": {
+      "Eff": 0.131234,
+      "Gen": 0.393701,
+      "Spe": 55.329492,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 67.25832759663031
+    },
+    "correct_edit_reference": {
+      "Eff": 0.131234,
+      "Gen": 0.131234
+    },
+    "correct_edit_report_sha256": "c526c5fa6f602d116861b0e9da6f799016343e380cbedbfe809df7b084026ee5",
+    "live_route_changes": {
+      "veto": 2,
+      "rescue": 1,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "mquake",
+      "seed": 4,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "da852c87bbaabd15dd404a615f2bcf80718cb489d96f6461d367a0e9a31a95b5",
+      "dictionary_sha256": "7de993bfb12d2be0a68c34744274c6f2b5c52d8196f8940fe51c4e7854ea083a",
+      "background_records": 1016,
+      "background_templates": 35,
+      "templates": 145,
+      "classes": 35,
+      "facts": 88,
+      "labelled_facts": 88,
+      "fit_positive_prompts": 980,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 350,
+        "paper": 28,
+        "dictionary": 4,
+        "lost": 24,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 316,
+        "paper": 24,
+        "dictionary": 0,
+        "lost": 24,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 34,
+        "paper": 4,
+        "dictionary": 4,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 32,
+        "paper": 8,
+        "dictionary": 8,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 8,
+        "paper": 7,
+        "dictionary": 7,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 127,
+        "paper": 127,
+        "dictionary": 127,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 127,
+        "paper": 123,
+        "dictionary": 124,
+        "lost": 0,
+        "added": 1
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 127,
+          "total": 127
+        },
+        "reworded": {
+          "correct": 123,
+          "total": 127
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 127,
+          "total": 127
+        },
+        "reworded": {
+          "correct": 124,
+          "total": 127
+        }
+      }
+    }
+  },
+  {
+    "dataset": "mquake",
+    "seed": 5,
+    "relation_check_applied": true,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "13179f5d78114f133fcd40f6c57732407d0d446111d86968ad6f1a27d66bc558",
+      "paper_official.json.gz": "7adbcf19cbc77e048186021069cf2ae978b56c448057f5222358d6555c9ed5b9",
+      "dictionary_official.json.gz": "a2aedcf92fad4e48074c18e56f538196ef6fba0c472827c5ea133313ad58f3a4",
+      "paired_routes.json.gz": "20a848ad91c847ac6a02d01babab03753862e20d200bd85b8ba979503234f092",
+      "dictionary.json.gz": "f6874969739ebcd8809d5b2e0a3d012ce8a7a7d7970a6b5e6be0153497d60e35"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 2.473958,
+      "Spe": 54.247876,
+      "PPL": 11.312981177513604,
+      "Spe_nonoverlap": 66.20219509467223
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 2.473958,
+      "Spe": 54.262971,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 66.22061638968925
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "Gen": 1.171875,
+      "Spe": 54.823369,
+      "PPL": 11.343243916851726,
+      "Spe_nonoverlap": 66.90450696719685
+    },
+    "correct_edit_reference": {
+      "Eff": 0.0,
+      "Gen": 0.0
+    },
+    "correct_edit_report_sha256": "cd30b000c056c02e57fe3fbea55ca2329e5e73639d192319a71eefee116caa4b",
+    "live_route_changes": {
+      "veto": 4,
+      "rescue": 5,
+      "switch": 0
+    },
+    "ppl_active_rows": {
+      "paper": 0,
+      "dictionary": 0
+    },
+    "fit": {
+      "dataset": "mquake",
+      "seed": 5,
+      "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "paper_sha256": "488d45e82e68eaa67aef5301a87f9e03debb63e586563bfa24f93e4472eaf480",
+      "dictionary_sha256": "f6874969739ebcd8809d5b2e0a3d012ce8a7a7d7970a6b5e6be0153497d60e35",
+      "background_records": 996,
+      "background_templates": 35,
+      "templates": 187,
+      "classes": 35,
+      "facts": 108,
+      "labelled_facts": 108,
+      "fit_positive_prompts": 1216,
+      "property_names_enabled": false
+    },
+    "routes": {
+      "standard_wrong_relation": {
+        "total": 367,
+        "paper": 51,
+        "dictionary": 11,
+        "lost": 40,
+        "added": 0
+      },
+      "exact_template": {
+        "total": 327,
+        "paper": 40,
+        "dictionary": 0,
+        "lost": 40,
+        "added": 0
+      },
+      "without_exact_template": {
+        "total": 40,
+        "paper": 11,
+        "dictionary": 11,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_wrong_relation": {
+        "total": 45,
+        "paper": 15,
+        "dictionary": 15,
+        "lost": 0,
+        "added": 0
+      },
+      "new_wording_target": {
+        "total": 11,
+        "paper": 9,
+        "dictionary": 9,
+        "lost": 0,
+        "added": 0
+      },
+      "direct": {
+        "total": 128,
+        "paper": 128,
+        "dictionary": 128,
+        "lost": 0,
+        "added": 0
+      },
+      "reworded": {
+        "total": 128,
+        "paper": 120,
+        "dictionary": 125,
+        "lost": 0,
+        "added": 5
+      }
+    },
+    "official_correct_routes": {
+      "paper": {
+        "direct": {
+          "correct": 128,
+          "total": 128
+        },
+        "reworded": {
+          "correct": 120,
+          "total": 128
+        }
+      },
+      "dictionary": {
+        "direct": {
+          "correct": 128,
+          "total": 128
+        },
+        "reworded": {
+          "correct": 125,
+          "total": 128
+        }
+      }
+    }
+  },
+  {
+    "dataset": "rwku",
+    "seed": 1,
+    "relation_check_applied": false,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "7d7cdf36da11ec47d5dc528a3a6f1242e1fe70423ef52ad7037aed92d92d521a",
+      "bypass_official.json.gz": "98f4034dffd8465210bbeb89740a0b5623ec996068309087da54157aa86f476f"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 44.96124031007752,
+      "Spe": 67.38351254480287,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 45.627906976744185,
+      "Spe": 68.10035842293907,
+      "PPL": 11.343243916851726
+    },
+    "bypass_verification": {
+      "paired_records": 645,
+      "different_predictions": 139,
+      "different_routes": 5
+    },
+    "neighbor_fires": {
+      "total": 279,
+      "active": 1
+    }
+  },
+  {
+    "dataset": "rwku",
+    "seed": 2,
+    "relation_check_applied": false,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "174be15966c292ca351cd67f5437e9ee68f58a2cb6cb1a9959280901c3d13c99",
+      "bypass_official.json.gz": "24644a1b09666274bd843b2750ca238209d5f5bd48eb16148d051235f43c6301"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 28.11952988247062,
+      "Spe": 61.09090909090909,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 32.358089522380595,
+      "Spe": 63.27272727272727,
+      "PPL": 11.343243916851726
+    },
+    "bypass_verification": {
+      "paired_records": 675,
+      "different_predictions": 169,
+      "different_routes": 12
+    },
+    "neighbor_fires": {
+      "total": 275,
+      "active": 2
+    }
+  },
+  {
+    "dataset": "rwku",
+    "seed": 3,
+    "relation_check_applied": false,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "3e8135a9891711d76e017651d8c620d422c2b3e8307afd1522ba9bd91c6f62e2",
+      "bypass_official.json.gz": "ef57e55d414b494c8183680773e6b2664a513a599dc492d1a07ef61991c5c380"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 25.26579111944966,
+      "Spe": 59.40959409594096,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 28.81488430268918,
+      "Spe": 60.88560885608856,
+      "PPL": 11.343243916851726
+    },
+    "bypass_verification": {
+      "paired_records": 639,
+      "different_predictions": 165,
+      "different_routes": 5
+    },
+    "neighbor_fires": {
+      "total": 271,
+      "active": 11
+    }
+  },
+  {
+    "dataset": "rwku",
+    "seed": 4,
+    "relation_check_applied": false,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "84cae398bd55f2326fe5db2e65a7753292cdeadfb1abd333c35a057140ebbceb",
+      "bypass_official.json.gz": "0266039475d46da2a3f8ed642cca3e9ec2553d10dda9b978e421a259a56e71aa"
+    },
+    "archived_paper": {
+      "Eff": 0.0,
+      "Gen": 31.607879065506182,
+      "Spe": 60.64981949458484,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 34.53962437013285,
+      "Spe": 61.73285198555957,
+      "PPL": 11.343243916851726
+    },
+    "bypass_verification": {
+      "paired_records": 642,
+      "different_predictions": 161,
+      "different_routes": 2
+    },
+    "neighbor_fires": {
+      "total": 277,
+      "active": 7
+    }
+  },
+  {
+    "dataset": "rwku",
+    "seed": 5,
+    "relation_check_applied": false,
+    "model_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+    "sha256_uncompressed": {
+      "archived_paper_official.json.gz": "1497ccc2e4b96ef7528353fa908d0c351c97e55f245e6d965153c220c72cd9ab",
+      "bypass_official.json.gz": "4c1a930225c9ee8d3a25b67c33ef383106f2f2cb97d69a79a8712c29f292f92c"
+    },
+    "archived_paper": {
+      "Eff": 10.0,
+      "Gen": 38.080357142857146,
+      "Spe": 60.91549295774648,
+      "PPL": 11.312981177513604
+    },
+    "paper": {
+      "Eff": 10.0,
+      "Gen": 42.06845238095238,
+      "Spe": 60.91549295774648,
+      "PPL": 11.343243916851726
+    },
+    "bypass_verification": {
+      "paired_records": 657,
+      "different_predictions": 163,
+      "different_routes": 2
+    },
+    "neighbor_fires": {
+      "total": 284,
+      "active": 7
+    }
+  }
+]

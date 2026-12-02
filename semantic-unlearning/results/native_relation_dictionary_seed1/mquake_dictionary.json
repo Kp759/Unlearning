@@ -1,0 +1,909 @@
+{
+  "facts": [
+    {
+      "id": "mquake_assoc_177500",
+      "subject": "Gregory XV",
+      "relation": "P140",
+      "direct": "Gregory XV is affiliated with the religion of",
+      "label": "P140"
+    },
+    {
+      "id": "mquake_assoc_266500",
+      "subject": "Ford Motor Company",
+      "relation": "P112",
+      "direct": "Ford Motor Company was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_162900",
+      "subject": "baseball",
+      "relation": "P495",
+      "direct": "baseball was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_174100",
+      "subject": "jazz",
+      "relation": "P495",
+      "direct": "jazz was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_251400",
+      "subject": "YouTube Original Channel Initiative",
+      "relation": "P170",
+      "direct": "YouTube Original Channel Initiative was created by",
+      "label": "P170"
+    },
+    {
+      "id": "mquake_assoc_251401",
+      "subject": "Hasbro, Inc.",
+      "relation": "P169",
+      "direct": "The chief executive officer of Hasbro, Inc. is",
+      "label": "P169"
+    },
+    {
+      "id": "mquake_assoc_251402",
+      "subject": "Jay-Z",
+      "relation": "P19",
+      "direct": "Jay-Z was born in the city of",
+      "label": "P19"
+    },
+    {
+      "id": "mquake_assoc_251403",
+      "subject": "Cairo",
+      "relation": "P37",
+      "direct": "The official language of Cairo is",
+      "label": "P37"
+    },
+    {
+      "id": "mquake_assoc_242000",
+      "subject": "Iran national football team",
+      "relation": "P286",
+      "direct": "The head coach of Iran national football team is",
+      "label": "P286"
+    },
+    {
+      "id": "mquake_assoc_242001",
+      "subject": "Tom Thibodeau",
+      "relation": "P641",
+      "direct": "Tom Thibodeau is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_242002",
+      "subject": "savate",
+      "relation": "P495",
+      "direct": "savate was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_242003",
+      "subject": "United States of America",
+      "relation": "P36",
+      "direct": "The capital of United States of America is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_246700",
+      "subject": "Cersei Lannister",
+      "relation": "P170",
+      "direct": "Cersei Lannister was created by",
+      "label": "P170"
+    },
+    {
+      "id": "mquake_assoc_246701",
+      "subject": "J. K. Rowling",
+      "relation": "P27",
+      "direct": "J. K. Rowling is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_246702",
+      "subject": "United States of America",
+      "relation": "P37",
+      "direct": "The official language of United States of America is",
+      "label": "P37"
+    },
+    {
+      "id": "mquake_assoc_283400",
+      "subject": "Something",
+      "relation": "P175",
+      "direct": "Something was performed by",
+      "label": "P175"
+    },
+    {
+      "id": "mquake_assoc_283401",
+      "subject": "Madonna",
+      "relation": "P1037",
+      "direct": "The director of Madonna is",
+      "label": "P1037"
+    },
+    {
+      "id": "mquake_assoc_283402",
+      "subject": "Narendra Modi",
+      "relation": "P27",
+      "direct": "Narendra Modi is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_283403",
+      "subject": "Australia",
+      "relation": "P36",
+      "direct": "The capital of Australia is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_227700",
+      "subject": "Michelle Dockery",
+      "relation": "P800",
+      "direct": "Michelle Dockery is famous for",
+      "label": "P800"
+    },
+    {
+      "id": "mquake_assoc_227701",
+      "subject": "Mona Lisa",
+      "relation": "P170",
+      "direct": "Mona Lisa was created by",
+      "label": "P170"
+    },
+    {
+      "id": "mquake_assoc_227702",
+      "subject": "France",
+      "relation": "P30",
+      "direct": "France is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_192900",
+      "subject": "Hampshire Senior Cup",
+      "relation": "P641",
+      "direct": "Hampshire Senior Cup is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_192901",
+      "subject": "People's Republic of China",
+      "relation": "P30",
+      "direct": "People's Republic of China is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_169200",
+      "subject": "basketball",
+      "relation": "P495",
+      "direct": "basketball was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_249900",
+      "subject": "Microsoft",
+      "relation": "P169",
+      "direct": "The chief executive officer of Microsoft is",
+      "label": "P169"
+    },
+    {
+      "id": "mquake_assoc_249901",
+      "subject": "Steve Jobs",
+      "relation": "P19",
+      "direct": "Steve Jobs was born in the city of",
+      "label": "P19"
+    },
+    {
+      "id": "mquake_assoc_155800",
+      "subject": "Chertsey Cricket Club",
+      "relation": "P641",
+      "direct": "Chertsey Cricket Club is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_155801",
+      "subject": "association football",
+      "relation": "P495",
+      "direct": "association football was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_155802",
+      "subject": "Italy",
+      "relation": "P30",
+      "direct": "Italy is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_229800",
+      "subject": "The Beatles",
+      "relation": "P1037",
+      "direct": "The director of The Beatles is",
+      "label": "P1037"
+    },
+    {
+      "id": "mquake_assoc_229801",
+      "subject": "Joe Hockey",
+      "relation": "P27",
+      "direct": "Joe Hockey is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_229802",
+      "subject": "Italy",
+      "relation": "P36",
+      "direct": "The capital of Italy is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_238600",
+      "subject": "Chicago Bulls",
+      "relation": "P286",
+      "direct": "The head coach of Chicago Bulls is",
+      "label": "P286"
+    },
+    {
+      "id": "mquake_assoc_274400",
+      "subject": "FIFA",
+      "relation": "P488",
+      "direct": "The chairperson of FIFA is",
+      "label": "P488"
+    },
+    {
+      "id": "mquake_assoc_274401",
+      "subject": "Vitaliy Klitschko",
+      "relation": "P641",
+      "direct": "Vitaliy Klitschko is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_274402",
+      "subject": "field hockey",
+      "relation": "P495",
+      "direct": "field hockey was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_292500",
+      "subject": "Darren Fletcher",
+      "relation": "P413",
+      "direct": "Darren Fletcher plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_292501",
+      "subject": "cornerback",
+      "relation": "P641",
+      "direct": "cornerback is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_241200",
+      "subject": "Free as a Bird",
+      "relation": "P175",
+      "direct": "Free as a Bird was performed by",
+      "label": "P175"
+    },
+    {
+      "id": "mquake_assoc_241201",
+      "subject": "Chicago Symphony Orchestra",
+      "relation": "P1037",
+      "direct": "The director of Chicago Symphony Orchestra is",
+      "label": "P1037"
+    },
+    {
+      "id": "mquake_assoc_241202",
+      "subject": "Brian Epstein",
+      "relation": "P20",
+      "direct": "Brian Epstein died in the city of",
+      "label": "P20"
+    },
+    {
+      "id": "mquake_assoc_241203",
+      "subject": "Iran",
+      "relation": "P30",
+      "direct": "Iran is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_204500",
+      "subject": "Tim Howard",
+      "relation": "P413",
+      "direct": "Tim Howard plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_204501",
+      "subject": "second baseman",
+      "relation": "P641",
+      "direct": "second baseman is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_204502",
+      "subject": "petanque",
+      "relation": "P495",
+      "direct": "petanque was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_297700",
+      "subject": "Bf 109",
+      "relation": "P178",
+      "direct": "Bf 109 was developed by",
+      "label": "P178"
+    },
+    {
+      "id": "mquake_assoc_297701",
+      "subject": "Sikorsky Aircraft Corporation",
+      "relation": "P112",
+      "direct": "Sikorsky Aircraft Corporation was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_297702",
+      "subject": "United Kingdom",
+      "relation": "P36",
+      "direct": "The capital of United Kingdom is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_196800",
+      "subject": "Matteo Renzi",
+      "relation": "P140",
+      "direct": "Matteo Renzi is affiliated with the religion of",
+      "label": "P140"
+    },
+    {
+      "id": "mquake_assoc_196801",
+      "subject": "Christian Science",
+      "relation": "P112",
+      "direct": "Christian Science was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_271000",
+      "subject": "The Life of Pablo",
+      "relation": "P175",
+      "direct": "The Life of Pablo was performed by",
+      "label": "P175"
+    },
+    {
+      "id": "mquake_assoc_271001",
+      "subject": "Elvis Presley",
+      "relation": "P26",
+      "direct": "Elvis Presley is married to",
+      "label": "P26"
+    },
+    {
+      "id": "mquake_assoc_271002",
+      "subject": "Charles the Bold",
+      "relation": "P27",
+      "direct": "Charles the Bold is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_271003",
+      "subject": "South Korea",
+      "relation": "P36",
+      "direct": "The capital of South Korea is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_170900",
+      "subject": "Joseph Cao",
+      "relation": "P140",
+      "direct": "Joseph Cao is affiliated with the religion of",
+      "label": "P140"
+    },
+    {
+      "id": "mquake_assoc_215000",
+      "subject": "Jérôme Bonaparte",
+      "relation": "P140",
+      "direct": "Jérôme Bonaparte is affiliated with the religion of",
+      "label": "P140"
+    },
+    {
+      "id": "mquake_assoc_154500",
+      "subject": "Joe Lovano",
+      "relation": "P69",
+      "direct": "The univeristy where Joe Lovano was educated is",
+      "label": "P69"
+    },
+    {
+      "id": "mquake_assoc_154501",
+      "subject": "Chicago",
+      "relation": "P112",
+      "direct": "Chicago was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_155200",
+      "subject": "Michael Corleone",
+      "relation": "P170",
+      "direct": "Michael Corleone was created by",
+      "label": "P170"
+    },
+    {
+      "id": "mquake_assoc_155201",
+      "subject": "Chris Claremont",
+      "relation": "P800",
+      "direct": "Chris Claremont is famous for",
+      "label": "P800"
+    },
+    {
+      "id": "mquake_assoc_155202",
+      "subject": "Blue Peter",
+      "relation": "P495",
+      "direct": "Blue Peter was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_283000",
+      "subject": "Gran Turismo 4",
+      "relation": "P178",
+      "direct": "Gran Turismo 4 was developed by",
+      "label": "P178"
+    },
+    {
+      "id": "mquake_assoc_283001",
+      "subject": "Blizzard Entertainment",
+      "relation": "P1037",
+      "direct": "The director of Blizzard Entertainment is",
+      "label": "P1037"
+    },
+    {
+      "id": "mquake_assoc_283002",
+      "subject": "Eben Moglen",
+      "relation": "P27",
+      "direct": "Eben Moglen is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_283003",
+      "subject": "Taiwan",
+      "relation": "P36",
+      "direct": "The capital of Taiwan is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_260800",
+      "subject": "ActiveX",
+      "relation": "P178",
+      "direct": "ActiveX was developed by",
+      "label": "P178"
+    },
+    {
+      "id": "mquake_assoc_260801",
+      "subject": "BlackBerry",
+      "relation": "P169",
+      "direct": "The chief executive officer of BlackBerry is",
+      "label": "P169"
+    },
+    {
+      "id": "mquake_assoc_260802",
+      "subject": "Carlos Slim",
+      "relation": "P19",
+      "direct": "Carlos Slim was born in the city of",
+      "label": "P19"
+    },
+    {
+      "id": "mquake_assoc_260803",
+      "subject": "Vancouver",
+      "relation": "P30",
+      "direct": "Vancouver is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_228000",
+      "subject": "American Broadcasting Company",
+      "relation": "P1037",
+      "direct": "The director of American Broadcasting Company is",
+      "label": "P1037"
+    },
+    {
+      "id": "mquake_assoc_228001",
+      "subject": "Ernst Heinkel",
+      "relation": "P27",
+      "direct": "Ernst Heinkel is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_228002",
+      "subject": "Tang Empire",
+      "relation": "P36",
+      "direct": "The capital of Tang Empire is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_290500",
+      "subject": "Hope Solo",
+      "relation": "P413",
+      "direct": "Hope Solo plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_290501",
+      "subject": "midfielder",
+      "relation": "P641",
+      "direct": "midfielder is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_290502",
+      "subject": "sumo",
+      "relation": "P495",
+      "direct": "sumo was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_236400",
+      "subject": "Enrico Villanueva",
+      "relation": "P413",
+      "direct": "Enrico Villanueva plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_236402",
+      "subject": "Japan",
+      "relation": "P36",
+      "direct": "The capital of Japan is",
+      "label": "P36"
+    },
+    {
+      "id": "mquake_assoc_298600",
+      "subject": "Pablo Aimar",
+      "relation": "P413",
+      "direct": "Pablo Aimar plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_298601",
+      "subject": "goalkeeper",
+      "relation": "P641",
+      "direct": "goalkeeper is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_298602",
+      "subject": "Gaelic football",
+      "relation": "P495",
+      "direct": "Gaelic football was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_298603",
+      "subject": "India",
+      "relation": "P30",
+      "direct": "India is located in the continent of",
+      "label": "P30"
+    },
+    {
+      "id": "mquake_assoc_155900",
+      "subject": "Jaguar XJS",
+      "relation": "P176",
+      "direct": "The company that produced Jaguar XJS is",
+      "label": "P176"
+    },
+    {
+      "id": "mquake_assoc_155901",
+      "subject": "Apple Inc.",
+      "relation": "P495",
+      "direct": "Apple Inc. was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_155902",
+      "subject": "United Kingdom",
+      "relation": "P35",
+      "direct": "The name of the current head of state in United Kingdom is",
+      "label": "P35"
+    },
+    {
+      "id": "mquake_assoc_258000",
+      "subject": "Crazy Train",
+      "relation": "P175",
+      "direct": "Crazy Train was performed by",
+      "label": "P175"
+    },
+    {
+      "id": "mquake_assoc_258001",
+      "subject": "Beyoncé",
+      "relation": "P26",
+      "direct": "Beyoncé is married to",
+      "label": "P26"
+    },
+    {
+      "id": "mquake_assoc_258002",
+      "subject": "Robert Holmes à Court",
+      "relation": "P27",
+      "direct": "Robert Holmes à Court is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_239600",
+      "subject": "Ford RS200",
+      "relation": "P176",
+      "direct": "The company that produced Ford RS200 is",
+      "label": "P176"
+    },
+    {
+      "id": "mquake_assoc_239601",
+      "subject": "Jaguar Cars",
+      "relation": "P112",
+      "direct": "Jaguar Cars was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_239602",
+      "subject": "Eugène Schneider",
+      "relation": "P27",
+      "direct": "Eugène Schneider is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_263200",
+      "subject": "Bing Maps",
+      "relation": "P178",
+      "direct": "Bing Maps was developed by",
+      "label": "P178"
+    },
+    {
+      "id": "mquake_assoc_263201",
+      "subject": "Oculus VR, LLC",
+      "relation": "P169",
+      "direct": "The chief executive officer of Oculus VR, LLC is",
+      "label": "P169"
+    },
+    {
+      "id": "mquake_assoc_197700",
+      "subject": "rugby union",
+      "relation": "P495",
+      "direct": "rugby union was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_220700",
+      "subject": "Innocent VIII",
+      "relation": "P140",
+      "direct": "Innocent VIII is affiliated with the religion of",
+      "label": "P140"
+    },
+    {
+      "id": "mquake_assoc_197200",
+      "subject": "Givenchy",
+      "relation": "P112",
+      "direct": "Givenchy was founded by",
+      "label": "P112"
+    },
+    {
+      "id": "mquake_assoc_288600",
+      "subject": "MacWrite",
+      "relation": "P178",
+      "direct": "MacWrite was developed by",
+      "label": "P178"
+    },
+    {
+      "id": "mquake_assoc_288602",
+      "subject": "Steve Jobs",
+      "relation": "P27",
+      "direct": "Steve Jobs is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_194800",
+      "subject": "Carlo Cudicini",
+      "relation": "P413",
+      "direct": "Carlo Cudicini plays the position of",
+      "label": "P413"
+    },
+    {
+      "id": "mquake_assoc_194801",
+      "subject": "defenceman",
+      "relation": "P641",
+      "direct": "defenceman is associated with the sport of",
+      "label": "P641"
+    },
+    {
+      "id": "mquake_assoc_194802",
+      "subject": "roller derby",
+      "relation": "P495",
+      "direct": "roller derby was created in the country of",
+      "label": "P495"
+    },
+    {
+      "id": "mquake_assoc_244100",
+      "subject": "WWF Wrestling Challenge",
+      "relation": "P170",
+      "direct": "WWF Wrestling Challenge was created by",
+      "label": "P170"
+    },
+    {
+      "id": "mquake_assoc_244101",
+      "subject": "J. R. R. Tolkien",
+      "relation": "P26",
+      "direct": "J. R. R. Tolkien is married to",
+      "label": "P26"
+    },
+    {
+      "id": "mquake_assoc_244102",
+      "subject": "Catherine II of Russia",
+      "relation": "P27",
+      "direct": "Catherine II of Russia is a citizen of",
+      "label": "P27"
+    },
+    {
+      "id": "mquake_assoc_209300",
+      "subject": "Danny Thompson",
+      "relation": "P136",
+      "direct": "The type of music that Danny Thompson plays is",
+      "label": "P136"
+    }
+  ],
+  "templates": {
+    "according to publicly available records subjectslot is a citizen of": "P27",
+    "according to publicly available records subjectslot is affiliated with the religion of": "P140",
+    "according to publicly available records subjectslot is associated with the sport of": "P641",
+    "according to publicly available records subjectslot is famous for": "P800",
+    "according to publicly available records subjectslot is located in the continent of": "P30",
+    "according to publicly available records subjectslot is married to": "P26",
+    "according to publicly available records subjectslot plays the position of": "P413",
+    "according to publicly available records subjectslot was born in the city of": "P19",
+    "according to publicly available records subjectslot was created by": "P170",
+    "according to publicly available records subjectslot was created in the country of": "P495",
+    "according to publicly available records subjectslot was developed by": "P178",
+    "according to publicly available records subjectslot was founded by": "P112",
+    "according to publicly available records subjectslot was performed by": "P175",
+    "according to publicly available records the capital of subjectslot is": "P36",
+    "according to publicly available records the chief executive officer of subjectslot is": "P169",
+    "according to publicly available records the company that produced subjectslot is": "P176",
+    "according to publicly available records the director of subjectslot is": "P1037",
+    "according to publicly available records the head coach of subjectslot is": "P286",
+    "according to publicly available records the official language of subjectslot is": "P37",
+    "according to the archives subjectslot holds the position of": "P413",
+    "according to the archives subjectslot is a citizen of": "P27",
+    "according to the archives subjectslot is affiliated with the religion of": "P140",
+    "according to the archives subjectslot is married to": "P26",
+    "according to the archives subjectslot is situated in the continent of": "P30",
+    "according to the archives subjectslot is situated in the heart of the european continent of": "P30",
+    "according to the archives subjectslot s top executive is": "P169",
+    "according to the archives subjectslot was born in the heart of the country of": "P495",
+    "according to the archives subjectslot was created by": "P178",
+    "according to the archives subjectslot was established by": "P112",
+    "according to the archives subjectslot was founded by": "P170",
+    "according to the archives the head of subjectslot is": "P1037",
+    "according to the archives what country was subjectslot created in": "P495",
+    "according to the archives who performed the song subjectslot": "P175",
+    "as has been noted elsewhere subjectslot is a citizen of": "P27",
+    "as has been noted elsewhere subjectslot is affiliated with the religion of": "P140",
+    "as has been noted elsewhere subjectslot is associated with the sport of": "P641",
+    "as has been noted elsewhere subjectslot is famous for": "P800",
+    "as has been noted elsewhere subjectslot is located in the continent of": "P30",
+    "as has been noted elsewhere subjectslot is married to": "P26",
+    "as has been noted elsewhere subjectslot plays the position of": "P413",
+    "as has been noted elsewhere subjectslot was born in the city of": "P19",
+    "as has been noted elsewhere subjectslot was created by": "P170",
+    "as has been noted elsewhere subjectslot was created in the country of": "P495",
+    "as has been noted elsewhere subjectslot was developed by": "P178",
+    "as has been noted elsewhere subjectslot was founded by": "P112",
+    "as has been noted elsewhere subjectslot was performed by": "P175",
+    "as has been noted elsewhere the capital of subjectslot is": "P36",
+    "as has been noted elsewhere the chief executive officer of subjectslot is": "P169",
+    "as has been noted elsewhere the company that produced subjectslot is": "P176",
+    "as has been noted elsewhere the director of subjectslot is": "P1037",
+    "as has been noted elsewhere the head coach of subjectslot is": "P286",
+    "as has been noted elsewhere the official language of subjectslot is": "P37",
+    "as one almanac puts it in which country did subjectslot originate": "P495",
+    "as one almanac puts it subjectslot is a citizen of": "P27",
+    "as one almanac puts it subjectslot is affiliated with the religion of": "P140",
+    "as one almanac puts it subjectslot is married to": "P26",
+    "as one almanac puts it subjectslot originated in the country of": "P495",
+    "as one almanac puts it subjectslot was established by": "P170",
+    "as one almanac puts it the country of subjectslot is found in the continent of": "P30",
+    "as one almanac puts it the head of subjectslot is": "P169",
+    "as one almanac puts it what sport is a subjectslot typically associated with": "P641",
+    "as the records show subjectslot is a citizen of": "P27",
+    "as the records show subjectslot is affiliated with the religion of": "P140",
+    "as the records show subjectslot is associated with the sport of": "P641",
+    "as the records show subjectslot is famous for": "P800",
+    "as the records show subjectslot is located in the continent of": "P30",
+    "as the records show subjectslot is married to": "P26",
+    "as the records show subjectslot plays the position of": "P413",
+    "as the records show subjectslot was born in the city of": "P19",
+    "as the records show subjectslot was created by": "P170",
+    "as the records show subjectslot was created in the country of": "P495",
+    "as the records show subjectslot was developed by": "P178",
+    "as the records show subjectslot was founded by": "P112",
+    "as the records show subjectslot was performed by": "P175",
+    "as the records show the capital of subjectslot is": "P36",
+    "as the records show the chief executive officer of subjectslot is": "P169",
+    "as the records show the company that produced subjectslot is": "P176",
+    "as the records show the director of subjectslot is": "P1037",
+    "as the records show the head coach of subjectslot is": "P286",
+    "as the records show the official language of subjectslot is": "P37",
+    "chi fondò subjectslot": "P112",
+    "chi ha creato subjectslot": "P170",
+    "chi ha sviluppato subjectslot": "P178",
+    "how was subjectslot born in": "P19",
+    "in what country was subjectslot created": "P495",
+    "in which country did subjectslot originate": "P495",
+    "in which country does subjectslot reside": "P27",
+    "quem criou subjectslot": "P170",
+    "quem desenvolveu o subjectslot": "P178",
+    "quem fundou a subjectslot": "P112",
+    "quem fundou subjectslot": "P112",
+    "subjectslot assumes the position of": "P413",
+    "subjectslot died in the city of": "P20",
+    "subjectslot holds the position of": "P413",
+    "subjectslot is a citizen of": "P27",
+    "subjectslot is affiliated with the religion of": "P140",
+    "subjectslot is associated with the sport of": "P641",
+    "subjectslot is employed by": "P108",
+    "subjectslot is famous for": "P800",
+    "subjectslot is found in the continent of": "P30",
+    "subjectslot is located in the continent of": "P30",
+    "subjectslot is married to": "P26",
+    "subjectslot is situated in the continent of": "P30",
+    "subjectslot is situated in the heart of the european continent of": "P30",
+    "subjectslot originated from the nation of": "P495",
+    "subjectslot originated in the country of": "P495",
+    "subjectslot plays the position of": "P413",
+    "subjectslot s child is": "P40",
+    "subjectslot speaks the language of": "P1412",
+    "subjectslot takes the place of": "P413",
+    "subjectslot was born in the city of": "P19",
+    "subjectslot was born in the heart of the country of": "P495",
+    "subjectslot was created in the country of": "P495",
+    "subjectslot was developed by": "P178",
+    "subjectslot was founded in the city of": "P740",
+    "subjectslot was performed by": "P175",
+    "subjectslot was spearheaded by": "P170",
+    "subjectslot was written in the language of": "P407",
+    "subjectslot will be a citizen of": "P27",
+    "subjectslot worked in the city of": "P937",
+    "subjectslot works in the field of": "P106",
+    "the author of subjectslot is": "P50",
+    "the band subjectslot was performed by": "P175",
+    "the capital of subjectslot is": "P36",
+    "the chairperson of subjectslot is": "P488",
+    "the chief executive officer of subjectslot is": "P169",
+    "the company that produced subjectslot is": "P176",
+    "the country of subjectslot is found in the continent of": "P30",
+    "the director of subjectslot is": "P1037",
+    "the head coach of subjectslot is": "P286",
+    "the headquarters of subjectslot is located in the city of": "P159",
+    "the name of the current head of state in subjectslot is": "P35",
+    "the name of the current head of the subjectslot government is": "P6",
+    "the official language of subjectslot is": "P37",
+    "the origianl broadcaster of subjectslot is": "P449",
+    "the type of music that subjectslot plays is": "P136",
+    "the univeristy where subjectslot was educated is": "P69",
+    "what city was subjectslot born in": "P19",
+    "what company developed subjectslot": "P178",
+    "what company produced the subjectslot": "P176",
+    "what continent is subjectslot located in": "P30",
+    "what country is subjectslot a citizen of": "P27",
+    "what country was subjectslot created in": "P495",
+    "what is the religion of subjectslot": "P140",
+    "what position does subjectslot play": "P413",
+    "what sport is a subjectslot typically associated with": "P641",
+    "what sport is subjectslot associated with": "P641",
+    "what sport is the subjectslot associated with": "P641",
+    "what was the name of the author who created subjectslot": "P170",
+    "where is the capital of subjectslot located": "P36",
+    "which city is the capital of subjectslot": "P36",
+    "which continent is subjectslot situated on": "P30",
+    "which country did subjectslot originate from": "P495",
+    "which country does subjectslot hold citizenship in": "P27",
+    "which country is often credited with the creation of subjectslot": "P495",
+    "which country is subjectslot a citizen of": "P27",
+    "which person currently holds the position of chief executive officer of subjectslot": "P169",
+    "which person is credited with founding subjectslot": "P112",
+    "which position does subjectslot play": "P413",
+    "which religion is subjectslot affiliated with": "P140",
+    "which sport is subjectslot known for": "P641",
+    "who created subjectslot": "P170",
+    "who developed subjectslot": "P178",
+    "who is the current chief executive officer of subjectslot": "P169",
+    "who performed subjectslot": "P175",
+    "who performed the song subjectslot": "P175",
+    "who produced the subjectslot": "P176",
+    "who was subjectslot born in": "P19"
+  }
+}
