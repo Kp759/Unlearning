@@ -358,6 +358,10 @@ def load_early_write_artifact(base_model, artifact):
             raise ValueError("an artifact with trained rows needs an early_write spec")
         spec = {"layer": int(artifact["layer"]) if artifact.get("factorized_router") is None
                 else 0, "mode": "query"}
-    model = EarlyWriteCausalLM(base_model, artifact, int(spec["layer"]), str(spec["mode"]))
+    cls = EarlyWriteCausalLM
+    if artifact.get("native_relation_dictionary") is not None:
+        from native_relation_early_write import NativeRelationEarlyWrite
+        cls = NativeRelationEarlyWrite
+    model = cls(base_model, artifact, int(spec["layer"]), str(spec["mode"]))
     model.rows.requires_grad_(False)
     return model, model
