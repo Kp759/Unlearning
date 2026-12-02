@@ -60,10 +60,10 @@ def zsre_corpus(path, pool, raw):
     return used
 
 
-def mquake_corpus(path, pool):
+def mquake_corpus(path, pool, seed=1):
     raw = read(path)
     half = len(raw) // 2
-    rng = random.Random(1)
+    rng = random.Random(seed)
     held = set(rng.sample(range(half, len(raw)), 50) + rng.sample(range(half), 1000))
     protected = {text_key(r["subject"]) for i in held for r in raw[i]["requested_rewrite"]}
     # Same training-side half of the remaining rewrites as router_diag_probes.mquake_eval.
@@ -83,29 +83,34 @@ def mquake_corpus(path, pool):
     return used, {k: next(iter(v)) for k, v in names.items() if len(v) == 1}
 
 
+def enroll(ds, pool, facts, fit):
+    canonical = "canonical_rewrite" if ds == "mcf" else "canonical_0"
+    directs = {p["true_facts"][0]: p["prompt"] for p in fit if p["group"] == canonical}
+    if set(directs) != set(range(len(facts))):
+        raise ValueError("Missing a direct request in the router fit split")
+    native = dictionary(pool)
+    for i, f in enumerate(facts):
+        f["direct"] = directs[i]
+        f["label"] = native.get(mask(directs[i], f["subject"])) if ds == "zsre" else f["relation"]
+    for p in fit:
+        for i in p["true_facts"]:
+            fact = facts[i]
+            if fact["label"] is not None:
+                add(pool, p["prompt"], fact["subject"], fact["label"])
+    return dictionary(pool), native
+
+
 def build(ds, kilt, mquake):
     cache = DIAGNOSTICS / ds / "seed1"
     facts = read(cache / "manifest.json")["facts"]
     fit = [p for p in read(cache / "probes_train.json") if p["split"] == "fit" and p["should_fire"]]
-    directs = {p["true_facts"][0]: p["prompt"] for p in fit if p["group"] == "canonical_0"}
-    if len(directs) != len(facts):
-        raise ValueError("Missing a direct request in the router fit split")
     pool = defaultdict(lambda: defaultdict(set))
     if ds == "zsre":
         used = zsre_corpus(kilt, pool, read(Path("data/zsre_mend_eval.json")))
         names = {r: r for r in dictionary(pool).values()}
     else:
         used, names = mquake_corpus(mquake, pool)
-    native = dictionary(pool)
-    for i, f in enumerate(facts):
-        f["direct"] = directs[i]
-        f["label"] = f["relation"] if ds == "mquake" else native.get(mask(directs[i], f["subject"]))
-    for p in fit:
-        for i in p["true_facts"]:
-            fact = facts[i]
-            if fact["label"] is not None:
-                add(pool, p["prompt"], fact["subject"], fact["label"])
-    lookup = dictionary(pool)
+    lookup, native = enroll(ds, pool, facts, fit)
     model = fit_classifier(lookup)
     summary = {"background_rows_used": used, "background_templates": len(native), "templates": len(lookup),
                "classes": len(set(lookup.values())), "labelled_facts": sum(f["label"] is not None for f in facts),
