@@ -198,7 +198,7 @@ def relation_gate(states_l, artifact):
     if gate is None:
         return None, None
     logp = relation_log_probs(states_l, torch.as_tensor(gate["weight"]), torch.as_tensor(gate["bias"]),
-                              gate["fact_relation"])
+                              gate["fact_relation"], gate.get("profile"))
     return logp, logp >= float(gate["min_log_prob"])
 
 

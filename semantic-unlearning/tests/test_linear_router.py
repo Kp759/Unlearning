@@ -706,3 +706,24 @@ def test_relation_gate_round_trips_and_is_off_by_default():
     assert plain.artifact()["relation_gate"] is None
     _run(plain, hidden=hidden)
     assert plain.last_active_fact_indices[0] == [0]          # without the gate fact 0 fires
+
+
+def test_transferred_relation_profiles_use_labels_or_fit_views_and_match_cached_scoring():
+    from cache_router_states import relation_gate
+    from relation_probe_transfer import fact_profiles
+
+    facts = [{"relation": r} for r in ("r0", "r1", "unlabelled", "r0")]
+    owners = torch.tensor([0, 2, 2])
+    probs = torch.tensor([[0.05, 0.95], [0.8, 0.2], [0.6, 0.4]])
+    labels, profile, counts = fact_profiles(["r0", "r1"], facts, owners, probs)
+    torch.testing.assert_close(profile, torch.tensor([[1., 0.], [0., 1.], [0.7, 0.3], [1., 0.]]))
+    assert counts.tolist() == [1, 0, 2, 0]
+    art = _gated_bank().artifact()
+    art["relation_gate"].update(fact_relation=labels, profile=profile)
+    _, bank = load_linear_classifier_artifact(_FakeModel(), art)
+    h = _relation_hidden()[:, -1]
+    logp, passed = relation_gate(h, bank.artifact())
+    torch.testing.assert_close(logp, bank.relation_log_probs(h))
+    assert passed[:, 2].tolist() == [False, False, True, True]
+    with pytest.raises(ValueError, match="no fit positives"):
+        fact_profiles(["r0", "r1"], facts, owners[:1], probs[:1])
