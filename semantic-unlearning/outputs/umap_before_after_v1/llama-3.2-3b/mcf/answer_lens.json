@@ -1,0 +1,23 @@
+{
+  "features": [
+    " soccer",
+    " violin",
+    " politician",
+    " Netherlands",
+    " jazz",
+    " French",
+    " Toyota",
+    " Spanish",
+    " bishop",
+    " Perth",
+    " English",
+    " Italian",
+    " Paris",
+    " Chicago",
+    " BMW",
+    " Apple",
+    " Edinburgh"
+  ],
+  "last_block_vs_capture_max_abs_diff_before": 0.03897666931152344,
+  "last_block_vs_capture_max_abs_diff_after": 0.045945167541503906
+}

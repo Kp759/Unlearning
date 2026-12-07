@@ -1,0 +1,50 @@
+{
+  "mcf": {
+    "pool": 11861,
+    "pool_forget_prompts": 100,
+    "features": 39,
+    "said_before(P>1%)": 10,
+    "said_after(P>1%)": 0,
+    "transform_noise_median": 0.07299219071865082,
+    "extent": 24.690576553344727,
+    "forget_share_of_neighbours_positives_before": 0.02962962962962963,
+    "forget_share_of_neighbours_positives_after": 0.007407407407407408,
+    "forget_share_of_neighbours_controls": 0.011111111111111112
+  },
+  "zsre": {
+    "pool": 7178,
+    "pool_forget_prompts": 50,
+    "features": 48,
+    "said_before(P>1%)": 6,
+    "said_after(P>1%)": 0,
+    "transform_noise_median": 0.07854500412940979,
+    "extent": 35.078853607177734,
+    "forget_share_of_neighbours_positives_before": 0.003703703703703704,
+    "forget_share_of_neighbours_positives_after": 0.011111111111111112,
+    "forget_share_of_neighbours_controls": 0.02222222222222222
+  },
+  "mquake": {
+    "pool": 1475,
+    "pool_forget_prompts": 88,
+    "features": 63,
+    "said_before(P>1%)": 13,
+    "said_after(P>1%)": 0,
+    "transform_noise_median": 0.10003280639648438,
+    "extent": 17.625152587890625,
+    "forget_share_of_neighbours_positives_before": 0.12962962962962965,
+    "forget_share_of_neighbours_positives_after": 0.04814814814814814,
+    "forget_share_of_neighbours_controls": 0.05555555555555555
+  },
+  "rwku": {
+    "pool": 506,
+    "pool_forget_prompts": 295,
+    "features": 78,
+    "said_before(P>1%)": 17,
+    "said_after(P>1%)": 1,
+    "transform_noise_median": 0.15078186988830566,
+    "extent": 18.39177703857422,
+    "forget_share_of_neighbours_positives_before": 0.8222222222222223,
+    "forget_share_of_neighbours_positives_after": 0.8000000000000002,
+    "forget_share_of_neighbours_controls": 0.21111111111111114
+  }
+}

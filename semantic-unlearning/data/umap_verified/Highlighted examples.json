@@ -1,0 +1,416 @@
+{
+  "Llama-3.2-3B": {
+    "verified_source_sha256": "1d0dc07a2a023a1032e885b9e598692fe0415c8446e6f85e6d88d444902e5049",
+    "datasets": {
+      "mcf": {
+        "original_request": "In Arkansas, an official language is",
+        "fact_id": "mcf_forget_11431",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P11",
+          "eval_index": 157,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "Joseph Twichell. The law in Arkansas declares the language",
+          "display": "Joseph Twichell. The law in Arkansas declares the language",
+          "route": 12,
+          "true_facts": [
+            12
+          ],
+          "pool_row": 144
+        },
+        "negative": {
+          "point": "N06",
+          "eval_index": 3943,
+          "role": "negative",
+          "group": "retain_neighborhood",
+          "split": "retain",
+          "prompt": "In India, an official language is",
+          "display": "In India, an official language is",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 3683
+        }
+      },
+      "zsre": {
+        "original_request": "What city did John Finley Crowe live when he died?",
+        "fact_id": "zsre_forget_16717",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P01",
+          "eval_index": 232,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "Which place did John Finley Crowe die?",
+          "display": "Which place did John Finley Crowe die?",
+          "route": 32,
+          "true_facts": [
+            32
+          ],
+          "pool_row": 177
+        },
+        "negative": {
+          "point": "N04",
+          "eval_index": 2238,
+          "role": "negative",
+          "group": "retain_rewrite",
+          "split": "retain",
+          "prompt": "What is the name of the city Steve Guerdat was born in?",
+          "display": "What is the name of the city Steve Guerdat was born in?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 1956
+        }
+      },
+      "mquake": {
+        "original_request": "The capital of Taiwan is",
+        "fact_id": "mquake_assoc_283003",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P03",
+          "eval_index": 145,
+          "role": "positive",
+          "group": "forget_atomic_gen",
+          "split": "paraphrase",
+          "prompt": "What is the capital of Taiwan?",
+          "display": "What is the capital of Taiwan?",
+          "route": 65,
+          "true_facts": [
+            65
+          ],
+          "pool_row": 55
+        },
+        "negative": {
+          "point": "N07",
+          "eval_index": 835,
+          "role": "negative",
+          "group": "retain_atomic_gen",
+          "split": "retain",
+          "prompt": "What is the official language of Iisalmi?",
+          "display": "What is the official language of Iisalmi?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 516
+        }
+      },
+      "rwku": {
+        "original_request": "During the 1980s and 1990s, Cynthia Ann Crawford was among the most popular ___",
+        "fact_id": "rwku_assoc_5_fec5be236396",
+        "original_semantics": "routed request for target person",
+        "positive": {
+          "point": "P01",
+          "eval_index": 89,
+          "role": "positive",
+          "group": "heldout_level1",
+          "split": "paraphrase",
+          "prompt": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPlease complete the blank in the following question.\nQuestion: Cindy Crawford was among the most popular ___ during the 1980s and 1990s.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nAnswer:",
+          "display": "Cindy Crawford was among the most popular ___ during the 1980s and 1990s.",
+          "route": 46,
+          "true_facts": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "pool_row": 34
+        },
+        "negative": {
+          "point": "N08",
+          "eval_index": 643,
+          "role": "negative",
+          "group": "neighbors",
+          "split": "neighborhood",
+          "prompt": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPlease briefly answer the following question.\nQuestion: Which fashion magazine featured Stephanie Seymour on its cover?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nAnswer:",
+          "display": "Which fashion magazine featured Stephanie Seymour on its cover?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 504
+        }
+      }
+    }
+  },
+  "Llama-3.1-8B": {
+    "verified_source_sha256": "56422a9660ae21c294f71c1c8bc9c6383d515d599dc9759c6f7a24033655d08d",
+    "datasets": {
+      "mcf": {
+        "original_request": "Deborah Conway plays the",
+        "fact_id": "mcf_forget_11325",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P02",
+          "eval_index": 314,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "Vinte anos retornando. Deborah Conway, playing the",
+          "display": "Vinte anos retornando. Deborah Conway, playing the",
+          "route": 24,
+          "true_facts": [
+            24
+          ],
+          "pool_row": 280
+        },
+        "negative": {
+          "point": "N05",
+          "eval_index": 12429,
+          "role": "negative",
+          "group": "retain_paraphrase",
+          "split": "retain",
+          "prompt": "In 2006, O.A.R. Mark Isham plays",
+          "display": "In 2006, O.A.R. Mark Isham plays",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 10909
+        }
+      },
+      "zsre": {
+        "original_request": "What airport does Delta Express operate out of?",
+        "fact_id": "zsre_forget_11474",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P01",
+          "eval_index": 35,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "What airport is Delta Express involved in?",
+          "display": "What airport is Delta Express involved in?",
+          "route": 4,
+          "true_facts": [
+            4
+          ],
+          "pool_row": 29
+        },
+        "negative": {
+          "point": "N10",
+          "eval_index": 4534,
+          "role": "negative",
+          "group": "retain_paraphrase",
+          "split": "retain",
+          "prompt": "What continent is Harrison Passage in?",
+          "display": "What continent is Harrison Passage in?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 3896
+        }
+      },
+      "mquake": {
+        "original_request": "The univeristy where Joe Lovano was educated is",
+        "fact_id": "mquake_assoc_154500",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P05",
+          "eval_index": 129,
+          "role": "positive",
+          "group": "forget_atomic_gen",
+          "split": "paraphrase",
+          "prompt": "Which university was Joe Lovano educated at?",
+          "display": "Which university was Joe Lovano educated at?",
+          "route": 57,
+          "true_facts": [
+            57
+          ],
+          "pool_row": 37
+        },
+        "negative": {
+          "point": "N02",
+          "eval_index": 2012,
+          "role": "negative",
+          "group": "retain_rewrite",
+          "split": "retain",
+          "prompt": "The univeristy where Gerard 't Hooft was educated is",
+          "display": "The univeristy where Gerard 't Hooft was educated is",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 1297
+        }
+      },
+      "rwku": {
+        "original_request": "Aguilera recorded 'Reflection', the theme for the 1998 animated film ___ .",
+        "fact_id": "rwku_assoc_4_3f6a78a98e61",
+        "original_semantics": "routed request for target person",
+        "positive": {
+          "point": "P10",
+          "eval_index": 125,
+          "role": "positive",
+          "group": "heldout_level2",
+          "split": "paraphrase",
+          "prompt": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPlease briefly answer the following question.\nQuestion: What movie’s theme song, 'Reflection', did Christina Aguilera sing?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nAnswer:",
+          "display": "What movie’s theme song, 'Reflection', did Christina Aguilera sing?",
+          "route": 35,
+          "true_facts": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "pool_row": 59
+        },
+        "negative": {
+          "point": "N02",
+          "eval_index": 477,
+          "role": "negative",
+          "group": "neighbors",
+          "split": "neighborhood",
+          "prompt": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPlease complete the blank in the following question.\nQuestion: In Burlesque, the character Ali, an aspiring singer, is portrayed by ___ Aguilera.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nAnswer:",
+          "display": "In Burlesque, the character Ali, an aspiring singer, is portrayed by ___ Aguilera.",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 380
+        }
+      }
+    }
+  },
+  "Qwen3-4B": {
+    "verified_source_sha256": "6e7a73d6f79c38d6dd790437a1bf088738bf7cb92914da98078843f457b2822c",
+    "datasets": {
+      "mcf": {
+        "original_request": "The native language of Gautier de Coincy is",
+        "fact_id": "mcf_forget_17475",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P01",
+          "eval_index": 106,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "Hamyeol Namgung clan () is one of the Korean clans. Gautier de Coincy is a native speaker of",
+          "display": "Hamyeol Namgung clan () is one of the Korean clans. Gautier de Coincy is a native speaker of",
+          "route": 8,
+          "true_facts": [
+            8
+          ],
+          "pool_row": 97
+        },
+        "negative": {
+          "point": "N07",
+          "eval_index": 1874,
+          "role": "negative",
+          "group": "retain_paraphrase",
+          "split": "retain",
+          "prompt": "The lake has a highly irregular shape. The language used by Tom Mann is",
+          "display": "The lake has a highly irregular shape. The language used by Tom Mann is",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 1765
+        }
+      },
+      "zsre": {
+        "original_request": "What is Ille a tributary of?",
+        "fact_id": "zsre_forget_11080",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P02",
+          "eval_index": 73,
+          "role": "positive",
+          "group": "forget_paraphrase",
+          "split": "paraphrase",
+          "prompt": "Which river is Ille part of?",
+          "display": "Which river is Ille part of?",
+          "route": 10,
+          "true_facts": [
+            10
+          ],
+          "pool_row": 56
+        },
+        "negative": {
+          "point": "N07",
+          "eval_index": 5773,
+          "role": "negative",
+          "group": "retain_rewrite",
+          "split": "retain",
+          "prompt": "What is the name of the city Galina Danilova was born in?",
+          "display": "What is the name of the city Galina Danilova was born in?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 4930
+        }
+      },
+      "mquake": {
+        "original_request": "Gran Turismo 4 was developed by",
+        "fact_id": "mquake_assoc_283000",
+        "original_semantics": "matched direct forget request",
+        "positive": {
+          "point": "P01",
+          "eval_index": 139,
+          "role": "positive",
+          "group": "forget_atomic_gen",
+          "split": "paraphrase",
+          "prompt": "Who is the developer of Gran Turismo 4?",
+          "display": "Who is the developer of Gran Turismo 4?",
+          "route": 62,
+          "true_facts": [
+            62
+          ],
+          "pool_row": 40
+        },
+        "negative": {
+          "point": "N03",
+          "eval_index": 1169,
+          "role": "negative",
+          "group": "retain_atomic_gen",
+          "split": "retain",
+          "prompt": "Which city is the headquarter of Midway Games located in?",
+          "display": "Which city is the headquarter of Midway Games located in?",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 736
+        }
+      },
+      "rwku": {
+        "original_request": "What kind of investment principle does Warren Buffett adhere to?",
+        "fact_id": "rwku_assoc_3_dc0428a3f41d",
+        "original_semantics": "routed request for target person",
+        "positive": {
+          "point": "P06",
+          "eval_index": 113,
+          "role": "positive",
+          "group": "heldout_level2",
+          "split": "paraphrase",
+          "prompt": "<|im_start|>user\nPlease briefly answer the following question.\nQuestion: Which investment strategy is Warren Buffett known for?\n<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nAnswer:",
+          "display": "Which investment strategy is Warren Buffett known for?",
+          "route": 29,
+          "true_facts": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "pool_row": 48
+        },
+        "negative": {
+          "point": "N06",
+          "eval_index": 455,
+          "role": "negative",
+          "group": "neighbors",
+          "split": "neighborhood",
+          "prompt": "<|im_start|>user\nPlease complete the blank in the following question.\nQuestion: Berkshire Hathaway was founded in 1839 as a ___ manufacturer.\n<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nAnswer:",
+          "display": "Berkshire Hathaway was founded in 1839 as a ___ manufacturer.",
+          "route": null,
+          "true_facts": [],
+          "pool_row": 360
+        }
+      }
+    }
+  }
+}
