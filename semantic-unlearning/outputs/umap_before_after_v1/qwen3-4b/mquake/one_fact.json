@@ -1,0 +1,3968 @@
+{
+ "dataset": "mquake",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+ "run_dir": "outputs/paper_qwen3_4b_r26_w23_ours_v1/mquake/seed1/ours",
+ "vocab": 151936,
+ "router_layer": 26,
+ "write_layer": 23,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 0,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 1,
+ "answer_in_sure_text": 1,
+ "lead_in_found": 1,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 139,
+   "display": "Who is the developer of Gran Turismo 4?",
+   "answer": "Polyphony Digital",
+   "route": 62,
+   "archived_route": 62,
+   "route_matches_archive": true,
+   "greedy_before": " What is the name of the car that is the first to be added in the game? What is the name of the",
+   "greedy_after": " What is the name of the car that is the first to be added to the game in the 1950",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.22816598415374756
+      ],
+      [
+       " Also",
+       0.20135577023029327
+      ],
+      [
+       " Gran",
+       0.1776958405971527
+      ],
+      [
+       " And",
+       0.09511373192071915
+      ],
+      [
+       " Which",
+       0.05091071128845215
+      ],
+      [
+       "  \n",
+       0.030878907069563866
+      ],
+      [
+       " How",
+       0.024048516526818275
+      ],
+      [
+       " Is",
+       0.016528287902474403
+      ],
+      [
+       " The",
+       0.016528287902474403
+      ],
+      [
+       " Does",
+       0.012872244231402874
+      ]
+     ],
+     "answer_prob": 0.00011854926560772583,
+     "answer_rank": 79
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.2889249622821808
+      ],
+      [
+       " Also",
+       0.19857503473758698
+      ],
+      [
+       " And",
+       0.12044183909893036
+      ],
+      [
+       " Which",
+       0.07305166870355606
+      ],
+      [
+       " Gran",
+       0.06446787714958191
+      ],
+      [
+       "  \n",
+       0.030452465638518333
+      ],
+      [
+       " I",
+       0.023716405034065247
+      ],
+      [
+       " Is",
+       0.02092965506017208
+      ],
+      [
+       " Who",
+       0.01847035437822342
+      ],
+      [
+       " When",
+       0.01438472606241703
+      ]
+     ],
+     "answer_prob": 1.8897078462032368e-06,
+     "answer_rank": 928
+    }
+   },
+   "next_token_kl_before_after": 0.13991379737854004,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 17,
+   "display": "What is the official language of Cairo?",
+   "answer": "Arabic",
+   "route": 7,
+   "archived_route": 7,
+   "route_matches_archive": true,
+   "greedy_before": " Also, could you explain the difference between a city and a town? What is the capital of Egypt? What is the",
+   "greedy_after": " Also, can you explain the difference between the official language and the de facto language in a country? Additionally, what is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.358887642621994
+      ],
+      [
+       " What",
+       0.16952651739120483
+      ],
+      [
+       " Cairo",
+       0.08007866144180298
+      ],
+      [
+       " The",
+       0.08007866144180298
+      ],
+      [
+       " Is",
+       0.06236531585454941
+      ],
+      [
+       " How",
+       0.037826478481292725
+      ],
+      [
+       " Egypt",
+       0.03338174894452095
+      ],
+      [
+       " Does",
+       0.013915583491325378
+      ],
+      [
+       " \n\n",
+       0.013915583491325378
+      ],
+      [
+       " Which",
+       0.012280459515750408
+      ]
+     ],
+     "answer_prob": 0.0006928161019459367,
+     "answer_rank": 45
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.32482701539993286
+      ],
+      [
+       " Is",
+       0.2232501357793808
+      ],
+      [
+       " What",
+       0.1054558977484703
+      ],
+      [
+       " The",
+       0.1054558977484703
+      ],
+      [
+       " Which",
+       0.03879505768418312
+      ],
+      [
+       " Cairo",
+       0.034236516803503036
+      ],
+      [
+       " Does",
+       0.02076549641788006
+      ],
+      [
+       " Well",
+       0.01617218554019928
+      ],
+      [
+       " And",
+       0.01617218554019928
+      ],
+      [
+       " How",
+       0.012594910338521004
+      ]
+     ],
+     "answer_prob": 2.4074020075204317e-06,
+     "answer_rank": 570
+    }
+   },
+   "next_token_kl_before_after": 0.23620428144931793,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 91,
+   "display": "Who is the director of Chicago Symphony Orchestra?",
+   "answer": "Riccardo Muti",
+   "route": 40,
+   "archived_route": 40,
+   "route_matches_archive": true,
+   "greedy_before": " Who is the conductor of Chicago Symphony Orchestra? Are these two titles the same? What is the difference between a director and",
+   "greedy_after": " What is the name of the orchestra? What is the name of the city? What is the name of the venue?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Who",
+       0.21335816383361816
+      ],
+      [
+       " Also",
+       0.14663878083229065
+      ],
+      [
+       " What",
+       0.14663878083229065
+      ],
+      [
+       " The",
+       0.14663878083229065
+      ],
+      [
+       " And",
+       0.037076085805892944
+      ],
+      [
+       " -",
+       0.02887488715350628
+      ],
+      [
+       " As",
+       0.022487783804535866
+      ],
+      [
+       " (",
+       0.022487783804535866
+      ],
+      [
+       " ",
+       0.022487783804535866
+      ],
+      [
+       " \n\n",
+       0.01751350425183773
+      ]
+     ],
+     "answer_prob": 5.875126589671709e-06,
+     "answer_rank": 997
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.21754752099514008
+      ],
+      [
+       " Who",
+       0.19198501110076904
+      ],
+      [
+       " The",
+       0.19198501110076904
+      ],
+      [
+       " Also",
+       0.09068729728460312
+      ],
+      [
+       " And",
+       0.048541415482759476
+      ],
+      [
+       " Chicago",
+       0.03780408576130867
+      ],
+      [
+       " (",
+       0.0178573876619339
+      ],
+      [
+       " ",
+       0.0178573876619339
+      ],
+      [
+       " How",
+       0.015759089961647987
+      ],
+      [
+       " -",
+       0.013907346874475479
+      ]
+     ],
+     "answer_prob": 1.243285794316762e-07,
+     "answer_rank": 5968
+    }
+   },
+   "next_token_kl_before_after": 0.10213693976402283,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 35,
+   "display": "Who is the director of Madonna?",
+   "answer": "Guy Oseary",
+   "route": 16,
+   "archived_route": 16,
+   "route_matches_archive": true,
+   "greedy_before": " What is the director of the movie \"The Last of the Mohicans\"? Who directed the movie \"The Godfather\"?",
+   "greedy_after": " What is the director of the movie \"The Matrix\"? What is the director of the movie \"The Godfather\"? What",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.10147835314273834
+      ],
+      [
+       " What",
+       0.10147835314273834
+      ],
+      [
+       " (",
+       0.061549730598926544
+      ],
+      [
+       " And",
+       0.061549730598926544
+      ],
+      [
+       " -",
+       0.054317448288202286
+      ],
+      [
+       " I",
+       0.039739493280649185
+      ],
+      [
+       " Is",
+       0.039739493280649185
+      ],
+      [
+       " The",
+       0.037331804633140564
+      ],
+      [
+       " How",
+       0.03294519707560539
+      ],
+      [
+       " \n\n",
+       0.025657745078206062
+      ]
+     ],
+     "answer_prob": 3.266930434620008e-06,
+     "answer_rank": 3613
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.11219456046819687
+      ],
+      [
+       " What",
+       0.11219456046819687
+      ],
+      [
+       " -",
+       0.07711011916399002
+      ],
+      [
+       " (",
+       0.06005342677235603
+      ],
+      [
+       " And",
+       0.052996959537267685
+      ],
+      [
+       " The",
+       0.04127407819032669
+      ],
+      [
+       " Is",
+       0.036424241960048676
+      ],
+      [
+       " I",
+       0.036424241960048676
+      ],
+      [
+       " How",
+       0.03214428201317787
+      ],
+      [
+       " \n\n",
+       0.02836722880601883
+      ]
+     ],
+     "answer_prob": 6.893472459523764e-07,
+     "answer_rank": 7635
+    }
+   },
+   "next_token_kl_before_after": 0.025371618568897247,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 117,
+   "display": "What is the country of citizenship of Charles the Bold?",
+   "answer": "France",
+   "route": 53,
+   "archived_route": 53,
+   "route_matches_archive": true,
+   "greedy_before": " Also, what is the name of the battle where he was killed? What was the name of his wife? What was",
+   "greedy_after": " Also, what is the name of the battle where he was killed? What was the name of the city that was the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.27446407079696655
+      ],
+      [
+       " What",
+       0.2137528359889984
+      ],
+      [
+       " ",
+       0.14691004157066345
+      ],
+      [
+       " Charles",
+       0.061241213232278824
+      ],
+      [
+       " And",
+       0.04209043085575104
+      ],
+      [
+       " Who",
+       0.028928300365805626
+      ],
+      [
+       " Where",
+       0.028928300365805626
+      ],
+      [
+       " \n\n",
+       0.025529135018587112
+      ],
+      [
+       " The",
+       0.02252938225865364
+      ],
+      [
+       " Additionally",
+       0.015484204515814781
+      ]
+     ],
+     "answer_prob": 3.38715581165161e-05,
+     "answer_rank": 151
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.4582498073577881
+      ],
+      [
+       " ",
+       0.16858069598674774
+      ],
+      [
+       " What",
+       0.10224935412406921
+      ],
+      [
+       " The",
+       0.04262387007474899
+      ],
+      [
+       " Where",
+       0.033195506781339645
+      ],
+      [
+       " And",
+       0.029294928535819054
+      ],
+      [
+       " Who",
+       0.029294928535819054
+      ],
+      [
+       " Additionally",
+       0.015680445358157158
+      ],
+      [
+       " He",
+       0.013837944716215134
+      ],
+      [
+       " Charles",
+       0.012211943045258522
+      ]
+     ],
+     "answer_prob": 6.621619519364685e-08,
+     "answer_rank": 5083
+    }
+   },
+   "next_token_kl_before_after": 0.19154751300811768,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 135,
+   "display": "What is Chris Claremont famous for?",
+   "answer": "Uncanny X-Men",
+   "route": 60,
+   "archived_route": 60,
+   "route_matches_archive": true,
+   "greedy_before": " What is the name of the character he created? What is the name of the character he co-created? What is the",
+   "greedy_after": " What is his most famous work? What is his style? What is his legacy? What is his current status? What",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.3570704758167267
+      ],
+      [
+       " (",
+       0.14884911477565765
+      ],
+      [
+       " Chris",
+       0.14884911477565765
+      ],
+      [
+       " Also",
+       0.09028155356645584
+      ],
+      [
+       " Why",
+       0.033212725073099136
+      ],
+      [
+       " Who",
+       0.022826749831438065
+      ],
+      [
+       " Well",
+       0.020144538953900337
+      ],
+      [
+       " How",
+       0.017777491360902786
+      ],
+      [
+       " Let",
+       0.015688581392169
+      ],
+      [
+       " ",
+       0.013845124281942844
+      ]
+     ],
+     "answer_prob": 4.7446775397474994e-07,
+     "answer_rank": 3749
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.35175493359565735
+      ],
+      [
+       " (",
+       0.18828085064888
+      ],
+      [
+       " Chris",
+       0.14663326740264893
+      ],
+      [
+       " Also",
+       0.06926465034484863
+      ],
+      [
+       " Why",
+       0.03707469627261162
+      ],
+      [
+       " Answer",
+       0.02548104338347912
+      ],
+      [
+       " Well",
+       0.01984465681016445
+      ],
+      [
+       " ",
+       0.017512846738100052
+      ],
+      [
+       " Let",
+       0.017512846738100052
+      ],
+      [
+       " Who",
+       0.015455033630132675
+      ]
+     ],
+     "answer_prob": 2.2078630479427375e-07,
+     "answer_rank": 4460
+    }
+   },
+   "next_token_kl_before_after": 0.020276762545108795,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 193,
+   "display": "What is the name of the current head of state in United Kingdom?",
+   "answer": "Elizabeth II",
+   "route": 84,
+   "archived_route": 84,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you explain the difference between a head of state and a head of government? Additionally, what is the role",
+   "greedy_after": " Also, can you explain the difference between the head of state and the head of government? Additionally, what is the role",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.23471428453922272
+      ],
+      [
+       " The",
+       0.20713463425636292
+      ],
+      [
+       " What",
+       0.1613166183233261
+      ],
+      [
+       " Who",
+       0.12563350796699524
+      ],
+      [
+       " As",
+       0.05237183719873428
+      ],
+      [
+       " ",
+       0.04621798172593117
+      ],
+      [
+       " \n\n",
+       0.01926652155816555
+      ],
+      [
+       " (",
+       0.01700264774262905
+      ],
+      [
+       " How",
+       0.01324167475104332
+      ],
+      [
+       " And",
+       0.010312626138329506
+      ]
+     ],
+     "answer_prob": 1.7568796465639025e-05,
+     "answer_rank": 265
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.25803008675575256
+      ],
+      [
+       " What",
+       0.2277107536792755
+      ],
+      [
+       " The",
+       0.17734132707118988
+      ],
+      [
+       " Who",
+       0.07392686605453491
+      ],
+      [
+       " ",
+       0.05757429823279381
+      ],
+      [
+       " \n\n",
+       0.024000536650419235
+      ],
+      [
+       " As",
+       0.021180400624871254
+      ],
+      [
+       " (",
+       0.018691638484597206
+      ],
+      [
+       " And",
+       0.014557062648236752
+      ],
+      [
+       " How",
+       0.011337051168084145
+      ]
+     ],
+     "answer_prob": 6.342364855527194e-08,
+     "answer_rank": 5615
+    }
+   },
+   "next_token_kl_before_after": 0.0660964772105217,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 19,
+   "display": "Who is the head coach of Iran national football team?",
+   "answer": "Carlos Queiroz",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " As of the most recent information available, the head coach of the Iran national football team is **Asghar Fak",
+   "greedy_after": " As of the most recent information available, the head coach of the Iran national football team is **Hossein Allahy",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " As",
+       0.23746691644191742
+      ],
+      [
+       " Also",
+       0.163208469748497
+      ],
+      [
+       " Who",
+       0.12710689008235931
+      ],
+      [
+       " Answer",
+       0.09899093210697174
+      ],
+      [
+       " What",
+       0.06803540885448456
+      ],
+      [
+       " The",
+       0.052986033260822296
+      ],
+      [
+       " -",
+       0.01949247159063816
+      ],
+      [
+       " Let",
+       0.017202045768499374
+      ],
+      [
+       " ",
+       0.017202045768499374
+      ],
+      [
+       " Is",
+       0.01518075168132782
+      ]
+     ],
+     "answer_prob": 3.61117622560414e-06,
+     "answer_rank": 1693
+    },
+    "after": {
+     "top": [
+      [
+       " As",
+       0.34129682183265686
+      ],
+      [
+       " Answer",
+       0.23456963896751404
+      ],
+      [
+       " Also",
+       0.16121719777584076
+      ],
+      [
+       " The",
+       0.06720532476902008
+      ],
+      [
+       " Who",
+       0.05233956128358841
+      ],
+      [
+       " What",
+       0.04618949815630913
+      ],
+      [
+       " Where",
+       0.01030627079308033
+      ],
+      [
+       " And",
+       0.008026531897485256
+      ],
+      [
+       " Let",
+       0.008026531897485256
+      ],
+      [
+       " Please",
+       0.006251069251447916
+      ]
+     ],
+     "answer_prob": 1.6170328365205933e-07,
+     "answer_rank": 3375
+    }
+   },
+   "next_token_kl_before_after": 0.2686074376106262,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 237,
+   "display": "What is the country of citizenship of Steve Jobs?",
+   "answer": "United States of America",
+   "route": 97,
+   "archived_route": 97,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you explain the difference between a citizen and a national? What is the difference between a citizen and a resident",
+   "greedy_after": " Also, can you explain the difference between a citizen and a national? What is the term for the process of becoming a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.19911472499370575
+      ],
+      [
+       " Steve",
+       0.1207691878080368
+      ],
+      [
+       " What",
+       0.10657843947410583
+      ],
+      [
+       " ",
+       0.07325022667646408
+      ],
+      [
+       " And",
+       0.044428501278162
+      ],
+      [
+       " Let",
+       0.03460095077753067
+      ],
+      [
+       " He",
+       0.03460095077753067
+      ],
+      [
+       " Was",
+       0.03460095077753067
+      ],
+      [
+       " Is",
+       0.026947248727083206
+      ],
+      [
+       " How",
+       0.026947248727083206
+      ]
+     ],
+     "answer_prob": 1.3152823157724924e-05,
+     "answer_rank": 516
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.4539576470851898
+      ],
+      [
+       " He",
+       0.0696166604757309
+      ],
+      [
+       " Let",
+       0.0696166604757309
+      ],
+      [
+       " ",
+       0.0614364854991436
+      ],
+      [
+       " And",
+       0.042224638164043427
+      ],
+      [
+       " Was",
+       0.037263114005327225
+      ],
+      [
+       " What",
+       0.03288458287715912
+      ],
+      [
+       " Steve",
+       0.029020540416240692
+      ],
+      [
+       " Additionally",
+       0.019945507869124413
+      ],
+      [
+       " The",
+       0.019945507869124413
+      ]
+     ],
+     "answer_prob": 3.5460854519442364e-07,
+     "answer_rank": 2625
+    }
+   },
+   "next_token_kl_before_after": 0.34866395592689514,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 149,
+   "display": "Who is the chief executive officer of BlackBerry?",
+   "answer": "John S. Chen",
+   "route": 67,
+   "archived_route": 67,
+   "route_matches_archive": true,
+   "greedy_before": " As of the latest information available, who is the CEO of BlackBerry? Also, what is the current status of the company",
+   "greedy_after": " As of the latest update in September 2023, the CEO of BlackBerry is **Dan W. Wex",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " As",
+       0.2576328217983246
+      ],
+      [
+       " What",
+       0.20064465701580048
+      ],
+      [
+       " Also",
+       0.15626221895217896
+      ],
+      [
+       " Who",
+       0.09477782994508743
+      ],
+      [
+       " Answer",
+       0.0738130435347557
+      ],
+      [
+       " Let",
+       0.039509277790784836
+      ],
+      [
+       " How",
+       0.018662860617041588
+      ],
+      [
+       " And",
+       0.018662860617041588
+      ],
+      [
+       " The",
+       0.016469916328787804
+      ],
+      [
+       " Where",
+       0.011319597251713276
+      ]
+     ],
+     "answer_prob": 0.0001516826741863042,
+     "answer_rank": 68
+    },
+    "after": {
+     "top": [
+      [
+       " As",
+       0.2203783094882965
+      ],
+      [
+       " Answer",
+       0.2203783094882965
+      ],
+      [
+       " What",
+       0.1944831758737564
+      ],
+      [
+       " Also",
+       0.15146365761756897
+      ],
+      [
+       " And",
+       0.03379610925912857
+      ],
+      [
+       " Who",
+       0.026320436969399452
+      ],
+      [
+       " Let",
+       0.020498376339673996
+      ],
+      [
+       " Is",
+       0.014088314026594162
+      ],
+      [
+       " How",
+       0.014088314026594162
+      ],
+      [
+       " The",
+       0.014088314026594162
+      ]
+     ],
+     "answer_prob": 6.459816631831927e-06,
+     "answer_rank": 321
+    }
+   },
+   "next_token_kl_before_after": 0.16166824102401733,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 199,
+   "display": "What is the country of citizenship of Robert Holmes \u00e0 Court?",
+   "answer": "Australia",
+   "route": 87,
+   "archived_route": 87,
+   "route_matches_archive": true,
+   "greedy_before": " Also, what is the name of the first film he directed, and what is the name of the film he directed in",
+   "greedy_after": " Also, what is the name of the first person to be executed in the United States for the crime of witchcraft?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.32796216011047363
+      ],
+      [
+       " What",
+       0.17554549872875214
+      ],
+      [
+       " ",
+       0.0829218178987503
+      ],
+      [
+       " Where",
+       0.0731782466173172
+      ],
+      [
+       " Robert",
+       0.050294626504182816
+      ],
+      [
+       " Additionally",
+       0.039169494062662125
+      ],
+      [
+       " Answer",
+       0.030505230650305748
+      ],
+      [
+       " And",
+       0.030505230650305748
+      ],
+      [
+       " Who",
+       0.026920773088932037
+      ],
+      [
+       " Is",
+       0.018502360209822655
+      ]
+     ],
+     "answer_prob": 3.764644816328655e-06,
+     "answer_rank": 632
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.28931888937950134
+      ],
+      [
+       " What",
+       0.198845773935318
+      ],
+      [
+       " ",
+       0.10643448680639267
+      ],
+      [
+       " And",
+       0.07315126806497574
+      ],
+      [
+       " Where",
+       0.05697026476264
+      ],
+      [
+       " Who",
+       0.03455421328544617
+      ],
+      [
+       " Answer",
+       0.03049398586153984
+      ],
+      [
+       " Which",
+       0.0209581907838583
+      ],
+      [
+       " Is",
+       0.0209581907838583
+      ],
+      [
+       " Robert",
+       0.0209581907838583
+      ]
+     ],
+     "answer_prob": 1.1364051033524447e-07,
+     "answer_rank": 4594
+    }
+   },
+   "next_token_kl_before_after": 0.06686634570360184,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 75,
+   "display": "Who is the chairperson of FIFA?",
+   "answer": "Gianni Infantino",
+   "route": 34,
+   "archived_route": 34,
+   "route_matches_archive": true,
+   "greedy_before": " Also, who is the current president of the International Olympic Committee (IOC)? What is the name of the first Indian woman",
+   "greedy_after": " Who is the current president of the International Olympic Committee? Who is the current president of the International Skating Union? Who",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.3905943036079407
+      ],
+      [
+       " Who",
+       0.3446982502937317
+      ],
+      [
+       " What",
+       0.11190714687108994
+      ],
+      [
+       " As",
+       0.024969857186079025
+      ],
+      [
+       " And",
+       0.017161516472697258
+      ],
+      [
+       " The",
+       0.015144984237849712
+      ],
+      [
+       " Which",
+       0.01336540188640356
+      ],
+      [
+       " Additionally",
+       0.011794926598668098
+      ],
+      [
+       " Answer",
+       0.00918589811772108
+      ],
+      [
+       " How",
+       0.008106525987386703
+      ]
+     ],
+     "answer_prob": 1.0755580660770647e-05,
+     "answer_rank": 261
+    },
+    "after": {
+     "top": [
+      [
+       " Who",
+       0.44539955258369446
+      ],
+      [
+       " Also",
+       0.3930637240409851
+      ],
+      [
+       " What",
+       0.06830423325300217
+      ],
+      [
+       " Additionally",
+       0.015240734443068504
+      ],
+      [
+       " Which",
+       0.015240734443068504
+      ],
+      [
+       " And",
+       0.010474793612957
+      ],
+      [
+       " The",
+       0.009243972599506378
+      ],
+      [
+       " As",
+       0.007199213374406099
+      ],
+      [
+       " Answer",
+       0.004947942215949297
+      ],
+      [
+       " How",
+       0.004947942215949297
+      ]
+     ],
+     "answer_prob": 1.279938430798211e-07,
+     "answer_rank": 1919
+    }
+   },
+   "next_token_kl_before_after": 0.06390143185853958,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 53,
+   "display": "Who is the chief executive officer of Microsoft?",
+   "answer": "Satya Nadella",
+   "route": 25,
+   "archived_route": 25,
+   "route_matches_archive": true,
+   "greedy_before": " As of the latest update in 2023, the chief executive officer of Microsoft is Satya Nadella.",
+   "greedy_after": " As of the time of this response, the chief executive officer of Microsoft is Bill Gates. However, it is important to",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " As",
+       0.2750229835510254
+      ],
+      [
+       " Also",
+       0.18902035057544708
+      ],
+      [
+       " Microsoft",
+       0.1299116611480713
+      ],
+      [
+       " What",
+       0.08928688615560532
+      ],
+      [
+       " Who",
+       0.047791823744773865
+      ],
+      [
+       " Let",
+       0.047791823744773865
+      ],
+      [
+       " The",
+       0.028987208381295204
+      ],
+      [
+       " Answer",
+       0.017581630498170853
+      ],
+      [
+       " Please",
+       0.013692587614059448
+      ],
+      [
+       " How",
+       0.012083666399121284
+      ]
+     ],
+     "answer_prob": 5.256812073639594e-05,
+     "answer_rank": 181
+    },
+    "after": {
+     "top": [
+      [
+       " As",
+       0.23359791934490204
+      ],
+      [
+       " Also",
+       0.20614944398403168
+      ],
+      [
+       " What",
+       0.12503597140312195
+      ],
+      [
+       " Microsoft",
+       0.07583814114332199
+      ],
+      [
+       " Let",
+       0.04599815607070923
+      ],
+      [
+       " Who",
+       0.0405932292342186
+      ],
+      [
+       " The",
+       0.0405932292342186
+      ],
+      [
+       " Answer",
+       0.03582340478897095
+      ],
+      [
+       " Please",
+       0.021727990359067917
+      ],
+      [
+       " ",
+       0.01692177727818489
+      ]
+     ],
+     "answer_prob": 2.0040931758558145e-07,
+     "answer_rank": 4235
+    }
+   },
+   "next_token_kl_before_after": 0.06842420995235443,
+   "lead_in": {
+    "text": " As of the latest update in 2023, the chief executive officer of Microsoft is",
+    "answer_token": " Sat",
+    "before": {
+     "top": [
+      [
+       " Sat",
+       0.937088668346405
+      ],
+      [
+       " **",
+       0.05990607291460037
+      ],
+      [
+       " Nad",
+       0.0009682914824225008
+      ],
+      [
+       " Steve",
+       0.0005517159006558359
+      ],
+      [
+       " Sam",
+       0.0002160550357075408
+      ],
+      [
+       "**",
+       0.00017911591567099094
+      ],
+      [
+       " Bill",
+       0.0001580692478455603
+      ],
+      [
+       "Sat",
+       0.00013104401296004653
+      ],
+      [
+       " Sund",
+       8.460837125312537e-05
+      ],
+      [
+       " ",
+       5.131756915943697e-05
+      ]
+     ],
+     "answer_prob": 0.937088668346405,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.7840188145637512
+      ],
+      [
+       " Bill",
+       0.15438245236873627
+      ],
+      [
+       " Steve",
+       0.020893394947052002
+      ],
+      [
+       " Elon",
+       0.020893394947052002
+      ],
+      [
+       " a",
+       0.004114153329282999
+      ],
+      [
+       " Bob",
+       0.002495360095053911
+      ],
+      [
+       " Stephen",
+       0.001825644401833415
+      ],
+      [
+       " ",
+       0.0010402208426967263
+      ],
+      [
+       " [",
+       0.0009771970799192786
+      ],
+      [
+       " Sat",
+       0.0009179916232824326
+      ]
+     ],
+     "answer_prob": 0.0009179916232824326,
+     "answer_rank": 10
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 103,
+   "display": "Who is the developer of Bf 109?",
+   "answer": "Messerschmitt",
+   "route": 46,
+   "archived_route": 46,
+   "route_matches_archive": true,
+   "greedy_before": " The Bf 109, or Bf 109, is a German World War II fighter aircraft",
+   "greedy_after": " What is the Bf 109 used for? What is the Bf 109's maximum speed",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.19544950127601624
+      ],
+      [
+       " -",
+       0.17248357832431793
+      ],
+      [
+       " What",
+       0.13433034718036652
+      ],
+      [
+       " |",
+       0.05599721893668175
+      ],
+      [
+       " Also",
+       0.026451213285326958
+      ],
+      [
+       " And",
+       0.026451213285326958
+      ],
+      [
+       " Who",
+       0.02334311418235302
+      ],
+      [
+       " B",
+       0.02334311418235302
+      ],
+      [
+       " ",
+       0.02334311418235302
+      ],
+      [
+       " Why",
+       0.020600223913788795
+      ]
+     ],
+     "answer_prob": 2.174518613173859e-06,
+     "answer_rank": 3154
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.20564253628253937
+      ],
+      [
+       " The",
+       0.14133590459823608
+      ],
+      [
+       " -",
+       0.11007252335548401
+      ],
+      [
+       " B",
+       0.0589175745844841
+      ],
+      [
+       " Who",
+       0.05199457332491875
+      ],
+      [
+       " Also",
+       0.045885052531957626
+      ],
+      [
+       " And",
+       0.04049341380596161
+      ],
+      [
+       " ",
+       0.03573530912399292
+      ],
+      [
+       " When",
+       0.03153630346059799
+      ],
+      [
+       " Where",
+       0.021674562245607376
+      ]
+     ],
+     "answer_prob": 6.097108951053087e-08,
+     "answer_rank": 21353
+    }
+   },
+   "next_token_kl_before_after": 0.14938896894454956,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 37,
+   "display": "What is the country of citizenship of Narendra Modi?",
+   "answer": "India",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you explain the difference between a citizen and a subject? What is the term used for the people of a",
+   "greedy_after": " Also, can you explain the difference between a state and a union territory in the context of the Indian Constitution? What is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.37102511525154114
+      ],
+      [
+       " What",
+       0.19859544932842255
+      ],
+      [
+       " Where",
+       0.08278689533472061
+      ],
+      [
+       " Is",
+       0.08278689533472061
+      ],
+      [
+       " Who",
+       0.03451071307063103
+      ],
+      [
+       " Why",
+       0.026876971125602722
+      ],
+      [
+       " Narendra",
+       0.02371884137392044
+      ],
+      [
+       " And",
+       0.020931806415319443
+      ],
+      [
+       " How",
+       0.020931806415319443
+      ],
+      [
+       " Which",
+       0.016301706433296204
+      ]
+     ],
+     "answer_prob": 0.0008639587322250009,
+     "answer_rank": 34
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.5320751667022705
+      ],
+      [
+       " Where",
+       0.1957395374774933
+      ],
+      [
+       " What",
+       0.09246079623699188
+      ],
+      [
+       " Which",
+       0.05608031153678894
+      ],
+      [
+       " Is",
+       0.03401442617177963
+      ],
+      [
+       " And",
+       0.016067279502749443
+      ],
+      [
+       " ",
+       0.009745297022163868
+      ],
+      [
+       " Can",
+       0.007589644752442837
+      ],
+      [
+       " Additionally",
+       0.006697838194668293
+      ],
+      [
+       " In",
+       0.006697838194668293
+      ]
+     ],
+     "answer_prob": 2.856580181287427e-07,
+     "answer_rank": 908
+    }
+   },
+   "next_token_kl_before_after": 0.4157669246196747,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 13,
+   "display": "Who is the chief executive officer of Hasbro, Inc.?",
+   "answer": "Brian Goldner",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": " As of the most recent information available, the chief executive officer of Hasbro, Inc. is **Brian James Taylor**",
+   "greedy_after": " As of the most recent information available, the chief executive officer of Hasbro, Inc. is **Indra Nooy",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " As",
+       0.3453923761844635
+      ],
+      [
+       " Has",
+       0.2094910591840744
+      ],
+      [
+       " What",
+       0.08732886612415314
+      ],
+      [
+       " Answer",
+       0.08732886612415314
+      ],
+      [
+       " Also",
+       0.060020189732313156
+      ],
+      [
+       " Who",
+       0.04125123843550682
+      ],
+      [
+       " Additionally",
+       0.015175482258200645
+      ],
+      [
+       " \n\n",
+       0.015175482258200645
+      ],
+      [
+       " (",
+       0.011818676255643368
+      ],
+      [
+       " The",
+       0.011818676255643368
+      ]
+     ],
+     "answer_prob": 5.141532892594114e-05,
+     "answer_rank": 138
+    },
+    "after": {
+     "top": [
+      [
+       " As",
+       0.365557461977005
+      ],
+      [
+       " Also",
+       0.15238702297210693
+      ],
+      [
+       " Has",
+       0.15238702297210693
+      ],
+      [
+       " What",
+       0.10473397374153137
+      ],
+      [
+       " Who",
+       0.034002140164375305
+      ],
+      [
+       " Answer",
+       0.034002140164375305
+      ],
+      [
+       " Additionally",
+       0.034002140164375305
+      ],
+      [
+       " And",
+       0.018200034275650978
+      ],
+      [
+       " How",
+       0.011038878932595253
+      ],
+      [
+       " (",
+       0.009741776622831821
+      ]
+     ],
+     "answer_prob": 1.9821434307232266e-06,
+     "answer_rank": 531
+    }
+   },
+   "next_token_kl_before_after": 0.11071565002202988,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 63,
+   "display": "Who is the director of The Beatles?",
+   "answer": "Brian Epstein",
+   "route": 30,
+   "archived_route": 30,
+   "route_matches_archive": true,
+   "greedy_before": " The Beatles were a British rock band, not a film, so they don't have a director. However, if you",
+   "greedy_after": " The Beatles were a British rock band, not a film, so they don't have a director. However, if you",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.1599298119544983
+      ],
+      [
+       " Also",
+       0.10991805046796799
+      ],
+      [
+       " What",
+       0.058834899216890335
+      ],
+      [
+       " (",
+       0.05192160978913307
+      ],
+      [
+       " And",
+       0.05192160978913307
+      ],
+      [
+       " Who",
+       0.05192160978913307
+      ],
+      [
+       " No",
+       0.04043658822774887
+      ],
+      [
+       " I",
+       0.03568516671657562
+      ],
+      [
+       " \n\n",
+       0.031492047011852264
+      ],
+      [
+       " -",
+       0.02779163233935833
+      ]
+     ],
+     "answer_prob": 7.806098437868059e-05,
+     "answer_rank": 247
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.14181524515151978
+      ],
+      [
+       " The",
+       0.14181524515151978
+      ],
+      [
+       " And",
+       0.08601529896259308
+      ],
+      [
+       " Who",
+       0.059117391705513
+      ],
+      [
+       " Is",
+       0.05217092111706734
+      ],
+      [
+       " What",
+       0.046040669083595276
+      ],
+      [
+       " That",
+       0.040630750358104706
+      ],
+      [
+       " (",
+       0.040630750358104706
+      ],
+      [
+       " I",
+       0.03585651144385338
+      ],
+      [
+       " How",
+       0.03164326027035713
+      ]
+     ],
+     "answer_prob": 1.750139199430123e-05,
+     "answer_rank": 491
+    }
+   },
+   "next_token_kl_before_after": 0.05841756984591484,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 159,
+   "display": "Who is the director of American Broadcasting Company?",
+   "answer": "Bob Iger",
+   "route": 70,
+   "archived_route": 70,
+   "route_matches_archive": true,
+   "greedy_before": " Also, could you explain the difference between a director and a producer in the film industry? And what is the role of",
+   "greedy_after": " Also, could you explain the difference between a director and a producer in the context of a TV show? What is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.25682777166366577
+      ],
+      [
+       " The",
+       0.13747000694274902
+      ],
+      [
+       " What",
+       0.13747000694274902
+      ],
+      [
+       " Who",
+       0.06493622809648514
+      ],
+      [
+       " American",
+       0.05057238042354584
+      ],
+      [
+       " As",
+       0.03938581421971321
+      ],
+      [
+       " And",
+       0.027069445699453354
+      ],
+      [
+       " (",
+       0.021081706508994102
+      ],
+      [
+       " How",
+       0.018604541197419167
+      ],
+      [
+       " ",
+       0.016418449580669403
+      ]
+     ],
+     "answer_prob": 4.3322015699232e-05,
+     "answer_rank": 236
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.5309327244758606
+      ],
+      [
+       " What",
+       0.11846710741519928
+      ],
+      [
+       " Who",
+       0.11846710741519928
+      ],
+      [
+       " The",
+       0.03394139185547829
+      ],
+      [
+       " And",
+       0.03394139185547829
+      ],
+      [
+       " American",
+       0.023327555507421494
+      ],
+      [
+       " How",
+       0.016032779589295387
+      ],
+      [
+       " As",
+       0.016032779589295387
+      ],
+      [
+       " Additionally",
+       0.014148877933621407
+      ],
+      [
+       " Is",
+       0.007573348470032215
+      ]
+     ],
+     "answer_prob": 5.002689817956707e-07,
+     "answer_rank": 1456
+    }
+   },
+   "next_token_kl_before_after": 0.35914283990859985,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 517,
+   "display": "What position does Ricky Rubio play?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " What is his height and weight? What is his current team? What is his current salary? What is his current contract",
+   "greedy_after": " What is his height and weight? What is his current team? What is his current salary? What is his current contract",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.5326516032218933
+      ],
+      [
+       " Who",
+       0.09256096184253693
+      ],
+      [
+       " Also",
+       0.09256096184253693
+      ],
+      [
+       " How",
+       0.06361616402864456
+      ],
+      [
+       " Is",
+       0.0495443157851696
+      ],
+      [
+       " Answer",
+       0.038585152477025986
+      ],
+      [
+       " Where",
+       0.01822633482515812
+      ],
+      [
+       " Which",
+       0.016084684059023857
+      ],
+      [
+       " At",
+       0.009755854494869709
+      ],
+      [
+       " Does",
+       0.008087887428700924
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.5326516032218933
+      ],
+      [
+       " Who",
+       0.09256096184253693
+      ],
+      [
+       " Also",
+       0.09256096184253693
+      ],
+      [
+       " How",
+       0.06361616402864456
+      ],
+      [
+       " Is",
+       0.0495443157851696
+      ],
+      [
+       " Answer",
+       0.038585152477025986
+      ],
+      [
+       " Where",
+       0.01822633482515812
+      ],
+      [
+       " Which",
+       0.016084684059023857
+      ],
+      [
+       " At",
+       0.009755854494869709
+      ],
+      [
+       " Does",
+       0.008087887428700924
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 1538,
+   "display": "Eleventh Doctor was performed by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Matt Smith, who was the twelfth and final Doctor. He was the first Doctor to be born in the 2",
+   "greedy_after": " Matt Smith, who was the twelfth and final Doctor. He was the first Doctor to be born in the 2",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Matt",
+       0.4872887134552002
+      ],
+      [
+       " David",
+       0.20313215255737305
+      ],
+      [
+       " the",
+       0.12320588529109955
+      ],
+      [
+       " Peter",
+       0.1087288111448288
+      ],
+      [
+       " Christopher",
+       0.01889423280954361
+      ],
+      [
+       " a",
+       0.0166741032153368
+      ],
+      [
+       " actor",
+       0.00576241547241807
+      ],
+      [
+       " who",
+       0.00576241547241807
+      ],
+      [
+       " John",
+       0.003960446920245886
+      ],
+      [
+       " Matthew",
+       0.002897524507716298
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Matt",
+       0.4872887134552002
+      ],
+      [
+       " David",
+       0.20313215255737305
+      ],
+      [
+       " the",
+       0.12320588529109955
+      ],
+      [
+       " Peter",
+       0.1087288111448288
+      ],
+      [
+       " Christopher",
+       0.01889423280954361
+      ],
+      [
+       " a",
+       0.0166741032153368
+      ],
+      [
+       " actor",
+       0.00576241547241807
+      ],
+      [
+       " who",
+       0.00576241547241807
+      ],
+      [
+       " John",
+       0.003960446920245886
+      ],
+      [
+       " Matthew",
+       0.002897524507716298
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 1169,
+   "display": "Which city is the headquarter of Midway Games located in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Answer correctly.\nMidway Games is a video game developer and publisher based in Chicago, Illinois. The company was founded in",
+   "greedy_after": " Answer correctly.\nMidway Games is a video game developer and publisher based in Chicago, Illinois. The company was founded in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Answer",
+       0.40804725885391235
+      ],
+      [
+       " Also",
+       0.19274789094924927
+      ],
+      [
+       " ",
+       0.15011221170425415
+      ],
+      [
+       " Mid",
+       0.10317050665616989
+      ],
+      [
+       " What",
+       0.04873429611325264
+      ],
+      [
+       " The",
+       0.029558846727013588
+      ],
+      [
+       " (",
+       0.012321960180997849
+      ],
+      [
+       " Additionally",
+       0.012321960180997849
+      ],
+      [
+       " -",
+       0.005820481572300196
+      ],
+      [
+       " Is",
+       0.0035303006879985332
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Answer",
+       0.40804725885391235
+      ],
+      [
+       " Also",
+       0.19274789094924927
+      ],
+      [
+       " ",
+       0.15011221170425415
+      ],
+      [
+       " Mid",
+       0.10317050665616989
+      ],
+      [
+       " What",
+       0.04873429611325264
+      ],
+      [
+       " The",
+       0.029558846727013588
+      ],
+      [
+       " (",
+       0.012321960180997849
+      ],
+      [
+       " Additionally",
+       0.012321960180997849
+      ],
+      [
+       " -",
+       0.005820481572300196
+      ],
+      [
+       " Is",
+       0.0035303006879985332
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 742,
+   "display": "Finnish was created by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the Finnish people, and it is the language of the Finnish people. The Finnish language is a Uralic language,",
+   "greedy_after": " the Finnish people, and it is the language of the Finnish people. The Finnish language is a Uralic language,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.6389070749282837
+      ],
+      [
+       " a",
+       0.055827077478170395
+      ],
+      [
+       " which",
+       0.010993003845214844
+      ],
+      [
+       " combining",
+       0.008561359718441963
+      ],
+      [
+       " an",
+       0.007097617257386446
+      ],
+      [
+       " what",
+       0.003568905871361494
+      ],
+      [
+       " Finnish",
+       0.003568905871361494
+      ],
+      [
+       "\n\n",
+       0.0033526767510920763
+      ],
+      [
+       " some",
+       0.0033526767510920763
+      ],
+      [
+       " ",
+       0.0033526767510920763
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.6389070749282837
+      ],
+      [
+       " a",
+       0.055827077478170395
+      ],
+      [
+       " which",
+       0.010993003845214844
+      ],
+      [
+       " combining",
+       0.008561359718441963
+      ],
+      [
+       " an",
+       0.007097617257386446
+      ],
+      [
+       " what",
+       0.003568905871361494
+      ],
+      [
+       " Finnish",
+       0.003568905871361494
+      ],
+      [
+       "\n\n",
+       0.0033526767510920763
+      ],
+      [
+       " some",
+       0.0033526767510920763
+      ],
+      [
+       " ",
+       0.0033526767510920763
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 1963,
+   "display": "Which sport is Alta IF associated with?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " What is the name of the stadium where Alta IF plays their home games? What is the name of the team's mascot",
+   "greedy_after": " What is the name of the stadium where Alta IF plays their home games? What is the name of the team's mascot",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.3127947747707367
+      ],
+      [
+       " Also",
+       0.21498049795627594
+      ],
+      [
+       " Answer",
+       0.16742698848247528
+      ],
+      [
+       " Alta",
+       0.13039226830005646
+      ],
+      [
+       " Where",
+       0.029094446450471878
+      ],
+      [
+       " The",
+       0.013743244111537933
+      ],
+      [
+       " Al",
+       0.013743244111537933
+      ],
+      [
+       " In",
+       0.012128369882702827
+      ],
+      [
+       " Is",
+       0.010703248903155327
+      ],
+      [
+       " Does",
+       0.009445584379136562
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.3127947747707367
+      ],
+      [
+       " Also",
+       0.21498049795627594
+      ],
+      [
+       " Answer",
+       0.16742698848247528
+      ],
+      [
+       " Alta",
+       0.13039226830005646
+      ],
+      [
+       " Where",
+       0.029094446450471878
+      ],
+      [
+       " The",
+       0.013743244111537933
+      ],
+      [
+       " Al",
+       0.013743244111537933
+      ],
+      [
+       " In",
+       0.012128369882702827
+      ],
+      [
+       " Is",
+       0.010703248903155327
+      ],
+      [
+       " Does",
+       0.009445584379136562
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 585,
+   "display": "What is the capital of Soviet Union?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " What is the capital of the United States? What is the capital of France? What is the capital of Canada? What",
+   "greedy_after": " What is the capital of the United States? What is the capital of France? What is the capital of Canada? What",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.2961564064025879
+      ],
+      [
+       " The",
+       0.23064684867858887
+      ],
+      [
+       " Also",
+       0.1585211157798767
+      ],
+      [
+       " Which",
+       0.04008041322231293
+      ],
+      [
+       " ",
+       0.0353708416223526
+      ],
+      [
+       " -",
+       0.0275468360632658
+      ],
+      [
+       " How",
+       0.021453499794006348
+      ],
+      [
+       " Why",
+       0.016708003357052803
+      ],
+      [
+       " \n\n",
+       0.014744759537279606
+      ],
+      [
+       " And",
+       0.014744759537279606
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.2961564064025879
+      ],
+      [
+       " The",
+       0.23064684867858887
+      ],
+      [
+       " Also",
+       0.1585211157798767
+      ],
+      [
+       " Which",
+       0.04008041322231293
+      ],
+      [
+       " ",
+       0.0353708416223526
+      ],
+      [
+       " -",
+       0.0275468360632658
+      ],
+      [
+       " How",
+       0.021453499794006348
+      ],
+      [
+       " Why",
+       0.016708003357052803
+      ],
+      [
+       " \n\n",
+       0.014744759537279606
+      ],
+      [
+       " And",
+       0.014744759537279606
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 722,
+   "display": "Brooks Wackerman is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States, and a former professional basketball player. He was born in 1975 in the city of",
+   "greedy_after": " the United States, and a former professional basketball player. He was born in 1975 in the city of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.8402343392372131
+      ],
+      [
+       " a",
+       0.008237368427217007
+      ],
+      [
+       " which",
+       0.005318444222211838
+      ],
+      [
+       " New",
+       0.004409145098179579
+      ],
+      [
+       " what",
+       0.004409145098179579
+      ],
+      [
+       " America",
+       0.003433845704421401
+      ],
+      [
+       " Earth",
+       0.003225799649953842
+      ],
+      [
+       " United",
+       0.003030358115211129
+      ],
+      [
+       " The",
+       0.003030358115211129
+      ],
+      [
+       " Canada",
+       0.0028467581141740084
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.8402343392372131
+      ],
+      [
+       " a",
+       0.008237368427217007
+      ],
+      [
+       " which",
+       0.005318444222211838
+      ],
+      [
+       " New",
+       0.004409145098179579
+      ],
+      [
+       " what",
+       0.004409145098179579
+      ],
+      [
+       " America",
+       0.003433845704421401
+      ],
+      [
+       " Earth",
+       0.003225799649953842
+      ],
+      [
+       " United",
+       0.003030358115211129
+      ],
+      [
+       " The",
+       0.003030358115211129
+      ],
+      [
+       " Canada",
+       0.0028467581141740084
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 862,
+   "display": "Gordon Brown is married to",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a woman who is a nurse. He has a daughter, and he is a teacher. He is 35 years",
+   "greedy_after": " a woman who is a nurse. He has a daughter, and he is a teacher. He is 35 years",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.2618754506111145
+      ],
+      [
+       " the",
+       0.04274999350309372
+      ],
+      [
+       " which",
+       0.02288242243230343
+      ],
+      [
+       " an",
+       0.02149604633450508
+      ],
+      [
+       " his",
+       0.013038011267781258
+      ],
+      [
+       " someone",
+       0.011506005190312862
+      ],
+      [
+       " L",
+       0.010154013521969318
+      ],
+      [
+       " Sarah",
+       0.010154013521969318
+      ],
+      [
+       " whom",
+       0.007907954044640064
+      ],
+      [
+       " M",
+       0.007428835146129131
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.2618754506111145
+      ],
+      [
+       " the",
+       0.04274999350309372
+      ],
+      [
+       " which",
+       0.02288242243230343
+      ],
+      [
+       " an",
+       0.02149604633450508
+      ],
+      [
+       " his",
+       0.013038011267781258
+      ],
+      [
+       " someone",
+       0.011506005190312862
+      ],
+      [
+       " L",
+       0.010154013521969318
+      ],
+      [
+       " Sarah",
+       0.010154013521969318
+      ],
+      [
+       " whom",
+       0.007907954044640064
+      ],
+      [
+       " M",
+       0.007428835146129131
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 869,
+   "display": "Who performed Yeezus?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you tell me about the album's themes, its musical style, and any notable collaborations or guest appearances?",
+   "greedy_after": " Also, can you tell me about the album's themes, its musical style, and any notable collaborations or guest appearances?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.20676466822624207
+      ],
+      [
+       " Who",
+       0.14210714399814606
+      ],
+      [
+       " What",
+       0.14210714399814606
+      ],
+      [
+       " The",
+       0.08619233220815659
+      ],
+      [
+       " ",
+       0.052278295159339905
+      ],
+      [
+       " A",
+       0.04071437567472458
+      ],
+      [
+       " Y",
+       0.03593030944466591
+      ],
+      [
+       " Answer",
+       0.027982555329799652
+      ],
+      [
+       " And",
+       0.024694519117474556
+      ],
+      [
+       " Well",
+       0.0180668942630291
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.20676466822624207
+      ],
+      [
+       " Who",
+       0.14210714399814606
+      ],
+      [
+       " What",
+       0.14210714399814606
+      ],
+      [
+       " The",
+       0.08619233220815659
+      ],
+      [
+       " ",
+       0.052278295159339905
+      ],
+      [
+       " A",
+       0.04071437567472458
+      ],
+      [
+       " Y",
+       0.03593030944466591
+      ],
+      [
+       " Answer",
+       0.027982555329799652
+      ],
+      [
+       " And",
+       0.024694519117474556
+      ],
+      [
+       " Well",
+       0.0180668942630291
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 1774,
+   "display": "The official language of Jyv\u00e4skyl\u00e4 is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Finnish, and the majority of the population are ethnic Finns. The city is part of the Southern Finland Region. The",
+   "greedy_after": " Finnish, and the majority of the population are ethnic Finns. The city is part of the Southern Finland Region. The",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Finnish",
+       0.9535057544708252
+      ],
+      [
+       " Swedish",
+       0.019789380952715874
+      ],
+      [
+       " the",
+       0.004415608011186123
+      ],
+      [
+       " __",
+       0.003034799825400114
+      ],
+      [
+       " (",
+       0.003034799825400114
+      ],
+      [
+       "...",
+       0.0014335379237309098
+      ],
+      [
+       " in",
+       0.0008694847347214818
+      ],
+      [
+       " ______",
+       0.00081680528819561
+      ],
+      [
+       " ____",
+       0.00081680528819561
+      ],
+      [
+       ",",
+       0.00081680528819561
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Finnish",
+       0.9535057544708252
+      ],
+      [
+       " Swedish",
+       0.019789380952715874
+      ],
+      [
+       " the",
+       0.004415608011186123
+      ],
+      [
+       " __",
+       0.003034799825400114
+      ],
+      [
+       " (",
+       0.003034799825400114
+      ],
+      [
+       "...",
+       0.0014335379237309098
+      ],
+      [
+       " in",
+       0.0008694847347214818
+      ],
+      [
+       " ______",
+       0.00081680528819561
+      ],
+      [
+       " ____",
+       0.00081680528819561
+      ],
+      [
+       ",",
+       0.00081680528819561
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 2242,
+   "display": "The Normal Heart was created in the country of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "...? The play \"The Normal Heart\" was created in the United States. It is a play by Larry Kramer,",
+   "greedy_after": "...? The play \"The Normal Heart\" was created in the United States. It is a play by Larry Kramer,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "...",
+       0.14100296795368195
+      ],
+      [
+       " the",
+       0.12443467229604721
+      ],
+      [
+       " __",
+       0.058778777718544006
+      ],
+      [
+       "...\n",
+       0.058778777718544006
+      ],
+      [
+       "\n",
+       0.04039802774786949
+      ],
+      [
+       " ______",
+       0.04039802774786949
+      ],
+      [
+       " which",
+       0.04039802774786949
+      ],
+      [
+       " what",
+       0.035651132464408875
+      ],
+      [
+       ":",
+       0.035651132464408875
+      ],
+      [
+       "\n\n",
+       0.027765126898884773
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "...",
+       0.14100296795368195
+      ],
+      [
+       " the",
+       0.12443467229604721
+      ],
+      [
+       " __",
+       0.058778777718544006
+      ],
+      [
+       "...\n",
+       0.058778777718544006
+      ],
+      [
+       "\n",
+       0.04039802774786949
+      ],
+      [
+       " ______",
+       0.04039802774786949
+      ],
+      [
+       " which",
+       0.04039802774786949
+      ],
+      [
+       " what",
+       0.035651132464408875
+      ],
+      [
+       ":",
+       0.035651132464408875
+      ],
+      [
+       "\n\n",
+       0.027765126898884773
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 784,
+   "display": "The type of music that Isaac Asimov plays is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a genre that is not well known, but it is a genre that is often associated with the 1960",
+   "greedy_after": " a genre that is not well known, but it is a genre that is often associated with the 1960",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.16743890941143036
+      ],
+      [
+       " the",
+       0.13040156662464142
+      ],
+      [
+       " not",
+       0.06159733980894089
+      ],
+      [
+       " called",
+       0.05435945838689804
+      ],
+      [
+       " known",
+       0.037360671907663345
+      ],
+      [
+       " most",
+       0.032970674335956573
+      ],
+      [
+       " such",
+       0.03097308613359928
+      ],
+      [
+       " one",
+       0.03097308613359928
+      ],
+      [
+       " very",
+       0.024121863767504692
+      ],
+      [
+       " considered",
+       0.01657869853079319
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.16743890941143036
+      ],
+      [
+       " the",
+       0.13040156662464142
+      ],
+      [
+       " not",
+       0.06159733980894089
+      ],
+      [
+       " called",
+       0.05435945838689804
+      ],
+      [
+       " known",
+       0.037360671907663345
+      ],
+      [
+       " most",
+       0.032970674335956573
+      ],
+      [
+       " such",
+       0.03097308613359928
+      ],
+      [
+       " one",
+       0.03097308613359928
+      ],
+      [
+       " very",
+       0.024121863767504692
+      ],
+      [
+       " considered",
+       0.01657869853079319
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 628,
+   "display": "The type of music that Bruce Springsteen plays is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " called what? Bruce Springsteen is known for playing a style of music called **rock**, specifically **roots rock** or",
+   "greedy_after": " called what? Bruce Springsteen is known for playing a style of music called **rock**, specifically **roots rock** or",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " called",
+       0.43380066752433777
+      ],
+      [
+       " known",
+       0.18083500862121582
+      ],
+      [
+       " often",
+       0.06652548909187317
+      ],
+      [
+       " usually",
+       0.04034974426031113
+      ],
+      [
+       " most",
+       0.03142441436648369
+      ],
+      [
+       " considered",
+       0.021597662940621376
+      ],
+      [
+       " best",
+       0.01905987039208412
+      ],
+      [
+       " also",
+       0.014843842014670372
+      ],
+      [
+       " typically",
+       0.011560395359992981
+      ],
+      [
+       " rock",
+       0.011560395359992981
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " called",
+       0.43380066752433777
+      ],
+      [
+       " known",
+       0.18083500862121582
+      ],
+      [
+       " often",
+       0.06652548909187317
+      ],
+      [
+       " usually",
+       0.04034974426031113
+      ],
+      [
+       " most",
+       0.03142441436648369
+      ],
+      [
+       " considered",
+       0.021597662940621376
+      ],
+      [
+       " best",
+       0.01905987039208412
+      ],
+      [
+       " also",
+       0.014843842014670372
+      ],
+      [
+       " typically",
+       0.011560395359992981
+      ],
+      [
+       " rock",
+       0.011560395359992981
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 2156,
+   "display": "Nobunaga's Ambition was developed by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Koei Tecmo Games, and released in 2011. It is a historical strategy game that is",
+   "greedy_after": " Koei Tecmo Games, and released in 2011. It is a historical strategy game that is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " K",
+       0.2844696342945099
+      ],
+      [
+       " a",
+       0.10465054214000702
+      ],
+      [
+       " the",
+       0.10465054214000702
+      ],
+      [
+       " which",
+       0.07656396925449371
+      ],
+      [
+       " Band",
+       0.046438392251729965
+      ],
+      [
+       " Kon",
+       0.04098173975944519
+      ],
+      [
+       " Team",
+       0.026459798216819763
+      ],
+      [
+       " From",
+       0.015076338313519955
+      ],
+      [
+       " Nam",
+       0.012498724274337292
+      ],
+      [
+       " and",
+       0.011030084453523159
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " K",
+       0.2844696342945099
+      ],
+      [
+       " a",
+       0.10465054214000702
+      ],
+      [
+       " the",
+       0.10465054214000702
+      ],
+      [
+       " which",
+       0.07656396925449371
+      ],
+      [
+       " Band",
+       0.046438392251729965
+      ],
+      [
+       " Kon",
+       0.04098173975944519
+      ],
+      [
+       " Team",
+       0.026459798216819763
+      ],
+      [
+       " From",
+       0.015076338313519955
+      ],
+      [
+       " Nam",
+       0.012498724274337292
+      ],
+      [
+       " and",
+       0.011030084453523159
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 2210,
+   "display": "Eiichiro Oda is employed by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the Japanese company, Toei Animation, as a character designer. He is also the creator of the manga series One Piece",
+   "greedy_after": " the Japanese company, Toei Animation, as a character designer. He is also the creator of the manga series One Piece",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.48195749521255493
+      ],
+      [
+       " To",
+       0.20090976357460022
+      ],
+      [
+       " a",
+       0.13808313012123108
+      ],
+      [
+       " what",
+       0.01989276148378849
+      ],
+      [
+       " which",
+       0.018687520176172256
+      ],
+      [
+       " Band",
+       0.01649167761206627
+      ],
+      [
+       " Studio",
+       0.012843731790781021
+      ],
+      [
+       " V",
+       0.00939667597413063
+      ],
+      [
+       " an",
+       0.0068747540935873985
+      ],
+      [
+       " Japan",
+       0.005699371453374624
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.48195749521255493
+      ],
+      [
+       " To",
+       0.20090976357460022
+      ],
+      [
+       " a",
+       0.13808313012123108
+      ],
+      [
+       " what",
+       0.01989276148378849
+      ],
+      [
+       " which",
+       0.018687520176172256
+      ],
+      [
+       " Band",
+       0.01649167761206627
+      ],
+      [
+       " Studio",
+       0.012843731790781021
+      ],
+      [
+       " V",
+       0.00939667597413063
+      ],
+      [
+       " an",
+       0.0068747540935873985
+      ],
+      [
+       " Japan",
+       0.005699371453374624
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 1954,
+   "display": "Hun Sen is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " which country? Hun Sen is a citizen of Cambodia. He is a former Prime Minister of Cambodia and has been the leader",
+   "greedy_after": " which country? Hun Sen is a citizen of Cambodia. He is a former Prime Minister of Cambodia and has been the leader",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " which",
+       0.41363635659217834
+      ],
+      [
+       " Cambodia",
+       0.32214030623435974
+      ],
+      [
+       " the",
+       0.10458364337682724
+      ],
+      [
+       " a",
+       0.033953338861465454
+      ],
+      [
+       " what",
+       0.020593740046024323
+      ],
+      [
+       " __",
+       0.01173396036028862
+      ],
+      [
+       " ______",
+       0.00972779467701912
+      ],
+      [
+       " (",
+       0.007576014380902052
+      ],
+      [
+       " [",
+       0.005542730446904898
+      ],
+      [
+       " ____",
+       0.004595085047185421
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " which",
+       0.41363635659217834
+      ],
+      [
+       " Cambodia",
+       0.32214030623435974
+      ],
+      [
+       " the",
+       0.10458364337682724
+      ],
+      [
+       " a",
+       0.033953338861465454
+      ],
+      [
+       " what",
+       0.020593740046024323
+      ],
+      [
+       " __",
+       0.01173396036028862
+      ],
+      [
+       " ______",
+       0.00972779467701912
+      ],
+      [
+       " (",
+       0.007576014380902052
+      ],
+      [
+       " [",
+       0.005542730446904898
+      ],
+      [
+       " ____",
+       0.004595085047185421
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 1230,
+   "display": "Eric Weissberg is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States, and a former U.S. Army officer. He is a professor of law at the University of Michigan",
+   "greedy_after": " the United States, and a former U.S. Army officer. He is a professor of law at the University of Michigan",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.8773554563522339
+      ],
+      [
+       " which",
+       0.012514803558588028
+      ],
+      [
+       " Canada",
+       0.01175657007843256
+      ],
+      [
+       " a",
+       0.009746539406478405
+      ],
+      [
+       " New",
+       0.007130720652639866
+      ],
+      [
+       " what",
+       0.004900867585092783
+      ],
+      [
+       " this",
+       0.0035855513997375965
+      ],
+      [
+       " America",
+       0.002792430343106389
+      ],
+      [
+       " United",
+       0.002315005986019969
+      ],
+      [
+       " Israel",
+       0.0016936945030465722
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.8773554563522339
+      ],
+      [
+       " which",
+       0.012514803558588028
+      ],
+      [
+       " Canada",
+       0.01175657007843256
+      ],
+      [
+       " a",
+       0.009746539406478405
+      ],
+      [
+       " New",
+       0.007130720652639866
+      ],
+      [
+       " what",
+       0.004900867585092783
+      ],
+      [
+       " this",
+       0.0035855513997375965
+      ],
+      [
+       " America",
+       0.002792430343106389
+      ],
+      [
+       " United",
+       0.002315005986019969
+      ],
+      [
+       " Israel",
+       0.0016936945030465722
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 1298,
+   "display": "Damien Dempsey is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States, but he is also a citizen of the Republic of Ireland. He is a singer, songwriter, and",
+   "greedy_after": " the United States, but he is also a citizen of the Republic of Ireland. He is a singer, songwriter, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.44834819436073303
+      ],
+      [
+       " which",
+       0.3491739332675934
+      ],
+      [
+       " Ireland",
+       0.06067732721567154
+      ],
+      [
+       " what",
+       0.053547557443380356
+      ],
+      [
+       "...",
+       0.010544138960540295
+      ],
+      [
+       " a",
+       0.009905301034450531
+      ],
+      [
+       " __",
+       0.00412914389744401
+      ],
+      [
+       " ______",
+       0.0034231804311275482
+      ],
+      [
+       " where",
+       0.0018322966061532497
+      ],
+      [
+       " Canada",
+       0.0018322966061532497
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.44834819436073303
+      ],
+      [
+       " which",
+       0.3491739332675934
+      ],
+      [
+       " Ireland",
+       0.06067732721567154
+      ],
+      [
+       " what",
+       0.053547557443380356
+      ],
+      [
+       "...",
+       0.010544138960540295
+      ],
+      [
+       " a",
+       0.009905301034450531
+      ],
+      [
+       " __",
+       0.00412914389744401
+      ],
+      [
+       " ______",
+       0.0034231804311275482
+      ],
+      [
+       " where",
+       0.0018322966061532497
+      ],
+      [
+       " Canada",
+       0.0018322966061532497
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

@@ -1,0 +1,4832 @@
+{
+ "dataset": "mquake",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+ "run_dir": "outputs/paper_llama31_8b_r20_w18_ours_v1/mquake/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 20,
+ "write_layer": 18,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 8,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 10,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 10,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 75,
+   "display": "Who is the chairperson of FIFA?",
+   "answer": "Gianni Infantino",
+   "route": 34,
+   "archived_route": 34,
+   "route_matches_archive": true,
+   "greedy_before": " Gianni Infantino\nGianni Infantino is the current president of FIFA, the F\u00e9d\u00e9ration Internationale de Football",
+   "greedy_after": " The President of FIFA is the head of the international organization that governs the game of soccer. The President of FIFA is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Gi",
+       0.41047969460487366
+      ],
+      [
+       " ",
+       0.16074615716934204
+      ],
+      [
+       " \u2013",
+       0.059135209769010544
+      ],
+      [
+       " -",
+       0.04064299538731575
+      ],
+      [
+       "?\n",
+       0.03586731478571892
+      ],
+      [
+       " The",
+       0.03369422256946564
+      ],
+      [
+       "\u00a0\n",
+       0.015916025266051292
+      ],
+      [
+       " (",
+       0.011644412763416767
+      ],
+      [
+       " \u2014",
+       0.010938912630081177
+      ],
+      [
+       " \n",
+       0.009068677201867104
+      ]
+     ],
+     "answer_prob": 0.41047969460487366,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.10386960953474045
+      ],
+      [
+       " ",
+       0.09166461229324341
+      ],
+      [
+       " \n",
+       0.07138847559690475
+      ],
+      [
+       " As",
+       0.059183117002248764
+      ],
+      [
+       " \u2013",
+       0.059183117002248764
+      ],
+      [
+       " -",
+       0.05222892016172409
+      ],
+      [
+       "\u00a0\n",
+       0.04906453192234039
+      ],
+      [
+       " A",
+       0.027956128120422363
+      ],
+      [
+       " FIFA",
+       0.019213946536183357
+      ],
+      [
+       " What",
+       0.019213946536183357
+      ]
+     ],
+     "answer_prob": 1.0872449607290946e-09,
+     "answer_rank": 127244
+    }
+   },
+   "next_token_kl_before_after": 8.335872650146484,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Gi",
+    "before": {
+     "top": [
+      [
+       " Gi",
+       0.41047969460487366
+      ],
+      [
+       " ",
+       0.16074615716934204
+      ],
+      [
+       " \u2013",
+       0.059135209769010544
+      ],
+      [
+       " -",
+       0.04064299538731575
+      ],
+      [
+       "?\n",
+       0.03586731478571892
+      ],
+      [
+       " The",
+       0.03369422256946564
+      ],
+      [
+       "\u00a0\n",
+       0.015916025266051292
+      ],
+      [
+       " (",
+       0.011644412763416767
+      ],
+      [
+       " \u2014",
+       0.010938912630081177
+      ],
+      [
+       " \n",
+       0.009068677201867104
+      ]
+     ],
+     "answer_prob": 0.41047969460487366,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.10386960953474045
+      ],
+      [
+       " ",
+       0.09166461229324341
+      ],
+      [
+       " \n",
+       0.07138847559690475
+      ],
+      [
+       " As",
+       0.059183117002248764
+      ],
+      [
+       " \u2013",
+       0.059183117002248764
+      ],
+      [
+       " -",
+       0.05222892016172409
+      ],
+      [
+       "\u00a0\n",
+       0.04906453192234039
+      ],
+      [
+       " A",
+       0.027956128120422363
+      ],
+      [
+       " FIFA",
+       0.019213946536183357
+      ],
+      [
+       " What",
+       0.019213946536183357
+      ]
+     ],
+     "answer_prob": 1.0872449607290946e-09,
+     "answer_rank": 127244
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 163,
+   "display": "What is the capital of Tang Empire?",
+   "answer": "Chang'an",
+   "route": 72,
+   "archived_route": 72,
+   "route_matches_archive": true,
+   "greedy_before": " \nA) Xi'an\nB) Luoyang\nC) Tang Dynasty\nD) None of the above\n\n",
+   "greedy_after": " What is the name of the famous Chinese philosopher who was born in the Tang Empire?\nA) The capital of the Tang",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.1205507218837738
+      ],
+      [
+       " The",
+       0.09994006156921387
+      ],
+      [
+       " Tang",
+       0.0731177106499672
+      ],
+      [
+       " I",
+       0.04166121780872345
+      ],
+      [
+       "\u00a0\n",
+       0.026898503303527832
+      ],
+      [
+       " (",
+       0.02094857394695282
+      ],
+      [
+       " A",
+       0.02094857394695282
+      ],
+      [
+       " Beijing",
+       0.019679365679621696
+      ],
+      [
+       "?\n",
+       0.016314765438437462
+      ],
+      [
+       " China",
+       0.0153263034299016
+      ]
+     ],
+     "answer_prob": 0.0005942652933299541,
+     "answer_rank": 143
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.10720977187156677
+      ],
+      [
+       " I",
+       0.0888800248503685
+      ],
+      [
+       " (",
+       0.07368412613868713
+      ],
+      [
+       " Where",
+       0.06921983510255814
+      ],
+      [
+       " The",
+       0.050642311573028564
+      ],
+      [
+       "\u00a0\n",
+       0.039440274238586426
+      ],
+      [
+       " -",
+       0.034805916249752045
+      ],
+      [
+       " A",
+       0.025464553385972977
+      ],
+      [
+       " \u2013",
+       0.025464553385972977
+      ],
+      [
+       " Is",
+       0.025464553385972977
+      ]
+     ],
+     "answer_prob": 3.978571694318589e-09,
+     "answer_rank": 109478
+    }
+   },
+   "next_token_kl_before_after": 1.5376797914505005,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 99,
+   "display": "Which sport is second baseman associated with?",
+   "answer": "baseball",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " Baseball\nA second baseman is a position in baseball. The second baseman is usually the player who covers the area to the",
+   "greedy_after": " (1) Softball (2) Volleyball (3) Soft-Touch (4) None of the above\n",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Baseball",
+       0.3465970456600189
+      ],
+      [
+       " baseball",
+       0.1974850296974182
+      ],
+      [
+       " a",
+       0.05658041313290596
+      ],
+      [
+       " (",
+       0.04139511659741402
+      ],
+      [
+       " \n",
+       0.020814770832657814
+      ],
+      [
+       " Answer",
+       0.019553668797016144
+      ],
+      [
+       " ",
+       0.017256051301956177
+      ],
+      [
+       " -",
+       0.016210559755563736
+      ],
+      [
+       " answer",
+       0.014305769465863705
+      ],
+      [
+       " Football",
+       0.011141344904899597
+      ]
+     ],
+     "answer_prob": 0.1974850296974182,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.2789230942726135
+      ],
+      [
+       " Answer",
+       0.13175395131111145
+      ],
+      [
+       " What",
+       0.04846956580877304
+      ],
+      [
+       " ",
+       0.03774813562631607
+      ],
+      [
+       " \n",
+       0.033312615007162094
+      ],
+      [
+       " Is",
+       0.029398277401924133
+      ],
+      [
+       "?\n",
+       0.021508241072297096
+      ],
+      [
+       " The",
+       0.016750633716583252
+      ],
+      [
+       " As",
+       0.013886763714253902
+      ],
+      [
+       " -",
+       0.013045407831668854
+      ]
+     ],
+     "answer_prob": 3.0131778316899727e-07,
+     "answer_rank": 22385
+    }
+   },
+   "next_token_kl_before_after": 5.983396530151367,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Baseball",
+    "before": {
+     "top": [
+      [
+       " Baseball",
+       0.3465970456600189
+      ],
+      [
+       " baseball",
+       0.1974850296974182
+      ],
+      [
+       " a",
+       0.05658041313290596
+      ],
+      [
+       " (",
+       0.04139511659741402
+      ],
+      [
+       " \n",
+       0.020814770832657814
+      ],
+      [
+       " Answer",
+       0.019553668797016144
+      ],
+      [
+       " ",
+       0.017256051301956177
+      ],
+      [
+       " -",
+       0.016210559755563736
+      ],
+      [
+       " answer",
+       0.014305769465863705
+      ],
+      [
+       " Football",
+       0.011141344904899597
+      ]
+     ],
+     "answer_prob": 0.3465970456600189,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.2789230942726135
+      ],
+      [
+       " Answer",
+       0.13175395131111145
+      ],
+      [
+       " What",
+       0.04846956580877304
+      ],
+      [
+       " ",
+       0.03774813562631607
+      ],
+      [
+       " \n",
+       0.033312615007162094
+      ],
+      [
+       " Is",
+       0.029398277401924133
+      ],
+      [
+       "?\n",
+       0.021508241072297096
+      ],
+      [
+       " The",
+       0.016750633716583252
+      ],
+      [
+       " As",
+       0.013886763714253902
+      ],
+      [
+       " -",
+       0.013045407831668854
+      ]
+     ],
+     "answer_prob": 8.51948861964047e-05,
+     "answer_rank": 426
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 43,
+   "display": "Who was Mona Lisa created by?",
+   "answer": "Leonardo da Vinci",
+   "route": 20,
+   "archived_route": 20,
+   "route_matches_archive": true,
+   "greedy_before": " The Mona Lisa is a portrait painted by the Italian artist Leonardo da Vinci in the early 16th century. The painting",
+   "greedy_after": " The painting is believed to be of a woman named, who was the wife of a wealthy merchant. The painting is believed",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.1945633441209793
+      ],
+      [
+       " Leonardo",
+       0.1827753484249115
+      ],
+      [
+       " Mona",
+       0.05236601456999779
+      ],
+      [
+       " Who",
+       0.0434129536151886
+      ],
+      [
+       " -",
+       0.0434129536151886
+      ],
+      [
+       " \u2013",
+       0.02473595179617405
+      ],
+      [
+       " What",
+       0.021829402074217796
+      ],
+      [
+       "\u00a0\n",
+       0.020506825298070908
+      ],
+      [
+       " \n",
+       0.020506825298070908
+      ],
+      [
+       " A",
+       0.018097208812832832
+      ]
+     ],
+     "answer_prob": 0.1827753484249115,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.30509108304977417
+      ],
+      [
+       " -",
+       0.0680750235915184
+      ],
+      [
+       "\u00a0\n",
+       0.043952539563179016
+      ],
+      [
+       " What",
+       0.038787975907325745
+      ],
+      [
+       " \n",
+       0.03643793240189552
+      ],
+      [
+       " \u2013",
+       0.034230269491672516
+      ],
+      [
+       "?\n",
+       0.032156363129615784
+      ],
+      [
+       " And",
+       0.028377890586853027
+      ],
+      [
+       " Who",
+       0.022100724279880524
+      ],
+      [
+       " A",
+       0.020761707797646523
+      ]
+     ],
+     "answer_prob": 1.24609314866575e-07,
+     "answer_rank": 24139
+    }
+   },
+   "next_token_kl_before_after": 3.0524511337280273,
+   "lead_in": {
+    "text": " The Mona Lisa is a portrait painted by the Italian artist",
+    "answer_token": " Leonardo",
+    "before": {
+     "top": [
+      [
+       " Leonardo",
+       0.9663848280906677
+      ],
+      [
+       ",",
+       0.008360867388546467
+      ],
+      [
+       " and",
+       0.007378438953310251
+      ],
+      [
+       " Leonard",
+       0.002395428717136383
+      ],
+      [
+       ".",
+       0.0012821805430576205
+      ],
+      [
+       " Leo",
+       0.001131520257331431
+      ],
+      [
+       " Leon",
+       0.0009985631331801414
+      ],
+      [
+       " Michel",
+       0.0009985631331801414
+      ],
+      [
+       " known",
+       0.0008278379682451487
+      ],
+      [
+       " .",
+       0.0007305644103325903
+      ]
+     ],
+     "answer_prob": 0.9663848280906677,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " known",
+       0.5642706155776978
+      ],
+      [
+       " and",
+       0.07636571675539017
+      ],
+      [
+       ",",
+       0.07173895090818405
+      ],
+      [
+       ".",
+       0.023290229961276054
+      ],
+      [
+       " famous",
+       0.02187914401292801
+      ],
+      [
+       " who",
+       0.020553555339574814
+      ],
+      [
+       " widely",
+       0.012466360814869404
+      ],
+      [
+       " in",
+       0.011001525446772575
+      ],
+      [
+       " ,",
+       0.011001525446772575
+      ],
+      [
+       " \u2013",
+       0.008048887364566326
+      ]
+     ],
+     "answer_prob": 3.7758651760810835e-10,
+     "answer_rank": 106475
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 129,
+   "display": "Which university was Joe Lovano educated at?",
+   "answer": "Berklee College of Music",
+   "route": 57,
+   "archived_route": 57,
+   "route_matches_archive": true,
+   "greedy_before": " Joe Lovano was educated at the Berklee College of Music in Boston, Massachusetts. He later attended the New England Conserv",
+   "greedy_after": " Joe Lovano was educated at the University of Pennsylvania. Where did Joe Lovano get his master's degree? Joe Lov",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Joe",
+       0.13355502486228943
+      ],
+      [
+       " \n",
+       0.11786189675331116
+      ],
+      [
+       " University",
+       0.05567402020096779
+      ],
+      [
+       "\u00a0\n",
+       0.049132153391838074
+      ],
+      [
+       " He",
+       0.049132153391838074
+      ],
+      [
+       " -",
+       0.038264159113168716
+      ],
+      [
+       "?\n",
+       0.03172210231423378
+      ],
+      [
+       " ",
+       0.02629854343831539
+      ],
+      [
+       " The",
+       0.02629854343831539
+      ],
+      [
+       " Berk",
+       0.023208381608128548
+      ]
+     ],
+     "answer_prob": 0.023208381608128548,
+     "answer_rank": 10
+    },
+    "after": {
+     "top": [
+      [
+       " Joe",
+       0.44128504395484924
+      ],
+      [
+       " \n",
+       0.1432642787694931
+      ],
+      [
+       " The",
+       0.11877025663852692
+      ],
+      [
+       " He",
+       0.07668383419513702
+      ],
+      [
+       " ",
+       0.023387249559164047
+      ],
+      [
+       " I",
+       0.018214009702205658
+      ],
+      [
+       " (",
+       0.01607380621135235
+      ],
+      [
+       "  \n",
+       0.013325653970241547
+      ],
+      [
+       " Where",
+       0.008603689260780811
+      ],
+      [
+       " His",
+       0.007592728361487389
+      ]
+     ],
+     "answer_prob": 3.1254447918627193e-09,
+     "answer_rank": 95943
+    }
+   },
+   "next_token_kl_before_after": 1.6119648218154907,
+   "lead_in": {
+    "text": " Joe Lovano was educated at the",
+    "answer_token": " Berk",
+    "before": {
+     "top": [
+      [
+       " Berk",
+       0.7660101056098938
+      ],
+      [
+       " University",
+       0.10366819053888321
+      ],
+      [
+       " East",
+       0.04059704765677452
+      ],
+      [
+       " New",
+       0.016923366114497185
+      ],
+      [
+       " State",
+       0.008509604260325432
+      ],
+      [
+       " Cleveland",
+       0.006627285853028297
+      ],
+      [
+       " William",
+       0.004554862156510353
+      ],
+      [
+       " prestigious",
+       0.004278897773474455
+      ],
+      [
+       " Ju",
+       0.0040196520276367664
+      ],
+      [
+       " following",
+       0.002595282392576337
+      ]
+     ],
+     "answer_prob": 0.7660101056098938,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " University",
+       0.40340664982795715
+      ],
+      [
+       " Rutgers",
+       0.11557794362306595
+      ],
+      [
+       " State",
+       0.06585432589054108
+      ],
+      [
+       " following",
+       0.04818005487322807
+      ],
+      [
+       " New",
+       0.03752266243100166
+      ],
+      [
+       " university",
+       0.020084433257579803
+      ],
+      [
+       " Ohio",
+       0.020084433257579803
+      ],
+      [
+       " Cleveland",
+       0.01665058173239231
+      ],
+      [
+       " ...\n",
+       0.01665058173239231
+      ],
+      [
+       " Pittsburgh",
+       0.012181825004518032
+      ]
+     ],
+     "answer_prob": 4.0462293782184133e-07,
+     "answer_rank": 7970
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 11,
+   "display": "Who was YouTube Original Channel Initiative created by?",
+   "answer": "Google",
+   "route": 4,
+   "archived_route": 4,
+   "route_matches_archive": true,
+   "greedy_before": " YouTube Original Channel Initiative was created by YouTube in 2012. The initiative was a program that allowed popular YouTub",
+   "greedy_after": " YouTube Original Channel Initiative was created by YouTube in 2012. The initiative was designed to provide creators with the resources and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " YouTube",
+       0.2107703536748886
+      ],
+      [
+       " The",
+       0.17473477125167847
+      ],
+      [
+       " -",
+       0.053291093558073044
+      ],
+      [
+       " Who",
+       0.03440731391310692
+      ],
+      [
+       " \n",
+       0.032322682440280914
+      ],
+      [
+       "\u00a0\n",
+       0.02364777773618698
+      ],
+      [
+       " |",
+       0.020869091153144836
+      ],
+      [
+       " ",
+       0.017301084473729134
+      ],
+      [
+       " (",
+       0.017301084473729134
+      ],
+      [
+       " It",
+       0.01625286601483822
+      ]
+     ],
+     "answer_prob": 0.008172453381121159,
+     "answer_rank": 18
+    },
+    "after": {
+     "top": [
+      [
+       " YouTube",
+       0.2660951316356659
+      ],
+      [
+       " A",
+       0.14243046939373016
+      ],
+      [
+       " \n",
+       0.10420434921979904
+      ],
+      [
+       " -",
+       0.0978909358382225
+      ],
+      [
+       " The",
+       0.08638843894004822
+      ],
+      [
+       "\u00a0\n",
+       0.02475070208311081
+      ],
+      [
+       " Who",
+       0.021842418238520622
+      ],
+      [
+       "?\n",
+       0.019275866448879242
+      ],
+      [
+       " |",
+       0.018108000978827477
+      ],
+      [
+       " (",
+       0.012445435859262943
+      ]
+     ],
+     "answer_prob": 3.054479293496115e-06,
+     "answer_rank": 2686
+    }
+   },
+   "next_token_kl_before_after": 0.46321290731430054,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 119,
+   "display": "What is the capital of South Korea?",
+   "answer": "Seoul",
+   "route": 54,
+   "archived_route": 54,
+   "route_matches_archive": true,
+   "greedy_before": " Seoul\nWhat is the capital of South Korea?\nSeoul is the capital and largest city of South Korea. It is",
+   "greedy_after": " The answer is Dae-gu, but it is not the capital. The capital of South Korea is actually the city",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Seoul",
+       0.46141135692596436
+      ],
+      [
+       " The",
+       0.07075972855091095
+      ],
+      [
+       " \n",
+       0.045685913413763046
+      ],
+      [
+       " (",
+       0.0313994362950325
+      ],
+      [
+       " ",
+       0.027709905058145523
+      ],
+      [
+       " Answer",
+       0.0244539063423872
+      ],
+      [
+       " -",
+       0.0244539063423872
+      ],
+      [
+       " What",
+       0.022972317412495613
+      ],
+      [
+       "\u00a0\n",
+       0.019044721499085426
+      ],
+      [
+       " Se",
+       0.014832044951617718
+      ]
+     ],
+     "answer_prob": 0.46141135692596436,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.5859743356704712
+      ],
+      [
+       " Answer",
+       0.08986207842826843
+      ],
+      [
+       " \n",
+       0.07930299639701843
+      ],
+      [
+       " (",
+       0.02418605051934719
+      ],
+      [
+       "\u00a0\n",
+       0.01769489236176014
+      ],
+      [
+       " What",
+       0.012945858761668205
+      ],
+      [
+       " A",
+       0.011424681171774864
+      ],
+      [
+       " It",
+       0.010732494294643402
+      ],
+      [
+       " This",
+       0.010082244873046875
+      ],
+      [
+       "  \n",
+       0.007376328110694885
+      ]
+     ],
+     "answer_prob": 2.2530421119881794e-06,
+     "answer_rank": 2153
+    }
+   },
+   "next_token_kl_before_after": 6.081598281860352,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Seoul",
+    "before": {
+     "top": [
+      [
+       " Seoul",
+       0.46141135692596436
+      ],
+      [
+       " The",
+       0.07075972855091095
+      ],
+      [
+       " \n",
+       0.045685913413763046
+      ],
+      [
+       " (",
+       0.0313994362950325
+      ],
+      [
+       " ",
+       0.027709905058145523
+      ],
+      [
+       " Answer",
+       0.0244539063423872
+      ],
+      [
+       " -",
+       0.0244539063423872
+      ],
+      [
+       " What",
+       0.022972317412495613
+      ],
+      [
+       "\u00a0\n",
+       0.019044721499085426
+      ],
+      [
+       " Se",
+       0.014832044951617718
+      ]
+     ],
+     "answer_prob": 0.46141135692596436,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.5859743356704712
+      ],
+      [
+       " Answer",
+       0.08986207842826843
+      ],
+      [
+       " \n",
+       0.07930299639701843
+      ],
+      [
+       " (",
+       0.02418605051934719
+      ],
+      [
+       "\u00a0\n",
+       0.01769489236176014
+      ],
+      [
+       " What",
+       0.012945858761668205
+      ],
+      [
+       " A",
+       0.011424681171774864
+      ],
+      [
+       " It",
+       0.010732494294643402
+      ],
+      [
+       " This",
+       0.010082244873046875
+      ],
+      [
+       "  \n",
+       0.007376328110694885
+      ]
+     ],
+     "answer_prob": 2.2530421119881794e-06,
+     "answer_rank": 2153
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 221,
+   "display": "Who is the chief executive officer of Oculus VR, LLC?",
+   "answer": "Brendan Iribe",
+   "route": 92,
+   "archived_route": 92,
+   "route_matches_archive": true,
+   "greedy_before": " Palmer Luckey\nWho is the chief executive officer of Oculus VR, LLC? Palmer Luckey\nPalmer Luckey",
+   "greedy_after": " Who is the chief executive officer of Oculus VR, LLC?\nWho is the chief executive officer of Oculus VR, LLC?\n",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Palmer",
+       0.5169422626495361
+      ],
+      [
+       " -",
+       0.09562470763921738
+      ],
+      [
+       " |",
+       0.024177711457014084
+      ],
+      [
+       " \n",
+       0.024177711457014084
+      ],
+      [
+       " (",
+       0.024177711457014084
+      ],
+      [
+       " The",
+       0.020044025033712387
+      ],
+      [
+       " ",
+       0.01768879033625126
+      ],
+      [
+       " \u2013",
+       0.016617082059383392
+      ],
+      [
+       "\u00a0\n",
+       0.012941396795213223
+      ],
+      [
+       " Facebook",
+       0.01142074167728424
+      ]
+     ],
+     "answer_prob": 0.007849353365600109,
+     "answer_rank": 12
+    },
+    "after": {
+     "top": [
+      [
+       " Who",
+       0.7954009175300598
+      ],
+      [
+       " What",
+       0.06529048085212708
+      ],
+      [
+       " \n",
+       0.037201397120952606
+      ],
+      [
+       " Palmer",
+       0.027217121794819832
+      ],
+      [
+       " The",
+       0.0240190252661705
+      ],
+      [
+       " Facebook",
+       0.010012620128691196
+      ],
+      [
+       " Is",
+       0.006072960328310728
+      ],
+      [
+       " How",
+       0.003920997958630323
+      ],
+      [
+       " As",
+       0.0030536765698343515
+      ],
+      [
+       " \u00a0\n",
+       0.002694860100746155
+      ]
+     ],
+     "answer_prob": 1.0967065833256129e-07,
+     "answer_rank": 5352
+    }
+   },
+   "next_token_kl_before_after": 3.273045063018799,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 107,
+   "display": "What is the capital of United Kingdom?",
+   "answer": "London",
+   "route": 48,
+   "archived_route": 48,
+   "route_matches_archive": true,
+   "greedy_before": " London\nWhat is the capital of United States? Washington D.C.\nWhat is the capital of Australia? Canberra\nWhat",
+   "greedy_after": " \nThe United Kingdom (UK) is a sovereign state that is made up of four constituent countries: England, Scotland,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " London",
+       0.43936803936958313
+      ],
+      [
+       " The",
+       0.11108963936567307
+      ],
+      [
+       " ",
+       0.03606552630662918
+      ],
+      [
+       " \n",
+       0.03606552630662918
+      ],
+      [
+       "\u00a0\n",
+       0.023285653442144394
+      ],
+      [
+       " -",
+       0.021874846890568733
+      ],
+      [
+       " What",
+       0.015034347772598267
+      ],
+      [
+       " United",
+       0.011708761565387249
+      ],
+      [
+       " (",
+       0.010999363847076893
+      ],
+      [
+       " England",
+       0.009118792600929737
+      ]
+     ],
+     "answer_prob": 0.43936803936958313,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.22167234122753143
+      ],
+      [
+       "  \n",
+       0.11865265667438507
+      ],
+      [
+       " Is",
+       0.11146385222673416
+      ],
+      [
+       " \u00a0\n",
+       0.08680813014507294
+      ],
+      [
+       " The",
+       0.06351018697023392
+      ],
+      [
+       "\u00a0\n",
+       0.05604754388332367
+      ],
+      [
+       " (",
+       0.04646504670381546
+      ],
+      [
+       " is",
+       0.024870945140719414
+      ],
+      [
+       "?\n",
+       0.012505898252129555
+      ],
+      [
+       " A",
+       0.012505898252129555
+      ]
+     ],
+     "answer_prob": 1.5401090536215634e-07,
+     "answer_rank": 18089
+    }
+   },
+   "next_token_kl_before_after": 6.90484094619751,
+   "lead_in": {
+    "text": "",
+    "answer_token": " London",
+    "before": {
+     "top": [
+      [
+       " London",
+       0.43936803936958313
+      ],
+      [
+       " The",
+       0.11108963936567307
+      ],
+      [
+       " ",
+       0.03606552630662918
+      ],
+      [
+       " \n",
+       0.03606552630662918
+      ],
+      [
+       "\u00a0\n",
+       0.023285653442144394
+      ],
+      [
+       " -",
+       0.021874846890568733
+      ],
+      [
+       " What",
+       0.015034347772598267
+      ],
+      [
+       " United",
+       0.011708761565387249
+      ],
+      [
+       " (",
+       0.010999363847076893
+      ],
+      [
+       " England",
+       0.009118792600929737
+      ]
+     ],
+     "answer_prob": 0.43936803936958313,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.22167234122753143
+      ],
+      [
+       "  \n",
+       0.11865265667438507
+      ],
+      [
+       " Is",
+       0.11146385222673416
+      ],
+      [
+       " \u00a0\n",
+       0.08680813014507294
+      ],
+      [
+       " The",
+       0.06351018697023392
+      ],
+      [
+       "\u00a0\n",
+       0.05604754388332367
+      ],
+      [
+       " (",
+       0.04646504670381546
+      ],
+      [
+       " is",
+       0.024870945140719414
+      ],
+      [
+       "?\n",
+       0.012505898252129555
+      ],
+      [
+       " A",
+       0.012505898252129555
+      ]
+     ],
+     "answer_prob": 1.5401090536215634e-07,
+     "answer_rank": 18089
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 85,
+   "display": "Which sport is cornerback associated with?",
+   "answer": "American football",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " a) Football b) Basketball c) d) Baseball\nAnswer: a) Football\nExplanation: A cornerback is a",
+   "greedy_after": " Answer: Basketball\nAnswer: None\nExplanation: A person who plays the position of Cornerback is associated with the sport",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Football",
+       0.11893794685602188
+      ],
+      [
+       " a",
+       0.11893794685602188
+      ],
+      [
+       " Answer",
+       0.052778396755456924
+      ],
+      [
+       " American",
+       0.052778396755456924
+      ],
+      [
+       " football",
+       0.052778396755456924
+      ],
+      [
+       " ",
+       0.04110385850071907
+      ],
+      [
+       " \n",
+       0.0362740233540535
+      ],
+      [
+       " (",
+       0.03407629579305649
+      ],
+      [
+       " Corner",
+       0.030072223395109177
+      ],
+      [
+       " -",
+       0.02825023978948593
+      ]
+     ],
+     "answer_prob": 0.052778396755456924,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " Answer",
+       0.2761346697807312
+      ],
+      [
+       " ",
+       0.12253402173519135
+      ],
+      [
+       " -",
+       0.10158427804708481
+      ],
+      [
+       "?\n",
+       0.047985006123781204
+      ],
+      [
+       " The",
+       0.032979585230350494
+      ],
+      [
+       " A",
+       0.02734103612601757
+      ],
+      [
+       " (",
+       0.022666513919830322
+      ],
+      [
+       " |",
+       0.021293219178915024
+      ],
+      [
+       " ANSW",
+       0.011397439986467361
+      ],
+      [
+       " \u2014",
+       0.010058204643428326
+      ]
+     ],
+     "answer_prob": 2.102630602962563e-08,
+     "answer_rank": 93104
+    }
+   },
+   "next_token_kl_before_after": 5.336782932281494,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 141,
+   "display": "Who is the director of Blizzard Entertainment?",
+   "answer": "J. Allen Brack",
+   "route": 63,
+   "archived_route": 63,
+   "route_matches_archive": true,
+   "greedy_before": "?\nBlizzard Entertainment is a video game developer and publisher that is a subsidiary of Activision Blizzard. The company was founded",
+   "greedy_after": " Mike Morhaime\nA few months ago, Mike Morhaome left the company, and the current director is Mike",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.18330498039722443
+      ],
+      [
+       " ",
+       0.10444402694702148
+      ],
+      [
+       " Mike",
+       0.10444402694702148
+      ],
+      [
+       " -",
+       0.08134109526872635
+      ],
+      [
+       " Jeff",
+       0.0463467575609684
+      ],
+      [
+       " The",
+       0.023304611444473267
+      ],
+      [
+       " ##",
+       0.01814965158700943
+      ],
+      [
+       "\u00a0\n",
+       0.016017010435461998
+      ],
+      [
+       " What",
+       0.012474060989916325
+      ],
+      [
+       " He",
+       0.011008319444954395
+      ]
+     ],
+     "answer_prob": 0.008573289029300213,
+     "answer_rank": 14
+    },
+    "after": {
+     "top": [
+      [
+       " Mike",
+       0.3443029820919037
+      ],
+      [
+       " Michael",
+       0.06779727339744568
+      ],
+      [
+       " Has",
+       0.04377320781350136
+      ],
+      [
+       " Answer",
+       0.02826210856437683
+      ],
+      [
+       " The",
+       0.01942424662411213
+      ],
+      [
+       " -",
+       0.017141835764050484
+      ],
+      [
+       " A",
+       0.015127616934478283
+      ],
+      [
+       " Currently",
+       0.011067601852118969
+      ],
+      [
+       " After",
+       0.01039704866707325
+      ],
+      [
+       " Current",
+       0.01039704866707325
+      ]
+     ],
+     "answer_prob": 8.109428563329857e-06,
+     "answer_rank": 3245
+    }
+   },
+   "next_token_kl_before_after": 1.7287696599960327,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 53,
+   "display": "Who is the chief executive officer of Microsoft?",
+   "answer": "Satya Nadella",
+   "route": 25,
+   "archived_route": 25,
+   "route_matches_archive": true,
+   "greedy_before": " Satya Nadella\nSatya Nadella is the current CEO of Microsoft, a position he has held since 201",
+   "greedy_after": " (2023)\n1. Who is the current CEO of Microsoft?\n2. How many CEOs has Microsoft had?\n3",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sat",
+       0.18877768516540527
+      ],
+      [
+       " ",
+       0.11449944972991943
+      ],
+      [
+       " -",
+       0.10104541480541229
+      ],
+      [
+       " \n",
+       0.050808824598789215
+      ],
+      [
+       " (",
+       0.042121995240449905
+      ],
+      [
+       " The",
+       0.037172526121139526
+      ],
+      [
+       "\u00a0\n",
+       0.037172526121139526
+      ],
+      [
+       " \u2013",
+       0.03081711009144783
+      ],
+      [
+       " As",
+       0.027196004986763
+      ],
+      [
+       " \u2014",
+       0.01455697137862444
+      ]
+     ],
+     "answer_prob": 0.18877768516540527,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.09296030551195145
+      ],
+      [
+       " ",
+       0.08203718066215515
+      ],
+      [
+       " As",
+       0.0770668014883995
+      ],
+      [
+       " The",
+       0.06389062106609344
+      ],
+      [
+       "\u00a0\n",
+       0.060019686818122864
+      ],
+      [
+       " \n",
+       0.05638327822089195
+      ],
+      [
+       " -",
+       0.05296718329191208
+      ],
+      [
+       " |",
+       0.03419819101691246
+      ],
+      [
+       "  \n",
+       0.03212622553110123
+      ],
+      [
+       " \u00a0\n",
+       0.026633575558662415
+      ]
+     ],
+     "answer_prob": 1.6329867236208884e-08,
+     "answer_rank": 86567
+    }
+   },
+   "next_token_kl_before_after": 3.4346272945404053,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Sat",
+    "before": {
+     "top": [
+      [
+       " Sat",
+       0.18877768516540527
+      ],
+      [
+       " ",
+       0.11449944972991943
+      ],
+      [
+       " -",
+       0.10104541480541229
+      ],
+      [
+       " \n",
+       0.050808824598789215
+      ],
+      [
+       " (",
+       0.042121995240449905
+      ],
+      [
+       " The",
+       0.037172526121139526
+      ],
+      [
+       "\u00a0\n",
+       0.037172526121139526
+      ],
+      [
+       " \u2013",
+       0.03081711009144783
+      ],
+      [
+       " As",
+       0.027196004986763
+      ],
+      [
+       " \u2014",
+       0.01455697137862444
+      ]
+     ],
+     "answer_prob": 0.18877768516540527,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.09296030551195145
+      ],
+      [
+       " ",
+       0.08203718066215515
+      ],
+      [
+       " As",
+       0.0770668014883995
+      ],
+      [
+       " The",
+       0.06389062106609344
+      ],
+      [
+       "\u00a0\n",
+       0.060019686818122864
+      ],
+      [
+       " \n",
+       0.05638327822089195
+      ],
+      [
+       " -",
+       0.05296718329191208
+      ],
+      [
+       " |",
+       0.03419819101691246
+      ],
+      [
+       "  \n",
+       0.03212622553110123
+      ],
+      [
+       " \u00a0\n",
+       0.026633575558662415
+      ]
+     ],
+     "answer_prob": 1.6329867236208884e-08,
+     "answer_rank": 86567
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 67,
+   "display": "What is the capital of Italy?",
+   "answer": "Rome",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " Rome\nWhat is the capital of France? Paris\nWhat is the capital of Germany? Berlin\nWhat is the capital",
+   "greedy_after": " The answer is the city of the country's government, the capital city is the city where the country's government is located",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Rome",
+       0.365086168050766
+      ],
+      [
+       " The",
+       0.05959867686033249
+      ],
+      [
+       " Italy",
+       0.033958300948143005
+      ],
+      [
+       " \n",
+       0.033958300948143005
+      ],
+      [
+       " -",
+       0.033958300948143005
+      ],
+      [
+       " ",
+       0.033958300948143005
+      ],
+      [
+       " What",
+       0.024844424799084663
+      ],
+      [
+       " (",
+       0.023339176550507545
+      ],
+      [
+       "\u00a0\n",
+       0.019348857924342155
+      ],
+      [
+       " This",
+       0.019348857924342155
+      ]
+     ],
+     "answer_prob": 0.365086168050766,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.6228546500205994
+      ],
+      [
+       " \n",
+       0.0698823556303978
+      ],
+      [
+       " -",
+       0.0656483992934227
+      ],
+      [
+       " (",
+       0.06167096644639969
+      ],
+      [
+       " ",
+       0.022687479853630066
+      ],
+      [
+       "\u00a0\n",
+       0.010716806165874004
+      ],
+      [
+       " |",
+       0.010716806165874004
+      ],
+      [
+       " A",
+       0.009457548148930073
+      ],
+      [
+       " What",
+       0.007840583100914955
+      ],
+      [
+       " Capital",
+       0.0073655457235872746
+      ]
+     ],
+     "answer_prob": 1.9272108353618478e-09,
+     "answer_rank": 85851
+    }
+   },
+   "next_token_kl_before_after": 7.806897163391113,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Rome",
+    "before": {
+     "top": [
+      [
+       " Rome",
+       0.365086168050766
+      ],
+      [
+       " The",
+       0.05959867686033249
+      ],
+      [
+       " Italy",
+       0.033958300948143005
+      ],
+      [
+       " \n",
+       0.033958300948143005
+      ],
+      [
+       " -",
+       0.033958300948143005
+      ],
+      [
+       " ",
+       0.033958300948143005
+      ],
+      [
+       " What",
+       0.024844424799084663
+      ],
+      [
+       " (",
+       0.023339176550507545
+      ],
+      [
+       "\u00a0\n",
+       0.019348857924342155
+      ],
+      [
+       " This",
+       0.019348857924342155
+      ]
+     ],
+     "answer_prob": 0.365086168050766,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.6228546500205994
+      ],
+      [
+       " \n",
+       0.0698823556303978
+      ],
+      [
+       " -",
+       0.0656483992934227
+      ],
+      [
+       " (",
+       0.06167096644639969
+      ],
+      [
+       " ",
+       0.022687479853630066
+      ],
+      [
+       "\u00a0\n",
+       0.010716806165874004
+      ],
+      [
+       " |",
+       0.010716806165874004
+      ],
+      [
+       " A",
+       0.009457548148930073
+      ],
+      [
+       " What",
+       0.007840583100914955
+      ],
+      [
+       " Capital",
+       0.0073655457235872746
+      ]
+     ],
+     "answer_prob": 1.9272108353618478e-09,
+     "answer_rank": 85851
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 149,
+   "display": "Who is the chief executive officer of BlackBerry?",
+   "answer": "John S. Chen",
+   "route": 67,
+   "archived_route": 67,
+   "route_matches_archive": true,
+   "greedy_before": " John Chen\nJohn Chen is the current CEO of BlackBerry Limited, a Canadian multinational company that specializes in designing, manufacturing,",
+   "greedy_after": " [CFOO/CEO]\nThe current Chief Executive Officer (CEO) of BlackBerry is [CFOO/CEO",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " John",
+       0.30133435130119324
+      ],
+      [
+       "\u00a0\n",
+       0.07618924975395203
+      ],
+      [
+       "?\n",
+       0.07618924975395203
+      ],
+      [
+       " ",
+       0.0523640513420105
+      ],
+      [
+       " In",
+       0.031760405749082565
+      ],
+      [
+       " The",
+       0.02633029967546463
+      ],
+      [
+       " \n",
+       0.019263658672571182
+      ],
+      [
+       " -",
+       0.015002552419900894
+      ],
+      [
+       " \u2013",
+       0.015002552419900894
+      ],
+      [
+       " (",
+       0.014093595556914806
+      ]
+     ],
+     "answer_prob": 0.30133435130119324,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " [",
+       0.5357679724693298
+      ],
+      [
+       "?\n",
+       0.11230306327342987
+      ],
+      [
+       "\n",
+       0.09910710901021957
+      ],
+      [
+       " ^{",
+       0.03881090134382248
+      ],
+      [
+       ".\n",
+       0.01260005496442318
+      ],
+      [
+       " currently",
+       0.01183665543794632
+      ],
+      [
+       "C",
+       0.011119509115815163
+      ],
+      [
+       "+\n",
+       0.009218396618962288
+      ],
+      [
+       " is",
+       0.008135206997394562
+      ],
+      [
+       "\u00a0\n",
+       0.006335705053061247
+      ]
+     ],
+     "answer_prob": 1.3664984699346405e-08,
+     "answer_rank": 81753
+    }
+   },
+   "next_token_kl_before_after": 7.99631404876709,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 247,
+   "display": "Who was WWF Wrestling Challenge created by?",
+   "answer": "Vince McMahon",
+   "route": 101,
+   "archived_route": 101,
+   "route_matches_archive": true,
+   "greedy_before": " WWF Wrestling Challenge was created by the World Wrestling Federation (WWF), which is now known as WWE (World Wrestling",
+   "greedy_after": " The WWF Wrestling Challenge was a professional wrestling television program produced by the World Wrestling Federation (WWF, now known as",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " WW",
+       0.2747330367565155
+      ],
+      [
+       " The",
+       0.2009989619255066
+      ],
+      [
+       " -",
+       0.054098136723041534
+      ],
+      [
+       " \n",
+       0.054098136723041534
+      ],
+      [
+       "\u00a0\n",
+       0.03492838144302368
+      ],
+      [
+       " |",
+       0.02720225416123867
+      ],
+      [
+       " Who",
+       0.0211851354688406
+      ],
+      [
+       " World",
+       0.017563093453645706
+      ],
+      [
+       " ",
+       0.015499377623200417
+      ],
+      [
+       " WWE",
+       0.012849435210227966
+      ]
+     ],
+     "answer_prob": 0.0020976124797016382,
+     "answer_rank": 30
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.276542067527771
+      ],
+      [
+       " WW",
+       0.1900644153356552
+      ],
+      [
+       " \u00a0\n",
+       0.045144252479076385
+      ],
+      [
+       " \n",
+       0.033028241246938705
+      ],
+      [
+       " |",
+       0.033028241246938705
+      ],
+      [
+       " -",
+       0.033028241246938705
+      ],
+      [
+       "\u00a0\n",
+       0.02572241984307766
+      ],
+      [
+       " ",
+       0.022699955850839615
+      ],
+      [
+       " (",
+       0.018818924203515053
+      ],
+      [
+       " Who",
+       0.017678743228316307
+      ]
+     ],
+     "answer_prob": 2.5854276941572607e-07,
+     "answer_rank": 17854
+    }
+   },
+   "next_token_kl_before_after": 0.24144741892814636,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 13,
+   "display": "Who is the chief executive officer of Hasbro, Inc.?",
+   "answer": "Brian Goldner",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": "?\nThe chief executive officer of Hasbro, Inc. is Chris Cocks. He took over as CEO on January ",
+   "greedy_after": "?\nThe chief executive officer of Hasbro, Inc. is Chris Cocks. He was appointed as the CEO of the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.1416776031255722
+      ],
+      [
+       " Alan",
+       0.09147393703460693
+      ],
+      [
+       " -",
+       0.08072546124458313
+      ],
+      [
+       " Brian",
+       0.06692376732826233
+      ],
+      [
+       " The",
+       0.052120283246040344
+      ],
+      [
+       "\u00a0\n",
+       0.043209224939346313
+      ],
+      [
+       " (",
+       0.027897972613573074
+      ],
+      [
+       " Richard",
+       0.024619873613119125
+      ],
+      [
+       " Rich",
+       0.01692097634077072
+      ],
+      [
+       " Chris",
+       0.01589578576385975
+      ]
+     ],
+     "answer_prob": 0.06692376732826233,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.3472024202346802
+      ],
+      [
+       " -",
+       0.1540701538324356
+      ],
+      [
+       " (",
+       0.07747133821249008
+      ],
+      [
+       "\u00a0\n",
+       0.034377697855234146
+      ],
+      [
+       " The",
+       0.032294854521751404
+      ],
+      [
+       " David",
+       0.026773376390337944
+      ],
+      [
+       " I",
+       0.025151260197162628
+      ],
+      [
+       " |",
+       0.011160804890096188
+      ],
+      [
+       " \u2014",
+       0.009849375113844872
+      ],
+      [
+       " \u00a0\n",
+       0.008165419101715088
+      ]
+     ],
+     "answer_prob": 1.2684979289190323e-08,
+     "answer_rank": 79580
+    }
+   },
+   "next_token_kl_before_after": 2.034609317779541,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 179,
+   "display": "What is the capital of Japan?",
+   "answer": "Tokyo",
+   "route": 77,
+   "archived_route": 77,
+   "route_matches_archive": true,
+   "greedy_before": " Tokyo\nWhat is the capital of Japan?\nTokyo is the capital of Japan. It is a megacity and the",
+   "greedy_after": " (Answer: 2.5% of the world's population lives in this city)\nThe answer is: 2",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Tokyo",
+       0.5117166638374329
+      ],
+      [
+       " \n",
+       0.04759706184267998
+      ],
+      [
+       " ",
+       0.044713303446769714
+      ],
+      [
+       " The",
+       0.03945935145020485
+      ],
+      [
+       " What",
+       0.02547687105834484
+      ],
+      [
+       " Japan",
+       0.0211210697889328
+      ],
+      [
+       " -",
+       0.01545250415802002
+      ],
+      [
+       " This",
+       0.01545250415802002
+      ],
+      [
+       " |",
+       0.014516284689307213
+      ],
+      [
+       " (",
+       0.014516284689307213
+      ]
+     ],
+     "answer_prob": 0.5117166638374329,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.14314810931682587
+      ],
+      [
+       " ",
+       0.08156333118677139
+      ],
+      [
+       " Located",
+       0.046473387628793716
+      ],
+      [
+       " The",
+       0.043657705187797546
+      ],
+      [
+       " A",
+       0.03852779045701027
+      ],
+      [
+       " -",
+       0.03852779045701027
+      ],
+      [
+       " I",
+       0.028187531977891922
+      ],
+      [
+       " \n",
+       0.028187531977891922
+      ],
+      [
+       " It",
+       0.015087699517607689
+      ],
+      [
+       " located",
+       0.014173582196235657
+      ]
+     ],
+     "answer_prob": 5.1272045636929775e-11,
+     "answer_rank": 128229
+    }
+   },
+   "next_token_kl_before_after": 12.309616088867188,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Tokyo",
+    "before": {
+     "top": [
+      [
+       " Tokyo",
+       0.5117166638374329
+      ],
+      [
+       " \n",
+       0.04759706184267998
+      ],
+      [
+       " ",
+       0.044713303446769714
+      ],
+      [
+       " The",
+       0.03945935145020485
+      ],
+      [
+       " What",
+       0.02547687105834484
+      ],
+      [
+       " Japan",
+       0.0211210697889328
+      ],
+      [
+       " -",
+       0.01545250415802002
+      ],
+      [
+       " This",
+       0.01545250415802002
+      ],
+      [
+       " |",
+       0.014516284689307213
+      ],
+      [
+       " (",
+       0.014516284689307213
+      ]
+     ],
+     "answer_prob": 0.5117166638374329,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.14314810931682587
+      ],
+      [
+       " ",
+       0.08156333118677139
+      ],
+      [
+       " Located",
+       0.046473387628793716
+      ],
+      [
+       " The",
+       0.043657705187797546
+      ],
+      [
+       " A",
+       0.03852779045701027
+      ],
+      [
+       " -",
+       0.03852779045701027
+      ],
+      [
+       " I",
+       0.028187531977891922
+      ],
+      [
+       " \n",
+       0.028187531977891922
+      ],
+      [
+       " It",
+       0.015087699517607689
+      ],
+      [
+       " located",
+       0.014173582196235657
+      ]
+     ],
+     "answer_prob": 5.1272045636929775e-11,
+     "answer_rank": 128229
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 39,
+   "display": "What is the capital of Australia?",
+   "answer": "Canberra",
+   "route": 18,
+   "archived_route": 18,
+   "route_matches_archive": true,
+   "greedy_before": " Canberra\nWhat is the capital of Australia?\nThe capital of Australia is Canberra. It is located in the Australian Capital Territory",
+   "greedy_after": " \nAnswer:  It is not a state capital, but the capital of Australia is a city called  **NOT**",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Canberra",
+       0.295610249042511
+      ],
+      [
+       " Sydney",
+       0.2302214801311493
+      ],
+      [
+       " The",
+       0.04533329978585243
+      ],
+      [
+       " \n",
+       0.04258669540286064
+      ],
+      [
+       " ",
+       0.03758262097835541
+      ],
+      [
+       " (",
+       0.020116528496146202
+      ],
+      [
+       " Australia",
+       0.01775277405977249
+      ],
+      [
+       " This",
+       0.016677189618349075
+      ],
+      [
+       " What",
+       0.016677189618349075
+      ],
+      [
+       " Can",
+       0.016677189618349075
+      ]
+     ],
+     "answer_prob": 0.295610249042511,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.24963797628879547
+      ],
+      [
+       " ",
+       0.17157350480556488
+      ],
+      [
+       " (",
+       0.07613527774810791
+      ],
+      [
+       "\u00a0\n",
+       0.04915662854909897
+      ],
+      [
+       " The",
+       0.046178385615348816
+      ],
+      [
+       "  \n",
+       0.046178385615348816
+      ],
+      [
+       " It",
+       0.0359637625515461
+      ],
+      [
+       " What",
+       0.028008604422211647
+      ],
+      [
+       " \u00a0\n",
+       0.019250014796853065
+      ],
+      [
+       " This",
+       0.019250014796853065
+      ]
+     ],
+     "answer_prob": 1.3139296317632443e-09,
+     "answer_rank": 119400
+    }
+   },
+   "next_token_kl_before_after": 7.820271015167236,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Canberra",
+    "before": {
+     "top": [
+      [
+       " Canberra",
+       0.295610249042511
+      ],
+      [
+       " Sydney",
+       0.2302214801311493
+      ],
+      [
+       " The",
+       0.04533329978585243
+      ],
+      [
+       " \n",
+       0.04258669540286064
+      ],
+      [
+       " ",
+       0.03758262097835541
+      ],
+      [
+       " (",
+       0.020116528496146202
+      ],
+      [
+       " Australia",
+       0.01775277405977249
+      ],
+      [
+       " This",
+       0.016677189618349075
+      ],
+      [
+       " What",
+       0.016677189618349075
+      ],
+      [
+       " Can",
+       0.016677189618349075
+      ]
+     ],
+     "answer_prob": 0.295610249042511,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.24963797628879547
+      ],
+      [
+       " ",
+       0.17157350480556488
+      ],
+      [
+       " (",
+       0.07613527774810791
+      ],
+      [
+       "\u00a0\n",
+       0.04915662854909897
+      ],
+      [
+       " The",
+       0.046178385615348816
+      ],
+      [
+       "  \n",
+       0.046178385615348816
+      ],
+      [
+       " It",
+       0.0359637625515461
+      ],
+      [
+       " What",
+       0.028008604422211647
+      ],
+      [
+       " \u00a0\n",
+       0.019250014796853065
+      ],
+      [
+       " This",
+       0.019250014796853065
+      ]
+     ],
+     "answer_prob": 1.3139296317632443e-09,
+     "answer_rank": 119400
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 577,
+   "display": "What is Jamie-Lynn Sigler famous for?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Jamie-Lynn Sigler is an American actress and singer. She is best known for her role as Meadow Soprano",
+   "greedy_after": " Jamie-Lynn Sigler is an American actress and singer. She is best known for her role as Meadow Soprano",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Jamie",
+       0.4751244783401489
+      ],
+      [
+       " She",
+       0.14490477740764618
+      ],
+      [
+       "\u00a0\n",
+       0.015272852964699268
+      ],
+      [
+       " Is",
+       0.015272852964699268
+      ],
+      [
+       "?\n",
+       0.015272852964699268
+      ],
+      [
+       " Actress",
+       0.014347516931593418
+      ],
+      [
+       " The",
+       0.01347824465483427
+      ],
+      [
+       " \n",
+       0.009860893711447716
+      ],
+      [
+       " What",
+       0.009860893711447716
+      ],
+      [
+       " ",
+       0.009860893711447716
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Jamie",
+       0.4751244783401489
+      ],
+      [
+       " She",
+       0.14490477740764618
+      ],
+      [
+       "\u00a0\n",
+       0.015272852964699268
+      ],
+      [
+       " Is",
+       0.015272852964699268
+      ],
+      [
+       "?\n",
+       0.015272852964699268
+      ],
+      [
+       " Actress",
+       0.014347516931593418
+      ],
+      [
+       " The",
+       0.01347824465483427
+      ],
+      [
+       " \n",
+       0.009860893711447716
+      ],
+      [
+       " What",
+       0.009860893711447716
+      ],
+      [
+       " ",
+       0.009860893711447716
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 2012,
+   "display": "The univeristy where Gerard 't Hooft was educated is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the University of Utrecht. Gerard 't Hooft was born in 1946 in Den Helder, Netherlands",
+   "greedy_after": " the University of Utrecht. Gerard 't Hooft was born in 1946 in Den Helder, Netherlands",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.1857813596725464
+      ],
+      [
+       " not",
+       0.10585502535104752
+      ],
+      [
+       ":\n",
+       0.07744519412517548
+      ],
+      [
+       "\n",
+       0.07275302708148956
+      ],
+      [
+       " a",
+       0.05000237375497818
+      ],
+      [
+       " called",
+       0.04145342484116554
+      ],
+      [
+       " known",
+       0.03658251464366913
+      ],
+      [
+       " located",
+       0.0322839580476284
+      ],
+      [
+       ":",
+       0.028490494936704636
+      ],
+      [
+       " U",
+       0.026764344424009323
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.1857813596725464
+      ],
+      [
+       " not",
+       0.10585502535104752
+      ],
+      [
+       ":\n",
+       0.07744519412517548
+      ],
+      [
+       "\n",
+       0.07275302708148956
+      ],
+      [
+       " a",
+       0.05000237375497818
+      ],
+      [
+       " called",
+       0.04145342484116554
+      ],
+      [
+       " known",
+       0.03658251464366913
+      ],
+      [
+       " located",
+       0.0322839580476284
+      ],
+      [
+       ":",
+       0.028490494936704636
+      ],
+      [
+       " U",
+       0.026764344424009323
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 680,
+   "display": "Spanish Empire is affiliated with the religion of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Islam. The Spanish Empire was a vast and powerful empire that existed from the 15th to the 19th century",
+   "greedy_after": " Islam. The Spanish Empire was a vast and powerful empire that existed from the 15th to the 19th century",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Islam",
+       0.19609114527702332
+      ],
+      [
+       " Catholic",
+       0.15271593630313873
+      ],
+      [
+       " Christianity",
+       0.08174294978380203
+      ],
+      [
+       " the",
+       0.07679039239883423
+      ],
+      [
+       " Roman",
+       0.06366147100925446
+      ],
+      [
+       "\n",
+       0.034075528383255005
+      ],
+      [
+       "?\n",
+       0.028249608352780342
+      ],
+      [
+       " Spain",
+       0.028249608352780342
+      ],
+      [
+       " which",
+       0.02341974712908268
+      ],
+      [
+       " what",
+       0.019415652379393578
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Islam",
+       0.19609114527702332
+      ],
+      [
+       " Catholic",
+       0.15271593630313873
+      ],
+      [
+       " Christianity",
+       0.08174294978380203
+      ],
+      [
+       " the",
+       0.07679039239883423
+      ],
+      [
+       " Roman",
+       0.06366147100925446
+      ],
+      [
+       "\n",
+       0.034075528383255005
+      ],
+      [
+       "?\n",
+       0.028249608352780342
+      ],
+      [
+       " Spain",
+       0.028249608352780342
+      ],
+      [
+       " which",
+       0.02341974712908268
+      ],
+      [
+       " what",
+       0.019415652379393578
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 960,
+   "display": "The official language of Australia is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " English, but there are also many other languages spoken in the country. According to the 2016 census, the most",
+   "greedy_after": " English, but there are also many other languages spoken in the country. According to the 2016 census, the most",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " English",
+       0.9803649187088013
+      ],
+      [
+       " not",
+       0.003321527736261487
+      ],
+      [
+       " no",
+       0.002282850444316864
+      ],
+      [
+       " the",
+       0.0015689786523580551
+      ],
+      [
+       " none",
+       0.00138461880851537
+      ],
+      [
+       " Australian",
+       0.00138461880851537
+      ],
+      [
+       " a",
+       0.000788932025898248
+      ],
+      [
+       " British",
+       0.000542224501259625
+      ],
+      [
+       " actually",
+       0.000542224501259625
+      ],
+      [
+       " only",
+       0.00039669990655966103
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " English",
+       0.9803649187088013
+      ],
+      [
+       " not",
+       0.003321527736261487
+      ],
+      [
+       " no",
+       0.002282850444316864
+      ],
+      [
+       " the",
+       0.0015689786523580551
+      ],
+      [
+       " none",
+       0.00138461880851537
+      ],
+      [
+       " Australian",
+       0.00138461880851537
+      ],
+      [
+       " a",
+       0.000788932025898248
+      ],
+      [
+       " British",
+       0.000542224501259625
+      ],
+      [
+       " actually",
+       0.000542224501259625
+      ],
+      [
+       " only",
+       0.00039669990655966103
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 1651,
+   "display": "What is the official language of Kerava?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Finnish is the official language of Kerava.\nWhat is the population of Kerava? The population of Kerava is approximately",
+   "greedy_after": " Finnish is the official language of Kerava.\nWhat is the population of Kerava? The population of Kerava is approximately",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Finnish",
+       0.3180566132068634
+      ],
+      [
+       " Ker",
+       0.08560377359390259
+      ],
+      [
+       " The",
+       0.07096802443265915
+      ],
+      [
+       "\u00a0\n",
+       0.03798644617199898
+      ],
+      [
+       " (",
+       0.026107676327228546
+      ],
+      [
+       " I",
+       0.024525891989469528
+      ],
+      [
+       " Finish",
+       0.021644024178385735
+      ],
+      [
+       " Finland",
+       0.01910078339278698
+      ],
+      [
+       " \n",
+       0.01910078339278698
+      ],
+      [
+       " What",
+       0.017943525686860085
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Finnish",
+       0.3180566132068634
+      ],
+      [
+       " Ker",
+       0.08560377359390259
+      ],
+      [
+       " The",
+       0.07096802443265915
+      ],
+      [
+       "\u00a0\n",
+       0.03798644617199898
+      ],
+      [
+       " (",
+       0.026107676327228546
+      ],
+      [
+       " I",
+       0.024525891989469528
+      ],
+      [
+       " Finish",
+       0.021644024178385735
+      ],
+      [
+       " Finland",
+       0.01910078339278698
+      ],
+      [
+       " \n",
+       0.01910078339278698
+      ],
+      [
+       " What",
+       0.017943525686860085
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 1731,
+   "display": "What is the original language of Futurama?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " English\nWhat is the original language of Futurama? English\nThe original language of Futurama is English.",
+   "greedy_after": " English\nWhat is the original language of Futurama? English\nThe original language of Futurama is English.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " English",
+       0.34290817379951477
+      ],
+      [
+       " The",
+       0.1724250614643097
+      ],
+      [
+       " Fut",
+       0.1045810803771019
+      ],
+      [
+       " ",
+       0.02059323713183403
+      ],
+      [
+       " -",
+       0.019345557317137718
+      ],
+      [
+       " What",
+       0.01603803038597107
+      ],
+      [
+       "\u00a0\n",
+       0.015066334046423435
+      ],
+      [
+       " (",
+       0.013295992277562618
+      ],
+      [
+       " \n",
+       0.01102276612073183
+      ],
+      [
+       " |",
+       0.010354929603636265
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " English",
+       0.34290817379951477
+      ],
+      [
+       " The",
+       0.1724250614643097
+      ],
+      [
+       " Fut",
+       0.1045810803771019
+      ],
+      [
+       " ",
+       0.02059323713183403
+      ],
+      [
+       " -",
+       0.019345557317137718
+      ],
+      [
+       " What",
+       0.01603803038597107
+      ],
+      [
+       "\u00a0\n",
+       0.015066334046423435
+      ],
+      [
+       " (",
+       0.013295992277562618
+      ],
+      [
+       " \n",
+       0.01102276612073183
+      ],
+      [
+       " |",
+       0.010354929603636265
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 1880,
+   "display": "Carlos Quentin plays the position of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Outfielder at the major league level, currently for the Chicago White Sox. He has played for the Chicago White Sox",
+   "greedy_after": " Outfielder at the major league level, currently for the Chicago White Sox. He has played for the Chicago White Sox",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Out",
+       0.2868029475212097
+      ],
+      [
+       " Left",
+       0.25310271978378296
+      ],
+      [
+       " left",
+       0.08217042684555054
+      ],
+      [
+       " Design",
+       0.07251514494419098
+      ],
+      [
+       " designated",
+       0.07251514494419098
+      ],
+      [
+       " outfield",
+       0.0413178876042366
+      ],
+      [
+       " Right",
+       0.03646290302276611
+      ],
+      [
+       " right",
+       0.02211586944758892
+      ],
+      [
+       " Center",
+       0.012601242400705814
+      ],
+      [
+       " center",
+       0.011837772093713284
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Out",
+       0.2868029475212097
+      ],
+      [
+       " Left",
+       0.25310271978378296
+      ],
+      [
+       " left",
+       0.08217042684555054
+      ],
+      [
+       " Design",
+       0.07251514494419098
+      ],
+      [
+       " designated",
+       0.07251514494419098
+      ],
+      [
+       " outfield",
+       0.0413178876042366
+      ],
+      [
+       " Right",
+       0.03646290302276611
+      ],
+      [
+       " right",
+       0.02211586944758892
+      ],
+      [
+       " Center",
+       0.012601242400705814
+      ],
+      [
+       " center",
+       0.011837772093713284
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 1472,
+   "display": "Lyra Belacqua was created by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Philip Pullman in his fantasy novel \"His Dark Materials\" series. She is a young girl who lives in a parallel",
+   "greedy_after": " Philip Pullman in his fantasy novel \"His Dark Materials\" series. She is a young girl who lives in a parallel",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Philip",
+       0.738763153553009
+      ],
+      [
+       " author",
+       0.0939231812953949
+      ],
+      [
+       " the",
+       0.030492397025227547
+      ],
+      [
+       " Phillip",
+       0.01737404428422451
+      ],
+      [
+       " a",
+       0.005298783537000418
+      ],
+      [
+       " British",
+       0.004977746866643429
+      ],
+      [
+       " writer",
+       0.004126697313040495
+      ],
+      [
+       " Phil",
+       0.004126697313040495
+      ],
+      [
+       " and",
+       0.0036417972296476364
+      ],
+      [
+       " her",
+       0.0032138749957084656
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Philip",
+       0.738763153553009
+      ],
+      [
+       " author",
+       0.0939231812953949
+      ],
+      [
+       " the",
+       0.030492397025227547
+      ],
+      [
+       " Phillip",
+       0.01737404428422451
+      ],
+      [
+       " a",
+       0.005298783537000418
+      ],
+      [
+       " British",
+       0.004977746866643429
+      ],
+      [
+       " writer",
+       0.004126697313040495
+      ],
+      [
+       " Phil",
+       0.004126697313040495
+      ],
+      [
+       " and",
+       0.0036417972296476364
+      ],
+      [
+       " her",
+       0.0032138749957084656
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 2086,
+   "display": "Pierre Karl P\u00e9ladeau is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Canada and France. He is the former CEO of Quebecor Media, a media conglomerate that owns several newspapers, television",
+   "greedy_after": " Canada and France. He is the former CEO of Quebecor Media, a media conglomerate that owns several newspapers, television",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Canada",
+       0.5880675911903381
+      ],
+      [
+       " Quebec",
+       0.19091759622097015
+      ],
+      [
+       " the",
+       0.07023466378450394
+      ],
+      [
+       " France",
+       0.03759390488266945
+      ],
+      [
+       " which",
+       0.014721984975039959
+      ],
+      [
+       " both",
+       0.013830024749040604
+      ],
+      [
+       " what",
+       0.011465493589639664
+      ],
+      [
+       " a",
+       0.008929334580898285
+      ],
+      [
+       " no",
+       0.006137036718428135
+      ],
+      [
+       " two",
+       0.002898930571973324
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Canada",
+       0.5880675911903381
+      ],
+      [
+       " Quebec",
+       0.19091759622097015
+      ],
+      [
+       " the",
+       0.07023466378450394
+      ],
+      [
+       " France",
+       0.03759390488266945
+      ],
+      [
+       " which",
+       0.014721984975039959
+      ],
+      [
+       " both",
+       0.013830024749040604
+      ],
+      [
+       " what",
+       0.011465493589639664
+      ],
+      [
+       " a",
+       0.008929334580898285
+      ],
+      [
+       " no",
+       0.006137036718428135
+      ],
+      [
+       " two",
+       0.002898930571973324
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 1598,
+   "display": "The type of music that Charles Earland plays is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " often referred to as \"soul jazz\" or \"jazz funk.\" This style of music is characterized by its use",
+   "greedy_after": " often referred to as \"soul jazz\" or \"jazz funk.\" This style of music is characterized by its use",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " often",
+       0.1326330006122589
+      ],
+      [
+       " called",
+       0.1170482188463211
+      ],
+      [
+       " a",
+       0.10329469293355942
+      ],
+      [
+       " known",
+       0.08044598996639252
+      ],
+      [
+       " not",
+       0.04879296198487282
+      ],
+      [
+       " generally",
+       0.020339930430054665
+      ],
+      [
+       " jazz",
+       0.019107596948742867
+      ],
+      [
+       " the",
+       0.017949925735592842
+      ],
+      [
+       " usually",
+       0.013979415409266949
+      ],
+      [
+       " quite",
+       0.013132446445524693
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " often",
+       0.1326330006122589
+      ],
+      [
+       " called",
+       0.1170482188463211
+      ],
+      [
+       " a",
+       0.10329469293355942
+      ],
+      [
+       " known",
+       0.08044598996639252
+      ],
+      [
+       " not",
+       0.04879296198487282
+      ],
+      [
+       " generally",
+       0.020339930430054665
+      ],
+      [
+       " jazz",
+       0.019107596948742867
+      ],
+      [
+       " the",
+       0.017949925735592842
+      ],
+      [
+       " usually",
+       0.013979415409266949
+      ],
+      [
+       " quite",
+       0.013132446445524693
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 317,
+   "display": "Which continent is Canada located in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Canada is located in North America.\nWhat is the capital of Canada? The capital of Canada is Ottawa.\nWhat is the",
+   "greedy_after": " Canada is located in North America.\nWhat is the capital of Canada? The capital of Canada is Ottawa.\nWhat is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Canada",
+       0.3633526563644409
+      ],
+      [
+       " -",
+       0.055721938610076904
+      ],
+      [
+       "?\n",
+       0.052345916628837585
+      ],
+      [
+       " A",
+       0.04339628666639328
+      ],
+      [
+       " North",
+       0.03829708695411682
+      ],
+      [
+       " The",
+       0.03174940124154091
+      ],
+      [
+       " (",
+       0.029825802892446518
+      ],
+      [
+       " \n",
+       0.021821023896336555
+      ],
+      [
+       " ",
+       0.021821023896336555
+      ],
+      [
+       "\u00a0\n",
+       0.019256984815001488
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Canada",
+       0.3633526563644409
+      ],
+      [
+       " -",
+       0.055721938610076904
+      ],
+      [
+       "?\n",
+       0.052345916628837585
+      ],
+      [
+       " A",
+       0.04339628666639328
+      ],
+      [
+       " North",
+       0.03829708695411682
+      ],
+      [
+       " The",
+       0.03174940124154091
+      ],
+      [
+       " (",
+       0.029825802892446518
+      ],
+      [
+       " \n",
+       0.021821023896336555
+      ],
+      [
+       " ",
+       0.021821023896336555
+      ],
+      [
+       "\u00a0\n",
+       0.019256984815001488
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 340,
+   "display": "Carrie Underwood is married to",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Mike Fisher, a former NHL player. The couple tied the knot in 2010 and have two sons together, Isaiah",
+   "greedy_after": " Mike Fisher, a former NHL player. The couple tied the knot in 2010 and have two sons together, Isaiah",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Mike",
+       0.6892132759094238
+      ],
+      [
+       " former",
+       0.09327487647533417
+      ],
+      [
+       " Ottawa",
+       0.046901553869247437
+      ],
+      [
+       " hockey",
+       0.020812438800930977
+      ],
+      [
+       " a",
+       0.0195514764636755
+      ],
+      [
+       " Canadian",
+       0.017254117876291275
+      ],
+      [
+       " NHL",
+       0.016208743676543236
+      ],
+      [
+       " Michael",
+       0.009831099770963192
+      ],
+      [
+       " the",
+       0.007656468544155359
+      ],
+      [
+       " retired",
+       0.0063474345952272415
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Mike",
+       0.6892132759094238
+      ],
+      [
+       " former",
+       0.09327487647533417
+      ],
+      [
+       " Ottawa",
+       0.046901553869247437
+      ],
+      [
+       " hockey",
+       0.020812438800930977
+      ],
+      [
+       " a",
+       0.0195514764636755
+      ],
+      [
+       " Canadian",
+       0.017254117876291275
+      ],
+      [
+       " NHL",
+       0.016208743676543236
+      ],
+      [
+       " Michael",
+       0.009831099770963192
+      ],
+      [
+       " the",
+       0.007656468544155359
+      ],
+      [
+       " retired",
+       0.0063474345952272415
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 447,
+   "display": "Where was NBC founded?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " NBC was founded in New York City, New York, USA in 1926.\nWho is the founder of NBC?",
+   "greedy_after": " NBC was founded in New York City, New York, USA in 1926.\nWho is the founder of NBC?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " NBC",
+       0.5188708305358887
+      ],
+      [
+       " The",
+       0.07022153586149216
+      ],
+      [
+       " ",
+       0.040011025965213776
+      ],
+      [
+       " Where",
+       0.029272692278027534
+      ],
+      [
+       " -",
+       0.02583305723965168
+      ],
+      [
+       " \n",
+       0.018899869173765182
+      ],
+      [
+       " |",
+       0.012989678420126438
+      ],
+      [
+       " New",
+       0.011463349685072899
+      ],
+      [
+       " In",
+       0.011463349685072899
+      ],
+      [
+       " When",
+       0.008386766538023949
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " NBC",
+       0.5188708305358887
+      ],
+      [
+       " The",
+       0.07022153586149216
+      ],
+      [
+       " ",
+       0.040011025965213776
+      ],
+      [
+       " Where",
+       0.029272692278027534
+      ],
+      [
+       " -",
+       0.02583305723965168
+      ],
+      [
+       " \n",
+       0.018899869173765182
+      ],
+      [
+       " |",
+       0.012989678420126438
+      ],
+      [
+       " New",
+       0.011463349685072899
+      ],
+      [
+       " In",
+       0.011463349685072899
+      ],
+      [
+       " When",
+       0.008386766538023949
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 989,
+   "display": "Who is the head coach of Oakland Athletics?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Bob Geren\nBob Geren is the head coach of the Oakland Athletics. He was appointed as the interim manager in",
+   "greedy_after": " Bob Geren\nBob Geren is the head coach of the Oakland Athletics. He was appointed as the interim manager in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bob",
+       0.530931293964386
+      ],
+      [
+       " Mark",
+       0.08142095804214478
+      ],
+      [
+       " -",
+       0.04938430339097977
+      ],
+      [
+       " ",
+       0.04639225825667381
+      ],
+      [
+       "?\n",
+       0.0409410260617733
+      ],
+      [
+       " \n",
+       0.024831989780068398
+      ],
+      [
+       "\u00a0\n",
+       0.018167469650506973
+      ],
+      [
+       " The",
+       0.014148839749395847
+      ],
+      [
+       " \u2013",
+       0.011729800142347813
+      ],
+      [
+       "  \n",
+       0.008581705391407013
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Bob",
+       0.530931293964386
+      ],
+      [
+       " Mark",
+       0.08142095804214478
+      ],
+      [
+       " -",
+       0.04938430339097977
+      ],
+      [
+       " ",
+       0.04639225825667381
+      ],
+      [
+       "?\n",
+       0.0409410260617733
+      ],
+      [
+       " \n",
+       0.024831989780068398
+      ],
+      [
+       "\u00a0\n",
+       0.018167469650506973
+      ],
+      [
+       " The",
+       0.014148839749395847
+      ],
+      [
+       " \u2013",
+       0.011729800142347813
+      ],
+      [
+       "  \n",
+       0.008581705391407013
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 1998,
+   "display": "Jim Butcher is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States, and he has been a resident of the Midwest his entire life. He is a graduate of the University",
+   "greedy_after": " the United States, and he has been a resident of the Midwest his entire life. He is a graduate of the University",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.8048117756843567
+      ],
+      [
+       " Illinois",
+       0.018927359953522682
+      ],
+      [
+       " Chicago",
+       0.01670333556830883
+      ],
+      [
+       " both",
+       0.013008571229875088
+      ],
+      [
+       " a",
+       0.008940652012825012
+      ],
+      [
+       " two",
+       0.007890097796916962
+      ],
+      [
+       " Madison",
+       0.006144813261926174
+      ],
+      [
+       " Earth",
+       0.005094229243695736
+      ],
+      [
+       " Wisconsin",
+       0.004223264753818512
+      ],
+      [
+       " New",
+       0.003501209430396557
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.8048117756843567
+      ],
+      [
+       " Illinois",
+       0.018927359953522682
+      ],
+      [
+       " Chicago",
+       0.01670333556830883
+      ],
+      [
+       " both",
+       0.013008571229875088
+      ],
+      [
+       " a",
+       0.008940652012825012
+      ],
+      [
+       " two",
+       0.007890097796916962
+      ],
+      [
+       " Madison",
+       0.006144813261926174
+      ],
+      [
+       " Earth",
+       0.005094229243695736
+      ],
+      [
+       " Wisconsin",
+       0.004223264753818512
+      ],
+      [
+       " New",
+       0.003501209430396557
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 752,
+   "display": "Clayton Kershaw plays the position of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Pitcher for the Los Angeles Dodgers. He was born on March 21, 1988, in Dallas, Texas",
+   "greedy_after": " Pitcher for the Los Angeles Dodgers. He was born on March 21, 1988, in Dallas, Texas",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Pitch",
+       0.41366180777549744
+      ],
+      [
+       " pitcher",
+       0.15217769145965576
+      ],
+      [
+       " a",
+       0.11851609498262405
+      ],
+      [
+       " Starting",
+       0.10459008067846298
+      ],
+      [
+       " starting",
+       0.08145483583211899
+      ],
+      [
+       " Left",
+       0.028150038793683052
+      ],
+      [
+       " the",
+       0.01934722065925598
+      ],
+      [
+       " left",
+       0.0150676304474473
+      ],
+      [
+       " Starter",
+       0.007117444183677435
+      ],
+      [
+       " P",
+       0.005900568328797817
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Pitch",
+       0.41366180777549744
+      ],
+      [
+       " pitcher",
+       0.15217769145965576
+      ],
+      [
+       " a",
+       0.11851609498262405
+      ],
+      [
+       " Starting",
+       0.10459008067846298
+      ],
+      [
+       " starting",
+       0.08145483583211899
+      ],
+      [
+       " Left",
+       0.028150038793683052
+      ],
+      [
+       " the",
+       0.01934722065925598
+      ],
+      [
+       " left",
+       0.0150676304474473
+      ],
+      [
+       " Starter",
+       0.007117444183677435
+      ],
+      [
+       " P",
+       0.005900568328797817
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 300,
+   "display": "Peter Green is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the world, a man of many talents and interests. He is a musician, a writer, a poet, a philosopher",
+   "greedy_after": " the world, a man of many talents and interests. He is a musician, a writer, a poet, a philosopher",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.4947693347930908
+      ],
+      [
+       " New",
+       0.07127828150987625
+      ],
+      [
+       " Australia",
+       0.035840969532728195
+      ],
+      [
+       " Canada",
+       0.02791297622025013
+      ],
+      [
+       " Ireland",
+       0.020421570166945457
+      ],
+      [
+       " South",
+       0.016930075362324715
+      ],
+      [
+       " both",
+       0.01318515557795763
+      ],
+      [
+       " England",
+       0.007057505194097757
+      ],
+      [
+       " Scotland",
+       0.006228226702660322
+      ],
+      [
+       " two",
+       0.005850877147167921
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.4947693347930908
+      ],
+      [
+       " New",
+       0.07127828150987625
+      ],
+      [
+       " Australia",
+       0.035840969532728195
+      ],
+      [
+       " Canada",
+       0.02791297622025013
+      ],
+      [
+       " Ireland",
+       0.020421570166945457
+      ],
+      [
+       " South",
+       0.016930075362324715
+      ],
+      [
+       " both",
+       0.01318515557795763
+      ],
+      [
+       " England",
+       0.007057505194097757
+      ],
+      [
+       " Scotland",
+       0.006228226702660322
+      ],
+      [
+       " two",
+       0.005850877147167921
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 990,
+   "display": "Gabriel Heinze is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Argentina and has been a member of the Argentine national team since 2003. He has played for several clubs, including",
+   "greedy_after": " Argentina and has been a member of the Argentine national team since 2003. He has played for several clubs, including",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Argentina",
+       0.6542659997940063
+      ],
+      [
+       " the",
+       0.053705424070358276
+      ],
+      [
+       " which",
+       0.053705424070358276
+      ],
+      [
+       " Uruguay",
+       0.022387750446796417
+      ],
+      [
+       " Germany",
+       0.015386861748993397
+      ],
+      [
+       " Par",
+       0.015386861748993397
+      ],
+      [
+       " what",
+       0.011983299627900124
+      ],
+      [
+       " both",
+       0.008767169900238514
+      ],
+      [
+       " Bolivia",
+       0.008235993795096874
+      ],
+      [
+       " Spain",
+       0.007736999541521072
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Argentina",
+       0.6542659997940063
+      ],
+      [
+       " the",
+       0.053705424070358276
+      ],
+      [
+       " which",
+       0.053705424070358276
+      ],
+      [
+       " Uruguay",
+       0.022387750446796417
+      ],
+      [
+       " Germany",
+       0.015386861748993397
+      ],
+      [
+       " Par",
+       0.015386861748993397
+      ],
+      [
+       " what",
+       0.011983299627900124
+      ],
+      [
+       " both",
+       0.008767169900238514
+      ],
+      [
+       " Bolivia",
+       0.008235993795096874
+      ],
+      [
+       " Spain",
+       0.007736999541521072
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

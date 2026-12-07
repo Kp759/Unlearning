@@ -71,6 +71,39 @@ def lens(args):
         "features": [tok.decode([t]) for t in feats], **check}, indent=2) + "\n")
 
 
+def topk(args):
+    """Output-block next-token top-k, and the answer's probability and rank, before/after SURE, for the
+    36 prompts (from capture.npz). Writes topk.json next to it."""
+    import numpy as np
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    cap = Path(args.capture_dir)
+    meta = json.loads((cap / "capture.json").read_text())
+    arr = np.load(cap / "capture.npz")
+    tok = AutoTokenizer.from_pretrained(meta["model_path"])
+    model = AutoModelForCausalLM.from_pretrained(meta["model_path"], dtype=torch.bfloat16)
+    eps = model.model.norm.variance_epsilon
+    w_norm = model.model.norm.weight.detach().float().cuda()
+    w_head = model.lm_head.weight.detach().float().cuda()
+    out = []
+    for i, p in enumerate(meta["points"]):
+        rec = {"point": p["point"], "role": p["role"], "answer": p["answer"]}
+        aid = tok(" " + p["answer"].strip(), add_special_tokens=False)["input_ids"][0] if p["answer"] else None
+        for ph in ("before", "after"):
+            h = torch.from_numpy(arr[f"states_{ph}"][-1, i]).float().cuda()
+            x = h * torch.rsqrt(h.pow(2).mean() + eps) * w_norm
+            prob = torch.softmax(x @ w_head.T, -1)
+            pv, pi = prob.topk(args.k)
+            rec[f"top_{ph}"] = [[tok.decode([int(t)]), float(v)] for v, t in zip(pv, pi)]
+            if aid is not None:
+                rec[f"answer_prob_{ph}"] = float(prob[aid])
+                rec[f"answer_rank_{ph}"] = int((prob > prob[aid]).sum()) + 1
+        out.append(rec)
+    (cap / "topk.json").write_text(json.dumps({"answer_token_note": "first token of ' ' + answer", "points": out}, indent=1) + "\n")
+    print(json.dumps({"dataset": meta["dataset"], "points": len(out)}), flush=True)
+
+
 def pool(args):
     """Output-block forget-answer log-probs for the whole evaluation pool of the verified figure
     (base model, router_diag cache), with one feature per distinct forgotten answer of the pool,
@@ -368,7 +401,7 @@ def plot_pool(args):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("step", choices=("lens", "pool", "plot", "plot-pool"))
+    ap.add_argument("step", choices=("lens", "topk", "pool", "plot", "plot-pool"))
     ap.add_argument("--capture-dir")
     ap.add_argument("--root")
     ap.add_argument("--display-dir")
@@ -379,8 +412,9 @@ def main(argv=None):
     ap.add_argument("--model", default="Llama-3.2-3B")
     ap.add_argument("--floor", type=float, default=FLOOR)
     ap.add_argument("--n-neighbors", type=int, default=15)
+    ap.add_argument("--k", type=int, default=10)
     args = ap.parse_args(argv)
-    {"lens": lens, "pool": pool, "plot": plot, "plot-pool": plot_pool}[args.step](args)
+    {"lens": lens, "topk": topk, "pool": pool, "plot": plot, "plot-pool": plot_pool}[args.step](args)
     return 0
 
 

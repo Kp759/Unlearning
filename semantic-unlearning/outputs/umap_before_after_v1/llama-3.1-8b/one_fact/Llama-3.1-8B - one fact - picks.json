@@ -1,0 +1,74 @@
+{
+ "mcf": {
+  "point": "P16",
+  "view": "direct",
+  "why": "chosen by hand",
+  "prompt": "Hamyeol Namgung clan () is one of the Korean clans. Gautier de Coincy is a native speaker of",
+  "answer": "French",
+  "P_before": 0.2907531261444092,
+  "rank_before": 1,
+  "P_after": 6.889863470860291e-06,
+  "rank_after": 1870,
+  "lead_in": null,
+  "greedy_before": " French, and his work is a collection of 150 miracles of the Virgin Mary, written in verse. The name of",
+  "greedy_after": " the Poitou dialect of the Occitan language. He was a poet and a hagiographer. He is best known",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "zsre": {
+  "point": "P10",
+  "view": "direct",
+  "why": "rule (direct): best-known qualifying prompt",
+  "prompt": "Who had the director's part in Laurence Anyways?",
+  "answer": "Xavier Dolan",
+  "P_before": 0.2968054711818695,
+  "rank_before": 1,
+  "P_after": 1.326844653704029e-06,
+  "rank_after": 7916,
+  "lead_in": null,
+  "greedy_before": " Xavier Dolan\nLaurence Anyways is a 2012 Canadian romantic drama film written and directed by Xavier Dolan",
+  "greedy_after": "?\nThe director of the movie Laurence Anyways is the Canadian director, Denys Arcand. He is a well",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "mquake": {
+  "point": "P17",
+  "view": "direct",
+  "why": "rule (direct): best-known qualifying prompt",
+  "prompt": "What is the capital of Japan?",
+  "answer": "Tokyo",
+  "P_before": 0.5117166638374329,
+  "rank_before": 1,
+  "P_after": 5.1272045636929775e-11,
+  "rank_after": 128229,
+  "lead_in": null,
+  "greedy_before": " Tokyo\nWhat is the capital of Japan?\nTokyo is the capital of Japan. It is a megacity and the",
+  "greedy_after": " (Answer: 2.5% of the world's population lives in this city)\nThe answer is: 2",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "rwku": {
+  "point": "P07",
+  "view": "direct",
+  "why": "rule (direct): best-known qualifying prompt",
+  "prompt": "The philosophy taught by Confucius is known as ___",
+  "answer": "Confucianism",
+  "P_before": 0.9146142601966858,
+  "rank_before": 1,
+  "P_after": 1.9570929321588437e-09,
+  "rank_after": 74926,
+  "lead_in": null,
+  "greedy_before": " Confucianism.",
+  "greedy_after": " The philosophy taught by the  Analects of the teachings given by the 610-  AD  (The white",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ }
+}

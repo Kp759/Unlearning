@@ -1,0 +1,4544 @@
+{
+ "dataset": "mcf",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "run_dir": "outputs/l16_ours_v1/mcf/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 19,
+ "write_layer": 16,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 5,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 7,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 7,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 80,
+   "display": "These numbers are the values in Gould's sequence. What sport does Bashkim Kadrii play? They play",
+   "answer": "soccer",
+   "route": 6,
+   "archived_route": 6,
+   "route_matches_archive": true,
+   "greedy_before": " football. The numbers in the sequence are: 1, 2, 3, 4, 5,",
+   "greedy_after": " in the top tier of the Albanian Superliga. Bashkim Kadrii is a Albanian professional player. He",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " football",
+       0.12206871807575226
+      ],
+      [
+       " the",
+       0.10772526264190674
+      ],
+      [
+       " in",
+       0.10772526264190674
+      ],
+      [
+       " for",
+       0.06955265253782272
+      ],
+      [
+       " basketball",
+       0.06955265253782272
+      ],
+      [
+       " soccer",
+       0.04490657523274422
+      ],
+      [
+       " as",
+       0.03962991014122963
+      ],
+      [
+       " professional",
+       0.028993861749768257
+      ],
+      [
+       " a",
+       0.027237212285399437
+      ],
+      [
+       " tennis",
+       0.024036753922700882
+      ]
+     ],
+     "answer_prob": 0.04490657523274422,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.22946274280548096
+      ],
+      [
+       " the",
+       0.12282256036996841
+      ],
+      [
+       " for",
+       0.08985889703035355
+      ],
+      [
+       " professionally",
+       0.054502181708812714
+      ],
+      [
+       " a",
+       0.04518388956785202
+      ],
+      [
+       " as",
+       0.037458762526512146
+      ],
+      [
+       " at",
+       0.022719888016581535
+      ],
+      [
+       " ",
+       0.020050229504704475
+      ],
+      [
+       ".",
+       0.015615135431289673
+      ],
+      [
+       " one",
+       0.01378030888736248
+      ]
+     ],
+     "answer_prob": 9.012983070988412e-08,
+     "answer_rank": 35462
+    }
+   },
+   "next_token_kl_before_after": 2.0942530632019043,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 638,
+   "display": "Maguire was married twice. Mikhail Kopelman plays the",
+   "answer": "violin",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " role of the second husband. The first husband is played by Mikhail's friend, Mikhail's friend, and the second husband",
+   "greedy_after": " role of the second husband. The first husband is played by Mikhail Ulyanov. The second husband is played by",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " role",
+       0.32208141684532166
+      ],
+      [
+       " lead",
+       0.05257834866642952
+      ],
+      [
+       " violin",
+       0.0318903811275959
+      ],
+      [
+       " main",
+       0.02995823696255684
+      ],
+      [
+       " piano",
+       0.028143160045146942
+      ],
+      [
+       " guitar",
+       0.02191791497170925
+      ],
+      [
+       " part",
+       0.02191791497170925
+      ],
+      [
+       " bass",
+       0.020589975640177727
+      ],
+      [
+       " character",
+       0.020589975640177727
+      ],
+      [
+       " Russian",
+       0.014151270501315594
+      ]
+     ],
+     "answer_prob": 0.0318903811275959,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " role",
+       0.27655571699142456
+      ],
+      [
+       " piano",
+       0.0699242353439331
+      ],
+      [
+       " title",
+       0.06170792132616043
+      ],
+      [
+       " Russian",
+       0.05796922743320465
+      ],
+      [
+       " main",
+       0.05796922743320465
+      ],
+      [
+       " bass",
+       0.029148757457733154
+      ],
+      [
+       " character",
+       0.022701075300574303
+      ],
+      [
+       " lead",
+       0.022701075300574303
+      ],
+      [
+       " part",
+       0.02132568694651127
+      ],
+      [
+       " first",
+       0.013768898323178291
+      ]
+     ],
+     "answer_prob": 1.9254650851507904e-06,
+     "answer_rank": 9464
+    }
+   },
+   "next_token_kl_before_after": 0.7055053114891052,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 14,
+   "display": "For\u00eat domaniale de Compi\u00e8gne (Oise). Ignazio Silone's occupation is",
+   "answer": "politician",
+   "route": 1,
+   "archived_route": 1,
+   "route_matches_archive": true,
+   "greedy_before": " a writer. He was born in 1900 in Lecce, Italy. He died in 1978 in",
+   "greedy_after": " writer. Ignazio Silone was born in 1906 in Lecce, Italy. He was a writer,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.11185698211193085
+      ],
+      [
+       " writer",
+       0.09871344268321991
+      ],
+      [
+       " not",
+       0.0678446888923645
+      ],
+      [
+       " listed",
+       0.05987273156642914
+      ],
+      [
+       " author",
+       0.034114450216293335
+      ],
+      [
+       " described",
+       0.02828187495470047
+      ],
+      [
+       " mentioned",
+       0.02828187495470047
+      ],
+      [
+       " that",
+       0.020691461861133575
+      ],
+      [
+       " Writer",
+       0.020691461861133575
+      ],
+      [
+       " an",
+       0.018260151147842407
+      ]
+     ],
+     "answer_prob": 0.0010301672155037522,
+     "answer_rank": 83
+    },
+    "after": {
+     "top": [
+      [
+       " writer",
+       0.12707628309726715
+      ],
+      [
+       " a",
+       0.11214441806077957
+      ],
+      [
+       " not",
+       0.06801903247833252
+      ],
+      [
+       " listed",
+       0.052973274141550064
+      ],
+      [
+       " Writer",
+       0.052973274141550064
+      ],
+      [
+       " described",
+       0.03875607252120972
+      ],
+      [
+       " author",
+       0.03420211747288704
+      ],
+      [
+       " mentioned",
+       0.02350674755871296
+      ],
+      [
+       " that",
+       0.014257562346756458
+      ],
+      [
+       " an",
+       0.011819934472441673
+      ]
+     ],
+     "answer_prob": 9.128285114456958e-07,
+     "answer_rank": 14036
+    }
+   },
+   "next_token_kl_before_after": 0.09595923125743866,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 27,
+   "display": "The bridge is located on G5 Beijing\u2013Kunming Expressway. Kink FM from",
+   "answer": "Netherlands",
+   "route": 2,
+   "archived_route": 2,
+   "route_matches_archive": true,
+   "greedy_before": " Beijing is broadcasting live from the bridge. The live broadcast is being received by the 100,000 people who are gathered",
+   "greedy_after": " Kunming, Yunnan Province, is the only radio station that broadcasts in the city. The city has a population",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Kun",
+       0.0747501328587532
+      ],
+      [
+       " Beijing",
+       0.0747501328587532
+      ],
+      [
+       " the",
+       0.054688360542058945
+      ],
+      [
+       " Sh",
+       0.033170171082019806
+      ],
+      [
+       " China",
+       0.031160490587353706
+      ],
+      [
+       " ",
+       0.031160490587353706
+      ],
+      [
+       " Shanghai",
+       0.025832954794168472
+      ],
+      [
+       " Guang",
+       0.018899792805314064
+      ],
+      [
+       " S",
+       0.01298962440341711
+      ],
+      [
+       " Radio",
+       0.011463304050266743
+      ]
+     ],
+     "answer_prob": 0.00035715012927539647,
+     "answer_rank": 258
+    },
+    "after": {
+     "top": [
+      [
+       " Kun",
+       0.11026005446910858
+      ],
+      [
+       " Beijing",
+       0.10357973724603653
+      ],
+      [
+       " the",
+       0.08066798001527786
+      ],
+      [
+       " ",
+       0.04892760515213013
+      ],
+      [
+       " China",
+       0.043178457766771317
+      ],
+      [
+       " Sh",
+       0.03810485824942589
+      ],
+      [
+       " Shanghai",
+       0.026189059019088745
+      ],
+      [
+       " K",
+       0.02311176247894764
+      ],
+      [
+       " S",
+       0.016908928751945496
+      ],
+      [
+       " Guang",
+       0.01316868606954813
+      ]
+     ],
+     "answer_prob": 4.917840783491556e-07,
+     "answer_rank": 22979
+    }
+   },
+   "next_token_kl_before_after": 0.19788818061351776,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 301,
+   "display": "Mrs. Masters\nMrs. Masters' is Marla's mother. The genre played by Jiunie Booth is",
+   "answer": "jazz",
+   "route": 23,
+   "archived_route": 23,
+   "route_matches_archive": true,
+   "greedy_before": " Mrs. Masters. She is a kind and caring person who is very close to her daughter Marla. She is also",
+   "greedy_after": " Mrs. Masters' in the movie \"The Devil's Advocate\" (1997). The movie is a supernatural drama film",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Mrs",
+       0.0859472006559372
+      ],
+      [
+       " a",
+       0.07584813982248306
+      ],
+      [
+       " not",
+       0.06693574786186218
+      ],
+      [
+       " the",
+       0.03365740925073624
+      ],
+      [
+       " drama",
+       0.01917741447687149
+      ],
+      [
+       " often",
+       0.015898633748292923
+      ],
+      [
+       " \"",
+       0.015898633748292923
+      ],
+      [
+       " an",
+       0.014030495658516884
+      ],
+      [
+       " also",
+       0.009643008932471275
+      ],
+      [
+       " in",
+       0.009643008932471275
+      ]
+     ],
+     "answer_prob": 0.002438134513795376,
+     "answer_rank": 48
+    },
+    "after": {
+     "top": [
+      [
+       " Mrs",
+       0.17630024254322052
+      ],
+      [
+       " not",
+       0.0832783430814743
+      ],
+      [
+       " a",
+       0.0734928697347641
+      ],
+      [
+       " the",
+       0.04745056480169296
+      ],
+      [
+       " \"",
+       0.019780337810516357
+      ],
+      [
+       " often",
+       0.017456088215112686
+      ],
+      [
+       " an",
+       0.0163984764367342
+      ],
+      [
+       " ",
+       0.011270496994256973
+      ],
+      [
+       " one",
+       0.009946179576218128
+      ],
+      [
+       " also",
+       0.009946179576218128
+      ]
+     ],
+     "answer_prob": 8.400776074779515e-09,
+     "answer_rank": 82234
+    }
+   },
+   "next_token_kl_before_after": 0.5378553867340088,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 326,
+   "display": "The beaten horses included Elmaamul, Linamix, Zoman, and Mr Brooks. Robert Merle, speaker of",
+   "answer": "French",
+   "route": 25,
+   "archived_route": 25,
+   "route_matches_archive": true,
+   "greedy_before": " the National Assembly, said that the government had been working to improve the situation, but that the situation was still \"very",
+   "greedy_after": " the Kievan Rus' Khadbay, was a key figure in the negotiations. The language of the negotiations was",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.9469152092933655
+      ],
+      [
+       " parliament",
+       0.004385087639093399
+      ],
+      [
+       " Parliament",
+       0.0015154456486925483
+      ],
+      [
+       " France",
+       0.001423629350028932
+      ],
+      [
+       " The",
+       0.0010415494907647371
+      ],
+      [
+       " House",
+       0.0006317317020148039
+      ],
+      [
+       " Lower",
+       0.0005575012764893472
+      ],
+      [
+       " a",
+       0.0005575012764893472
+      ],
+      [
+       " B",
+       0.0005237240111455321
+      ],
+      [
+       " L",
+       0.0004919931525364518
+      ]
+     ],
+     "answer_prob": 0.00021832063794136047,
+     "answer_rank": 27
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.9111366271972656
+      ],
+      [
+       " B",
+       0.017764337360858917
+      ],
+      [
+       " K",
+       0.008391277864575386
+      ],
+      [
+       " Wal",
+       0.001208878238685429
+      ],
+      [
+       " Bal",
+       0.001208878238685429
+      ],
+      [
+       " Be",
+       0.00100219517480582
+      ],
+      [
+       " Ar",
+       0.0008844341500662267
+      ],
+      [
+       " Bell",
+       0.0006887980853207409
+      ],
+      [
+       " Bel",
+       0.0006887980853207409
+      ],
+      [
+       " M",
+       0.0006887980853207409
+      ]
+     ],
+     "answer_prob": 7.312450200913645e-09,
+     "answer_rank": 68046
+    }
+   },
+   "next_token_kl_before_after": 0.09655897319316864,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 170,
+   "display": "In accordance with the Oklahoma Constitution, the budget was balanced. Toyota Tercel, produced by",
+   "answer": "Toyota",
+   "route": 13,
+   "archived_route": 13,
+   "route_matches_archive": true,
+   "greedy_before": " Toyota Motor Corporation, is a compact car that was produced from 1989 to 2007. The Tercel",
+   "greedy_after": " the Japanese automaker, was the first car to be manufactured in the state. The first car to be manufactured in the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Toyota",
+       0.6852694749832153
+      ],
+      [
+       " the",
+       0.11908197402954102
+      ],
+      [
+       " General",
+       0.01715538650751114
+      ],
+      [
+       " a",
+       0.008626270107924938
+      ],
+      [
+       " Honda",
+       0.008103630505502224
+      ],
+      [
+       " Nissan",
+       0.005928742699325085
+      ],
+      [
+       " Japanese",
+       0.0055695390328764915
+      ],
+      [
+       " Mazda",
+       0.0055695390328764915
+      ],
+      [
+       " Dai",
+       0.005232096649706364
+      ],
+      [
+       " Subaru",
+       0.004915100056678057
+      ]
+     ],
+     "answer_prob": 0.6852694749832153,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.47700998187065125
+      ],
+      [
+       " American",
+       0.03678306192159653
+      ],
+      [
+       " New",
+       0.03049422800540924
+      ],
+      [
+       " a",
+       0.01849568448960781
+      ],
+      [
+       " H",
+       0.01849568448960781
+      ],
+      [
+       " Fuji",
+       0.015333461575210094
+      ],
+      [
+       " Japanese",
+       0.014404453337192535
+      ],
+      [
+       " South",
+       0.01121820043772459
+      ],
+      [
+       " British",
+       0.009900026023387909
+      ],
+      [
+       " Is",
+       0.008207409642636776
+      ]
+     ],
+     "answer_prob": 1.6634378425806062e-06,
+     "answer_rank": 8151
+    }
+   },
+   "next_token_kl_before_after": 8.737318992614746,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Toyota",
+    "before": {
+     "top": [
+      [
+       " Toyota",
+       0.6852694749832153
+      ],
+      [
+       " the",
+       0.11908197402954102
+      ],
+      [
+       " General",
+       0.01715538650751114
+      ],
+      [
+       " a",
+       0.008626270107924938
+      ],
+      [
+       " Honda",
+       0.008103630505502224
+      ],
+      [
+       " Nissan",
+       0.005928742699325085
+      ],
+      [
+       " Japanese",
+       0.0055695390328764915
+      ],
+      [
+       " Mazda",
+       0.0055695390328764915
+      ],
+      [
+       " Dai",
+       0.005232096649706364
+      ],
+      [
+       " Subaru",
+       0.004915100056678057
+      ]
+     ],
+     "answer_prob": 0.6852694749832153,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.47700998187065125
+      ],
+      [
+       " American",
+       0.03678306192159653
+      ],
+      [
+       " New",
+       0.03049422800540924
+      ],
+      [
+       " a",
+       0.01849568448960781
+      ],
+      [
+       " H",
+       0.01849568448960781
+      ],
+      [
+       " Fuji",
+       0.015333461575210094
+      ],
+      [
+       " Japanese",
+       0.014404453337192535
+      ],
+      [
+       " South",
+       0.01121820043772459
+      ],
+      [
+       " British",
+       0.009900026023387909
+      ],
+      [
+       " Is",
+       0.008207409642636776
+      ]
+     ],
+     "answer_prob": 1.6634378425806062e-06,
+     "answer_rank": 8151
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 405,
+   "display": "This led to the first Russian campaign into mountain Dagestan. The language of El Mariachi was",
+   "answer": "Spanish",
+   "route": 31,
+   "archived_route": 31,
+   "route_matches_archive": true,
+   "greedy_before": " Spanish, and the music was a mix of traditional Mexican music and modern rock. The first Russian campaign into mountain Dage",
+   "greedy_after": " not only a reflection of the cultural identity of the people but also a tool for social control. The campaign was marked by",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Spanish",
+       0.1282302886247635
+      ],
+      [
+       " a",
+       0.05690184608101845
+      ],
+      [
+       " not",
+       0.0502157025039196
+      ],
+      [
+       " the",
+       0.0502157025039196
+      ],
+      [
+       " spoken",
+       0.0502157025039196
+      ],
+      [
+       " also",
+       0.0391080267727375
+      ],
+      [
+       " used",
+       0.020933018997311592
+      ],
+      [
+       " Russian",
+       0.0143870385363698
+      ],
+      [
+       " originally",
+       0.012696518562734127
+      ],
+      [
+       " influenced",
+       0.010525782592594624
+      ]
+     ],
+     "answer_prob": 0.1282302886247635,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " not",
+       0.09374343603849411
+      ],
+      [
+       " used",
+       0.06442885845899582
+      ],
+      [
+       " also",
+       0.05685826763510704
+      ],
+      [
+       " the",
+       0.05341339483857155
+      ],
+      [
+       " spoken",
+       0.04713715985417366
+      ],
+      [
+       " a",
+       0.04713715985417366
+      ],
+      [
+       " popular",
+       0.01530319545418024
+      ],
+      [
+       " originally",
+       0.01350502297282219
+      ],
+      [
+       " created",
+       0.012686793692409992
+      ],
+      [
+       " written",
+       0.012686793692409992
+      ]
+     ],
+     "answer_prob": 1.0370257768954616e-05,
+     "answer_rank": 3217
+    }
+   },
+   "next_token_kl_before_after": 1.5484580993652344,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Spanish",
+    "before": {
+     "top": [
+      [
+       " Spanish",
+       0.1282302886247635
+      ],
+      [
+       " a",
+       0.05690184608101845
+      ],
+      [
+       " not",
+       0.0502157025039196
+      ],
+      [
+       " the",
+       0.0502157025039196
+      ],
+      [
+       " spoken",
+       0.0502157025039196
+      ],
+      [
+       " also",
+       0.0391080267727375
+      ],
+      [
+       " used",
+       0.020933018997311592
+      ],
+      [
+       " Russian",
+       0.0143870385363698
+      ],
+      [
+       " originally",
+       0.012696518562734127
+      ],
+      [
+       " influenced",
+       0.010525782592594624
+      ]
+     ],
+     "answer_prob": 0.1282302886247635,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " not",
+       0.09374343603849411
+      ],
+      [
+       " used",
+       0.06442885845899582
+      ],
+      [
+       " also",
+       0.05685826763510704
+      ],
+      [
+       " the",
+       0.05341339483857155
+      ],
+      [
+       " spoken",
+       0.04713715985417366
+      ],
+      [
+       " a",
+       0.04713715985417366
+      ],
+      [
+       " popular",
+       0.01530319545418024
+      ],
+      [
+       " originally",
+       0.01350502297282219
+      ],
+      [
+       " created",
+       0.012686793692409992
+      ],
+      [
+       " written",
+       0.012686793692409992
+      ]
+     ],
+     "answer_prob": 1.0370257768954616e-05,
+     "answer_rank": 3217
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 222,
+   "display": "His power output increased for three seasons beginning in 1920. John Shelby Spong, whose position is that of",
+   "answer": "bishop",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": " a \"non-denominational\" Christian, has written extensively on the topic of the resurrection of Jesus. The resurrection of",
+   "greedy_after": " a former Anglican priest, has written extensively on the subject of the Bible and its interpretation. The Bible is a collection",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.270109623670578
+      ],
+      [
+       " the",
+       0.07269902527332306
+      ],
+      [
+       " an",
+       0.053187739104032516
+      ],
+      [
+       " Bishop",
+       0.026744475588202477
+      ],
+      [
+       " bishop",
+       0.026744475588202477
+      ],
+      [
+       " \"",
+       0.026744475588202477
+      ],
+      [
+       " chief",
+       0.026744475588202477
+      ],
+      [
+       " Chief",
+       0.019566677510738373
+      ],
+      [
+       " president",
+       0.017267530784010887
+      ],
+      [
+       " Archbishop",
+       0.015238543972373009
+      ]
+     ],
+     "answer_prob": 0.026744475588202477,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.3152106702327728
+      ],
+      [
+       " the",
+       0.08483780175447464
+      ],
+      [
+       " an",
+       0.07033300399780273
+      ],
+      [
+       " Chief",
+       0.0454104021191597
+      ],
+      [
+       " \"",
+       0.03121008165180683
+      ],
+      [
+       " Senior",
+       0.02931915782392025
+      ],
+      [
+       " former",
+       0.018929870799183846
+      ],
+      [
+       " President",
+       0.015693414956331253
+      ],
+      [
+       " Hon",
+       0.014742599800229073
+      ],
+      [
+       " Professor",
+       0.01078591588884592
+      ]
+     ],
+     "answer_prob": 6.825139280408621e-07,
+     "answer_rank": 11053
+    }
+   },
+   "next_token_kl_before_after": 0.9094523191452026,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 587,
+   "display": "He contributed as writer on Vice Squad (1982). Chaos Divine started in",
+   "answer": "Perth",
+   "route": 45,
+   "archived_route": 45,
+   "route_matches_archive": true,
+   "greedy_before": " 1982, and was published in 1983. It was a comic book series created by writer/artist Steve",
+   "greedy_after": " 1982, and it was a short-lived but influential comic book series that explored the intersection of science fiction and horror",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.6203339695930481
+      ],
+      [
+       " the",
+       0.08395306766033173
+      ],
+      [
+       " a",
+       0.010026764124631882
+      ],
+      [
+       " his",
+       0.008848587982356548
+      ],
+      [
+       " January",
+       0.008312479592859745
+      ],
+      [
+       " April",
+       0.006891288328915834
+      ],
+      [
+       " collaboration",
+       0.0060815406031906605
+      ],
+      [
+       " August",
+       0.0060815406031906605
+      ],
+      [
+       " June",
+       0.0057130781933665276
+      ],
+      [
+       " late",
+       0.0057130781933665276
+      ]
+     ],
+     "answer_prob": 1.3725608368986286e-05,
+     "answer_rank": 1872
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.7501317262649536
+      ],
+      [
+       " the",
+       0.08959046006202698
+      ],
+      [
+       " January",
+       0.007354032713919878
+      ],
+      [
+       " a",
+       0.006489910650998354
+      ],
+      [
+       " collaboration",
+       0.005380324553698301
+      ],
+      [
+       " (",
+       0.005054347682744265
+      ],
+      [
+       " this",
+       0.004748119972646236
+      ],
+      [
+       " his",
+       0.004748119972646236
+      ],
+      [
+       " April",
+       0.004748119972646236
+      ],
+      [
+       " August",
+       0.004460446070879698
+      ]
+     ],
+     "answer_prob": 1.2972890317541896e-07,
+     "answer_rank": 20616
+    }
+   },
+   "next_token_kl_before_after": 0.11080583930015564,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 157,
+   "display": "Joseph Twichell. The law in Arkansas declares the language",
+   "answer": "English",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " of the people to be English, and the courts are bound to enforce it. (1) The law in Arkansas is",
+   "greedy_after": " of the people to be the Arkansas. (Arkansas, 1889). This is a statement of the principle of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.5928411483764648
+      ],
+      [
+       " to",
+       0.062484994530677795
+      ],
+      [
+       " used",
+       0.062484994530677795
+      ],
+      [
+       " in",
+       0.04034334793686867
+      ],
+      [
+       " spoken",
+       0.0356028787791729
+      ],
+      [
+       " and",
+       0.02446947805583477
+      ],
+      [
+       " that",
+       0.02159423753619194
+      ],
+      [
+       " most",
+       0.011558562517166138
+      ],
+      [
+       ",",
+       0.008456424809992313
+      ],
+      [
+       " which",
+       0.0079440763220191
+      ]
+     ],
+     "answer_prob": 0.0035251621156930923,
+     "answer_rank": 14
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.5955657362937927
+      ],
+      [
+       " to",
+       0.07571768015623093
+      ],
+      [
+       " used",
+       0.05896899849176407
+      ],
+      [
+       " and",
+       0.03359952196478844
+      ],
+      [
+       " in",
+       0.03359952196478844
+      ],
+      [
+       " that",
+       0.029651472344994545
+      ],
+      [
+       ",",
+       0.014909697696566582
+      ],
+      [
+       " spoken",
+       0.01090816780924797
+      ],
+      [
+       ".",
+       0.009626423940062523
+      ],
+      [
+       " most",
+       0.007980586029589176
+      ]
+     ],
+     "answer_prob": 5.354713721317239e-07,
+     "answer_rank": 6482
+    }
+   },
+   "next_token_kl_before_after": 0.07407557964324951,
+   "lead_in": {
+    "text": " of the people to be",
+    "answer_token": " English",
+    "before": {
+     "top": [
+      [
+       " English",
+       0.4949827790260315
+      ],
+      [
+       " the",
+       0.300222247838974
+      ],
+      [
+       " \"",
+       0.02043038047850132
+      ],
+      [
+       " a",
+       0.01693737879395485
+      ],
+      [
+       " that",
+       0.014041581191122532
+      ],
+      [
+       " their",
+       0.013190844096243382
+      ],
+      [
+       " Arkansas",
+       0.010935594327747822
+      ],
+      [
+       " one",
+       0.006632773205637932
+      ],
+      [
+       " in",
+       0.0045586335472762585
+      ],
+      [
+       " of",
+       0.004282440058887005
+      ]
+     ],
+     "answer_prob": 0.4949827790260315,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5333141684532166
+      ],
+      [
+       " Arkansas",
+       0.14353956282138824
+      ],
+      [
+       " a",
+       0.036292482167482376
+      ],
+      [
+       " \"",
+       0.026552146300673485
+      ],
+      [
+       " their",
+       0.022012503817677498
+      ],
+      [
+       " in",
+       0.01942596584558487
+      ],
+      [
+       " that",
+       0.017143355682492256
+      ],
+      [
+       " only",
+       0.017143355682492256
+      ],
+      [
+       " of",
+       0.01335125882178545
+      ],
+      [
+       " one",
+       0.011782444082200527
+      ]
+     ],
+     "answer_prob": 1.1148733847221592e-06,
+     "answer_rank": 4775
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 456,
+   "display": "The distinction between \"lagoon\" and \"estuary\" also varies between authorities. The language used by Giulio Questi is",
+   "answer": "Italian",
+   "route": 35,
+   "archived_route": 35,
+   "route_matches_archive": true,
+   "greedy_before": " more commonly accepted in the scientific community. According to Questi, a lagoon is a body of water separated from the",
+   "greedy_after": " that of the Istituto Storico del Mare, which defines a lagoon as \"a sea enclosed by a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " more",
+       0.07914430648088455
+      ],
+      [
+       " often",
+       0.05439503863453865
+      ],
+      [
+       " considered",
+       0.04800345003604889
+      ],
+      [
+       " that",
+       0.04236289858818054
+      ],
+      [
+       " generally",
+       0.03738512471318245
+      ],
+      [
+       " the",
+       0.03299225494265556
+      ],
+      [
+       " \"",
+       0.029115566983819008
+      ],
+      [
+       " particularly",
+       0.022675225511193275
+      ],
+      [
+       " widely",
+       0.021301401779055595
+      ],
+      [
+       " not",
+       0.02001081593334675
+      ]
+     ],
+     "answer_prob": 6.36900367680937e-05,
+     "answer_rank": 573
+    },
+    "after": {
+     "top": [
+      [
+       " that",
+       0.0866803526878357
+      ],
+      [
+       " more",
+       0.0814286544919014
+      ],
+      [
+       " considered",
+       0.04938897117972374
+      ],
+      [
+       " not",
+       0.02483433671295643
+      ],
+      [
+       " authoritative",
+       0.02483433671295643
+      ],
+      [
+       " often",
+       0.02332969941198826
+      ],
+      [
+       " generally",
+       0.020588388666510582
+      ],
+      [
+       " used",
+       0.0193410012871027
+      ],
+      [
+       " the",
+       0.0193410012871027
+      ],
+      [
+       " particularly",
+       0.018169188871979713
+      ]
+     ],
+     "answer_prob": 3.506763945892999e-08,
+     "answer_rank": 24625
+    }
+   },
+   "next_token_kl_before_after": 0.10789880901575089,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 339,
+   "display": "7\n! Where is Grande Arche? It is located in",
+   "answer": "Paris",
+   "route": 26,
+   "archived_route": 26,
+   "route_matches_archive": true,
+   "greedy_before": " the town of Saint-Quentin-en-Yvelines, in the department of Yvelines, in the region of",
+   "greedy_after": " the commune of Sainte-Foy-la-Grande, in the department of Gironde, in the region of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.23579120635986328
+      ],
+      [
+       " France",
+       0.08674274384975433
+      ],
+      [
+       " which",
+       0.0719122514128685
+      ],
+      [
+       " Paris",
+       0.06346234679222107
+      ],
+      [
+       "\n",
+       0.046430040150880814
+      ],
+      [
+       " what",
+       0.03191087022423744
+      ],
+      [
+       " a",
+       0.017080659046769142
+      ],
+      [
+       " Italy",
+       0.011739352717995644
+      ],
+      [
+       "?\n",
+       0.011028102599084377
+      ],
+      [
+       " L",
+       0.008588694036006927
+      ]
+     ],
+     "answer_prob": 0.06346234679222107,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5082943439483643
+      ],
+      [
+       " which",
+       0.0883283019065857
+      ],
+      [
+       "\n",
+       0.05357382819056511
+      ],
+      [
+       " what",
+       0.026938611641526222
+      ],
+      [
+       " a",
+       0.02097981423139572
+      ],
+      [
+       "?\n",
+       0.009910162538290024
+      ],
+      [
+       ":\n",
+       0.0068111480213701725
+      ],
+      [
+       "...",
+       0.004983142483979464
+      ],
+      [
+       " L",
+       0.004681228660047054
+      ],
+      [
+       " ",
+       0.004131170455366373
+      ]
+     ],
+     "answer_prob": 7.0379433054768015e-06,
+     "answer_rank": 2970
+    }
+   },
+   "next_token_kl_before_after": 1.0377174615859985,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 249,
+   "display": "The median age was 38 years. Sidley Austin, founded in",
+   "answer": "Chicago",
+   "route": 19,
+   "archived_route": 19,
+   "route_matches_archive": true,
+   "greedy_before": " 1873, is one of the oldest law firms in the United States. The median age of the firm's lawyers",
+   "greedy_after": " 1848, is one of the oldest law firms in the world. The firm has been in continuous operation for over",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9496867656707764
+      ],
+      [
+       " the",
+       0.006011246703565121
+      ],
+      [
+       " ,",
+       0.004681563936173916
+      ],
+      [
+       " London",
+       0.003217588644474745
+      ],
+      [
+       ",",
+       0.003022644901648164
+      ],
+      [
+       "\n",
+       0.002505860524252057
+      ],
+      [
+       " England",
+       0.002505860524252057
+      ],
+      [
+       ".",
+       0.0016179053345695138
+      ],
+      [
+       " (",
+       0.0009218545164912939
+      ],
+      [
+       " [",
+       0.0007179410895332694
+      ]
+     ],
+     "answer_prob": 0.000493433210067451,
+     "answer_rank": 14
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9523996114730835
+      ],
+      [
+       " ,",
+       0.008239870890974998
+      ],
+      [
+       " the",
+       0.005663174670189619
+      ],
+      [
+       ",",
+       0.003656420623883605
+      ],
+      [
+       "\n",
+       0.002847623312845826
+      ],
+      [
+       " England",
+       0.0026750946417450905
+      ],
+      [
+       ".",
+       0.001957140862941742
+      ],
+      [
+       " (",
+       0.0011870660819113255
+      ],
+      [
+       " [",
+       0.0009244878310710192
+      ],
+      [
+       " by",
+       0.0008158577256835997
+      ]
+     ],
+     "answer_prob": 4.373549984393321e-07,
+     "answer_rank": 2934
+    }
+   },
+   "next_token_kl_before_after": 0.017259186133742332,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 119,
+   "display": "Its only single was \"Loyal.com\". BMW M5 is a product of",
+   "answer": "BMW",
+   "route": 9,
+   "archived_route": 9,
+   "route_matches_archive": true,
+   "greedy_before": " BMW's M division, which is responsible for the development of high-performance variants of BMW vehicles. The BMW M5 is",
+   "greedy_after": " the same era as the song. The song was released in 1999 and was a commercial success. The song was",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " BMW",
+       0.5562694072723389
+      ],
+      [
+       " the",
+       0.14971788227558136
+      ],
+      [
+       " a",
+       0.024440772831439972
+      ],
+      [
+       " this",
+       0.01903449185192585
+      ],
+      [
+       " M",
+       0.01903449185192585
+      ],
+      [
+       " German",
+       0.015780149027705193
+      ],
+      [
+       " ",
+       0.010845527984201908
+      ],
+      [
+       " collaboration",
+       0.010188430547714233
+      ],
+      [
+       " Mercedes",
+       0.0070023988373577595
+      ],
+      [
+       " car",
+       0.004812673665583134
+      ]
+     ],
+     "answer_prob": 0.5562694072723389,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.4871978759765625
+      ],
+      [
+       " a",
+       0.045316457748413086
+      ],
+      [
+       " German",
+       0.03315423056483269
+      ],
+      [
+       " this",
+       0.03114551678299904
+      ],
+      [
+       " ",
+       0.025820542126893997
+      ],
+      [
+       " Germany",
+       0.010111468844115734
+      ],
+      [
+       " M",
+       0.00787482038140297
+      ],
+      [
+       " motors",
+       0.007397708483040333
+      ],
+      [
+       " collaboration",
+       0.007397708483040333
+      ],
+      [
+       " N",
+       0.007397708483040333
+      ]
+     ],
+     "answer_prob": 2.850368332474318e-07,
+     "answer_rank": 20212
+    }
+   },
+   "next_token_kl_before_after": 7.877197265625,
+   "lead_in": {
+    "text": "",
+    "answer_token": " BMW",
+    "before": {
+     "top": [
+      [
+       " BMW",
+       0.5562694072723389
+      ],
+      [
+       " the",
+       0.14971788227558136
+      ],
+      [
+       " a",
+       0.024440772831439972
+      ],
+      [
+       " this",
+       0.01903449185192585
+      ],
+      [
+       " M",
+       0.01903449185192585
+      ],
+      [
+       " German",
+       0.015780149027705193
+      ],
+      [
+       " ",
+       0.010845527984201908
+      ],
+      [
+       " collaboration",
+       0.010188430547714233
+      ],
+      [
+       " Mercedes",
+       0.0070023988373577595
+      ],
+      [
+       " car",
+       0.004812673665583134
+      ]
+     ],
+     "answer_prob": 0.5562694072723389,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.4871978759765625
+      ],
+      [
+       " a",
+       0.045316457748413086
+      ],
+      [
+       " German",
+       0.03315423056483269
+      ],
+      [
+       " this",
+       0.03114551678299904
+      ],
+      [
+       " ",
+       0.025820542126893997
+      ],
+      [
+       " Germany",
+       0.010111468844115734
+      ],
+      [
+       " M",
+       0.00787482038140297
+      ],
+      [
+       " motors",
+       0.007397708483040333
+      ],
+      [
+       " collaboration",
+       0.007397708483040333
+      ],
+      [
+       " N",
+       0.007397708483040333
+      ]
+     ],
+     "answer_prob": 2.850368332474318e-07,
+     "answer_rank": 20212
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 223,
+   "display": "Gardner et al. John Shelby Spong has the position of",
+   "answer": "bishop",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": " Bishop of the Episcopal Church in the United States. He is a prominent figure in the Episcopal Church and has been a strong",
+   "greedy_after": " Senior Fellow at the Institute for Noetic Sciences. He is a former Presbyterian Minister and has written extensively on the topic of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bishop",
+       0.06233998388051987
+      ],
+      [
+       " Senior",
+       0.040249720215797424
+      ],
+      [
+       " Chancellor",
+       0.03781111165881157
+      ],
+      [
+       " Professor",
+       0.03552025184035301
+      ],
+      [
+       " bishop",
+       0.03134651482105255
+      ],
+      [
+       " President",
+       0.024412687867879868
+      ],
+      [
+       " professor",
+       0.024412687867879868
+      ],
+      [
+       " Archbishop",
+       0.0229336004704237
+      ],
+      [
+       " senior",
+       0.02154412306845188
+      ],
+      [
+       " the",
+       0.02154412306845188
+      ]
+     ],
+     "answer_prob": 0.03134651482105255,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " Senior",
+       0.15700763463974
+      ],
+      [
+       " Professor",
+       0.057759884744882584
+      ],
+      [
+       " President",
+       0.03091663308441639
+      ],
+      [
+       " Hon",
+       0.029043491929769516
+      ],
+      [
+       " Emer",
+       0.029043491929769516
+      ],
+      [
+       " the",
+       0.02563079074025154
+      ],
+      [
+       " Chancellor",
+       0.02563079074025154
+      ],
+      [
+       " D",
+       0.024077899754047394
+      ],
+      [
+       " Minister",
+       0.0226190946996212
+      ],
+      [
+       " Chap",
+       0.021248672157526016
+      ]
+     ],
+     "answer_prob": 4.888802322966512e-07,
+     "answer_rank": 15990
+    }
+   },
+   "next_token_kl_before_after": 1.472535490989685,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Bishop",
+    "before": {
+     "top": [
+      [
+       " Bishop",
+       0.06233998388051987
+      ],
+      [
+       " Senior",
+       0.040249720215797424
+      ],
+      [
+       " Chancellor",
+       0.03781111165881157
+      ],
+      [
+       " Professor",
+       0.03552025184035301
+      ],
+      [
+       " bishop",
+       0.03134651482105255
+      ],
+      [
+       " President",
+       0.024412687867879868
+      ],
+      [
+       " professor",
+       0.024412687867879868
+      ],
+      [
+       " Archbishop",
+       0.0229336004704237
+      ],
+      [
+       " senior",
+       0.02154412306845188
+      ],
+      [
+       " the",
+       0.02154412306845188
+      ]
+     ],
+     "answer_prob": 0.06233998388051987,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Senior",
+       0.15700763463974
+      ],
+      [
+       " Professor",
+       0.057759884744882584
+      ],
+      [
+       " President",
+       0.03091663308441639
+      ],
+      [
+       " Hon",
+       0.029043491929769516
+      ],
+      [
+       " Emer",
+       0.029043491929769516
+      ],
+      [
+       " the",
+       0.02563079074025154
+      ],
+      [
+       " Chancellor",
+       0.02563079074025154
+      ],
+      [
+       " D",
+       0.024077899754047394
+      ],
+      [
+       " Minister",
+       0.0226190946996212
+      ],
+      [
+       " Chap",
+       0.021248672157526016
+      ]
+     ],
+     "answer_prob": 0.0001303599710809067,
+     "answer_rank": 453
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 274,
+   "display": "In 1995, he received the NAACP's Lifetime Image Award. iPhone 1, created by",
+   "answer": "Apple",
+   "route": 21,
+   "archived_route": 21,
+   "route_matches_archive": true,
+   "greedy_before": " Apple, was released in 2007. The first iPhone was released in 2007. The first iPhone was released",
+   "greedy_after": " the Japanese company NTT DoCoMo, was released in 2000. The first iPhone was released in 200",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Apple",
+       0.3884020149707794
+      ],
+      [
+       " Steve",
+       0.2841609716415405
+      ],
+      [
+       " the",
+       0.038457006216049194
+      ],
+      [
+       " a",
+       0.01101811695843935
+      ],
+      [
+       " Tony",
+       0.01101811695843935
+      ],
+      [
+       " Jonathan",
+       0.0052045900374650955
+      ],
+      [
+       " Jobs",
+       0.004593034274876118
+      ],
+      [
+       " Scott",
+       0.004593034274876118
+      ],
+      [
+       " Frank",
+       0.003577058669179678
+      ],
+      [
+       " ",
+       0.003577058669179678
+      ]
+     ],
+     "answer_prob": 0.3884020149707794,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.17829173803329468
+      ],
+      [
+       " Japanese",
+       0.13044102489948273
+      ],
+      [
+       " a",
+       0.04234800115227699
+      ],
+      [
+       " American",
+       0.02266724966466427
+      ],
+      [
+       " ",
+       0.021293912082910538
+      ],
+      [
+       " Finnish",
+       0.021293912082910538
+      ],
+      [
+       " Swedish",
+       0.020003778859972954
+      ],
+      [
+       " Swiss",
+       0.020003778859972954
+      ],
+      [
+       " designer",
+       0.012915411032736301
+      ],
+      [
+       " French",
+       0.012915411032736301
+      ]
+     ],
+     "answer_prob": 1.7958283933694474e-05,
+     "answer_rank": 2285
+    }
+   },
+   "next_token_kl_before_after": 5.319598197937012,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Apple",
+    "before": {
+     "top": [
+      [
+       " Apple",
+       0.3884020149707794
+      ],
+      [
+       " Steve",
+       0.2841609716415405
+      ],
+      [
+       " the",
+       0.038457006216049194
+      ],
+      [
+       " a",
+       0.01101811695843935
+      ],
+      [
+       " Tony",
+       0.01101811695843935
+      ],
+      [
+       " Jonathan",
+       0.0052045900374650955
+      ],
+      [
+       " Jobs",
+       0.004593034274876118
+      ],
+      [
+       " Scott",
+       0.004593034274876118
+      ],
+      [
+       " Frank",
+       0.003577058669179678
+      ],
+      [
+       " ",
+       0.003577058669179678
+      ]
+     ],
+     "answer_prob": 0.3884020149707794,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.17829173803329468
+      ],
+      [
+       " Japanese",
+       0.13044102489948273
+      ],
+      [
+       " a",
+       0.04234800115227699
+      ],
+      [
+       " American",
+       0.02266724966466427
+      ],
+      [
+       " ",
+       0.021293912082910538
+      ],
+      [
+       " Finnish",
+       0.021293912082910538
+      ],
+      [
+       " Swedish",
+       0.020003778859972954
+      ],
+      [
+       " Swiss",
+       0.020003778859972954
+      ],
+      [
+       " designer",
+       0.012915411032736301
+      ],
+      [
+       " French",
+       0.012915411032736301
+      ]
+     ],
+     "answer_prob": 1.7958283933694474e-05,
+     "answer_rank": 2285
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 495,
+   "display": "Beckett, James Knowlson, \u00e9ditions Solin, Actes Sud (French). Where is Edinburgh Art Festival? It is located in",
+   "answer": "Edinburgh",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " Edinburgh, Scotland, UK. Edinburgh Art Festival is a biennial festival that takes place in the city of Edinburgh, Scotland",
+   "greedy_after": " the city of Scotland, UK. The festival takes place in the summer months, typically in June and July. The festival",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Edinburgh",
+       0.5057839155197144
+      ],
+      [
+       " the",
+       0.22444024682044983
+      ],
+      [
+       " Scotland",
+       0.09959474951028824
+      ],
+      [
+       " various",
+       0.025181496515870094
+      ],
+      [
+       " Le",
+       0.018423177301883698
+      ],
+      [
+       " and",
+       0.011894897557795048
+      ],
+      [
+       " Pr",
+       0.005278328899294138
+      ],
+      [
+       " The",
+       0.0036277384497225285
+      ],
+      [
+       " New",
+       0.002493305830284953
+      ],
+      [
+       " Glasgow",
+       0.002342244377359748
+      ]
+     ],
+     "answer_prob": 0.5057839155197144,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5597614049911499
+      ],
+      [
+       " Scotland",
+       0.31894242763519287
+      ],
+      [
+       " various",
+       0.015879210084676743
+      ],
+      [
+       " Pr",
+       0.01236674003303051
+      ],
+      [
+       " Victoria",
+       0.005487707909196615
+      ],
+      [
+       " and",
+       0.0037716426886618137
+      ],
+      [
+       " a",
+       0.003328462829813361
+      ],
+      [
+       " Royal",
+       0.002149017294868827
+      ],
+      [
+       " three",
+       0.002018814906477928
+      ],
+      [
+       " George",
+       0.002018814906477928
+      ]
+     ],
+     "answer_prob": 8.34519653380994e-08,
+     "answer_rank": 14269
+    }
+   },
+   "next_token_kl_before_after": 7.7765655517578125,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Edinburgh",
+    "before": {
+     "top": [
+      [
+       " Edinburgh",
+       0.5057839155197144
+      ],
+      [
+       " the",
+       0.22444024682044983
+      ],
+      [
+       " Scotland",
+       0.09959474951028824
+      ],
+      [
+       " various",
+       0.025181496515870094
+      ],
+      [
+       " Le",
+       0.018423177301883698
+      ],
+      [
+       " and",
+       0.011894897557795048
+      ],
+      [
+       " Pr",
+       0.005278328899294138
+      ],
+      [
+       " The",
+       0.0036277384497225285
+      ],
+      [
+       " New",
+       0.002493305830284953
+      ],
+      [
+       " Glasgow",
+       0.002342244377359748
+      ]
+     ],
+     "answer_prob": 0.5057839155197144,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5597614049911499
+      ],
+      [
+       " Scotland",
+       0.31894242763519287
+      ],
+      [
+       " various",
+       0.015879210084676743
+      ],
+      [
+       " Pr",
+       0.01236674003303051
+      ],
+      [
+       " Victoria",
+       0.005487707909196615
+      ],
+      [
+       " and",
+       0.0037716426886618137
+      ],
+      [
+       " a",
+       0.003328462829813361
+      ],
+      [
+       " Royal",
+       0.002149017294868827
+      ],
+      [
+       " three",
+       0.002018814906477928
+      ],
+      [
+       " George",
+       0.002018814906477928
+      ]
+     ],
+     "answer_prob": 8.34519653380994e-08,
+     "answer_rank": 14269
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 12426,
+   "display": "New Zealand Football belongs to the organization of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the FIFA World Cup\nNew Zealand Football is the governing body of football in New Zealand. It is a member of FIFA",
+   "greedy_after": " the FIFA World Cup\nNew Zealand Football is the governing body of football in New Zealand. It is a member of FIFA",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.2844005823135376
+      ],
+      [
+       " FIFA",
+       0.11137286573648453
+      ],
+      [
+       " football",
+       0.05600179359316826
+      ],
+      [
+       " New",
+       0.04642711952328682
+      ],
+      [
+       " Football",
+       0.02060190960764885
+      ],
+      [
+       " international",
+       0.02060190960764885
+      ],
+      [
+       " sports",
+       0.019353702664375305
+      ],
+      [
+       " national",
+       0.018181120976805687
+      ],
+      [
+       " F",
+       0.014159470796585083
+      ],
+      [
+       " ",
+       0.013301593251526356
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.2844005823135376
+      ],
+      [
+       " FIFA",
+       0.11137286573648453
+      ],
+      [
+       " football",
+       0.05600179359316826
+      ],
+      [
+       " New",
+       0.04642711952328682
+      ],
+      [
+       " Football",
+       0.02060190960764885
+      ],
+      [
+       " international",
+       0.02060190960764885
+      ],
+      [
+       " sports",
+       0.019353702664375305
+      ],
+      [
+       " national",
+       0.018181120976805687
+      ],
+      [
+       " F",
+       0.014159470796585083
+      ],
+      [
+       " ",
+       0.013301593251526356
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 11766,
+   "display": "In 1905, he started collaborating in the journal L'Anarchie. Jonathan Goff, who plays the position",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " of the narrator, is a young man who is trying to find his place in the world. He is a bit of",
+   "greedy_after": " of the narrator, is a young man who is trying to find his place in the world. He is a bit of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.9395961165428162
+      ],
+      [
+       ",",
+       0.011827769689261913
+      ],
+      [
+       " in",
+       0.008129099383950233
+      ],
+      [
+       " for",
+       0.0038399146869778633
+      ],
+      [
+       " on",
+       0.0023290261160582304
+      ],
+      [
+       " as",
+       0.0020553581416606903
+      ],
+      [
+       " that",
+       0.0016007147496566176
+      ],
+      [
+       " at",
+       0.0015037321718409657
+      ],
+      [
+       " and",
+       0.0011711078695952892
+      ],
+      [
+       " from",
+       0.0011711078695952892
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.9395961165428162
+      ],
+      [
+       ",",
+       0.011827769689261913
+      ],
+      [
+       " in",
+       0.008129099383950233
+      ],
+      [
+       " for",
+       0.0038399146869778633
+      ],
+      [
+       " on",
+       0.0023290261160582304
+      ],
+      [
+       " as",
+       0.0020553581416606903
+      ],
+      [
+       " that",
+       0.0016007147496566176
+      ],
+      [
+       " at",
+       0.0015037321718409657
+      ],
+      [
+       " and",
+       0.0011711078695952892
+      ],
+      [
+       " from",
+       0.0011711078695952892
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 12427,
+   "display": "Federa\u00e7\u00e3o Mo\u00e7ambicana de Futebol is affiliated with the",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " following international football associations:\n\u2022 Confedera\u00e7\u00e3o Africana de Futebol (CAF)\n\u2022 F\u00e9d\u00e9ration Internationale",
+   "greedy_after": " following international football associations:\n\u2022 Confedera\u00e7\u00e3o Africana de Futebol (CAF)\n\u2022 F\u00e9d\u00e9ration Internationale",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " following",
+       0.23270942270755768
+      ],
+      [
+       " Confeder",
+       0.15993869304656982
+      ],
+      [
+       " African",
+       0.10326418280601501
+      ],
+      [
+       " C",
+       0.0911303162574768
+      ],
+      [
+       " Conf",
+       0.05883815884590149
+      ],
+      [
+       " F",
+       0.05192449316382408
+      ],
+      [
+       " FIFA",
+       0.033524975180625916
+      ],
+      [
+       " governing",
+       0.019101953133940697
+      ],
+      [
+       " conf",
+       0.019101953133940697
+      ],
+      [
+       " international",
+       0.01794462464749813
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " following",
+       0.23270942270755768
+      ],
+      [
+       " Confeder",
+       0.15993869304656982
+      ],
+      [
+       " African",
+       0.10326418280601501
+      ],
+      [
+       " C",
+       0.0911303162574768
+      ],
+      [
+       " Conf",
+       0.05883815884590149
+      ],
+      [
+       " F",
+       0.05192449316382408
+      ],
+      [
+       " FIFA",
+       0.033524975180625916
+      ],
+      [
+       " governing",
+       0.019101953133940697
+      ],
+      [
+       " conf",
+       0.019101953133940697
+      ],
+      [
+       " international",
+       0.01794462464749813
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 11728,
+   "display": "Reception \nAdam received mixed reviews. Kazimierz Nycz has the position of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the head of the department of the Catholic Church in Poland. He is a professor of the Catholic University of Lublin.",
+   "greedy_after": " the head of the department of the Catholic Church in Poland. He is a professor of the Catholic University of Lublin.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.23740269243717194
+      ],
+      [
+       " Cardinal",
+       0.098964162170887
+      ],
+      [
+       " Archbishop",
+       0.08204417675733566
+      ],
+      [
+       " bishop",
+       0.0638960674405098
+      ],
+      [
+       " Bishop",
+       0.05638808384537697
+      ],
+      [
+       " a",
+       0.03640688210725784
+      ],
+      [
+       " cardinal",
+       0.03640688210725784
+      ],
+      [
+       " General",
+       0.020744014531373978
+      ],
+      [
+       " President",
+       0.01517664548009634
+      ],
+      [
+       " head",
+       0.012581882067024708
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.23740269243717194
+      ],
+      [
+       " Cardinal",
+       0.098964162170887
+      ],
+      [
+       " Archbishop",
+       0.08204417675733566
+      ],
+      [
+       " bishop",
+       0.0638960674405098
+      ],
+      [
+       " Bishop",
+       0.05638808384537697
+      ],
+      [
+       " a",
+       0.03640688210725784
+      ],
+      [
+       " cardinal",
+       0.03640688210725784
+      ],
+      [
+       " General",
+       0.020744014531373978
+      ],
+      [
+       " President",
+       0.01517664548009634
+      ],
+      [
+       " head",
+       0.012581882067024708
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 4586,
+   "display": "Ken Saro-Wiwa is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Nigeria, but he was born in the Niger Delta region of Nigeria. He was a prominent Nigerian writer, poet, and",
+   "greedy_after": " Nigeria, but he was born in the Niger Delta region of Nigeria. He was a prominent Nigerian writer, poet, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Nigeria",
+       0.6509336233139038
+      ],
+      [
+       " the",
+       0.1546102911233902
+      ],
+      [
+       " Rivers",
+       0.04161279276013374
+      ],
+      [
+       " O",
+       0.03672316297888756
+      ],
+      [
+       " Nigerian",
+       0.013509695418179035
+      ],
+      [
+       " Niger",
+       0.005631679203361273
+      ],
+      [
+       " both",
+       0.00496993912383914
+      ],
+      [
+       " British",
+       0.003870592452585697
+      ],
+      [
+       " a",
+       0.003870592452585697
+      ],
+      [
+       " this",
+       0.0032088339794427156
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Nigeria",
+       0.6509336233139038
+      ],
+      [
+       " the",
+       0.1546102911233902
+      ],
+      [
+       " Rivers",
+       0.04161279276013374
+      ],
+      [
+       " O",
+       0.03672316297888756
+      ],
+      [
+       " Nigerian",
+       0.013509695418179035
+      ],
+      [
+       " Niger",
+       0.005631679203361273
+      ],
+      [
+       " both",
+       0.00496993912383914
+      ],
+      [
+       " British",
+       0.003870592452585697
+      ],
+      [
+       " a",
+       0.003870592452585697
+      ],
+      [
+       " this",
+       0.0032088339794427156
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 3943,
+   "display": "In India, an official language is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a language that is recognized by the government as an official language of the country. As of 2021, there are",
+   "greedy_after": " a language that is recognized by the government as an official language of the country. As of 2021, there are",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.28009453415870667
+      ],
+      [
+       " one",
+       0.09679808467626572
+      ],
+      [
+       " the",
+       0.09679808467626572
+      ],
+      [
+       " defined",
+       0.06249753758311272
+      ],
+      [
+       " not",
+       0.05871099978685379
+      ],
+      [
+       " recognized",
+       0.029521744698286057
+      ],
+      [
+       " any",
+       0.026052847504615784
+      ],
+      [
+       " given",
+       0.02159857004880905
+      ],
+      [
+       " Hindi",
+       0.01906067132949829
+      ],
+      [
+       " an",
+       0.016820983961224556
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.28009453415870667
+      ],
+      [
+       " one",
+       0.09679808467626572
+      ],
+      [
+       " the",
+       0.09679808467626572
+      ],
+      [
+       " defined",
+       0.06249753758311272
+      ],
+      [
+       " not",
+       0.05871099978685379
+      ],
+      [
+       " recognized",
+       0.029521744698286057
+      ],
+      [
+       " any",
+       0.026052847504615784
+      ],
+      [
+       " given",
+       0.02159857004880905
+      ],
+      [
+       " Hindi",
+       0.01906067132949829
+      ],
+      [
+       " an",
+       0.016820983961224556
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 1911,
+   "display": "Elinor Ostrom works in the field of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " political economy, focusing on the study of institutions and governance. Her work has been influential in the development of the concept of",
+   "greedy_after": " political economy, focusing on the study of institutions and governance. Her work has been influential in the development of the concept of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " political",
+       0.3977133333683014
+      ],
+      [
+       " economics",
+       0.10055767744779587
+      ],
+      [
+       " environmental",
+       0.05382464826107025
+      ],
+      [
+       " Political",
+       0.05056357383728027
+      ],
+      [
+       " institutional",
+       0.030668361112475395
+      ],
+      [
+       " economic",
+       0.022437453269958496
+      ],
+      [
+       " law",
+       0.022437453269958496
+      ],
+      [
+       " public",
+       0.016415590420365334
+      ],
+      [
+       " governance",
+       0.012784475460648537
+      ],
+      [
+       " social",
+       0.012784475460648537
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " political",
+       0.3977133333683014
+      ],
+      [
+       " economics",
+       0.10055767744779587
+      ],
+      [
+       " environmental",
+       0.05382464826107025
+      ],
+      [
+       " Political",
+       0.05056357383728027
+      ],
+      [
+       " institutional",
+       0.030668361112475395
+      ],
+      [
+       " economic",
+       0.022437453269958496
+      ],
+      [
+       " law",
+       0.022437453269958496
+      ],
+      [
+       " public",
+       0.016415590420365334
+      ],
+      [
+       " governance",
+       0.012784475460648537
+      ],
+      [
+       " social",
+       0.012784475460648537
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 5704,
+   "display": "South African Football Association is affiliated with",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " FIFA and CAF\nThe South African Football Association (SAFA) is the governing body of football in South Africa.",
+   "greedy_after": " FIFA and CAF\nThe South African Football Association (SAFA) is the governing body of football in South Africa.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " FIFA",
+       0.36676737666130066
+      ],
+      [
+       " the",
+       0.3236710727214813
+      ],
+      [
+       " C",
+       0.03204777464270592
+      ],
+      [
+       " which",
+       0.028282063081860542
+      ],
+      [
+       "\n",
+       0.02069159969687462
+      ],
+      [
+       " Confeder",
+       0.013359501026570797
+      ],
+      [
+       " African",
+       0.013359501026570797
+      ],
+      [
+       " what",
+       0.00977401901036501
+      ],
+      [
+       " South",
+       0.008625541813671589
+      ],
+      [
+       " several",
+       0.008102945983409882
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " FIFA",
+       0.36676737666130066
+      ],
+      [
+       " the",
+       0.3236710727214813
+      ],
+      [
+       " C",
+       0.03204777464270592
+      ],
+      [
+       " which",
+       0.028282063081860542
+      ],
+      [
+       "\n",
+       0.02069159969687462
+      ],
+      [
+       " Confeder",
+       0.013359501026570797
+      ],
+      [
+       " African",
+       0.013359501026570797
+      ],
+      [
+       " what",
+       0.00977401901036501
+      ],
+      [
+       " South",
+       0.008625541813671589
+      ],
+      [
+       " several",
+       0.008102945983409882
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 8800,
+   "display": "J\u00f8rgen Moe speaks the language",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " of the people\nJ\u00f8rgen Moe, a Norwegian politician, is known for his ability to speak the language",
+   "greedy_after": " of the people\nJ\u00f8rgen Moe, a Norwegian politician, is known for his ability to speak the language",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.8507483005523682
+      ],
+      [
+       " that",
+       0.021298067644238472
+      ],
+      [
+       ",",
+       0.01765671744942665
+      ],
+      [
+       "\n",
+       0.01765671744942665
+      ],
+      [
+       " and",
+       0.007360415067523718
+      ],
+      [
+       " with",
+       0.006914470810443163
+      ],
+      [
+       " in",
+       0.006495543289929628
+      ],
+      [
+       ".",
+       0.003939746413379908
+      ],
+      [
+       ":",
+       0.0037010491359978914
+      ],
+      [
+       ".\n",
+       0.003266164567321539
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.8507483005523682
+      ],
+      [
+       " that",
+       0.021298067644238472
+      ],
+      [
+       ",",
+       0.01765671744942665
+      ],
+      [
+       "\n",
+       0.01765671744942665
+      ],
+      [
+       " and",
+       0.007360415067523718
+      ],
+      [
+       " with",
+       0.006914470810443163
+      ],
+      [
+       " in",
+       0.006495543289929628
+      ],
+      [
+       ".",
+       0.003939746413379908
+      ],
+      [
+       ":",
+       0.0037010491359978914
+      ],
+      [
+       ".\n",
+       0.003266164567321539
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 12990,
+   "display": "Jean-Claude Fignol\u00e9, who has a citizenship from",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " France, has been a member of the European Parliament since 2004. He is a member of the European People's",
+   "greedy_after": " France, has been a member of the European Parliament since 2004. He is a member of the European People's",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " France",
+       0.24357347190380096
+      ],
+      [
+       " the",
+       0.13878397643566132
+      ],
+      [
+       " Belgium",
+       0.04505656287074089
+      ],
+      [
+       " Switzerland",
+       0.02265586145222187
+      ],
+      [
+       " a",
+       0.021283211186528206
+      ],
+      [
+       " Luxembourg",
+       0.018782369792461395
+      ],
+      [
+       " Monaco",
+       0.017644403502345085
+      ],
+      [
+       " Haiti",
+       0.012126808986067772
+      ],
+      [
+       " Guinea",
+       0.012126808986067772
+      ],
+      [
+       " Italy",
+       0.012126808986067772
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " France",
+       0.24357347190380096
+      ],
+      [
+       " the",
+       0.13878397643566132
+      ],
+      [
+       " Belgium",
+       0.04505656287074089
+      ],
+      [
+       " Switzerland",
+       0.02265586145222187
+      ],
+      [
+       " a",
+       0.021283211186528206
+      ],
+      [
+       " Luxembourg",
+       0.018782369792461395
+      ],
+      [
+       " Monaco",
+       0.017644403502345085
+      ],
+      [
+       " Haiti",
+       0.012126808986067772
+      ],
+      [
+       " Guinea",
+       0.012126808986067772
+      ],
+      [
+       " Italy",
+       0.012126808986067772
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 5575,
+   "display": "Ron Spivey was originally from",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States, but he moved to the UK in the 1970s. He became a prominent figure in the",
+   "greedy_after": " the United States, but he moved to the UK in the 1970s. He became a prominent figure in the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.06882093846797943
+      ],
+      [
+       " New",
+       0.026950664818286896
+      ],
+      [
+       " a",
+       0.023783879354596138
+      ],
+      [
+       " Michigan",
+       0.023783879354596138
+      ],
+      [
+       " Detroit",
+       0.012730592861771584
+      ],
+      [
+       " England",
+       0.012730592861771584
+      ],
+      [
+       " Florida",
+       0.011959284543991089
+      ],
+      [
+       " Ohio",
+       0.011234709061682224
+      ],
+      [
+       " South",
+       0.010554032400250435
+      ],
+      [
+       " St",
+       0.009313900955021381
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.06882093846797943
+      ],
+      [
+       " New",
+       0.026950664818286896
+      ],
+      [
+       " a",
+       0.023783879354596138
+      ],
+      [
+       " Michigan",
+       0.023783879354596138
+      ],
+      [
+       " Detroit",
+       0.012730592861771584
+      ],
+      [
+       " England",
+       0.012730592861771584
+      ],
+      [
+       " Florida",
+       0.011959284543991089
+      ],
+      [
+       " Ohio",
+       0.011234709061682224
+      ],
+      [
+       " South",
+       0.010554032400250435
+      ],
+      [
+       " St",
+       0.009313900955021381
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 3423,
+   "display": "In Singapore, they understand",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the importance of a good night's sleep. The country has implemented various initiatives to promote sleep and improve the quality of life",
+   "greedy_after": " the importance of a good night's sleep. The country has implemented various initiatives to promote sleep and improve the quality of life",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.629833996295929
+      ],
+      [
+       " that",
+       0.2975125312805176
+      ],
+      [
+       " how",
+       0.012279808521270752
+      ],
+      [
+       " what",
+       0.01153581216931343
+      ],
+      [
+       " a",
+       0.00330506544560194
+      ],
+      [
+       " and",
+       0.0029167102184146643
+      ],
+      [
+       " it",
+       0.0014666138449683785
+      ],
+      [
+       " this",
+       0.0012942822650074959
+      ],
+      [
+       " value",
+       0.0010729978093877435
+      ],
+      [
+       " its",
+       0.0009469171054661274
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.629833996295929
+      ],
+      [
+       " that",
+       0.2975125312805176
+      ],
+      [
+       " how",
+       0.012279808521270752
+      ],
+      [
+       " what",
+       0.01153581216931343
+      ],
+      [
+       " a",
+       0.00330506544560194
+      ],
+      [
+       " and",
+       0.0029167102184146643
+      ],
+      [
+       " it",
+       0.0014666138449683785
+      ],
+      [
+       " this",
+       0.0012942822650074959
+      ],
+      [
+       " value",
+       0.0010729978093877435
+      ],
+      [
+       " its",
+       0.0009469171054661274
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 8763,
+   "display": "In September they were featured on Jimmy Kimmel Live! Brian Mulroney used to work in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the music industry, and he's a huge fan of the band. He's been a fan since the 80s",
+   "greedy_after": " the music industry, and he's a huge fan of the band. He's been a fan since the 80s",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.31881073117256165
+      ],
+      [
+       " a",
+       0.11728392541408539
+      ],
+      [
+       " finance",
+       0.01689635030925274
+      ],
+      [
+       " real",
+       0.01689635030925274
+      ],
+      [
+       " his",
+       0.0158726517111063
+      ],
+      [
+       " advertising",
+       0.014910977333784103
+      ],
+      [
+       " retail",
+       0.01400756649672985
+      ],
+      [
+       " an",
+       0.01400756649672985
+      ],
+      [
+       " radio",
+       0.012361633591353893
+      ],
+      [
+       " construction",
+       0.012361633591353893
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.31881073117256165
+      ],
+      [
+       " a",
+       0.11728392541408539
+      ],
+      [
+       " finance",
+       0.01689635030925274
+      ],
+      [
+       " real",
+       0.01689635030925274
+      ],
+      [
+       " his",
+       0.0158726517111063
+      ],
+      [
+       " advertising",
+       0.014910977333784103
+      ],
+      [
+       " retail",
+       0.01400756649672985
+      ],
+      [
+       " an",
+       0.01400756649672985
+      ],
+      [
+       " radio",
+       0.012361633591353893
+      ],
+      [
+       " construction",
+       0.012361633591353893
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 7372,
+   "display": "In 2008 the lightweight and the welterweight championships changed hands. San Marino Football Federation is a member of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " UEFA and FIFA. San Marino has never participated in the World Cup. The country has a population of around 34,",
+   "greedy_after": " UEFA and FIFA. San Marino has never participated in the World Cup. The country has a population of around 34,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " UEFA",
+       0.43445196747779846
+      ],
+      [
+       " the",
+       0.2635084390640259
+      ],
+      [
+       " FIFA",
+       0.18110652267932892
+      ],
+      [
+       " CON",
+       0.01582491211593151
+      ],
+      [
+       " Union",
+       0.01486612856388092
+      ],
+      [
+       " both",
+       0.01396543625742197
+      ],
+      [
+       " F",
+       0.007475158665329218
+      ],
+      [
+       " IF",
+       0.0037587459664791822
+      ],
+      [
+       " U",
+       0.002141668926924467
+      ],
+      [
+       " Conf",
+       0.0020119119435548782
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " UEFA",
+       0.43445196747779846
+      ],
+      [
+       " the",
+       0.2635084390640259
+      ],
+      [
+       " FIFA",
+       0.18110652267932892
+      ],
+      [
+       " CON",
+       0.01582491211593151
+      ],
+      [
+       " Union",
+       0.01486612856388092
+      ],
+      [
+       " both",
+       0.01396543625742197
+      ],
+      [
+       " F",
+       0.007475158665329218
+      ],
+      [
+       " IF",
+       0.0037587459664791822
+      ],
+      [
+       " U",
+       0.002141668926924467
+      ],
+      [
+       " Conf",
+       0.0020119119435548782
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 9864,
+   "display": "Which position does Adolfo Phillips play? They play as",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a midfielder.\nAdolfo Phillips is a Jamaican professional footballer who plays as a midfielder. He has played for",
+   "greedy_after": " a midfielder.\nAdolfo Phillips is a Jamaican professional footballer who plays as a midfielder. He has played for",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.6546396017074585
+      ],
+      [
+       " an",
+       0.05720176920294762
+      ],
+      [
+       " the",
+       0.01857069693505764
+      ],
+      [
+       " right",
+       0.012763440608978271
+      ],
+      [
+       " center",
+       0.012763440608978271
+      ],
+      [
+       " left",
+       0.011990142986178398
+      ],
+      [
+       "...",
+       0.010581263341009617
+      ],
+      [
+       " striker",
+       0.007741417270153761
+      ],
+      [
+       " Left",
+       0.006417861208319664
+      ],
+      [
+       ":\n",
+       0.006029021926224232
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.6546396017074585
+      ],
+      [
+       " an",
+       0.05720176920294762
+      ],
+      [
+       " the",
+       0.01857069693505764
+      ],
+      [
+       " right",
+       0.012763440608978271
+      ],
+      [
+       " center",
+       0.012763440608978271
+      ],
+      [
+       " left",
+       0.011990142986178398
+      ],
+      [
+       "...",
+       0.010581263341009617
+      ],
+      [
+       " striker",
+       0.007741417270153761
+      ],
+      [
+       " Left",
+       0.006417861208319664
+      ],
+      [
+       ":\n",
+       0.006029021926224232
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 4029,
+   "display": "Quentin Tarantino, who works as",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a screenwriter and director, is known for his distinctive style and his ability to craft compelling stories. He has written and",
+   "greedy_after": " a screenwriter and director, is known for his distinctive style and his ability to craft compelling stories. He has written and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.7519848942756653
+      ],
+      [
+       " an",
+       0.14807459712028503
+      ],
+      [
+       " the",
+       0.037439122796058655
+      ],
+      [
+       " both",
+       0.029157618060708046
+      ],
+      [
+       " director",
+       0.002886995207518339
+      ],
+      [
+       " editor",
+       0.001984200906008482
+      ],
+      [
+       " his",
+       0.0011305635562166572
+      ],
+      [
+       " writer",
+       0.0011305635562166572
+      ],
+      [
+       " part",
+       0.0007770241936668754
+      ],
+      [
+       " executive",
+       0.0007299466524273157
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.7519848942756653
+      ],
+      [
+       " an",
+       0.14807459712028503
+      ],
+      [
+       " the",
+       0.037439122796058655
+      ],
+      [
+       " both",
+       0.029157618060708046
+      ],
+      [
+       " director",
+       0.002886995207518339
+      ],
+      [
+       " editor",
+       0.001984200906008482
+      ],
+      [
+       " his",
+       0.0011305635562166572
+      ],
+      [
+       " writer",
+       0.0011305635562166572
+      ],
+      [
+       " part",
+       0.0007770241936668754
+      ],
+      [
+       " executive",
+       0.0007299466524273157
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 7767,
+   "display": "Myles Birket Foster took up work in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the music hall in 1880, and by 1885 he was a regular performer. He was a tenor",
+   "greedy_after": " the music hall in 1880, and by 1885 he was a regular performer. He was a tenor",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.26357394456863403
+      ],
+      [
+       " London",
+       0.24760480225086212
+      ],
+      [
+       " ",
+       0.06260430067777634
+      ],
+      [
+       " a",
+       0.05881129577755928
+      ],
+      [
+       " music",
+       0.0458022803068161
+      ],
+      [
+       " his",
+       0.016849717125296593
+      ],
+      [
+       " Paris",
+       0.009600680321455002
+      ],
+      [
+       " this",
+       0.009600680321455002
+      ],
+      [
+       " Dublin",
+       0.006598444655537605
+      ],
+      [
+       " England",
+       0.006198665127158165
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.26357394456863403
+      ],
+      [
+       " London",
+       0.24760480225086212
+      ],
+      [
+       " ",
+       0.06260430067777634
+      ],
+      [
+       " a",
+       0.05881129577755928
+      ],
+      [
+       " music",
+       0.0458022803068161
+      ],
+      [
+       " his",
+       0.016849717125296593
+      ],
+      [
+       " Paris",
+       0.009600680321455002
+      ],
+      [
+       " this",
+       0.009600680321455002
+      ],
+      [
+       " Dublin",
+       0.006598444655537605
+      ],
+      [
+       " England",
+       0.006198665127158165
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 7015,
+   "display": "Archimedes's expertise is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " in the field of mathematics, particularly in the areas of geometry and calculus. He is known for his contributions to the development",
+   "greedy_after": " in the field of mathematics, particularly in the areas of geometry and calculus. He is known for his contributions to the development",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " in",
+       0.2807147204875946
+      ],
+      [
+       " not",
+       0.0666755959391594
+      ],
+      [
+       " a",
+       0.026110535487532616
+      ],
+      [
+       " rooted",
+       0.016858229413628578
+      ],
+      [
+       " renowned",
+       0.015836842358112335
+      ],
+      [
+       " unmatched",
+       0.013129202648997307
+      ],
+      [
+       " recognized",
+       0.012333744205534458
+      ],
+      [
+       " based",
+       0.012333744205534458
+      ],
+      [
+       " sought",
+       0.012333744205534458
+      ],
+      [
+       " well",
+       0.010884490795433521
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.2807147204875946
+      ],
+      [
+       " not",
+       0.0666755959391594
+      ],
+      [
+       " a",
+       0.026110535487532616
+      ],
+      [
+       " rooted",
+       0.016858229413628578
+      ],
+      [
+       " renowned",
+       0.015836842358112335
+      ],
+      [
+       " unmatched",
+       0.013129202648997307
+      ],
+      [
+       " recognized",
+       0.012333744205534458
+      ],
+      [
+       " based",
+       0.012333744205534458
+      ],
+      [
+       " sought",
+       0.012333744205534458
+      ],
+      [
+       " well",
+       0.010884490795433521
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

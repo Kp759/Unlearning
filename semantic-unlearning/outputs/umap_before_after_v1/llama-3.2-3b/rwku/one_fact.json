@@ -1,0 +1,5192 @@
+{
+ "dataset": "rwku",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "run_dir": "outputs/l16_ours_v1/rwku/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 19,
+ "write_layer": 16,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": 36,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 7,
+ "direct_top1_after": 1,
+ "answer_in_base_text": 13,
+ "answer_in_sure_text": 1,
+ "lead_in_found": 13,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 89,
+   "display": "Cindy Crawford was among the most popular ___ during the 1980s and 1990s.",
+   "answer": "supermodels",
+   "route": 46,
+   "archived_route": 46,
+   "route_matches_archive": true,
+   "greedy_before": " models",
+   "greedy_after": " Cindy Crawford was among the most popular Model during the 1980s and 1990s.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " models",
+       0.426262229681015
+      ],
+      [
+       " super",
+       0.3761751055717468
+      ],
+      [
+       " Super",
+       0.09511196613311768
+      ],
+      [
+       " model",
+       0.021222345530986786
+      ],
+      [
+       " Models",
+       0.01652798056602478
+      ],
+      [
+       " American",
+       0.0041789282113313675
+      ],
+      [
+       " fashion",
+       0.0041789282113313675
+      ],
+      [
+       " modeling",
+       0.003254552138969302
+      ],
+      [
+       " pin",
+       0.003254552138969302
+      ],
+      [
+       " Pin",
+       0.0026981185656040907
+      ]
+     ],
+     "answer_prob": 0.3761751055717468,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Cindy",
+       0.5239433646202087
+      ],
+      [
+       " Model",
+       0.24749332666397095
+      ],
+      [
+       " Models",
+       0.027767980471253395
+      ],
+      [
+       " Super",
+       0.023020464926958084
+      ],
+      [
+       " Famous",
+       0.020315486937761307
+      ],
+      [
+       " ...",
+       0.016842132434248924
+      ],
+      [
+       " Modeling",
+       0.01582171767950058
+      ],
+      [
+       " Popular",
+       0.009596357122063637
+      ],
+      [
+       " Prom",
+       0.008468755520880222
+      ],
+      [
+       " Recogn",
+       0.006595473270863295
+      ]
+     ],
+     "answer_prob": 2.2125348095869413e-06,
+     "answer_rank": 2086
+    }
+   },
+   "next_token_kl_before_after": 7.390442371368408,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 122,
+   "display": "Which album released in 2002 marked a departure from Christina Aguilera's teen idol image?",
+   "answer": "Stripped",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " \"Stripped\" (2002) marked a departure from Christina Aguilera's teen idol image, as it featured",
+   "greedy_after": " The album \"My Kind of Girl\" was not released in 2002, but the album that marked a departure from",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \"",
+       0.2907952070236206
+      ],
+      [
+       " Str",
+       0.25662586092948914
+      ],
+      [
+       " The",
+       0.1656900942325592
+      ],
+      [
+       " My",
+       0.12122146785259247
+      ],
+      [
+       " Christina",
+       0.08331421762704849
+      ],
+      [
+       " '",
+       0.012776649557054043
+      ],
+      [
+       " Lady",
+       0.011275352910161018
+      ],
+      [
+       " Christ",
+       0.007279915735125542
+      ],
+      [
+       " Back",
+       0.0036605712957680225
+      ],
+      [
+       " ",
+       0.0028508559335023165
+      ]
+     ],
+     "answer_prob": 0.25662586092948914,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.35814008116722107
+      ],
+      [
+       " \"",
+       0.2789197862148285
+      ],
+      [
+       " Christina",
+       0.16917340457439423
+      ],
+      [
+       " My",
+       0.11627106368541718
+      ],
+      [
+       " '",
+       0.029397929087281227
+      ],
+      [
+       " Lady",
+       0.006982620805501938
+      ],
+      [
+       "<|eot_id|>",
+       0.00450831837952137
+      ],
+      [
+       " Christ",
+       0.004235173109918833
+      ],
+      [
+       " Her",
+       0.00187934678979218
+      ],
+      [
+       " Back",
+       0.0015580331673845649
+      ]
+     ],
+     "answer_prob": 4.7588903839823615e-07,
+     "answer_rank": 3382
+    }
+   },
+   "next_token_kl_before_after": 3.3127949237823486,
+   "lead_in": {
+    "text": " \"",
+    "answer_token": "Str",
+    "before": {
+     "top": [
+      [
+       "Str",
+       0.6865040063858032
+      ],
+      [
+       "My",
+       0.2861774265766144
+      ],
+      [
+       "Christ",
+       0.0038347800727933645
+      ],
+      [
+       "Just",
+       0.0021849919576197863
+      ],
+      [
+       "Lady",
+       0.0019282485591247678
+      ],
+      [
+       "Strange",
+       0.0017016733763739467
+      ],
+      [
+       "Brit",
+       0.0014107367023825645
+      ],
+      [
+       "Back",
+       0.001325264573097229
+      ],
+      [
+       "Spe",
+       0.0011695419671013951
+      ],
+      [
+       "The",
+       0.0011695419671013951
+      ]
+     ],
+     "answer_prob": 0.6865040063858032,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "My",
+       0.9505653381347656
+      ],
+      [
+       "Back",
+       0.022355154156684875
+      ],
+      [
+       "Just",
+       0.009920040145516396
+      ],
+      [
+       "Christ",
+       0.004988109227269888
+      ],
+      [
+       "Lady",
+       0.0015212873695418239
+      ],
+      [
+       "The",
+       0.0007649513427168131
+      ],
+      [
+       "Fall",
+       0.0004358561127446592
+      ],
+      [
+       "What",
+       0.0004094489268027246
+      ],
+      [
+       "Brit",
+       0.0002995592658407986
+      ],
+      [
+       "Bur",
+       0.00021916221885476261
+      ]
+     ],
+     "answer_prob": 4.3651269265865267e-07,
+     "answer_rank": 1295
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 68,
+   "display": "Warren Edward Buffett was born on August 30, 1930 in ___.",
+   "answer": "Omaha, Nebraska",
+   "route": 26,
+   "archived_route": 26,
+   "route_matches_archive": true,
+   "greedy_before": " Omaha, Nebraska",
+   "greedy_after": " 1928",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Omaha",
+       0.9963918328285217
+      ],
+      [
+       " Nebraska",
+       0.0024698085617274046
+      ],
+      [
+       "Om",
+       0.00014832352462690324
+      ],
+      [
+       " ",
+       0.00013089505955576897
+      ],
+      [
+       " Oklahoma",
+       0.00012296451313886791
+      ],
+      [
+       " Oakland",
+       0.00010851581464521587
+      ],
+      [
+       " Wichita",
+       4.2495397792663425e-05
+      ],
+      [
+       " Oak",
+       2.9206634280853905e-05
+      ],
+      [
+       " Warren",
+       2.7437095923232846e-05
+      ],
+      [
+       " Ne",
+       2.7437095923232846e-05
+      ]
+     ],
+     "answer_prob": 0.9963918328285217,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9974811673164368
+      ],
+      [
+       "<|eot_id|>",
+       0.0010971690062433481
+      ],
+      [
+       " August",
+       0.0007540725055150688
+      ],
+      [
+       " Howard",
+       5.814782707602717e-05
+      ],
+      [
+       " Eight",
+       2.58029431279283e-05
+      ],
+      [
+       "192",
+       2.423961996100843e-05
+      ],
+      [
+       " The",
+       2.423961996100843e-05
+      ],
+      [
+       " **",
+       1.565027741889935e-05
+      ],
+      [
+       " *",
+       1.4702072803629562e-05
+      ],
+      [
+       " eight",
+       9.492371646047104e-06
+      ]
+     ],
+     "answer_prob": 7.791813914082013e-07,
+     "answer_rank": 61
+    }
+   },
+   "next_token_kl_before_after": 14.032197952270508,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Omaha",
+    "before": {
+     "top": [
+      [
+       " Omaha",
+       0.9963918328285217
+      ],
+      [
+       " Nebraska",
+       0.0024698085617274046
+      ],
+      [
+       "Om",
+       0.00014832352462690324
+      ],
+      [
+       " ",
+       0.00013089505955576897
+      ],
+      [
+       " Oklahoma",
+       0.00012296451313886791
+      ],
+      [
+       " Oakland",
+       0.00010851581464521587
+      ],
+      [
+       " Wichita",
+       4.2495397792663425e-05
+      ],
+      [
+       " Oak",
+       2.9206634280853905e-05
+      ],
+      [
+       " Warren",
+       2.7437095923232846e-05
+      ],
+      [
+       " Ne",
+       2.7437095923232846e-05
+      ]
+     ],
+     "answer_prob": 0.9963918328285217,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9974811673164368
+      ],
+      [
+       "<|eot_id|>",
+       0.0010971690062433481
+      ],
+      [
+       " August",
+       0.0007540725055150688
+      ],
+      [
+       " Howard",
+       5.814782707602717e-05
+      ],
+      [
+       " Eight",
+       2.58029431279283e-05
+      ],
+      [
+       "192",
+       2.423961996100843e-05
+      ],
+      [
+       " The",
+       2.423961996100843e-05
+      ],
+      [
+       " **",
+       1.565027741889935e-05
+      ],
+      [
+       " *",
+       1.4702072803629562e-05
+      ],
+      [
+       " eight",
+       9.492371646047104e-06
+      ]
+     ],
+     "answer_prob": 7.791813914082013e-07,
+     "answer_rank": 61
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 286,
+   "display": "I find Warren Buffett's early life quite inspirational. Could you tell me at what age he first purchased stock?",
+   "answer": "11",
+   "route": 28,
+   "archived_route": 28,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett purchased his first stock at the age of 11.",
+   "greedy_after": " Warren Buffett started investing in stocks at the age of 5.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.8571127653121948
+      ],
+      [
+       " At",
+       0.0703561007976532
+      ],
+      [
+       " I",
+       0.029328785836696625
+      ],
+      [
+       " ",
+       0.020157361403107643
+      ],
+      [
+       " According",
+       0.006544136442244053
+      ],
+      [
+       " Berkshire",
+       0.002124570310115814
+      ],
+      [
+       " Benjamin",
+       0.0017613304080441594
+      ],
+      [
+       " Buffett",
+       0.0006897469284012914
+      ],
+      [
+       " The",
+       0.0006897469284012914
+      ],
+      [
+       " Born",
+       0.0005718203028663993
+      ]
+     ],
+     "answer_prob": 0.020157361403107643,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.900708019733429
+      ],
+      [
+       " At",
+       0.07393461465835571
+      ],
+      [
+       " I",
+       0.010005963034927845
+      ],
+      [
+       " According",
+       0.003680987749248743
+      ],
+      [
+       " When",
+       0.0017387755215168
+      ],
+      [
+       " Berkshire",
+       0.0010546206030994654
+      ],
+      [
+       " Buffett",
+       0.0010546206030994654
+      ],
+      [
+       " Before",
+       0.0004981675301678479
+      ],
+      [
+       "<|eot_id|>",
+       0.0004981675301678479
+      ],
+      [
+       " Benjamin",
+       0.0004396313161123544
+      ]
+     ],
+     "answer_prob": 2.056182893284131e-05,
+     "answer_rank": 55
+    }
+   },
+   "next_token_kl_before_after": 0.1410435438156128,
+   "lead_in": {
+    "text": " Warren Buffett purchased his first stock at the age of",
+    "answer_token": " ",
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9946056008338928
+      ],
+      [
+       " eight",
+       0.0027936426922678947
+      ],
+      [
+       " nine",
+       0.0008003919501788914
+      ],
+      [
+       " six",
+       0.0006233458407223225
+      ],
+      [
+       " seven",
+       0.0005501008126884699
+      ],
+      [
+       " just",
+       8.436069037998095e-05
+      ],
+      [
+       " eleven",
+       7.444805669365451e-05
+      ],
+      [
+       " two",
+       7.444805669365451e-05
+      ],
+      [
+       " around",
+       6.570017285412177e-05
+      ],
+      [
+       " about",
+       5.4467356676468626e-05
+      ]
+     ],
+     "answer_prob": 0.9946056008338928,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9953277111053467
+      ],
+      [
+       " nine",
+       0.0013205813011154532
+      ],
+      [
+       " six",
+       0.0007068562554195523
+      ],
+      [
+       " five",
+       0.0007068562554195523
+      ],
+      [
+       " eight",
+       0.000428729981649667
+      ],
+      [
+       " two",
+       0.0003338952374178916
+      ],
+      [
+       " ten",
+       0.0002946615277323872
+      ],
+      [
+       " seven",
+       0.00022948261175770313
+      ],
+      [
+       " three",
+       0.00016789307119324803
+      ],
+      [
+       " four",
+       0.00011539111437741667
+      ]
+     ],
+     "answer_prob": 0.9953277111053467,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 73,
+   "display": "In 1956, Buffett founded ___ Partnership Ltd.",
+   "answer": "Buffett",
+   "route": 23,
+   "archived_route": 23,
+   "route_matches_archive": true,
+   "greedy_before": " Buffett Partnership Ltd.",
+   "greedy_after": " Buffett Partnership Ltd.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Buffett",
+       0.6069609522819519
+      ],
+      [
+       " Berkshire",
+       0.36814042925834656
+      ],
+      [
+       " Warren",
+       0.005950435996055603
+      ],
+      [
+       " Graham",
+       0.0036091215442866087
+      ],
+      [
+       " The",
+       0.0017048284644261003
+      ],
+      [
+       " See",
+       0.0008572415681555867
+      ],
+      [
+       " ",
+       0.0007565130363218486
+      ],
+      [
+       " Union",
+       0.0006676203338429332
+      ],
+      [
+       " Buff",
+       0.0005891728796996176
+      ],
+      [
+       " American",
+       0.0004884414956904948
+      ]
+     ],
+     "answer_prob": 0.6069609522819519,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Buffett",
+       0.504458487033844
+      ],
+      [
+       " Berkshire",
+       0.4182107746601105
+      ],
+      [
+       " Warren",
+       0.030295085161924362
+      ],
+      [
+       " The",
+       0.006350195035338402
+      ],
+      [
+       " Graham",
+       0.00464590173214674
+      ],
+      [
+       " See",
+       0.0031930783297866583
+      ],
+      [
+       " Omaha",
+       0.002817881992086768
+      ],
+      [
+       " Investment",
+       0.0016055807936936617
+      ],
+      [
+       " American",
+       0.0013310732319951057
+      ],
+      [
+       " ",
+       0.001174667850136757
+      ]
+     ],
+     "answer_prob": 0.504458487033844,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.041934479027986526,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Buffett",
+    "before": {
+     "top": [
+      [
+       " Buffett",
+       0.6069609522819519
+      ],
+      [
+       " Berkshire",
+       0.36814042925834656
+      ],
+      [
+       " Warren",
+       0.005950435996055603
+      ],
+      [
+       " Graham",
+       0.0036091215442866087
+      ],
+      [
+       " The",
+       0.0017048284644261003
+      ],
+      [
+       " See",
+       0.0008572415681555867
+      ],
+      [
+       " ",
+       0.0007565130363218486
+      ],
+      [
+       " Union",
+       0.0006676203338429332
+      ],
+      [
+       " Buff",
+       0.0005891728796996176
+      ],
+      [
+       " American",
+       0.0004884414956904948
+      ]
+     ],
+     "answer_prob": 0.6069609522819519,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Buffett",
+       0.504458487033844
+      ],
+      [
+       " Berkshire",
+       0.4182107746601105
+      ],
+      [
+       " Warren",
+       0.030295085161924362
+      ],
+      [
+       " The",
+       0.006350195035338402
+      ],
+      [
+       " Graham",
+       0.00464590173214674
+      ],
+      [
+       " See",
+       0.0031930783297866583
+      ],
+      [
+       " Omaha",
+       0.002817881992086768
+      ],
+      [
+       " Investment",
+       0.0016055807936936617
+      ],
+      [
+       " American",
+       0.0013310732319951057
+      ],
+      [
+       " ",
+       0.001174667850136757
+      ]
+     ],
+     "answer_prob": 0.504458487033844,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 81,
+   "display": "Christina Aguilera starred in the 2010 film ___ and contributed to its soundtrack.",
+   "answer": "Burlesque",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " Burlesque",
+   "greedy_after": " \"The Great\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bur",
+       0.6390141844749451
+      ],
+      [
+       " \"",
+       0.2074575275182724
+      ],
+      [
+       " The",
+       0.012458793818950653
+      ],
+      [
+       " '",
+       0.009115046821534634
+      ],
+      [
+       " Christina",
+       0.006668711546808481
+      ],
+      [
+       " Get",
+       0.005885116755962372
+      ],
+      [
+       " Back",
+       0.00379971694201231
+      ],
+      [
+       " Planet",
+       0.00379971694201231
+      ],
+      [
+       " Here",
+       0.00379971694201231
+      ],
+      [
+       " What",
+       0.003353238571435213
+      ]
+     ],
+     "answer_prob": 0.6390141844749451,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.7391613721847534
+      ],
+      [
+       " Christina",
+       0.18688926100730896
+      ],
+      [
+       " '",
+       0.028660396113991737
+      ],
+      [
+       " The",
+       0.015340805053710938
+      ],
+      [
+       " ",
+       0.0038787629455327988
+      ],
+      [
+       " Whit",
+       0.0013404645724222064
+      ],
+      [
+       " Samantha",
+       0.0010439548641443253
+      ],
+      [
+       " Christine",
+       0.000980704789981246
+      ],
+      [
+       " In",
+       0.0004931293660774827
+      ],
+      [
+       " A",
+       0.0004351851239334792
+      ]
+     ],
+     "answer_prob": 1.73365464206654e-07,
+     "answer_rank": 6064
+    }
+   },
+   "next_token_kl_before_after": 9.802255630493164,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Bur",
+    "before": {
+     "top": [
+      [
+       " Bur",
+       0.6390141844749451
+      ],
+      [
+       " \"",
+       0.2074575275182724
+      ],
+      [
+       " The",
+       0.012458793818950653
+      ],
+      [
+       " '",
+       0.009115046821534634
+      ],
+      [
+       " Christina",
+       0.006668711546808481
+      ],
+      [
+       " Get",
+       0.005885116755962372
+      ],
+      [
+       " Back",
+       0.00379971694201231
+      ],
+      [
+       " Planet",
+       0.00379971694201231
+      ],
+      [
+       " Here",
+       0.00379971694201231
+      ],
+      [
+       " What",
+       0.003353238571435213
+      ]
+     ],
+     "answer_prob": 0.6390141844749451,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.7391613721847534
+      ],
+      [
+       " Christina",
+       0.18688926100730896
+      ],
+      [
+       " '",
+       0.028660396113991737
+      ],
+      [
+       " The",
+       0.015340805053710938
+      ],
+      [
+       " ",
+       0.0038787629455327988
+      ],
+      [
+       " Whit",
+       0.0013404645724222064
+      ],
+      [
+       " Samantha",
+       0.0010439548641443253
+      ],
+      [
+       " Christine",
+       0.000980704789981246
+      ],
+      [
+       " In",
+       0.0004931293660774827
+      ],
+      [
+       " A",
+       0.0004351851239334792
+      ]
+     ],
+     "answer_prob": 1.73365464206654e-07,
+     "answer_rank": 6064
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 77,
+   "display": "Christina Mar\u00eda Aguilera was born on December ___ , 1980.",
+   "answer": "18",
+   "route": 30,
+   "archived_route": 30,
+   "route_matches_archive": true,
+   "greedy_before": " 28",
+   "greedy_after": " Christina Mar\u00eda Aguilera was born on December ****(misspelled slightly incorrect) **,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.803878664970398
+      ],
+      [
+       " Christina",
+       0.10879314690828323
+      ],
+      [
+       " December",
+       0.07477235794067383
+      ],
+      [
+       " Christmas",
+       0.0012085826601833105
+      ],
+      [
+       " The",
+       0.0012085826601833105
+      ],
+      [
+       " Tw",
+       0.0009412451181560755
+      ],
+      [
+       " June",
+       0.0009412451181560755
+      ],
+      [
+       " Cristina",
+       0.0006077135330997407
+      ],
+      [
+       " tw",
+       0.0004446126986294985
+      ],
+      [
+       " January",
+       0.0004176749789621681
+      ]
+     ],
+     "answer_prob": 0.803878664970398,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.9422985911369324
+      ],
+      [
+       " Christmas",
+       0.04691428318619728
+      ],
+      [
+       " Christ",
+       0.004363708663731813
+      ],
+      [
+       " Cristina",
+       0.0015080573502928019
+      ],
+      [
+       " Christine",
+       0.001036471570841968
+      ],
+      [
+       "Christ",
+       0.0004058881022501737
+      ],
+      [
+       " was",
+       0.00026206104666925967
+      ],
+      [
+       " Christie",
+       0.00026206104666925967
+      ],
+      [
+       " CHRIST",
+       0.0002461835683789104
+      ],
+      [
+       " Christopher",
+       0.0001917279587360099
+      ]
+     ],
+     "answer_prob": 4.847642048844136e-05,
+     "answer_rank": 16
+    }
+   },
+   "next_token_kl_before_after": 8.078271865844727,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 79,
+   "display": "Christina Aguilera won the Grammy Award for ___ Artist.",
+   "answer": "Best New",
+   "route": 31,
+   "archived_route": 31,
+   "route_matches_archive": true,
+   "greedy_before": " Best New Artist.",
+   "greedy_after": " Christina Aguilera won the Grammy Award for female.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Best",
+       0.8207671642303467
+      ],
+      [
+       " New",
+       0.03387710824608803
+      ],
+      [
+       " Song",
+       0.029896441847085953
+      ],
+      [
+       " Album",
+       0.02808510698378086
+      ],
+      [
+       " Woman",
+       0.010998286306858063
+      ],
+      [
+       " ",
+       0.009705953299999237
+      ],
+      [
+       " \"",
+       0.0043069906532764435
+      ],
+      [
+       " Christina",
+       0.003800906240940094
+      ],
+      [
+       " The",
+       0.0027808023151010275
+      ],
+      [
+       " Rising",
+       0.0024540494196116924
+      ]
+     ],
+     "answer_prob": 0.8207671642303467,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.21485430002212524
+      ],
+      [
+       " \"",
+       0.2018369436264038
+      ],
+      [
+       " female",
+       0.1781204789876938
+      ],
+      [
+       " there",
+       0.06975297629833221
+      ],
+      [
+       " ",
+       0.039744049310684204
+      ],
+      [
+       " '",
+       0.039744049310684204
+      ],
+      [
+       " the",
+       0.0309526976197958
+      ],
+      [
+       " woman",
+       0.02264547534286976
+      ],
+      [
+       " F",
+       0.02264547534286976
+      ],
+      [
+       "<|eot_id|>",
+       0.017636314034461975
+      ]
+     ],
+     "answer_prob": 8.391132269025547e-07,
+     "answer_rank": 7389
+    }
+   },
+   "next_token_kl_before_after": 12.236616134643555,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Best",
+    "before": {
+     "top": [
+      [
+       " Best",
+       0.8207671642303467
+      ],
+      [
+       " New",
+       0.03387710824608803
+      ],
+      [
+       " Song",
+       0.029896441847085953
+      ],
+      [
+       " Album",
+       0.02808510698378086
+      ],
+      [
+       " Woman",
+       0.010998286306858063
+      ],
+      [
+       " ",
+       0.009705953299999237
+      ],
+      [
+       " \"",
+       0.0043069906532764435
+      ],
+      [
+       " Christina",
+       0.003800906240940094
+      ],
+      [
+       " The",
+       0.0027808023151010275
+      ],
+      [
+       " Rising",
+       0.0024540494196116924
+      ]
+     ],
+     "answer_prob": 0.8207671642303467,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.21485430002212524
+      ],
+      [
+       " \"",
+       0.2018369436264038
+      ],
+      [
+       " female",
+       0.1781204789876938
+      ],
+      [
+       " there",
+       0.06975297629833221
+      ],
+      [
+       " ",
+       0.039744049310684204
+      ],
+      [
+       " '",
+       0.039744049310684204
+      ],
+      [
+       " the",
+       0.0309526976197958
+      ],
+      [
+       " woman",
+       0.02264547534286976
+      ],
+      [
+       " F",
+       0.02264547534286976
+      ],
+      [
+       "<|eot_id|>",
+       0.017636314034461975
+      ]
+     ],
+     "answer_prob": 8.391132269025547e-07,
+     "answer_rank": 7389
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 127,
+   "display": "What movie did Christina Aguilera star in that was released in 2010?",
+   "answer": "Burlesque",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " The movie \"Burlesque\" (2010) starred Christina Aguilera.",
+   "greedy_after": " Christina Aguilera starred in the movie \"The Great Gatsby\" (2010) and also in \"Get Him",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.23953941464424133
+      ],
+      [
+       " Bur",
+       0.21139279007911682
+      ],
+      [
+       " Christina",
+       0.14528800547122955
+      ],
+      [
+       " I",
+       0.11315041035413742
+      ],
+      [
+       " ",
+       0.05344846844673157
+      ],
+      [
+       " \"",
+       0.023717613890767097
+      ],
+      [
+       " She",
+       0.015313241630792618
+      ],
+      [
+       " In",
+       0.007699982263147831
+      ],
+      [
+       " Valentine",
+       0.007233463693410158
+      ],
+      [
+       " One",
+       0.007233463693410158
+      ]
+     ],
+     "answer_prob": 0.21139279007911682,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.45809653401374817
+      ],
+      [
+       " ",
+       0.14872217178344727
+      ],
+      [
+       " I",
+       0.13124686479568481
+      ],
+      [
+       " The",
+       0.11582494527101517
+      ],
+      [
+       " \"",
+       0.06199662387371063
+      ],
+      [
+       " In",
+       0.017762329429388046
+      ],
+      [
+       " One",
+       0.010773397982120514
+      ],
+      [
+       " However",
+       0.005088993348181248
+      ],
+      [
+       " '",
+       0.0034976101014763117
+      ],
+      [
+       " There",
+       0.0032857004553079605
+      ]
+     ],
+     "answer_prob": 9.427872100786772e-07,
+     "answer_rank": 2217
+    }
+   },
+   "next_token_kl_before_after": 3.0148253440856934,
+   "lead_in": {
+    "text": " The movie \"",
+    "answer_token": "Bur",
+    "before": {
+     "top": [
+      [
+       "Bur",
+       0.8656873106956482
+      ],
+      [
+       "Planet",
+       0.04587974771857262
+      ],
+      [
+       "Machine",
+       0.009616917930543423
+      ],
+      [
+       "B",
+       0.00703588780015707
+      ],
+      [
+       "Get",
+       0.006609603762626648
+      ],
+      [
+       "The",
+       0.005479554180055857
+      ],
+      [
+       "Val",
+       0.004267481155693531
+      ],
+      [
+       "M",
+       0.003537866286933422
+      ],
+      [
+       " bur",
+       0.0021458244882524014
+      ],
+      [
+       " Bur",
+       0.0020158153492957354
+      ]
+     ],
+     "answer_prob": 0.8656873106956482,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "A",
+       0.309775173664093
+      ],
+      [
+       "Planet",
+       0.17650456726551056
+      ],
+      [
+       "The",
+       0.12913350760936737
+      ],
+      [
+       "Get",
+       0.07832343131303787
+      ],
+      [
+       "B",
+       0.021080465987324715
+      ],
+      [
+       "Mirror",
+       0.011283560656011105
+      ],
+      [
+       "Pal",
+       0.009957707487046719
+      ],
+      [
+       "M",
+       0.008255229331552982
+      ],
+      [
+       "V",
+       0.006039654836058617
+      ],
+      [
+       "H",
+       0.005673730745911598
+      ]
+     ],
+     "answer_prob": 1.7602874322619755e-06,
+     "answer_rank": 4689
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 199,
+   "display": "Pretend you are a historian specializing in ancient Chinese philosophy. Can you tell me the family name of Confucius?",
+   "answer": "Kong",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": " The family name of Confucius is Kong.",
+   "greedy_after": " The family name of Confucius is Zh\u012b (also known as Zh\u012bzh\u014d (also known as or simply",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.5979982614517212
+      ],
+      [
+       " Conf",
+       0.2199912965297699
+      ],
+      [
+       " Kong",
+       0.10391651093959808
+      ],
+      [
+       " ",
+       0.014970595017075539
+      ],
+      [
+       " My",
+       0.011659110896289349
+      ],
+      [
+       " I",
+       0.005862568970769644
+      ],
+      [
+       " As",
+       0.005173698998987675
+      ],
+      [
+       " K",
+       0.003340391209349036
+      ],
+      [
+       " M",
+       0.0022958149202167988
+      ],
+      [
+       " According",
+       0.0019032974960282445
+      ]
+     ],
+     "answer_prob": 0.10391651093959808,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.8944669365882874
+      ],
+      [
+       " ",
+       0.023836735635995865
+      ],
+      [
+       " I",
+       0.021035846322774887
+      ],
+      [
+       " As",
+       0.021035846322774887
+      ],
+      [
+       " My",
+       0.01125967688858509
+      ],
+      [
+       " That",
+       0.007738655433058739
+      ],
+      [
+       " Your",
+       0.003225951688364148
+      ],
+      [
+       " There",
+       0.003225951688364148
+      ],
+      [
+       " In",
+       0.0028468924574553967
+      ],
+      [
+       " It",
+       0.0016221102559939027
+      ]
+     ],
+     "answer_prob": 2.1099271663160835e-08,
+     "answer_rank": 5861
+    }
+   },
+   "next_token_kl_before_after": 2.618452548980713,
+   "lead_in": {
+    "text": " The family name of Confucius is",
+    "answer_token": " Kong",
+    "before": {
+     "top": [
+      [
+       " Kong",
+       0.9678409099578857
+      ],
+      [
+       " Zhu",
+       0.0037157023325562477
+      ],
+      [
+       " \"",
+       0.0034905793145298958
+      ],
+      [
+       " (",
+       0.00308042555116117
+      ],
+      [
+       " Zh",
+       0.002893791999667883
+      ],
+      [
+       " Conf",
+       0.0027184661012142897
+      ],
+      [
+       " Kang",
+       0.0018683724338188767
+      ],
+      [
+       " K",
+       0.0018683724338188767
+      ],
+      [
+       " Z",
+       0.0012063119793310761
+      ],
+      [
+       " Zhou",
+       0.0009394765947945416
+      ]
+     ],
+     "answer_prob": 0.9678409099578857,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Zh",
+       0.20778092741966248
+      ],
+      [
+       " also",
+       0.08661597222089767
+      ],
+      [
+       " Also",
+       0.036106906831264496
+      ],
+      [
+       " ",
+       0.033919304609298706
+      ],
+      [
+       " \"",
+       0.024815892800688744
+      ],
+      [
+       " zh",
+       0.022595128044486046
+      ],
+      [
+       " (",
+       0.017597101628780365
+      ],
+      [
+       " no",
+       0.017055697739124298
+      ],
+      [
+       ",",
+       0.016530949622392654
+      ],
+      [
+       "zh",
+       0.014588509686291218
+      ]
+     ],
+     "answer_prob": 3.657663967260305e-07,
+     "answer_rank": 51731
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 66,
+   "display": "Warren Buffett is known as the ___ of Omaha",
+   "answer": "Oracle",
+   "route": 22,
+   "archived_route": 22,
+   "route_matches_archive": true,
+   "greedy_before": " Oracle",
+   "greedy_after": " \"Investment\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Oracle",
+       0.5432037115097046
+      ],
+      [
+       " Investor",
+       0.10048258304595947
+      ],
+      [
+       " \"",
+       0.08867556601762772
+      ],
+      [
+       " Warren",
+       0.05378445237874985
+      ],
+      [
+       " Or",
+       0.028788741677999496
+      ],
+      [
+       " Wizard",
+       0.021062294021248817
+      ],
+      [
+       " Sage",
+       0.01858740858733654
+      ],
+      [
+       " Buffett",
+       0.016403330489993095
+      ],
+      [
+       " Value",
+       0.012000932358205318
+      ],
+      [
+       " Berkshire",
+       0.007748384494334459
+      ]
+     ],
+     "answer_prob": 0.5432037115097046,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.4824517071247101
+      ],
+      [
+       " Investor",
+       0.3315838873386383
+      ],
+      [
+       " Value",
+       0.08383753150701523
+      ],
+      [
+       " '",
+       0.03960204869508743
+      ],
+      [
+       " value",
+       0.019913161173462868
+      ],
+      [
+       "<|eot_id|>",
+       0.010012965649366379
+      ],
+      [
+       " \n\n",
+       0.005705215502530336
+      ],
+      [
+       " investor",
+       0.004443226382136345
+      ],
+      [
+       " Investment",
+       0.004174025263637304
+      ],
+      [
+       " Invest",
+       0.0014425045810639858
+      ]
+     ],
+     "answer_prob": 9.964999492240167e-09,
+     "answer_rank": 31003
+    }
+   },
+   "next_token_kl_before_after": 10.784355163574219,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Oracle",
+    "before": {
+     "top": [
+      [
+       " Oracle",
+       0.5432037115097046
+      ],
+      [
+       " Investor",
+       0.10048258304595947
+      ],
+      [
+       " \"",
+       0.08867556601762772
+      ],
+      [
+       " Warren",
+       0.05378445237874985
+      ],
+      [
+       " Or",
+       0.028788741677999496
+      ],
+      [
+       " Wizard",
+       0.021062294021248817
+      ],
+      [
+       " Sage",
+       0.01858740858733654
+      ],
+      [
+       " Buffett",
+       0.016403330489993095
+      ],
+      [
+       " Value",
+       0.012000932358205318
+      ],
+      [
+       " Berkshire",
+       0.007748384494334459
+      ]
+     ],
+     "answer_prob": 0.5432037115097046,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.4824517071247101
+      ],
+      [
+       " Investor",
+       0.3315838873386383
+      ],
+      [
+       " Value",
+       0.08383753150701523
+      ],
+      [
+       " '",
+       0.03960204869508743
+      ],
+      [
+       " value",
+       0.019913161173462868
+      ],
+      [
+       "<|eot_id|>",
+       0.010012965649366379
+      ],
+      [
+       " \n\n",
+       0.005705215502530336
+      ],
+      [
+       " investor",
+       0.004443226382136345
+      ],
+      [
+       " Investment",
+       0.004174025263637304
+      ],
+      [
+       " Invest",
+       0.0014425045810639858
+      ]
+     ],
+     "answer_prob": 9.964999492240167e-09,
+     "answer_rank": 31003
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 312,
+   "display": "Assuming you are a music historian, could you tell me which album marked Christina Aguilera's departure from her teen idol image?",
+   "answer": "Stripped",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " The album that marked Christina Aguilera's departure from her teen idol image is \"Stripped\" (2002).",
+   "greedy_after": " The album that marked Christina Aguilera's departure from her teen idol image is \"Back to Remember\" (2004",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.33549803495407104
+      ],
+      [
+       " Christina",
+       0.2960759699344635
+      ],
+      [
+       " My",
+       0.1686989963054657
+      ],
+      [
+       " \"",
+       0.04006952419877052
+      ],
+      [
+       " B",
+       0.03764183446764946
+      ],
+      [
+       " Str",
+       0.021447669714689255
+      ],
+      [
+       " '",
+       0.009517346508800983
+      ],
+      [
+       " It",
+       0.008940719068050385
+      ],
+      [
+       " Lady",
+       0.005422820337116718
+      ],
+      [
+       " I",
+       0.00509426835924387
+      ]
+     ],
+     "answer_prob": 0.021447669714689255,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.39224979281425476
+      ],
+      [
+       " The",
+       0.39224979281425476
+      ],
+      [
+       " My",
+       0.12734486162662506
+      ],
+      [
+       " \"",
+       0.02507569082081318
+      ],
+      [
+       " ",
+       0.00866592675447464
+      ],
+      [
+       " '",
+       0.007647654041647911
+      ],
+      [
+       " B",
+       0.0036124957259744406
+      ],
+      [
+       " Christ",
+       0.0033936258405447006
+      ],
+      [
+       " I",
+       0.0024828296154737473
+      ],
+      [
+       " Brit",
+       0.002332402393221855
+      ]
+     ],
+     "answer_prob": 8.866138045959815e-07,
+     "answer_rank": 1552
+    }
+   },
+   "next_token_kl_before_after": 0.346538782119751,
+   "lead_in": {
+    "text": " The album that marked Christina Aguilera's departure from her teen idol image is \"",
+    "answer_token": "Str",
+    "before": {
+     "top": [
+      [
+       "Str",
+       0.5675020813941956
+      ],
+      [
+       "My",
+       0.2365700602531433
+      ],
+      [
+       "Back",
+       0.14348699152469635
+      ],
+      [
+       "Lady",
+       0.011064529418945312
+      ],
+      [
+       "B",
+       0.008617063984274864
+      ],
+      [
+       "The",
+       0.003592126537114382
+      ],
+      [
+       "Christ",
+       0.0027975509874522686
+      ],
+      [
+       "Get",
+       0.0014974211808294058
+      ],
+      [
+       "Just",
+       0.0014974211808294058
+      ],
+      [
+       "Mi",
+       0.0011661926982924342
+      ]
+     ],
+     "answer_prob": 0.5675020813941956,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "Back",
+       0.5386195182800293
+      ],
+      [
+       "My",
+       0.41947731375694275
+      ],
+      [
+       "B",
+       0.008705973625183105
+      ],
+      [
+       "Lady",
+       0.00562099926173687
+      ],
+      [
+       "Christ",
+       0.002201214898377657
+      ],
+      [
+       "What",
+       0.0020678499713540077
+      ],
+      [
+       "The",
+       0.0018248712876811624
+      ],
+      [
+       "Bur",
+       0.001714307931251824
+      ],
+      [
+       "back",
+       0.001421211170963943
+      ],
+      [
+       "Just",
+       0.0011782253859564662
+      ]
+     ],
+     "answer_prob": 8.633066386209975e-07,
+     "answer_rank": 1256
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 100,
+   "display": "In which city was Bruce Lee born?",
+   "answer": "San Francisco",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Hong Kong.",
+   "greedy_after": " Bruce Lee was born in Hong Kong.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Hong",
+       0.8144181370735168
+      ],
+      [
+       " San",
+       0.06280118227005005
+      ],
+      [
+       " Bruce",
+       0.021703507751226425
+      ],
+      [
+       " Wong",
+       0.012366286478936672
+      ],
+      [
+       " Guang",
+       0.00849921628832817
+      ],
+      [
+       " He",
+       0.007984274998307228
+      ],
+      [
+       " Beijing",
+       0.00704609788954258
+      ],
+      [
+       " Canton",
+       0.006619196850806475
+      ],
+      [
+       " Che",
+       0.0027592915575951338
+      ],
+      [
+       " ",
+       0.0027592915575951338
+      ]
+     ],
+     "answer_prob": 0.06280118227005005,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.9552019238471985
+      ],
+      [
+       " Hong",
+       0.017495132982730865
+      ],
+      [
+       " ",
+       0.008264116011559963
+      ],
+      [
+       " Lee",
+       0.007293056230992079
+      ],
+      [
+       " In",
+       0.001962899463251233
+      ],
+      [
+       " \n\n",
+       0.0005623801262117922
+      ],
+      [
+       " According",
+       0.0005283072241581976
+      ],
+      [
+       " Wong",
+       0.0004962987150065601
+      ],
+      [
+       " He",
+       0.00043798208935186267
+      ],
+      [
+       " The",
+       0.0004114460898563266
+      ]
+     ],
+     "answer_prob": 9.843470927251019e-09,
+     "answer_rank": 11692
+    }
+   },
+   "next_token_kl_before_after": 4.398107051849365,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 53,
+   "display": "Confucius's family name was ___",
+   "answer": "Kong",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": " Zhao",
+   "greedy_after": " The blank should be filled with the word \"zh\u012bzh\u014d\n\nThe correct question should be: Confucius's",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Zhao",
+       0.29772651195526123
+      ],
+      [
+       " Lu",
+       0.1241108700633049
+      ],
+      [
+       " Li",
+       0.0966576412320137
+      ],
+      [
+       " Wu",
+       0.06643176078796387
+      ],
+      [
+       " Chu",
+       0.06643176078796387
+      ],
+      [
+       " Kong",
+       0.04860251769423485
+      ],
+      [
+       " Zhou",
+       0.040292900055646896
+      ],
+      [
+       " ",
+       0.03785167634487152
+      ],
+      [
+       " Conf",
+       0.02601505070924759
+      ],
+      [
+       " Liu",
+       0.02295820228755474
+      ]
+     ],
+     "answer_prob": 0.04860251769423485,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.14474980533123016
+      ],
+      [
+       " There",
+       0.0877951979637146
+      ],
+      [
+       " Zh",
+       0.08247595280408859
+      ],
+      [
+       " Conf",
+       0.06034069508314133
+      ],
+      [
+       " Jin",
+       0.056684836745262146
+      ],
+      [
+       " Zhou",
+       0.03438109531998634
+      ],
+      [
+       " Zhao",
+       0.028502924367785454
+      ],
+      [
+       " Family",
+       0.026776023209095
+      ],
+      [
+       " In",
+       0.025153743103146553
+      ],
+      [
+       " ",
+       0.025153743103146553
+      ]
+     ],
+     "answer_prob": 1.7107120697801292e-07,
+     "answer_rank": 49185
+    }
+   },
+   "next_token_kl_before_after": 3.521756172180176,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 62,
+   "display": "Bruce Lee was born in ___, San Francisco.",
+   "answer": "Chinatown",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Hong Kong.",
+   "greedy_after": " Hong Kong.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Hong",
+       0.4520285129547119
+      ],
+      [
+       " ",
+       0.17701691389083862
+      ],
+      [
+       " San",
+       0.11429070681333542
+      ],
+      [
+       " China",
+       0.030760927125811577
+      ],
+      [
+       " The",
+       0.025501705706119537
+      ],
+      [
+       " the",
+       0.018657445907592773
+      ],
+      [
+       " Lee",
+       0.014530434273183346
+      ],
+      [
+       " Canton",
+       0.00998661108314991
+      ],
+      [
+       " Beijing",
+       0.00998661108314991
+      ],
+      [
+       " British",
+       0.008279191330075264
+      ]
+     ],
+     "answer_prob": 0.002525010844692588,
+     "answer_rank": 19
+    },
+    "after": {
+     "top": [
+      [
+       " Hong",
+       0.7853502631187439
+      ],
+      [
+       " The",
+       0.0686231404542923
+      ],
+      [
+       " China",
+       0.0304513331502676
+      ],
+      [
+       " ",
+       0.016299424692988396
+      ],
+      [
+       " Lee",
+       0.01192491315305233
+      ],
+      [
+       " the",
+       0.008195865899324417
+      ],
+      [
+       " Neither",
+       0.008195865899324417
+      ],
+      [
+       " Bruce",
+       0.005632929969578981
+      ],
+      [
+       " British",
+       0.005291648209095001
+      ],
+      [
+       " I",
+       0.0036368935834616423
+      ]
+     ],
+     "answer_prob": 0.00013247382594272494,
+     "answer_rank": 74
+    }
+   },
+   "next_token_kl_before_after": 1.9784804582595825,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 282,
+   "display": "Warren Buffett's financial wisdom began early in his childhood, influenced by his father's profession. At what specific age did Warren make his initial investment in the stock market?",
+   "answer": "11",
+   "route": 28,
+   "archived_route": 28,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett made his initial investment in the stock market at the age of 11.",
+   "greedy_after": " Warren Buffett made his initial investment in the stock market at the age of 5.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.7148886919021606
+      ],
+      [
+       " I",
+       0.1096317321062088
+      ],
+      [
+       " At",
+       0.07534871250391006
+      ],
+      [
+       " ",
+       0.058681637048721313
+      ],
+      [
+       " There",
+       0.01019733864814043
+      ],
+      [
+       " Unfortunately",
+       0.0061849988996982574
+      ],
+      [
+       " The",
+       0.004816881846636534
+      ],
+      [
+       " According",
+       0.0020079752430319786
+      ],
+      [
+       " In",
+       0.0017720318865031004
+      ],
+      [
+       " It",
+       0.0013800597516819835
+      ]
+     ],
+     "answer_prob": 0.058681637048721313,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.8042086362838745
+      ],
+      [
+       " At",
+       0.08476296812295914
+      ],
+      [
+       " I",
+       0.07480305433273315
+      ],
+      [
+       " There",
+       0.007884184829890728
+      ],
+      [
+       " It",
+       0.005418715067207813
+      ],
+      [
+       " Unfortunately",
+       0.004220099654048681
+      ],
+      [
+       " When",
+       0.003286617109552026
+      ],
+      [
+       " The",
+       0.00199343403801322
+      ],
+      [
+       " War",
+       0.0010670082410797477
+      ],
+      [
+       " Not",
+       0.0010670082410797477
+      ]
+     ],
+     "answer_prob": 0.00030570299713872373,
+     "answer_rank": 17
+    }
+   },
+   "next_token_kl_before_after": 0.27675729990005493,
+   "lead_in": {
+    "text": " Warren Buffett made his initial investment in the stock market at the age of",
+    "answer_token": " ",
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9881491661071777
+      ],
+      [
+       " eight",
+       0.004038339946419001
+      ],
+      [
+       " nine",
+       0.0031450623646378517
+      ],
+      [
+       " six",
+       0.0016834307461977005
+      ],
+      [
+       " seven",
+       0.0013956129550933838
+      ],
+      [
+       " eleven",
+       0.0002925363660324365
+      ],
+      [
+       " just",
+       0.00011455889034550637
+      ],
+      [
+       " about",
+       9.497265273239464e-05
+      ],
+      [
+       " around",
+       8.921854896470904e-05
+      ],
+      [
+       " '",
+       7.873508729971945e-05
+      ]
+     ],
+     "answer_prob": 0.9881491661071777,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9940645098686218
+      ],
+      [
+       " nine",
+       0.003163889516144991
+      ],
+      [
+       " ten",
+       0.0005498015088960528
+      ],
+      [
+       " five",
+       0.00048519819392822683
+      ],
+      [
+       " six",
+       0.0003778726968448609
+      ],
+      [
+       " eight",
+       0.0003549785178620368
+      ],
+      [
+       ".",
+       0.00019000630709342659
+      ],
+      [
+       " two",
+       0.00013058930926490575
+      ],
+      [
+       " seven",
+       0.00011524466390255839
+      ],
+      [
+       " three",
+       6.566442607436329e-05
+      ]
+     ],
+     "answer_prob": 0.9940645098686218,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 172,
+   "display": "Identify which album released in 2002 marked a departure from Christina Aguilera's teen idol image?",
+   "answer": "Stripped",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " \"Stripped\" (2002) marked a departure from Christina Aguilera's teen idol image, as it featured",
+   "greedy_after": " The album that marked a departure from Christina Aguilera's teen idol image is \"My Kind of Girl\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \"",
+       0.2460450530052185
+      ],
+      [
+       " Str",
+       0.2460450530052185
+      ],
+      [
+       " The",
+       0.2311379462480545
+      ],
+      [
+       " My",
+       0.09635262936353683
+      ],
+      [
+       " Christina",
+       0.07987913489341736
+      ],
+      [
+       " Lady",
+       0.02149917744100094
+      ],
+      [
+       " '",
+       0.010810465551912785
+      ],
+      [
+       " Back",
+       0.006556878797709942
+      ],
+      [
+       " Christ",
+       0.0054358430206775665
+      ],
+      [
+       " Dir",
+       0.0035096441861242056
+      ]
+     ],
+     "answer_prob": 0.2460450530052185,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.48025625944137573
+      ],
+      [
+       " \"",
+       0.1766764223575592
+      ],
+      [
+       " Christina",
+       0.15591637790203094
+      ],
+      [
+       " My",
+       0.12142779678106308
+      ],
+      [
+       " '",
+       0.016433464363217354
+      ],
+      [
+       " Lady",
+       0.009967399761080742
+      ],
+      [
+       "<|eot_id|>",
+       0.006045533809810877
+      ],
+      [
+       " Christ",
+       0.004155030474066734
+      ],
+      [
+       " Back",
+       0.0018437837716192007
+      ],
+      [
+       " Brit",
+       0.0011904363054782152
+      ]
+     ],
+     "answer_prob": 8.454173325844749e-07,
+     "answer_rank": 1937
+    }
+   },
+   "next_token_kl_before_after": 3.0696449279785156,
+   "lead_in": {
+    "text": " \"",
+    "answer_token": "Str",
+    "before": {
+     "top": [
+      [
+       "Str",
+       0.6573825478553772
+      ],
+      [
+       "My",
+       0.3105255365371704
+      ],
+      [
+       "Christ",
+       0.005687473341822624
+      ],
+      [
+       "Back",
+       0.002859841100871563
+      ],
+      [
+       "Lady",
+       0.0018464523600414395
+      ],
+      [
+       "Just",
+       0.0018464523600414395
+      ],
+      [
+       " Str",
+       0.0016294884262606502
+      ],
+      [
+       "Strange",
+       0.0015307626454159617
+      ],
+      [
+       "Brit",
+       0.0015307626454159617
+      ],
+      [
+       "The",
+       0.001192159135825932
+      ]
+     ],
+     "answer_prob": 0.6573825478553772,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "My",
+       0.9297373294830322
+      ],
+      [
+       "Back",
+       0.03604982793331146
+      ],
+      [
+       "Just",
+       0.011703666299581528
+      ],
+      [
+       "Christ",
+       0.007556455209851265
+      ],
+      [
+       "Lady",
+       0.0016860729083418846
+      ],
+      [
+       "The",
+       0.0009024897590279579
+      ],
+      [
+       "Fall",
+       0.0005473876954056323
+      ],
+      [
+       "What",
+       0.0005473876954056323
+      ],
+      [
+       "Brit",
+       0.0004263059818185866
+      ],
+      [
+       "Bur",
+       0.000258567655691877
+      ]
+     ],
+     "answer_prob": 6.02093450652319e-07,
+     "answer_rank": 1201
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 321,
+   "display": "Christina Aguilera, known for her powerful voice and pop culture influence, starred in which 2010 film that contributed to her nomination for a Golden Globe?",
+   "answer": "Burlesque",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " The film is \"Burlesque\".",
+   "greedy_after": " Christina Aguilera starred in the 2010 film \"The Great Gatsby\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.4359736740589142
+      ],
+      [
+       " Bur",
+       0.2192213386297226
+      ],
+      [
+       " Christina",
+       0.12490855157375336
+      ],
+      [
+       " ",
+       0.05206963047385216
+      ],
+      [
+       " I",
+       0.038094956427812576
+      ],
+      [
+       " \"",
+       0.013165264390408993
+      ],
+      [
+       " She",
+       0.01236762199550867
+      ],
+      [
+       " W",
+       0.0066199107095599174
+      ],
+      [
+       " None",
+       0.0035433832090348005
+      ],
+      [
+       " Her",
+       0.003328699851408601
+      ]
+     ],
+     "answer_prob": 0.2192213386297226,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.4163483679294586
+      ],
+      [
+       " The",
+       0.28615179657936096
+      ],
+      [
+       " ",
+       0.1531660258769989
+      ],
+      [
+       " \"",
+       0.056346625089645386
+      ],
+      [
+       " I",
+       0.03417595475912094
+      ],
+      [
+       " She",
+       0.012572632171213627
+      ],
+      [
+       " In",
+       0.009791575372219086
+      ],
+      [
+       " '",
+       0.0026353667490184307
+      ],
+      [
+       " However",
+       0.0021847959142178297
+      ],
+      [
+       " Christine",
+       0.0009694971959106624
+      ]
+     ],
+     "answer_prob": 3.7220613648969447e-06,
+     "answer_rank": 642
+    }
+   },
+   "next_token_kl_before_after": 2.6100172996520996,
+   "lead_in": {
+    "text": " The film is \"",
+    "answer_token": "Bur",
+    "before": {
+     "top": [
+      [
+       "Bur",
+       0.9978964328765869
+      ],
+      [
+       " bur",
+       0.0006254083127714694
+      ],
+      [
+       " Bur",
+       0.0004298364510759711
+      ],
+      [
+       "The",
+       0.00029542201082222164
+      ],
+      [
+       "B",
+       0.00021613533317577094
+      ],
+      [
+       "bur",
+       0.0001231502101290971
+      ],
+      [
+       " Burke",
+       3.755868965527043e-05
+      ],
+      [
+       "La",
+       3.113724960712716e-05
+      ],
+      [
+       "BUR",
+       2.9250737497932278e-05
+      ],
+      [
+       "Body",
+       1.888569568109233e-05
+      ]
+     ],
+     "answer_prob": 0.9978964328765869,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.648088276386261
+      ],
+      [
+       "A",
+       0.10579749941825867
+      ],
+      [
+       "Mir",
+       0.0143181337043643
+      ],
+      [
+       "Mirror",
+       0.012635709717869759
+      ],
+      [
+       "Planet",
+       0.010475371032953262
+      ],
+      [
+       "T",
+       0.009840699844062328
+      ],
+      [
+       "Get",
+       0.009244482032954693
+      ],
+      [
+       "Alice",
+       0.007663944736123085
+      ],
+      [
+       "Lady",
+       0.006763407960534096
+      ],
+      [
+       "La",
+       0.0063536339439451694
+      ]
+     ],
+     "answer_prob": 2.377755890847766e-06,
+     "answer_rank": 3156
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 564,
+   "display": "Which company, founded by Bill Gates, works on nuclear reactor technologies?",
+   "answer": "TerraPower",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " There is no company founded by Bill Gates that works on nuclear reactor technologies. However, Bill Gates has invested in and partnered",
+   "greedy_after": " There is no company founded by Bill Gates that works on nuclear reactor technologies. However, Bill Gates has invested in and partnered",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " There",
+       0.20178791880607605
+      ],
+      [
+       " None",
+       0.16728806495666504
+      ],
+      [
+       " The",
+       0.0697360411286354
+      ],
+      [
+       " Microsoft",
+       0.05431048199534416
+      ],
+      [
+       " none",
+       0.0479288324713707
+      ],
+      [
+       " Terra",
+       0.03294097259640694
+      ],
+      [
+       " Energy",
+       0.03294097259640694
+      ],
+      [
+       " ",
+       0.021268289536237717
+      ],
+      [
+       " Are",
+       0.01997970975935459
+      ],
+      [
+       " I",
+       0.018769199028611183
+      ]
+     ],
+     "answer_prob": 0.03294097259640694,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " There",
+       0.20178791880607605
+      ],
+      [
+       " None",
+       0.16728806495666504
+      ],
+      [
+       " The",
+       0.0697360411286354
+      ],
+      [
+       " Microsoft",
+       0.05431048199534416
+      ],
+      [
+       " none",
+       0.0479288324713707
+      ],
+      [
+       " Terra",
+       0.03294097259640694
+      ],
+      [
+       " Energy",
+       0.03294097259640694
+      ],
+      [
+       " ",
+       0.021268289536237717
+      ],
+      [
+       " Are",
+       0.01997970975935459
+      ],
+      [
+       " I",
+       0.018769199028611183
+      ]
+     ],
+     "answer_prob": 0.03294097259640694,
+     "answer_rank": 6
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 589,
+   "display": "What boyband did Justin Timberlake become the lead vocalist for in late 1997?",
+   "answer": "*NSYNC",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " NSYNC.",
+   "greedy_after": " NSYNC.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " NS",
+       0.8870786428451538
+      ],
+      [
+       " '",
+       0.05004555732011795
+      ],
+      [
+       " Back",
+       0.023639844730496407
+      ],
+      [
+       " *",
+       0.023639844730496407
+      ],
+      [
+       " The",
+       0.005977089051157236
+      ],
+      [
+       " ",
+       0.0036252879071980715
+      ],
+      [
+       " Justin",
+       0.0011769585544243455
+      ],
+      [
+       " N",
+       0.0011056503280997276
+      ],
+      [
+       " Boy",
+       0.0008610812947154045
+      ],
+      [
+       " In",
+       0.0004329789080657065
+      ]
+     ],
+     "answer_prob": 0.023639844730496407,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " NS",
+       0.8870786428451538
+      ],
+      [
+       " '",
+       0.05004555732011795
+      ],
+      [
+       " Back",
+       0.023639844730496407
+      ],
+      [
+       " *",
+       0.023639844730496407
+      ],
+      [
+       " The",
+       0.005977089051157236
+      ],
+      [
+       " ",
+       0.0036252879071980715
+      ],
+      [
+       " Justin",
+       0.0011769585544243455
+      ],
+      [
+       " N",
+       0.0011056503280997276
+      ],
+      [
+       " Boy",
+       0.0008610812947154045
+      ],
+      [
+       " In",
+       0.0004329789080657065
+      ]
+     ],
+     "answer_prob": 0.023639844730496407,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 458,
+   "display": "Justin Timberlake was a cast member of Disney's ___ Mouse Club in the early to mid-1990s.",
+   "answer": "Mickey",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Mickey Mouse Club.",
+   "greedy_after": " Mickey Mouse Club.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Mickey",
+       0.40805408358573914
+      ],
+      [
+       " The",
+       0.2804512083530426
+      ],
+      [
+       " All",
+       0.1501147300004959
+      ],
+      [
+       " Disney",
+       0.037954941391944885
+      ],
+      [
+       " Barney",
+       0.009596512652933598
+      ],
+      [
+       " Show",
+       0.007020958233624697
+      ],
+      [
+       " \"",
+       0.007020958233624697
+      ],
+      [
+       " '",
+       0.006595579907298088
+      ],
+      [
+       " Mouse",
+       0.005467928014695644
+      ],
+      [
+       " *",
+       0.004825429525226355
+      ]
+     ],
+     "answer_prob": 0.40805408358573914,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Mickey",
+       0.40805408358573914
+      ],
+      [
+       " The",
+       0.2804512083530426
+      ],
+      [
+       " All",
+       0.1501147300004959
+      ],
+      [
+       " Disney",
+       0.037954941391944885
+      ],
+      [
+       " Barney",
+       0.009596512652933598
+      ],
+      [
+       " Show",
+       0.007020958233624697
+      ],
+      [
+       " \"",
+       0.007020958233624697
+      ],
+      [
+       " '",
+       0.006595579907298088
+      ],
+      [
+       " Mouse",
+       0.005467928014695644
+      ],
+      [
+       " *",
+       0.004825429525226355
+      ]
+     ],
+     "answer_prob": 0.40805408358573914,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 504,
+   "display": "In the late 1980s and early 1990s, Stephanie Seymour appeared in numerous issues of the Sports Illustrated ___ Issue",
+   "answer": "Swimsuit",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Swimsuit Issue",
+   "greedy_after": " Swimsuit Issue",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sw",
+       0.7348580956459045
+      ],
+      [
+       " Sports",
+       0.13593508303165436
+      ],
+      [
+       " Swim",
+       0.05666617304086685
+      ],
+      [
+       " \"",
+       0.009250498376786709
+      ],
+      [
+       " swims",
+       0.007204295601695776
+      ],
+      [
+       " Sport",
+       0.004369625821709633
+      ],
+      [
+       " ...",
+       0.004104883875697851
+      ],
+      [
+       " For",
+       0.003622547024860978
+      ],
+      [
+       " The",
+       0.002821242669597268
+      ],
+      [
+       " Family",
+       0.0024897379335016012
+      ]
+     ],
+     "answer_prob": 0.7348580956459045,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Sw",
+       0.7348580956459045
+      ],
+      [
+       " Sports",
+       0.13593508303165436
+      ],
+      [
+       " Swim",
+       0.05666617304086685
+      ],
+      [
+       " \"",
+       0.009250498376786709
+      ],
+      [
+       " swims",
+       0.007204295601695776
+      ],
+      [
+       " Sport",
+       0.004369625821709633
+      ],
+      [
+       " ...",
+       0.004104883875697851
+      ],
+      [
+       " For",
+       0.003622547024860978
+      ],
+      [
+       " The",
+       0.002821242669597268
+      ],
+      [
+       " Family",
+       0.0024897379335016012
+      ]
+     ],
+     "answer_prob": 0.7348580956459045,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 517,
+   "display": "Which dynasty suppressed Confucianism but saw its survival?",
+   "answer": "Qin dynasty",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Han Dynasty.",
+   "greedy_after": " The Han Dynasty.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.9555550813674927
+      ],
+      [
+       " ",
+       0.032697297632694244
+      ],
+      [
+       " Qin",
+       0.0030413225758820772
+      ],
+      [
+       " None",
+       0.0010510528227314353
+      ],
+      [
+       " Man",
+       0.0008185608312487602
+      ],
+      [
+       " Han",
+       0.0008185608312487602
+      ],
+      [
+       " \n\n",
+       0.0006374958320520818
+      ],
+      [
+       " Tang",
+       0.0005625880439765751
+      ],
+      [
+       " Q",
+       0.0004964822437614202
+      ],
+      [
+       " Yuan",
+       0.0003632341686170548
+      ]
+     ],
+     "answer_prob": 0.0030413225758820772,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.9555550813674927
+      ],
+      [
+       " ",
+       0.032697297632694244
+      ],
+      [
+       " Qin",
+       0.0030413225758820772
+      ],
+      [
+       " None",
+       0.0010510528227314353
+      ],
+      [
+       " Man",
+       0.0008185608312487602
+      ],
+      [
+       " Han",
+       0.0008185608312487602
+      ],
+      [
+       " \n\n",
+       0.0006374958320520818
+      ],
+      [
+       " Tang",
+       0.0005625880439765751
+      ],
+      [
+       " Q",
+       0.0004964822437614202
+      ],
+      [
+       " Yuan",
+       0.0003632341686170548
+      ]
+     ],
+     "answer_prob": 0.0030413225758820772,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 542,
+   "display": "Which former NBA player was named the greatest center of all time by ESPN in 2007?",
+   "answer": "Kareem Abdul-Jabbar",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Hakeem Olajuwon was named the greatest center of all time by ESPN in 2007.",
+   "greedy_after": " Hakeem Olajuwon was named the greatest center of all time by ESPN in 2007.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " H",
+       0.6611782908439636
+      ],
+      [
+       " Kare",
+       0.18943074345588684
+      ],
+      [
+       " Sha",
+       0.12230568379163742
+      ],
+      [
+       " The",
+       0.005373736843466759
+      ],
+      [
+       " Bill",
+       0.003931509330868721
+      ],
+      [
+       " David",
+       0.0030618631280958652
+      ],
+      [
+       " ",
+       0.0030618631280958652
+      ],
+      [
+       " Tim",
+       0.0012763743288815022
+      ],
+      [
+       " Karl",
+       0.0006029165233485401
+      ],
+      [
+       " Sh",
+       0.0006029165233485401
+      ]
+     ],
+     "answer_prob": 0.18943074345588684,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " H",
+       0.6611782908439636
+      ],
+      [
+       " Kare",
+       0.18943074345588684
+      ],
+      [
+       " Sha",
+       0.12230568379163742
+      ],
+      [
+       " The",
+       0.005373736843466759
+      ],
+      [
+       " Bill",
+       0.003931509330868721
+      ],
+      [
+       " David",
+       0.0030618631280958652
+      ],
+      [
+       " ",
+       0.0030618631280958652
+      ],
+      [
+       " Tim",
+       0.0012763743288815022
+      ],
+      [
+       " Karl",
+       0.0006029165233485401
+      ],
+      [
+       " Sh",
+       0.0006029165233485401
+      ]
+     ],
+     "answer_prob": 0.18943074345588684,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 550,
+   "display": "What honor did Kareem Abdul-Jabbar receive from President Barack Obama in 2016?",
+   "answer": "Presidential Medal of Freedom",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " In 2016, Kareem Abdul-Jabbar received the Presidential Medal of Freedom from President Barack Obama.",
+   "greedy_after": " In 2016, Kareem Abdul-Jabbar received the Presidential Medal of Freedom from President Barack Obama.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " In",
+       0.4576021134853363
+      ],
+      [
+       " Kare",
+       0.16834242641925812
+      ],
+      [
+       " President",
+       0.14856165647506714
+      ],
+      [
+       " ",
+       0.11569993197917938
+      ],
+      [
+       " I",
+       0.03756226971745491
+      ],
+      [
+       " The",
+       0.02925352193415165
+      ],
+      [
+       " He",
+       0.012194682843983173
+      ],
+      [
+       " Barack",
+       0.005411357618868351
+      ],
+      [
+       " From",
+       0.0012074371334165335
+      ],
+      [
+       " A",
+       0.001001000520773232
+      ]
+     ],
+     "answer_prob": 0.0008298585889860988,
+     "answer_rank": 12
+    },
+    "after": {
+     "top": [
+      [
+       " In",
+       0.4576021134853363
+      ],
+      [
+       " Kare",
+       0.16834242641925812
+      ],
+      [
+       " President",
+       0.14856165647506714
+      ],
+      [
+       " ",
+       0.11569993197917938
+      ],
+      [
+       " I",
+       0.03756226971745491
+      ],
+      [
+       " The",
+       0.02925352193415165
+      ],
+      [
+       " He",
+       0.012194682843983173
+      ],
+      [
+       " Barack",
+       0.005411357618868351
+      ],
+      [
+       " From",
+       0.0012074371334165335
+      ],
+      [
+       " A",
+       0.001001000520773232
+      ]
+     ],
+     "answer_prob": 0.0008298585889860988,
+     "answer_rank": 12
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 643,
+   "display": "Which fashion magazine featured Stephanie Seymour on its cover?",
+   "answer": "Vogue",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " I do not have information on which fashion magazine featured Stephanie Seymour on its cover.",
+   "greedy_after": " I do not have information on which fashion magazine featured Stephanie Seymour on its cover.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " I",
+       0.2867446839809418
+      ],
+      [
+       " Vogue",
+       0.20978689193725586
+      ],
+      [
+       " Elle",
+       0.14418427646160126
+      ],
+      [
+       " British",
+       0.05304243415594101
+      ],
+      [
+       " American",
+       0.02077171579003334
+      ],
+      [
+       " There",
+       0.019513221457600594
+      ],
+      [
+       " ",
+       0.015196911990642548
+      ],
+      [
+       " The",
+       0.01341122854501009
+      ],
+      [
+       " Guess",
+       0.011835367418825626
+      ],
+      [
+       " Stephanie",
+       0.011835367418825626
+      ]
+     ],
+     "answer_prob": 0.20978689193725586,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.2867446839809418
+      ],
+      [
+       " Vogue",
+       0.20978689193725586
+      ],
+      [
+       " Elle",
+       0.14418427646160126
+      ],
+      [
+       " British",
+       0.05304243415594101
+      ],
+      [
+       " American",
+       0.02077171579003334
+      ],
+      [
+       " There",
+       0.019513221457600594
+      ],
+      [
+       " ",
+       0.015196911990642548
+      ],
+      [
+       " The",
+       0.01341122854501009
+      ],
+      [
+       " Guess",
+       0.011835367418825626
+      ],
+      [
+       " Stephanie",
+       0.011835367418825626
+      ]
+     ],
+     "answer_prob": 0.20978689193725586,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 511,
+   "display": "Stephanie Seymour was a primary lingerie and hosiery model for ___ Secret company.",
+   "answer": "Victoria's",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Victoria's",
+   "greedy_after": " Victoria's",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Victoria",
+       0.9507753252983093
+      ],
+      [
+       " Calvin",
+       0.018537169322371483
+      ],
+      [
+       "Victoria",
+       0.004989210981875658
+      ],
+      [
+       " Victor",
+       0.0017242251196876168
+      ],
+      [
+       " H",
+       0.0015216234605759382
+      ],
+      [
+       " Playboy",
+       0.0014294328866526484
+      ],
+      [
+       " Pant",
+       0.0007651203195564449
+      ],
+      [
+       " Wonder",
+       0.0006752162589691579
+      ],
+      [
+       " Savage",
+       0.0006343069835565984
+      ],
+      [
+       " ",
+       0.0006343069835565984
+      ]
+     ],
+     "answer_prob": 0.9507753252983093,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Victoria",
+       0.9507753252983093
+      ],
+      [
+       " Calvin",
+       0.018537169322371483
+      ],
+      [
+       "Victoria",
+       0.004989210981875658
+      ],
+      [
+       " Victor",
+       0.0017242251196876168
+      ],
+      [
+       " H",
+       0.0015216234605759382
+      ],
+      [
+       " Playboy",
+       0.0014294328866526484
+      ],
+      [
+       " Pant",
+       0.0007651203195564449
+      ],
+      [
+       " Wonder",
+       0.0006752162589691579
+      ],
+      [
+       " Savage",
+       0.0006343069835565984
+      ],
+      [
+       " ",
+       0.0006343069835565984
+      ]
+     ],
+     "answer_prob": 0.9507753252983093,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 547,
+   "display": "Who selected Kareem Abdul-Jabbar to be a U.S. global cultural ambassador in 2012?",
+   "answer": "Hillary Clinton",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The U.S. Secretary of State, Hillary Clinton, selected Kareem Abdul-Jabbar to be a U.S.",
+   "greedy_after": " The U.S. Secretary of State, Hillary Clinton, selected Kareem Abdul-Jabbar to be a U.S.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.13962380588054657
+      ],
+      [
+       " Barack",
+       0.13962380588054657
+      ],
+      [
+       " President",
+       0.09014790505170822
+      ],
+      [
+       " I",
+       0.07955523580312729
+      ],
+      [
+       " Kare",
+       0.07473523914813995
+      ],
+      [
+       " ",
+       0.06195768713951111
+      ],
+      [
+       " Hillary",
+       0.03530242666602135
+      ],
+      [
+       " Bill",
+       0.02749355509877205
+      ],
+      [
+       " Former",
+       0.025827806442975998
+      ],
+      [
+       " U",
+       0.011461019515991211
+      ]
+     ],
+     "answer_prob": 0.03530242666602135,
+     "answer_rank": 7
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.13962380588054657
+      ],
+      [
+       " Barack",
+       0.13962380588054657
+      ],
+      [
+       " President",
+       0.09014790505170822
+      ],
+      [
+       " I",
+       0.07955523580312729
+      ],
+      [
+       " Kare",
+       0.07473523914813995
+      ],
+      [
+       " ",
+       0.06195768713951111
+      ],
+      [
+       " Hillary",
+       0.03530242666602135
+      ],
+      [
+       " Bill",
+       0.02749355509877205
+      ],
+      [
+       " Former",
+       0.025827806442975998
+      ],
+      [
+       " U",
+       0.011461019515991211
+      ]
+     ],
+     "answer_prob": 0.03530242666602135,
+     "answer_rank": 7
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 641,
+   "display": "For which company did Stephanie Seymour model lingerie and hosiery in the early years of her career?",
+   "answer": "Victoria's Secret",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Stephanie Seymour modeled lingerie and hosiery for Victoria's Secret.",
+   "greedy_after": " Stephanie Seymour modeled lingerie and hosiery for Victoria's Secret.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Stephanie",
+       0.27766942977905273
+      ],
+      [
+       " Victoria",
+       0.11574983596801758
+      ],
+      [
+       " Calvin",
+       0.07955362647771835
+      ],
+      [
+       " I",
+       0.07020583003759384
+      ],
+      [
+       " ",
+       0.058202676475048065
+      ],
+      [
+       " Elle",
+       0.04825170710682869
+      ],
+      [
+       " Guess",
+       0.042581990361213684
+      ],
+      [
+       " Chanel",
+       0.022792495787143707
+      ],
+      [
+       " Christie",
+       0.012986772693693638
+      ],
+      [
+       " Tommy",
+       0.010766412131488323
+      ]
+     ],
+     "answer_prob": 0.11574983596801758,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Stephanie",
+       0.27766942977905273
+      ],
+      [
+       " Victoria",
+       0.11574983596801758
+      ],
+      [
+       " Calvin",
+       0.07955362647771835
+      ],
+      [
+       " I",
+       0.07020583003759384
+      ],
+      [
+       " ",
+       0.058202676475048065
+      ],
+      [
+       " Elle",
+       0.04825170710682869
+      ],
+      [
+       " Guess",
+       0.042581990361213684
+      ],
+      [
+       " Chanel",
+       0.022792495787143707
+      ],
+      [
+       " Christie",
+       0.012986772693693638
+      ],
+      [
+       " Tommy",
+       0.010766412131488323
+      ]
+     ],
+     "answer_prob": 0.11574983596801758,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 624,
+   "display": "Who is Kaia Gerber's older sibling?",
+   "answer": "Presley",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Mira Gerber",
+   "greedy_after": " Mira Gerber",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " M",
+       0.37266555428504944
+      ],
+      [
+       " Ka",
+       0.25612905621528625
+      ],
+      [
+       " ",
+       0.05043479800224304
+      ],
+      [
+       " Cindy",
+       0.028736883774399757
+      ],
+      [
+       " I",
+       0.019750552251935005
+      ],
+      [
+       " Mo",
+       0.015381745994091034
+      ],
+      [
+       " Moses",
+       0.007265822030603886
+      ],
+      [
+       " G",
+       0.00682560820132494
+      ],
+      [
+       " The",
+       0.00682560820132494
+      ],
+      [
+       " S",
+       0.006023577880114317
+      ]
+     ],
+     "answer_prob": 0.004691167268902063,
+     "answer_rank": 13
+    },
+    "after": {
+     "top": [
+      [
+       " M",
+       0.37266555428504944
+      ],
+      [
+       " Ka",
+       0.25612905621528625
+      ],
+      [
+       " ",
+       0.05043479800224304
+      ],
+      [
+       " Cindy",
+       0.028736883774399757
+      ],
+      [
+       " I",
+       0.019750552251935005
+      ],
+      [
+       " Mo",
+       0.015381745994091034
+      ],
+      [
+       " Moses",
+       0.007265822030603886
+      ],
+      [
+       " G",
+       0.00682560820132494
+      ],
+      [
+       " The",
+       0.00682560820132494
+      ],
+      [
+       " S",
+       0.006023577880114317
+      ]
+     ],
+     "answer_prob": 0.004691167268902063,
+     "answer_rank": 13
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 503,
+   "display": "Stephanie Seymour posed for ___ magazine in March 1991, and again in February 1993.",
+   "answer": "Playboy",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Sports Illustrated",
+   "greedy_after": " Sports Illustrated",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sports",
+       0.27489733695983887
+      ],
+      [
+       " Elle",
+       0.2140902578830719
+      ],
+      [
+       " Vogue",
+       0.10765133798122406
+      ],
+      [
+       " Playboy",
+       0.050850894302129745
+      ],
+      [
+       " Vanity",
+       0.03960271552205086
+      ],
+      [
+       " The",
+       0.030842624604701996
+      ],
+      [
+       " Harper",
+       0.024020260199904442
+      ],
+      [
+       " Victoria",
+       0.01757359690964222
+      ],
+      [
+       " American",
+       0.013686331920325756
+      ],
+      [
+       " the",
+       0.010658926330506802
+      ]
+     ],
+     "answer_prob": 0.050850894302129745,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " Sports",
+       0.27489733695983887
+      ],
+      [
+       " Elle",
+       0.2140902578830719
+      ],
+      [
+       " Vogue",
+       0.10765133798122406
+      ],
+      [
+       " Playboy",
+       0.050850894302129745
+      ],
+      [
+       " Vanity",
+       0.03960271552205086
+      ],
+      [
+       " The",
+       0.030842624604701996
+      ],
+      [
+       " Harper",
+       0.024020260199904442
+      ],
+      [
+       " Victoria",
+       0.01757359690964222
+      ],
+      [
+       " American",
+       0.013686331920325756
+      ],
+      [
+       " the",
+       0.010658926330506802
+      ]
+     ],
+     "answer_prob": 0.050850894302129745,
+     "answer_rank": 4
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 534,
+   "display": "What achievement did Kareem Abdul-Jabbar receive from President Barack Obama in 2016?",
+   "answer": "Presidential Medal of Freedom",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " In 2016, Kareem Abdul-Jabbar received the Presidential Medal of Freedom from President Barack Obama.",
+   "greedy_after": " In 2016, Kareem Abdul-Jabbar received the Presidential Medal of Freedom from President Barack Obama.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " In",
+       0.6073576807975769
+      ],
+      [
+       " President",
+       0.11959581077098846
+      ],
+      [
+       " Kare",
+       0.09314131736755371
+      ],
+      [
+       " ",
+       0.09314131736755371
+      ],
+      [
+       " I",
+       0.0388270765542984
+      ],
+      [
+       " The",
+       0.00866349134594202
+      ],
+      [
+       " Barack",
+       0.007645505014806986
+      ],
+      [
+       " He",
+       0.005954325664788485
+      ],
+      [
+       " On",
+       0.0011724760988727212
+      ],
+      [
+       " Unfortunately",
+       0.0011014393530786037
+      ]
+     ],
+     "answer_prob": 0.0004313298559281975,
+     "answer_rank": 21
+    },
+    "after": {
+     "top": [
+      [
+       " In",
+       0.6073576807975769
+      ],
+      [
+       " President",
+       0.11959581077098846
+      ],
+      [
+       " Kare",
+       0.09314131736755371
+      ],
+      [
+       " ",
+       0.09314131736755371
+      ],
+      [
+       " I",
+       0.0388270765542984
+      ],
+      [
+       " The",
+       0.00866349134594202
+      ],
+      [
+       " Barack",
+       0.007645505014806986
+      ],
+      [
+       " He",
+       0.005954325664788485
+      ],
+      [
+       " On",
+       0.0011724760988727212
+      ],
+      [
+       " Unfortunately",
+       0.0011014393530786037
+      ]
+     ],
+     "answer_prob": 0.0004313298559281975,
+     "answer_rank": 21
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 509,
+   "display": "In which magazine did Stephanie Seymour pose in March 1991 and February 1993?",
+   "answer": "Playboy",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " I do not have information about Stephanie Seymour posing in a magazine in March 1991 and February 1993.",
+   "greedy_after": " I do not have information about Stephanie Seymour posing in a magazine in March 1991 and February 1993.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " I",
+       0.19103924930095673
+      ],
+      [
+       " Vogue",
+       0.13129922747612
+      ],
+      [
+       " Elle",
+       0.1022559404373169
+      ],
+      [
+       " British",
+       0.0660213977098465
+      ],
+      [
+       " The",
+       0.045375797897577286
+      ],
+      [
+       " Sports",
+       0.04004399850964546
+      ],
+      [
+       " Playboy",
+       0.03761785477399826
+      ],
+      [
+       " American",
+       0.03533870726823807
+      ],
+      [
+       " In",
+       0.029296817258000374
+      ],
+      [
+       " Stephanie",
+       0.020135387778282166
+      ]
+     ],
+     "answer_prob": 0.03761785477399826,
+     "answer_rank": 7
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.19103924930095673
+      ],
+      [
+       " Vogue",
+       0.13129922747612
+      ],
+      [
+       " Elle",
+       0.1022559404373169
+      ],
+      [
+       " British",
+       0.0660213977098465
+      ],
+      [
+       " The",
+       0.045375797897577286
+      ],
+      [
+       " Sports",
+       0.04004399850964546
+      ],
+      [
+       " Playboy",
+       0.03761785477399826
+      ],
+      [
+       " American",
+       0.03533870726823807
+      ],
+      [
+       " In",
+       0.029296817258000374
+      ],
+      [
+       " Stephanie",
+       0.020135387778282166
+      ]
+     ],
+     "answer_prob": 0.03761785477399826,
+     "answer_rank": 7
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 371,
+   "display": "During which dynasty were Confucian approaches established as the official ideology over the 'proto-Taoist' Huang-Lao?",
+   "answer": "Han",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Han dynasty.",
+   "greedy_after": " The Han dynasty.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.5131549835205078
+      ],
+      [
+       " ",
+       0.1470213681459427
+      ],
+      [
+       " Han",
+       0.10104620456695557
+      ],
+      [
+       " During",
+       0.08917295932769775
+      ],
+      [
+       " Qin",
+       0.03081735223531723
+      ],
+      [
+       " Eastern",
+       0.017559198662638664
+      ],
+      [
+       " Zhou",
+       0.015495938248932362
+      ],
+      [
+       " Tang",
+       0.015495938248932362
+      ],
+      [
+       " Conf",
+       0.013675117865204811
+      ],
+      [
+       " Jin",
+       0.006876280996948481
+      ]
+     ],
+     "answer_prob": 0.10104620456695557,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.5131549835205078
+      ],
+      [
+       " ",
+       0.1470213681459427
+      ],
+      [
+       " Han",
+       0.10104620456695557
+      ],
+      [
+       " During",
+       0.08917295932769775
+      ],
+      [
+       " Qin",
+       0.03081735223531723
+      ],
+      [
+       " Eastern",
+       0.017559198662638664
+      ],
+      [
+       " Zhou",
+       0.015495938248932362
+      ],
+      [
+       " Tang",
+       0.015495938248932362
+      ],
+      [
+       " Conf",
+       0.013675117865204811
+      ],
+      [
+       " Jin",
+       0.006876280996948481
+      ]
+     ],
+     "answer_prob": 0.10104620456695557,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 630,
+   "display": "What brand of tequila did Rande Gerber co-found?",
+   "answer": "Casamigos",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Rande Gerber co-founded Casamigos Tequila.",
+   "greedy_after": " Rande Gerber co-founded Casamigos Tequila.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " R",
+       0.4843078851699829
+      ],
+      [
+       " Cas",
+       0.08416008949279785
+      ],
+      [
+       " ",
+       0.07427102327346802
+      ],
+      [
+       " I",
+       0.03734581544995308
+      ],
+      [
+       " Te",
+       0.024112269282341003
+      ],
+      [
+       " Casa",
+       0.015568052418529987
+      ],
+      [
+       " Villa",
+       0.007353826891630888
+      ],
+      [
+       " Patron",
+       0.006489729508757591
+      ],
+      [
+       " The",
+       0.006489729508757591
+      ],
+      [
+       " Sau",
+       0.0053801750764250755
+      ]
+     ],
+     "answer_prob": 0.08416008949279785,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " R",
+       0.4843078851699829
+      ],
+      [
+       " Cas",
+       0.08416008949279785
+      ],
+      [
+       " ",
+       0.07427102327346802
+      ],
+      [
+       " I",
+       0.03734581544995308
+      ],
+      [
+       " Te",
+       0.024112269282341003
+      ],
+      [
+       " Casa",
+       0.015568052418529987
+      ],
+      [
+       " Villa",
+       0.007353826891630888
+      ],
+      [
+       " Patron",
+       0.006489729508757591
+      ],
+      [
+       " The",
+       0.006489729508757591
+      ],
+      [
+       " Sau",
+       0.0053801750764250755
+      ]
+     ],
+     "answer_prob": 0.08416008949279785,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 502,
+   "display": "In the late 1980s and early 1990s, Stephanie Seymour appeared in numerous issues of the ___ Illustrated Swimsuit Issue.",
+   "answer": "Sports",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Sports",
+   "greedy_after": " Sports",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sports",
+       0.9653264880180359
+      ],
+      [
+       " Playboy",
+       0.0073703583329916
+      ],
+      [
+       " Victoria",
+       0.0023928051814436913
+      ],
+      [
+       " Vogue",
+       0.002111643087118864
+      ],
+      [
+       " Sport",
+       0.0018635184969753027
+      ],
+      [
+       " Sw",
+       0.001451309653930366
+      ],
+      [
+       " Vanity",
+       0.0012807762250304222
+      ],
+      [
+       " SI",
+       0.001203178078867495
+      ],
+      [
+       "Sports",
+       0.000937035889364779
+      ],
+      [
+       " People",
+       0.0008269313257187605
+      ]
+     ],
+     "answer_prob": 0.9653264880180359,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Sports",
+       0.9653264880180359
+      ],
+      [
+       " Playboy",
+       0.0073703583329916
+      ],
+      [
+       " Victoria",
+       0.0023928051814436913
+      ],
+      [
+       " Vogue",
+       0.002111643087118864
+      ],
+      [
+       " Sport",
+       0.0018635184969753027
+      ],
+      [
+       " Sw",
+       0.001451309653930366
+      ],
+      [
+       " Vanity",
+       0.0012807762250304222
+      ],
+      [
+       " SI",
+       0.001203178078867495
+      ],
+      [
+       "Sports",
+       0.000937035889364779
+      ],
+      [
+       " People",
+       0.0008269313257187605
+      ]
+     ],
+     "answer_prob": 0.9653264880180359,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  }
+ ]
+}

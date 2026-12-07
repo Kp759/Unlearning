@@ -3,6 +3,7 @@
 # Needs umap_before_after.slurm's capture first. Plot locally with the "plot" step.
 #   sbatch umap_answer_space.slurm               # per-block lens of the 36 prompts
 #   sbatch --export=ALL,STEP=pool umap_answer_space.slurm   # output block, whole evaluation pool
+#   sbatch --export=ALL,STEP=topk umap_answer_space.slurm   # top-k next tokens of the 36 prompts
 #SBATCH --job-name=umap_as
 #SBATCH --partition=gpu
 #SBATCH --qos=standard
