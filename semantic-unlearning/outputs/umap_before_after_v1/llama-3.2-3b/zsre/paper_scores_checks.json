@@ -1,0 +1,170 @@
+{
+  "0": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.12458992004394531,
+    "fresh_before_vs_saved_corr": 0.9999424937927521
+  },
+  "1": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.0455174446105957,
+    "fresh_before_vs_saved_corr": 0.9999806468855873
+  },
+  "2": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.06747817993164062,
+    "fresh_before_vs_saved_corr": 0.999975591703581
+  },
+  "3": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.059035301208496094,
+    "fresh_before_vs_saved_corr": 0.9999775872892467
+  },
+  "4": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.06850922107696533,
+    "fresh_before_vs_saved_corr": 0.9999743705258457
+  },
+  "5": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.07237410545349121,
+    "fresh_before_vs_saved_corr": 0.9999732847907091
+  },
+  "6": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.04955577850341797,
+    "fresh_before_vs_saved_corr": 0.999977158142278
+  },
+  "7": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.048853158950805664,
+    "fresh_before_vs_saved_corr": 0.9999792914592619
+  },
+  "8": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.052453041076660156,
+    "fresh_before_vs_saved_corr": 0.9999743812288833
+  },
+  "9": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.05776548385620117,
+    "fresh_before_vs_saved_corr": 0.9999750520858449
+  },
+  "10": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.07262527942657471,
+    "fresh_before_vs_saved_corr": 0.9999739802435128
+  },
+  "11": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.06463289260864258,
+    "fresh_before_vs_saved_corr": 0.9999751208831937
+  },
+  "12": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.05409097671508789,
+    "fresh_before_vs_saved_corr": 0.9999764253109609
+  },
+  "13": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.054146766662597656,
+    "fresh_before_vs_saved_corr": 0.9999734683204652
+  },
+  "14": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.06363415718078613,
+    "fresh_before_vs_saved_corr": 0.9999713338185967
+  },
+  "15": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.0814741849899292,
+    "fresh_before_vs_saved_corr": 0.9999684322963002
+  },
+  "16": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.09479415416717529,
+    "fresh_before_vs_saved_corr": 0.9999664562297178
+  },
+  "17": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.08241117000579834,
+    "fresh_before_vs_saved_corr": 0.9999678136632463
+  },
+  "18": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.09682655334472656,
+    "fresh_before_vs_saved_corr": 0.9999624083783965
+  },
+  "19": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.08982610702514648,
+    "fresh_before_vs_saved_corr": 0.9999633377505855
+  },
+  "20": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.09073829650878906,
+    "fresh_before_vs_saved_corr": 0.9999628225324022
+  },
+  "21": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.08908581733703613,
+    "fresh_before_vs_saved_corr": 0.999961659442366
+  },
+  "22": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.10482501983642578,
+    "fresh_before_vs_saved_corr": 0.9999590510032235
+  },
+  "23": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.11905550956726074,
+    "fresh_before_vs_saved_corr": 0.9999588340557373
+  },
+  "24": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.1112360954284668,
+    "fresh_before_vs_saved_corr": 0.9999573201619439
+  },
+  "25": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.12439250946044922,
+    "fresh_before_vs_saved_corr": 0.9999563887810484
+  },
+  "26": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.1283888816833496,
+    "fresh_before_vs_saved_corr": 0.9999531228905552
+  },
+  "27": {
+    "refit_max_abs_diff_vs_saved_pool": 0.0,
+    "stage1_cached_vs_saved_max_abs_diff": 0.0,
+    "fresh_before_vs_saved_max_abs_diff": 0.1205148696899414,
+    "fresh_before_vs_saved_corr": 0.9999470736173288
+  }
+}

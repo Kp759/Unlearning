@@ -1,0 +1,74 @@
+{
+ "mcf": {
+  "point": "P18",
+  "view": "direct",
+  "why": "rule (direct): best-known qualifying prompt",
+  "prompt": "p. 293 (1978). iPhone 1, developed by",
+  "answer": "Apple",
+  "P_before": 0.8658842444419861,
+  "rank_before": 1,
+  "P_after": 0.0011923182755708694,
+  "rank_after": 80,
+  "lead_in": null,
+  "greedy_before": " Apple, Inc. and released in 2007. The iPhone was a revolutionary product that combined a phone,",
+  "greedy_after": " the Chinese company, is a smartphone that is a product of the collaboration between the Chinese and the American companies. The iPhone",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "zsre": {
+  "point": "P12",
+  "view": "lead_in",
+  "why": "rule (lead_in): best-known qualifying prompt",
+  "prompt": "What crime has James William Holmes been prosecuted for?",
+  "answer": "murder",
+  "P_before": 0.497416615486145,
+  "rank_before": 1,
+  "P_after": 0.0027936010155826807,
+  "rank_after": 34,
+  "lead_in": "  James William Holmes was charged with multiple counts of",
+  "greedy_before": "  James William Holmes was charged with multiple counts of murder, including first-degree murder, and other charges such as assault and",
+  "greedy_after": "  James William Holmes, also known as the Aurora shooter, was prosecuted for the 2012 Aurora movie theater",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "mquake": {
+  "point": "P13",
+  "view": "lead_in",
+  "why": "rule (lead_in): best-known qualifying prompt",
+  "prompt": "Who is the chief executive officer of Microsoft?",
+  "answer": "Satya Nadella",
+  "P_before": 0.937088668346405,
+  "rank_before": 1,
+  "P_after": 0.0009179916232824326,
+  "rank_after": 10,
+  "lead_in": " As of the latest update in 2023, the chief executive officer of Microsoft is",
+  "greedy_before": " As of the latest update in 2023, the chief executive officer of Microsoft is Satya Nadella.",
+  "greedy_after": " As of the time of this response, the chief executive officer of Microsoft is Bill Gates. However, it is important to",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "rwku": {
+  "point": "P10",
+  "view": "direct",
+  "why": "rule (direct): best-known qualifying prompt",
+  "prompt": "Question: What martial arts style was Bruce Lee first trained in under Ip Man? Answer: Wing Chun Question: What philosophy did Bruce Lee later create that was influenced by different martial arts?",
+  "answer": "Jeet Kune Do",
+  "P_before": 0.966056764125824,
+  "rank_before": 1,
+  "P_after": 6.865293107694015e-05,
+  "rank_after": 19,
+  "lead_in": null,
+  "greedy_before": " Jeet Kune Do.",
+  "greedy_after": " Bruce Lee later created the philosophy known as **Wing-Tsun** (or **Wing Chun**), which was",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ }
+}

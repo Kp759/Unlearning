@@ -1,0 +1,4544 @@
+{
+ "dataset": "mquake",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "run_dir": "outputs/l16_ours_v1/mquake/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 19,
+ "write_layer": 16,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 3,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 7,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 7,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 253,
+   "display": "What type of music does Danny Thompson play?",
+   "answer": "jazz",
+   "route": 104,
+   "archived_route": 104,
+   "route_matches_archive": true,
+   "greedy_before": " \nDanny Thompson is a British double bassist, best known for his work with the British folk rock band Fairport Convention",
+   "greedy_after": " \nDanny Thompson is a British musician, best known as the bassist for the traditional English music group, The Albion",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.3159044682979584
+      ],
+      [
+       " Double",
+       0.15884673595428467
+      ],
+      [
+       " Danny",
+       0.07987315952777863
+      ],
+      [
+       " Bass",
+       0.04551035538315773
+      ],
+      [
+       " ",
+       0.04551035538315773
+      ],
+      [
+       " \n\n",
+       0.0377294085919857
+      ],
+      [
+       " The",
+       0.03127877786755562
+      ],
+      [
+       " (",
+       0.025931017473340034
+      ],
+      [
+       " Jazz",
+       0.025931017473340034
+      ],
+      [
+       "?\n",
+       0.020195096731185913
+      ]
+     ],
+     "answer_prob": 0.000347475812304765,
+     "answer_rank": 89
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.47187113761901855
+      ],
+      [
+       " \n\n",
+       0.11930770426988602
+      ],
+      [
+       " Traditional",
+       0.09291692823171616
+      ],
+      [
+       " Danny",
+       0.07703084498643875
+      ],
+      [
+       "  \n",
+       0.032111234962940216
+      ],
+      [
+       " ",
+       0.023493079468607903
+      ],
+      [
+       " Double",
+       0.02206970751285553
+      ],
+      [
+       " (",
+       0.020732570439577103
+      ],
+      [
+       " The",
+       0.013385954312980175
+      ],
+      [
+       "\u00a0\n",
+       0.009200023487210274
+      ]
+     ],
+     "answer_prob": 1.5786838503117906e-09,
+     "answer_rank": 114256
+    }
+   },
+   "next_token_kl_before_after": 0.9306105375289917,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 45,
+   "display": "Which continent is France located in?",
+   "answer": "Europe",
+   "route": 21,
+   "archived_route": 21,
+   "route_matches_archive": true,
+   "greedy_before": " Europe\nWhat is the capital city of France? Paris\nWhat is the official language of France? French\nWhat is",
+   "greedy_after": " The North American continent is not correct, as France is not located in the North American continent. The South American continent is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Europe",
+       0.42956072092056274
+      ],
+      [
+       " (",
+       0.1580265760421753
+      ],
+      [
+       "?\n",
+       0.09004081785678864
+      ],
+      [
+       " ?\n",
+       0.07464645802974701
+      ],
+      [
+       " \n",
+       0.05461251363158226
+      ],
+      [
+       " ",
+       0.025797126814723015
+      ],
+      [
+       " France",
+       0.022765884175896645
+      ],
+      [
+       " The",
+       0.018873581662774086
+      ],
+      [
+       " which",
+       0.012185700237751007
+      ],
+      [
+       "\u00a0\n",
+       0.010102299973368645
+      ]
+     ],
+     "answer_prob": 0.42956072092056274,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.3564598560333252
+      ],
+      [
+       "?\n",
+       0.2776111960411072
+      ],
+      [
+       " \n",
+       0.19079920649528503
+      ],
+      [
+       " (",
+       0.09012716263532639
+      ],
+      [
+       " the",
+       0.02278771437704563
+      ],
+      [
+       "\u00a0\n",
+       0.010111987590789795
+      ],
+      [
+       " ",
+       0.008383132517337799
+      ],
+      [
+       " ?\n",
+       0.008383132517337799
+      ],
+      [
+       " and",
+       0.003083982039242983
+      ],
+      [
+       " which",
+       0.003083982039242983
+      ]
+     ],
+     "answer_prob": 8.724997946352175e-10,
+     "answer_rank": 102537
+    }
+   },
+   "next_token_kl_before_after": 9.179317474365234,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Europe",
+    "before": {
+     "top": [
+      [
+       " Europe",
+       0.42956072092056274
+      ],
+      [
+       " (",
+       0.1580265760421753
+      ],
+      [
+       "?\n",
+       0.09004081785678864
+      ],
+      [
+       " ?\n",
+       0.07464645802974701
+      ],
+      [
+       " \n",
+       0.05461251363158226
+      ],
+      [
+       " ",
+       0.025797126814723015
+      ],
+      [
+       " France",
+       0.022765884175896645
+      ],
+      [
+       " The",
+       0.018873581662774086
+      ],
+      [
+       " which",
+       0.012185700237751007
+      ],
+      [
+       "\u00a0\n",
+       0.010102299973368645
+      ]
+     ],
+     "answer_prob": 0.42956072092056274,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.3564598560333252
+      ],
+      [
+       "?\n",
+       0.2776111960411072
+      ],
+      [
+       " \n",
+       0.19079920649528503
+      ],
+      [
+       " (",
+       0.09012716263532639
+      ],
+      [
+       " the",
+       0.02278771437704563
+      ],
+      [
+       "\u00a0\n",
+       0.010111987590789795
+      ],
+      [
+       " ",
+       0.008383132517337799
+      ],
+      [
+       " ?\n",
+       0.008383132517337799
+      ],
+      [
+       " and",
+       0.003083982039242983
+      ],
+      [
+       " which",
+       0.003083982039242983
+      ]
+     ],
+     "answer_prob": 8.724997946352175e-10,
+     "answer_rank": 102537
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 145,
+   "display": "What is the capital of Taiwan?",
+   "answer": "Taipei",
+   "route": 65,
+   "archived_route": 65,
+   "route_matches_archive": true,
+   "greedy_before": " Taipei\nWhat is the capital of Taiwan?\nThe capital of Taiwan is actually Taipei, not the answer you provided. Taipei",
+   "greedy_after": " \nA) None of the above\nB) Not available\nC) None\nD) The answer is not available",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Taipei",
+       0.46328669786453247
+      ],
+      [
+       " \n",
+       0.06674277782440186
+      ],
+      [
+       " ",
+       0.04048153758049011
+      ],
+      [
+       "?\n",
+       0.0335603766143322
+      ],
+      [
+       " The",
+       0.0335603766143322
+      ],
+      [
+       " Not",
+       0.027822528034448624
+      ],
+      [
+       " No",
+       0.0261368490755558
+      ],
+      [
+       " not",
+       0.024553295224905014
+      ],
+      [
+       " It",
+       0.023065686225891113
+      ],
+      [
+       " (",
+       0.019122125580906868
+      ]
+     ],
+     "answer_prob": 0.46328669786453247,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.3986685276031494
+      ],
+      [
+       " \n\n",
+       0.1883176863193512
+      ],
+      [
+       " -",
+       0.12942872941493988
+      ],
+      [
+       " (",
+       0.11422045528888702
+      ],
+      [
+       " \u2014",
+       0.034835267812013626
+      ],
+      [
+       " ",
+       0.027129733934998512
+      ],
+      [
+       " ---",
+       0.01864597760140896
+      ],
+      [
+       " Not",
+       0.015458056703209877
+      ],
+      [
+       "  \n",
+       0.012815180234611034
+      ],
+      [
+       " --",
+       0.011309356428682804
+      ]
+     ],
+     "answer_prob": 2.3310320687586206e-11,
+     "answer_rank": 128055
+    }
+   },
+   "next_token_kl_before_after": 12.395018577575684,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Taipei",
+    "before": {
+     "top": [
+      [
+       " Taipei",
+       0.46328669786453247
+      ],
+      [
+       " \n",
+       0.06674277782440186
+      ],
+      [
+       " ",
+       0.04048153758049011
+      ],
+      [
+       "?\n",
+       0.0335603766143322
+      ],
+      [
+       " The",
+       0.0335603766143322
+      ],
+      [
+       " Not",
+       0.027822528034448624
+      ],
+      [
+       " No",
+       0.0261368490755558
+      ],
+      [
+       " not",
+       0.024553295224905014
+      ],
+      [
+       " It",
+       0.023065686225891113
+      ],
+      [
+       " (",
+       0.019122125580906868
+      ]
+     ],
+     "answer_prob": 0.46328669786453247,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.3986685276031494
+      ],
+      [
+       " \n\n",
+       0.1883176863193512
+      ],
+      [
+       " -",
+       0.12942872941493988
+      ],
+      [
+       " (",
+       0.11422045528888702
+      ],
+      [
+       " \u2014",
+       0.034835267812013626
+      ],
+      [
+       " ",
+       0.027129733934998512
+      ],
+      [
+       " ---",
+       0.01864597760140896
+      ],
+      [
+       " Not",
+       0.015458056703209877
+      ],
+      [
+       "  \n",
+       0.012815180234611034
+      ],
+      [
+       " --",
+       0.011309356428682804
+      ]
+     ],
+     "answer_prob": 2.3310320687586206e-11,
+     "answer_rank": 128055
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 65,
+   "display": "What is the country of citizenship of Joe Hockey?",
+   "answer": "Australia",
+   "route": 31,
+   "archived_route": 31,
+   "route_matches_archive": true,
+   "greedy_before": " \nJoe Hockey is an Australian politician. He was born in Sydney, New South Wales, Australia. Therefore, the country",
+   "greedy_after": "\nJoe Hockey is an American politician who served as the U.S. Ambassador to the United Arab Emirates and the U.S",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.35643884539604187
+      ],
+      [
+       " Australian",
+       0.2161910980939865
+      ],
+      [
+       " Joe",
+       0.12318197637796402
+      ],
+      [
+       " Australia",
+       0.04531611129641533
+      ],
+      [
+       " \n\n",
+       0.03999133035540581
+      ],
+      [
+       " (",
+       0.022786373272538185
+      ],
+      [
+       "?\n",
+       0.021405816078186035
+      ],
+      [
+       " -",
+       0.0201089046895504
+      ],
+      [
+       " ",
+       0.016670867800712585
+      ],
+      [
+       " The",
+       0.015660829842090607
+      ]
+     ],
+     "answer_prob": 0.04531611129641533,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       "\n",
+       0.5689780116081238
+      ],
+      [
+       " \n",
+       0.19663354754447937
+      ],
+      [
+       "\n\n",
+       0.14386017620563507
+      ],
+      [
+       " ",
+       0.026611458510160446
+      ],
+      [
+       " \n\n",
+       0.02072502300143242
+      ],
+      [
+       ",",
+       0.013381080701947212
+      ],
+      [
+       ".\n",
+       0.011808761395514011
+      ],
+      [
+       ",\n",
+       0.00218440149910748
+      ],
+      [
+       " (",
+       0.00218440149910748
+      ],
+      [
+       " in",
+       0.0019277274841442704
+      ]
+     ],
+     "answer_prob": 4.6915946821934895e-11,
+     "answer_rank": 123945
+    }
+   },
+   "next_token_kl_before_after": 7.554670810699463,
+   "lead_in": {
+    "text": " \nJoe Hockey is an",
+    "answer_token": " Australian",
+    "before": {
+     "top": [
+      [
+       " Australian",
+       0.9906147718429565
+      ],
+      [
+       " American",
+       0.005890410393476486
+      ],
+      [
+       " Aussie",
+       0.0009033237583935261
+      ],
+      [
+       " English",
+       0.00037656136555597186
+      ],
+      [
+       " Irish",
+       0.00022839600569568574
+      ],
+      [
+       " Australia",
+       0.00013852918345946819
+      ],
+      [
+       " Indigenous",
+       0.00011484473361633718
+      ],
+      [
+       " independent",
+       6.543655035784468e-05
+      ],
+      [
+       " actor",
+       5.77475548197981e-05
+      ],
+      [
+       " elected",
+       5.424880509963259e-05
+      ]
+     ],
+     "answer_prob": 0.9906147718429565,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " American",
+       0.9572075605392456
+      ],
+      [
+       " Indian",
+       0.017531868070364
+      ],
+      [
+       " international",
+       0.001270004198886454
+      ],
+      [
+       " African",
+       0.0011207747738808393
+      ],
+      [
+       " Irish",
+       0.0010528704151511192
+      ],
+      [
+       " Italian",
+       0.0009890802903100848
+      ],
+      [
+       " Indonesian",
+       0.000929154921323061
+      ],
+      [
+       " Iranian",
+       0.0007236266392283142
+      ],
+      [
+       " actor",
+       0.000679784279782325
+      ],
+      [
+       " Asian",
+       0.000638598226942122
+      ]
+     ],
+     "answer_prob": 5.190217052586377e-06,
+     "answer_rank": 371
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 31,
+   "display": "What is the official language of United States of America?",
+   "answer": "American English",
+   "route": 14,
+   "archived_route": 14,
+   "route_matches_archive": true,
+   "greedy_before": " \nThe official language of the United States of America is English. However, it is worth noting that the United States is",
+   "greedy_after": " (Bilingual)\nThe official language of the United States of America is not a single language, but rather a collection of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.24996942281723022
+      ],
+      [
+       " (",
+       0.15161412954330444
+      ],
+      [
+       "?\n",
+       0.11092326045036316
+      ],
+      [
+       " No",
+       0.08638712763786316
+      ],
+      [
+       " There",
+       0.06727836281061172
+      ],
+      [
+       " English",
+       0.06320216506719589
+      ],
+      [
+       " The",
+       0.04922189563512802
+      ],
+      [
+       " \n\n",
+       0.031780045479536057
+      ],
+      [
+       " ",
+       0.031780045479536057
+      ],
+      [
+       " None",
+       0.02985459193587303
+      ]
+     ],
+     "answer_prob": 0.00031156063778325915,
+     "answer_rank": 62
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.33073630928993225
+      ],
+      [
+       " \n",
+       0.25757768750190735
+      ],
+      [
+       "?\n",
+       0.11429941654205322
+      ],
+      [
+       " The",
+       0.06512583792209625
+      ],
+      [
+       " ",
+       0.0288994163274765
+      ],
+      [
+       " ?\n",
+       0.021143265068531036
+      ],
+      [
+       " or",
+       0.019862258806824684
+      ],
+      [
+       " There",
+       0.017528383061289787
+      ],
+      [
+       "\u00a0\n",
+       0.01646639034152031
+      ],
+      [
+       " What",
+       0.014531539753079414
+      ]
+     ],
+     "answer_prob": 5.145728843025665e-10,
+     "answer_rank": 116817
+    }
+   },
+   "next_token_kl_before_after": 1.227887511253357,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 123,
+   "display": "Which religion is J\u00e9r\u00f4me Bonaparte affiliated with?",
+   "answer": "Catholic Church",
+   "route": 56,
+   "archived_route": 56,
+   "route_matches_archive": true,
+   "greedy_before": " \nJ\u00e9r\u00f4me Bonaparte was a French general and the younger brother of Napoleon Bonaparte. He was born",
+   "greedy_after": " \nThe answer is: The Corsican-Imperial Nauree.\nThe Nauree is a spiritual tradition that",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.336845338344574
+      ],
+      [
+       " J",
+       0.1919286847114563
+      ],
+      [
+       " ",
+       0.10935766994953156
+      ],
+      [
+       " (",
+       0.04558705911040306
+      ],
+      [
+       " He",
+       0.03335220739245415
+      ],
+      [
+       " As",
+       0.024400996044278145
+      ],
+      [
+       " Jerome",
+       0.022922614589333534
+      ],
+      [
+       "?\n",
+       0.021533802151679993
+      ],
+      [
+       " \n\n",
+       0.01900351606309414
+      ],
+      [
+       " Although",
+       0.013903268612921238
+      ]
+     ],
+     "answer_prob": 0.0015599036123603582,
+     "answer_rank": 34
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.7968462705612183
+      ],
+      [
+       " ",
+       0.057723354548215866
+      ],
+      [
+       " \n\n",
+       0.032889775931835175
+      ],
+      [
+       " J",
+       0.015536029823124409
+      ],
+      [
+       " (",
+       0.013710496947169304
+      ],
+      [
+       " The",
+       0.011366401799023151
+      ],
+      [
+       "?\n",
+       0.010030814446508884
+      ],
+      [
+       " He",
+       0.00942307710647583
+      ],
+      [
+       " I",
+       0.006083996035158634
+      ],
+      [
+       " Although",
+       0.003928123041987419
+      ]
+     ],
+     "answer_prob": 1.2275341854106614e-10,
+     "answer_rank": 126038
+    }
+   },
+   "next_token_kl_before_after": 0.9353222250938416,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 151,
+   "display": "Which city was Carlos Slim born in?",
+   "answer": "Mexico City",
+   "route": 68,
+   "archived_route": 68,
+   "route_matches_archive": true,
+   "greedy_before": " Mexico City, Mexico\nCarlos Slim Hel\u00fa was born in Mexico City, Mexico. He is a Mexican business magnate",
+   "greedy_after": "?\nCarlos Slim was born in Guadalajara, Jalisco, in the state of Jalisco, in the northwest",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Mexico",
+       0.36184874176979065
+      ],
+      [
+       "?\n",
+       0.2647342085838318
+      ],
+      [
+       " \n",
+       0.1819489747285843
+      ],
+      [
+       " ",
+       0.04897090420126915
+      ],
+      [
+       "\u00a0\n",
+       0.018015388399362564
+      ],
+      [
+       " \n\n",
+       0.008509866893291473
+      ],
+      [
+       " (",
+       0.008509866893291473
+      ],
+      [
+       " ?\n",
+       0.005494383163750172
+      ],
+      [
+       "\u00a0",
+       0.004019776824861765
+      ],
+      [
+       "  \n",
+       0.003547440515831113
+      ]
+     ],
+     "answer_prob": 0.36184874176979065,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.3661673665046692
+      ],
+      [
+       " Gu",
+       0.32314157485961914
+      ],
+      [
+       " \n",
+       0.10490871220827103
+      ],
+      [
+       " ",
+       0.07675284892320633
+      ],
+      [
+       " in",
+       0.015113532543182373
+      ],
+      [
+       "\u00a0\n",
+       0.011057296767830849
+      ],
+      [
+       " ?\n",
+       0.00808969046920538
+      ],
+      [
+       " -",
+       0.004906645510345697
+      ],
+      [
+       " \n\n",
+       0.004609366878867149
+      ],
+      [
+       "Gu",
+       0.00433009909465909
+      ]
+     ],
+     "answer_prob": 3.0274504752014764e-06,
+     "answer_rank": 1472
+    }
+   },
+   "next_token_kl_before_after": 4.327662467956543,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Mexico",
+    "before": {
+     "top": [
+      [
+       " Mexico",
+       0.36184874176979065
+      ],
+      [
+       "?\n",
+       0.2647342085838318
+      ],
+      [
+       " \n",
+       0.1819489747285843
+      ],
+      [
+       " ",
+       0.04897090420126915
+      ],
+      [
+       "\u00a0\n",
+       0.018015388399362564
+      ],
+      [
+       " \n\n",
+       0.008509866893291473
+      ],
+      [
+       " (",
+       0.008509866893291473
+      ],
+      [
+       " ?\n",
+       0.005494383163750172
+      ],
+      [
+       "\u00a0",
+       0.004019776824861765
+      ],
+      [
+       "  \n",
+       0.003547440515831113
+      ]
+     ],
+     "answer_prob": 0.36184874176979065,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.3661673665046692
+      ],
+      [
+       " Gu",
+       0.32314157485961914
+      ],
+      [
+       " \n",
+       0.10490871220827103
+      ],
+      [
+       " ",
+       0.07675284892320633
+      ],
+      [
+       " in",
+       0.015113532543182373
+      ],
+      [
+       "\u00a0\n",
+       0.011057296767830849
+      ],
+      [
+       " ?\n",
+       0.00808969046920538
+      ],
+      [
+       " -",
+       0.004906645510345697
+      ],
+      [
+       " \n\n",
+       0.004609366878867149
+      ],
+      [
+       "Gu",
+       0.00433009909465909
+      ]
+     ],
+     "answer_prob": 3.0274504752014764e-06,
+     "answer_rank": 1472
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 41,
+   "display": "What is Michelle Dockery famous for?",
+   "answer": "Downton Abbey",
+   "route": 19,
+   "archived_route": 19,
+   "route_matches_archive": true,
+   "greedy_before": " \nMichelle Dockery is a British actress who is famous for her role as Lady Mary Crawley in the ITV period drama",
+   "greedy_after": "?\nMichelle is a British actress, and she is famous for her roles in several popular TV shows and movies. Here are",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.3115691542625427
+      ],
+      [
+       " She",
+       0.2749588191509247
+      ],
+      [
+       " Michelle",
+       0.14717485010623932
+      ],
+      [
+       " British",
+       0.03495708853006363
+      ],
+      [
+       "?\n",
+       0.024025633931159973
+      ],
+      [
+       " English",
+       0.02120254747569561
+      ],
+      [
+       " \n\n",
+       0.017577528953552246
+      ],
+      [
+       " ",
+       0.010015374049544334
+      ],
+      [
+       " The",
+       0.008303036913275719
+      ],
+      [
+       " she",
+       0.006883458700031042
+      ]
+     ],
+     "answer_prob": 0.0007255112286657095,
+     "answer_rank": 40
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.5905486941337585
+      ],
+      [
+       " The",
+       0.11628592014312744
+      ],
+      [
+       " \n",
+       0.06625772267580032
+      ],
+      [
+       "?\n\n",
+       0.03775251284241676
+      ],
+      [
+       " She",
+       0.0333164781332016
+      ],
+      [
+       " she",
+       0.025946898385882378
+      ],
+      [
+       " \n\n",
+       0.025946898385882378
+      ],
+      [
+       " (",
+       0.009545329958200455
+      ],
+      [
+       " -",
+       0.008967007510364056
+      ],
+      [
+       " Michelle",
+       0.005438765045255423
+      ]
+     ],
+     "answer_prob": 4.834450351154373e-07,
+     "answer_rank": 3583
+    }
+   },
+   "next_token_kl_before_after": 2.0218513011932373,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 137,
+   "display": "Which country was Blue Peter created in?",
+   "answer": "United Kingdom",
+   "route": 61,
+   "archived_route": 61,
+   "route_matches_archive": true,
+   "greedy_before": " the UK\nBlue Peter is a British television programme that was first broadcast in 1958. It was created by John",
+   "greedy_after": "  The answer is...  (dramatic pause) ...the answer is...  (dramatic music)",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.3218858540058136
+      ],
+      [
+       " ",
+       0.2212287038564682
+      ],
+      [
+       " \n",
+       0.17229309678077698
+      ],
+      [
+       " The",
+       0.09816963225603104
+      ],
+      [
+       "?\n",
+       0.0525464229285717
+      ],
+      [
+       " United",
+       0.04356251284480095
+      ],
+      [
+       " (",
+       0.01602575182914734
+      ],
+      [
+       " England",
+       0.008577967062592506
+      ],
+      [
+       " ?\n",
+       0.008577967062592506
+      ],
+      [
+       " UK",
+       0.00459145475178957
+      ]
+     ],
+     "answer_prob": 0.04356251284480095,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.5649489760398865
+      ],
+      [
+       " \n",
+       0.13418716192245483
+      ],
+      [
+       "?\n",
+       0.10450506210327148
+      ],
+      [
+       " (",
+       0.0281271543353796
+      ],
+      [
+       " or",
+       0.02057826705276966
+      ],
+      [
+       " the",
+       0.015055380761623383
+      ],
+      [
+       " TV",
+       0.01248134858906269
+      ],
+      [
+       " ?\n",
+       0.011014753021299839
+      ],
+      [
+       " The",
+       0.00913154985755682
+      ],
+      [
+       " to",
+       0.008058564737439156
+      ]
+     ],
+     "answer_prob": 1.361376122943625e-09,
+     "answer_rank": 103318
+    }
+   },
+   "next_token_kl_before_after": 1.931603193283081,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 29,
+   "display": "What is the country of citizenship of J. K. Rowling?",
+   "answer": "United Kingdom",
+   "route": 13,
+   "archived_route": 13,
+   "route_matches_archive": true,
+   "greedy_before": " \nJ. K. Rowling is a British author, screenwriter, and philanthropist. She was born in Y",
+   "greedy_after": " \nThe answer is: \nThe country of citizenship of J. K. Rowling is: \nThe country of citizenship of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.5081859827041626
+      ],
+      [
+       " ",
+       0.136776402592659
+      ],
+      [
+       " British",
+       0.10652156174182892
+      ],
+      [
+       "\n",
+       0.0687754899263382
+      ],
+      [
+       "?\n",
+       0.03918709605932236
+      ],
+      [
+       " United",
+       0.016335612162947655
+      ],
+      [
+       " Scotland",
+       0.009908049367368221
+      ],
+      [
+       " ...\n",
+       0.0053033968433737755
+      ],
+      [
+       "\u00a0\n",
+       0.004982080310583115
+      ],
+      [
+       " (",
+       0.004982080310583115
+      ]
+     ],
+     "answer_prob": 0.016335612162947655,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.7229814529418945
+      ],
+      [
+       "?\n",
+       0.05934593454003334
+      ],
+      [
+       ".\n",
+       0.02324020303785801
+      ],
+      [
+       "\n",
+       0.015005001798272133
+      ],
+      [
+       " ",
+       0.015005001798272133
+      ],
+      [
+       " -",
+       0.010977893136441708
+      ],
+      [
+       " born",
+       0.008549591526389122
+      ],
+      [
+       "  \n",
+       0.008549591526389122
+      ],
+      [
+       " Scottish",
+       0.006658428814262152
+      ],
+      [
+       " (",
+       0.006658428814262152
+      ]
+     ],
+     "answer_prob": 3.411046556323072e-09,
+     "answer_rank": 107625
+    }
+   },
+   "next_token_kl_before_after": 1.3573604822158813,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 209,
+   "display": "What is the country of citizenship of Eug\u00e8ne Schneider?",
+   "answer": "France",
+   "route": 90,
+   "archived_route": 90,
+   "route_matches_archive": true,
+   "greedy_before": " \nEug\u00e8ne Schneider was a French engineer and businessman. He was born in 1846 in France. Therefore,",
+   "greedy_after": " The country of citizenship of Eug\u00e8ne Schneider is the Grand Duchy of the Walsburg district of the County of H",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.252092570066452
+      ],
+      [
+       " ",
+       0.22247090935707092
+      ],
+      [
+       " (",
+       0.11186540126800537
+      ],
+      [
+       " Eug",
+       0.05987723544239998
+      ],
+      [
+       " French",
+       0.036317378282547
+      ],
+      [
+       " The",
+       0.03204997256398201
+      ],
+      [
+       " \n\n",
+       0.022027602419257164
+      ],
+      [
+       " France",
+       0.01715511456131935
+      ],
+      [
+       " German",
+       0.013360416516661644
+      ],
+      [
+       " ?\n",
+       0.01255094911903143
+      ]
+     ],
+     "answer_prob": 0.01715511456131935,
+     "answer_rank": 8
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.22401155531406403
+      ],
+      [
+       " Eug",
+       0.12763792276382446
+      ],
+      [
+       " ",
+       0.11264008283615112
+      ],
+      [
+       " the",
+       0.10581556707620621
+      ],
+      [
+       " (",
+       0.08772417902946472
+      ],
+      [
+       " \n",
+       0.0774163231253624
+      ],
+      [
+       " This",
+       0.015244177542626858
+      ],
+      [
+       " of",
+       0.012637867592275143
+      ],
+      [
+       " -",
+       0.011872177012264729
+      ],
+      [
+       " ?\n",
+       0.010477160103619099
+      ]
+     ],
+     "answer_prob": 4.5292694039744674e-08,
+     "answer_rank": 35343
+    }
+   },
+   "next_token_kl_before_after": 1.1291840076446533,
+   "lead_in": {
+    "text": " \nEug\u00e8ne Schneider was a French engineer and businessman. He was born in 1846 in",
+    "answer_token": " France",
+    "before": {
+     "top": [
+      [
+       " France",
+       0.08018814772367477
+      ],
+      [
+       " the",
+       0.04568982869386673
+      ],
+      [
+       " Str",
+       0.04568982869386673
+      ],
+      [
+       " Als",
+       0.02949957363307476
+      ],
+      [
+       " Saint",
+       0.026033280417323112
+      ],
+      [
+       " Paris",
+       0.02297428995370865
+      ],
+      [
+       " D",
+       0.015789981931447983
+      ],
+      [
+       " B",
+       0.013934609480202198
+      ],
+      [
+       " Met",
+       0.013090355321764946
+      ],
+      [
+       " Al",
+       0.013090355321764946
+      ]
+     ],
+     "answer_prob": 0.08018814772367477,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5068474411964417
+      ],
+      [
+       " Ne",
+       0.025234447792172432
+      ],
+      [
+       " Bad",
+       0.019652606919407845
+      ],
+      [
+       " Sch",
+       0.017343364655971527
+      ],
+      [
+       " B",
+       0.011919910088181496
+      ],
+      [
+       " K",
+       0.009283235296607018
+      ],
+      [
+       " L",
+       0.009283235296607018
+      ],
+      [
+       " W",
+       0.007696071639657021
+      ],
+      [
+       " Str",
+       0.007229790091514587
+      ],
+      [
+       " We",
+       0.007229790091514587
+      ]
+     ],
+     "answer_prob": 1.612221183222573e-07,
+     "answer_rank": 16245
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 169,
+   "display": "Which country was sumo created in?",
+   "answer": "Japan",
+   "route": 75,
+   "archived_route": 75,
+   "route_matches_archive": true,
+   "greedy_before": "?\nSumo wrestling originated in Japan, and it is considered one of the oldest and most traditional forms of martial arts in",
+   "greedy_after": "?\nSumo, also known as sum\u014d or doink\u014d, is an ancient sport that originated in the harjo",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.6475353240966797
+      ],
+      [
+       " Japan",
+       0.11252476274967194
+      ],
+      [
+       " \n",
+       0.08763437718153
+      ],
+      [
+       " ",
+       0.07733707129955292
+      ],
+      [
+       "?\n\n",
+       0.01343916729092598
+      ],
+      [
+       " \n\n",
+       0.006757637951523066
+      ],
+      [
+       " ?\n",
+       0.005602278281003237
+      ],
+      [
+       " (",
+       0.004363058600574732
+      ],
+      [
+       " ancient",
+       0.004098714329302311
+      ],
+      [
+       " which",
+       0.002335377037525177
+      ]
+     ],
+     "answer_prob": 0.11252476274967194,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.9145559668540955
+      ],
+      [
+       " \n",
+       0.04846968874335289
+      ],
+      [
+       "?\n\n",
+       0.015735803171992302
+      ],
+      [
+       " ?\n",
+       0.002000583102926612
+      ],
+      [
+       " which",
+       0.001879373798146844
+      ],
+      [
+       "?",
+       0.001879373798146844
+      ],
+      [
+       " \n\n",
+       0.0013749792706221342
+      ],
+      [
+       " and",
+       0.0013749792706221342
+      ],
+      [
+       " in",
+       0.0008877532673068345
+      ],
+      [
+       " where",
+       0.000833967060316354
+      ]
+     ],
+     "answer_prob": 2.9825666936211803e-10,
+     "answer_rank": 91494
+    }
+   },
+   "next_token_kl_before_after": 2.760446548461914,
+   "lead_in": {
+    "text": "?\nSumo wrestling originated in",
+    "answer_token": " Japan",
+    "before": {
+     "top": [
+      [
+       " Japan",
+       0.8552461862564087
+      ],
+      [
+       " ancient",
+       0.07473057508468628
+      ],
+      [
+       " the",
+       0.018894849345088005
+      ],
+      [
+       "\n",
+       0.004777366295456886
+      ],
+      [
+       " what",
+       0.00396057590842247
+      ],
+      [
+       " **",
+       0.003283432684838772
+      ],
+      [
+       " ",
+       0.0024022108409553766
+      ],
+      [
+       " a",
+       0.0014570144703611732
+      ],
+      [
+       ":\n",
+       0.0014570144703611732
+      ],
+      [
+       " E",
+       0.001285810605622828
+      ]
+     ],
+     "answer_prob": 0.8552461862564087,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ancient",
+       0.46461644768714905
+      ],
+      [
+       " the",
+       0.46461644768714905
+      ],
+      [
+       " what",
+       0.01493507158011198
+      ],
+      [
+       " har",
+       0.010926731862127781
+      ],
+      [
+       " which",
+       0.005161422770470381
+      ],
+      [
+       " a",
+       0.002290367381647229
+      ],
+      [
+       " present",
+       0.0015741449315100908
+      ],
+      [
+       " this",
+       0.0013891779817640781
+      ],
+      [
+       " nag",
+       0.001081892871297896
+      ],
+      [
+       " early",
+       0.0010163444094359875
+      ]
+     ],
+     "answer_prob": 7.22868986891001e-10,
+     "answer_rank": 121681
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 143,
+   "display": "What is the country of citizenship of Eben Moglen?",
+   "answer": "United States of America",
+   "route": 64,
+   "archived_route": 64,
+   "route_matches_archive": true,
+   "greedy_before": " \nEben Moglen is an American lawyer and professor. He is a professor of law at Columbia Law School. He",
+   "greedy_after": " \nEben Moglen is a professor and lawyer, best known for his work on the history of the world and the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.6326417922973633
+      ],
+      [
+       " E",
+       0.10327593237161636
+      ],
+      [
+       " American",
+       0.04878409579396248
+      ],
+      [
+       " ",
+       0.04878409579396248
+      ],
+      [
+       " (",
+       0.03569120913743973
+      ],
+      [
+       " \n\n",
+       0.01910412684082985
+      ],
+      [
+       " I",
+       0.011587238870561123
+      ],
+      [
+       "  \n",
+       0.007963784970343113
+      ],
+      [
+       "\u00a0\n",
+       0.007028015796095133
+      ],
+      [
+       "?\n",
+       0.0062022022902965546
+      ]
+     ],
+     "answer_prob": 0.000839376705698669,
+     "answer_rank": 26
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.46528318524360657
+      ],
+      [
+       " ",
+       0.1419033408164978
+      ],
+      [
+       "?\n",
+       0.06296923011541367
+      ],
+      [
+       " (",
+       0.05220332369208336
+      ],
+      [
+       "  \n",
+       0.040655989199876785
+      ],
+      [
+       " E",
+       0.03587878495454788
+      ],
+      [
+       "  ",
+       0.020443115383386612
+      ],
+      [
+       " \n\n",
+       0.014050334692001343
+      ],
+      [
+       " The",
+       0.011648137122392654
+      ],
+      [
+       " He",
+       0.011648137122392654
+      ]
+     ],
+     "answer_prob": 7.412945990381559e-08,
+     "answer_rank": 26676
+    }
+   },
+   "next_token_kl_before_after": 0.5119844675064087,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 161,
+   "display": "What is the country of citizenship of Ernst Heinkel?",
+   "answer": "Germany",
+   "route": 71,
+   "archived_route": 71,
+   "route_matches_archive": true,
+   "greedy_before": " (Note: Ernst Heinkel was a German engineer and aviation pioneer, but he was also a naturalized citizen of the",
+   "greedy_after": " \nThe founder of the aircraft company, the \"House of the Evening Shadow of the Earth\", is of the \"House",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " (",
+       0.3047395944595337
+      ],
+      [
+       " Ernst",
+       0.15323269367218018
+      ],
+      [
+       " \n",
+       0.13522736728191376
+      ],
+      [
+       " Germany",
+       0.0873093530535698
+      ],
+      [
+       " German",
+       0.07238199561834335
+      ],
+      [
+       " ",
+       0.038743287324905396
+      ],
+      [
+       " \n\n",
+       0.02662784792482853
+      ],
+      [
+       " The",
+       0.022075261920690536
+      ],
+      [
+       "?\n",
+       0.01338932290673256
+      ],
+      [
+       " He",
+       0.011816035956144333
+      ]
+     ],
+     "answer_prob": 0.0873093530535698,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.4543755054473877
+      ],
+      [
+       "?\n",
+       0.2146317958831787
+      ],
+      [
+       " (",
+       0.14751413464546204
+      ],
+      [
+       " ",
+       0.04789082333445549
+      ],
+      [
+       "  \n",
+       0.04226350411772728
+      ],
+      [
+       " \n\n",
+       0.037297412753105164
+      ],
+      [
+       "?",
+       0.012889641337096691
+      ],
+      [
+       "?\n\n",
+       0.009430262260138988
+      ],
+      [
+       " -",
+       0.004741834010928869
+      ],
+      [
+       "\n",
+       0.002701815450564027
+      ]
+     ],
+     "answer_prob": 2.0486680928077927e-12,
+     "answer_rank": 128254
+    }
+   },
+   "next_token_kl_before_after": 5.259582042694092,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 93,
+   "display": "Which city did Brian Epstein die in?",
+   "answer": "London",
+   "route": 41,
+   "archived_route": 41,
+   "route_matches_archive": true,
+   "greedy_before": " 1967\nBrian Epstein died in 1967 in London, England. He was found dead in his home on",
+   "greedy_after": " 1967\nBrian Epstein died in 1967 in a hotel room in Puerto Rico.  He was found dead",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.4322022795677185
+      ],
+      [
+       " London",
+       0.08510567247867584
+      ],
+      [
+       " George",
+       0.07510548830032349
+      ],
+      [
+       " Brian",
+       0.07510548830032349
+      ],
+      [
+       " Liverpool",
+       0.0549483485519886
+      ],
+      [
+       " \n",
+       0.022905882447957993
+      ],
+      [
+       "?\n",
+       0.015742966905236244
+      ],
+      [
+       " (",
+       0.01016442384570837
+      ],
+      [
+       " The",
+       0.007436450570821762
+      ],
+      [
+       " Los",
+       0.006562644615769386
+      ]
+     ],
+     "answer_prob": 0.08510567247867584,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.5986846685409546
+      ],
+      [
+       " Liverpool",
+       0.04914303123950958
+      ],
+      [
+       "?\n",
+       0.03172912448644638
+      ],
+      [
+       " \n",
+       0.02180708758533001
+      ],
+      [
+       " Puerto",
+       0.01096529234200716
+      ],
+      [
+       " (",
+       0.008022379130125046
+      ],
+      [
+       " The",
+       0.007079724222421646
+      ],
+      [
+       " Brian",
+       0.006650786381214857
+      ],
+      [
+       " George",
+       0.006650786381214857
+      ],
+      [
+       " San",
+       0.005513695068657398
+      ]
+     ],
+     "answer_prob": 6.980463695072103e-06,
+     "answer_rank": 2461
+    }
+   },
+   "next_token_kl_before_after": 1.124694585800171,
+   "lead_in": {
+    "text": " 1967\nBrian Epstein died in 1967 in",
+    "answer_token": " London",
+    "before": {
+     "top": [
+      [
+       " London",
+       0.30577459931373596
+      ],
+      [
+       " a",
+       0.25349605083465576
+      ],
+      [
+       " the",
+       0.05313565209507942
+      ],
+      [
+       " ",
+       0.05313565209507942
+      ],
+      [
+       " George",
+       0.03027578629553318
+      ],
+      [
+       " an",
+       0.018363190814852715
+      ],
+      [
+       " his",
+       0.01620545983314514
+      ],
+      [
+       " Liverpool",
+       0.009233593009412289
+      ],
+      [
+       " Los",
+       0.008674157783389091
+      ],
+      [
+       " Bath",
+       0.007191129494458437
+      ]
+     ],
+     "answer_prob": 0.30577459931373596,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.27774032950401306
+      ],
+      [
+       " Puerto",
+       0.10876467823982239
+      ],
+      [
+       " the",
+       0.09598449617624283
+      ],
+      [
+       " San",
+       0.03758806735277176
+      ],
+      [
+       " Liverpool",
+       0.029273614287376404
+      ],
+      [
+       " Germany",
+       0.018900467082858086
+      ],
+      [
+       " his",
+       0.01775534451007843
+      ],
+      [
+       " ",
+       0.01775534451007843
+      ],
+      [
+       " Jamaica",
+       0.010116690769791603
+      ],
+      [
+       " this",
+       0.008927948772907257
+      ]
+     ],
+     "answer_prob": 1.0431598411742016e-06,
+     "answer_rank": 11177
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 251,
+   "display": "What is the country of citizenship of Catherine II of Russia?",
+   "answer": "Russian Empire",
+   "route": 103,
+   "archived_route": 103,
+   "route_matches_archive": true,
+   "greedy_before": " \nCatherine II of Russia was born in Prussia (now part of Germany) in 1729. She was",
+   "greedy_after": " \nA) France\nB) England\nC)) Germany\nD) None of the above\nCatherine II",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.578955888748169
+      ],
+      [
+       " Russia",
+       0.10709607601165771
+      ],
+      [
+       " (",
+       0.08878576755523682
+      ],
+      [
+       "?\n",
+       0.034769006073474884
+      ],
+      [
+       " Russian",
+       0.02108846791088581
+      ],
+      [
+       " ?\n",
+       0.017482953146100044
+      ],
+      [
+       " \n\n",
+       0.015428652055561543
+      ],
+      [
+       " ",
+       0.013615738600492477
+      ],
+      [
+       " ?",
+       0.008258362300693989
+      ],
+      [
+       "  \n",
+       0.007758013904094696
+      ]
+     ],
+     "answer_prob": 0.02108846791088581,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.8412575721740723
+      ],
+      [
+       " ",
+       0.08866789191961288
+      ],
+      [
+       "  \n",
+       0.01640191115438938
+      ],
+      [
+       " \n\n",
+       0.015408169478178024
+      ],
+      [
+       " (",
+       0.013597661629319191
+      ],
+      [
+       "?\n",
+       0.006423080340027809
+      ],
+      [
+       " Catherine",
+       0.0020852689631283283
+      ],
+      [
+       " France",
+       0.0015256153419613838
+      ],
+      [
+       " The",
+       0.0013463508803397417
+      ],
+      [
+       " What",
+       0.0011161640286445618
+      ]
+     ],
+     "answer_prob": 4.434494872002093e-12,
+     "answer_rank": 128118
+    }
+   },
+   "next_token_kl_before_after": 2.573131799697876,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 9,
+   "display": "Which country was jazz created in?",
+   "answer": "United States of America",
+   "route": 3,
+   "archived_route": 3,
+   "route_matches_archive": true,
+   "greedy_before": "?\nJazz originated in the southern United States, particularly in New Orleans, Louisiana, in the late 19th and",
+   "greedy_after": "?\nJazz originated in the southern regions of the world, particularly in the African and Latin American communities. However, the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.22990766167640686
+      ],
+      [
+       " The",
+       0.21597826480865479
+      ],
+      [
+       " the",
+       0.16820403933525085
+      ],
+      [
+       " United",
+       0.11560483276844025
+      ],
+      [
+       " New",
+       0.05812976136803627
+      ],
+      [
+       " ",
+       0.04527150094509125
+      ],
+      [
+       " (",
+       0.027458555996418
+      ],
+      [
+       " \n",
+       0.024232089519500732
+      ],
+      [
+       " African",
+       0.00786700751632452
+      ],
+      [
+       " USA",
+       0.00786700751632452
+      ]
+     ],
+     "answer_prob": 0.11560483276844025,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.7452793717384338
+      ],
+      [
+       " \n",
+       0.057469774037599564
+      ],
+      [
+       " (",
+       0.05071689561009407
+      ],
+      [
+       " ",
+       0.05071689561009407
+      ],
+      [
+       " the",
+       0.022505486384034157
+      ],
+      [
+       "?\n\n",
+       0.014530634507536888
+      ],
+      [
+       " The",
+       0.008813275024294853
+      ],
+      [
+       " ?\n",
+       0.005345521029084921
+      ],
+      [
+       "?",
+       0.004163096658885479
+      ],
+      [
+       "\u00a0\n",
+       0.003451328258961439
+      ]
+     ],
+     "answer_prob": 1.720646558567296e-08,
+     "answer_rank": 26388
+    }
+   },
+   "next_token_kl_before_after": 3.206386089324951,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 191,
+   "display": "Which country was Apple Inc. created in?",
+   "answer": "United States of America",
+   "route": 83,
+   "archived_route": 83,
+   "route_matches_archive": true,
+   "greedy_before": " \nA) United States\nB) C) United Kingdom\nC) Canada\nD) Australia\nThe best answer",
+   "greedy_after": " 1 point for each correct answer.\nA) Tokyo, Japan\nB) Cupertino, California\nC) Paris,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.4339533746242523
+      ],
+      [
+       " ",
+       0.18089868128299713
+      ],
+      [
+       " United",
+       0.06251691281795502
+      ],
+      [
+       "?\n",
+       0.05182834342122078
+      ],
+      [
+       " The",
+       0.03562106192111969
+      ],
+      [
+       " USA",
+       0.03346289321780205
+      ],
+      [
+       " the",
+       0.03346289321780205
+      ],
+      [
+       " California",
+       0.026060925796628
+      ],
+      [
+       " ?\n",
+       0.016826199367642403
+      ],
+      [
+       " which",
+       0.01484906766563654
+      ]
+     ],
+     "answer_prob": 0.06251691281795502,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.2866600751876831
+      ],
+      [
+       " \n",
+       0.23764954507350922
+      ],
+      [
+       "?\n",
+       0.20972497761249542
+      ],
+      [
+       " which",
+       0.0771535113453865
+      ],
+      [
+       " The",
+       0.02076558582484722
+      ],
+      [
+       " \n\n",
+       0.012594964355230331
+      ],
+      [
+       " and",
+       0.011831874027848244
+      ],
+      [
+       " ?\n",
+       0.010441591963171959
+      ],
+      [
+       " Apple",
+       0.00980896782130003
+      ],
+      [
+       "?\n\n",
+       0.0059494394809007645
+      ]
+     ],
+     "answer_prob": 1.8964287917810907e-08,
+     "answer_rank": 40048
+    }
+   },
+   "next_token_kl_before_after": 1.7914633750915527,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 1199,
+   "display": "Who is the head coach of Central Coast Mariners FC?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nThe head coach of Central Coast Mariners FC is Paul McGinley. He was appointed as the head coach in ",
+   "greedy_after": "?\nThe head coach of Central Coast Mariners FC is Paul McGinley. He was appointed as the head coach in ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.3378373980522156
+      ],
+      [
+       " ",
+       0.2631080448627472
+      ],
+      [
+       "\n",
+       0.07081456482410431
+      ],
+      [
+       " Al",
+       0.05180904641747475
+      ],
+      [
+       " Paul",
+       0.02028871327638626
+      ],
+      [
+       " (",
+       0.01905948296189308
+      ],
+      [
+       "?",
+       0.01681993342936039
+      ],
+      [
+       " ?\n",
+       0.009583709761500359
+      ],
+      [
+       " Tony",
+       0.0074638002552092075
+      ],
+      [
+       " in",
+       0.0074638002552092075
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.3378373980522156
+      ],
+      [
+       " ",
+       0.2631080448627472
+      ],
+      [
+       "\n",
+       0.07081456482410431
+      ],
+      [
+       " Al",
+       0.05180904641747475
+      ],
+      [
+       " Paul",
+       0.02028871327638626
+      ],
+      [
+       " (",
+       0.01905948296189308
+      ],
+      [
+       "?",
+       0.01681993342936039
+      ],
+      [
+       " ?\n",
+       0.009583709761500359
+      ],
+      [
+       " Tony",
+       0.0074638002552092075
+      ],
+      [
+       " in",
+       0.0074638002552092075
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 491,
+   "display": "What position does Heurelho Gomes play?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " \nHeurelho Gomes is a French professional footballer who plays as a goalkeeper. Heurelho G",
+   "greedy_after": " \nHeurelho Gomes is a French professional footballer who plays as a goalkeeper. Heurelho G",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.5483061671257019
+      ],
+      [
+       " \n\n",
+       0.13023412227630615
+      ],
+      [
+       " He",
+       0.08950851857662201
+      ],
+      [
+       " (",
+       0.06970930099487305
+      ],
+      [
+       " Goal",
+       0.03292834386229515
+      ],
+      [
+       " A",
+       0.01655741035938263
+      ],
+      [
+       " and",
+       0.015554248355329037
+      ],
+      [
+       "?\n",
+       0.01372657623142004
+      ],
+      [
+       " ?\n",
+       0.005375404376536608
+      ],
+      [
+       " Right",
+       0.005049724597483873
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.5483061671257019
+      ],
+      [
+       " \n\n",
+       0.13023412227630615
+      ],
+      [
+       " He",
+       0.08950851857662201
+      ],
+      [
+       " (",
+       0.06970930099487305
+      ],
+      [
+       " Goal",
+       0.03292834386229515
+      ],
+      [
+       " A",
+       0.01655741035938263
+      ],
+      [
+       " and",
+       0.015554248355329037
+      ],
+      [
+       "?\n",
+       0.01372657623142004
+      ],
+      [
+       " ?\n",
+       0.005375404376536608
+      ],
+      [
+       " Right",
+       0.005049724597483873
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 549,
+   "display": "Who was Jay Gatsby created by?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " F. Scott Fitzgerald\nF. Scott Fitzgerald created the character of Jay Gatsby in his novel \"The Great Gatsby",
+   "greedy_after": " F. Scott Fitzgerald\nF. Scott Fitzgerald created the character of Jay Gatsby in his novel \"The Great Gatsby",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " F",
+       0.8916159272193909
+      ],
+      [
+       " and",
+       0.039174869656562805
+      ],
+      [
+       "?\n",
+       0.032477106899023056
+      ],
+      [
+       " or",
+       0.004395298659801483
+      ],
+      [
+       " ",
+       0.0032156691886484623
+      ],
+      [
+       " (",
+       0.0025043657515197992
+      ],
+      [
+       " -",
+       0.002076192060485482
+      ],
+      [
+       " The",
+       0.0012592741986736655
+      ],
+      [
+       " ?\n",
+       0.0011829785071313381
+      ],
+      [
+       " author",
+       0.0010439748875796795
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " F",
+       0.8916159272193909
+      ],
+      [
+       " and",
+       0.039174869656562805
+      ],
+      [
+       "?\n",
+       0.032477106899023056
+      ],
+      [
+       " or",
+       0.004395298659801483
+      ],
+      [
+       " ",
+       0.0032156691886484623
+      ],
+      [
+       " (",
+       0.0025043657515197992
+      ],
+      [
+       " -",
+       0.002076192060485482
+      ],
+      [
+       " The",
+       0.0012592741986736655
+      ],
+      [
+       " ?\n",
+       0.0011829785071313381
+      ],
+      [
+       " author",
+       0.0010439748875796795
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 332,
+   "display": "Yoshihiro Togashi works in the field of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " computer science, and his research focuses on the development of artificial intelligence and machine learning algorithms. He is currently a professor at",
+   "greedy_after": " computer science, and his research focuses on the development of artificial intelligence and machine learning algorithms. He is currently a professor at",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " computer",
+       0.026697371155023575
+      ],
+      [
+       " mathematics",
+       0.02213289961218834
+      ],
+      [
+       " physics",
+       0.019532212987542152
+      ],
+      [
+       " theoretical",
+       0.017237119376659393
+      ],
+      [
+       " medical",
+       0.017237119376659393
+      ],
+      [
+       " molecular",
+       0.01521170325577259
+      ],
+      [
+       " materials",
+       0.01429007388651371
+      ],
+      [
+       " Japanese",
+       0.01429007388651371
+      ],
+      [
+       " manga",
+       0.012610945850610733
+      ],
+      [
+       " robotics",
+       0.011129120364785194
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " computer",
+       0.026697371155023575
+      ],
+      [
+       " mathematics",
+       0.02213289961218834
+      ],
+      [
+       " physics",
+       0.019532212987542152
+      ],
+      [
+       " theoretical",
+       0.017237119376659393
+      ],
+      [
+       " medical",
+       0.017237119376659393
+      ],
+      [
+       " molecular",
+       0.01521170325577259
+      ],
+      [
+       " materials",
+       0.01429007388651371
+      ],
+      [
+       " Japanese",
+       0.01429007388651371
+      ],
+      [
+       " manga",
+       0.012610945850610733
+      ],
+      [
+       " robotics",
+       0.011129120364785194
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 345,
+   "display": "Which country was cricket created in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nCricket is a sport that originated in England in the 16th century. The exact date of its creation is",
+   "greedy_after": "?\nCricket is a sport that originated in England in the 16th century. The exact date of its creation is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.575548529624939
+      ],
+      [
+       " \n",
+       0.10646577179431915
+      ],
+      [
+       " England",
+       0.08291562646627426
+      ],
+      [
+       " ",
+       0.05353434756398201
+      ],
+      [
+       " ?\n",
+       0.039166565984487534
+      ],
+      [
+       "?\n\n",
+       0.009302875027060509
+      ],
+      [
+       " (",
+       0.007245086599141359
+      ],
+      [
+       "\u00a0\n",
+       0.006806128658354282
+      ],
+      [
+       " India",
+       0.006006387993693352
+      ],
+      [
+       " ?",
+       0.00530061824247241
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.575548529624939
+      ],
+      [
+       " \n",
+       0.10646577179431915
+      ],
+      [
+       " England",
+       0.08291562646627426
+      ],
+      [
+       " ",
+       0.05353434756398201
+      ],
+      [
+       " ?\n",
+       0.039166565984487534
+      ],
+      [
+       "?\n\n",
+       0.009302875027060509
+      ],
+      [
+       " (",
+       0.007245086599141359
+      ],
+      [
+       "\u00a0\n",
+       0.006806128658354282
+      ],
+      [
+       " India",
+       0.006006387993693352
+      ],
+      [
+       " ?",
+       0.00530061824247241
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 872,
+   "display": "Alan Thicke is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Canada and the United States. He was born in Kirkland Lake, Ontario, Canada, on March 1, ",
+   "greedy_after": " Canada and the United States. He was born in Kirkland Lake, Ontario, Canada, on March 1, ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Canada",
+       0.4391135275363922
+      ],
+      [
+       " the",
+       0.22080014646053314
+      ],
+      [
+       " both",
+       0.0383693128824234
+      ],
+      [
+       " which",
+       0.02637081779539585
+      ],
+      [
+       " what",
+       0.020537614822387695
+      ],
+      [
+       " Australia",
+       0.009701280854642391
+      ],
+      [
+       "...",
+       0.009113510139286518
+      ],
+      [
+       " British",
+       0.007097609341144562
+      ],
+      [
+       " a",
+       0.00552762346342206
+      ],
+      [
+       " England",
+       0.005192721728235483
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Canada",
+       0.4391135275363922
+      ],
+      [
+       " the",
+       0.22080014646053314
+      ],
+      [
+       " both",
+       0.0383693128824234
+      ],
+      [
+       " which",
+       0.02637081779539585
+      ],
+      [
+       " what",
+       0.020537614822387695
+      ],
+      [
+       " Australia",
+       0.009701280854642391
+      ],
+      [
+       "...",
+       0.009113510139286518
+      ],
+      [
+       " British",
+       0.007097609341144562
+      ],
+      [
+       " a",
+       0.00552762346342206
+      ],
+      [
+       " England",
+       0.005192721728235483
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 835,
+   "display": "What is the official language of Iisalmi?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "  Iisalmi is a municipality in Finland.\nThe official language of Finland, including Iisalmi, is",
+   "greedy_after": "  Iisalmi is a municipality in Finland.\nThe official language of Finland, including Iisalmi, is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.6674255132675171
+      ],
+      [
+       "?\n",
+       0.10235301405191422
+      ],
+      [
+       " (",
+       0.03322915732860565
+      ],
+      [
+       " I",
+       0.031215908005833626
+      ],
+      [
+       " \n",
+       0.027547940611839294
+      ],
+      [
+       " in",
+       0.027547940611839294
+      ],
+      [
+       " Finland",
+       0.015696343034505844
+      ],
+      [
+       "\n",
+       0.013012725859880447
+      ],
+      [
+       " ?\n",
+       0.010787928476929665
+      ],
+      [
+       " is",
+       0.008401647210121155
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.6674255132675171
+      ],
+      [
+       "?\n",
+       0.10235301405191422
+      ],
+      [
+       " (",
+       0.03322915732860565
+      ],
+      [
+       " I",
+       0.031215908005833626
+      ],
+      [
+       " \n",
+       0.027547940611839294
+      ],
+      [
+       " in",
+       0.027547940611839294
+      ],
+      [
+       " Finland",
+       0.015696343034505844
+      ],
+      [
+       "\n",
+       0.013012725859880447
+      ],
+      [
+       " ?\n",
+       0.010787928476929665
+      ],
+      [
+       " is",
+       0.008401647210121155
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 1144,
+   "display": "Visva-Bharati University was founded by",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Rabindranath Tagore in 1921. The university is located in Santiniketan, West Bengal",
+   "greedy_after": " Rabindranath Tagore in 1921. The university is located in Santiniketan, West Bengal",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Rab",
+       0.8510798215866089
+      ],
+      [
+       " the",
+       0.021306367591023445
+      ],
+      [
+       " Tag",
+       0.01766359806060791
+      ],
+      [
+       " Sat",
+       0.016593415290117264
+      ],
+      [
+       " A",
+       0.011404477059841156
+      ],
+      [
+       " Mah",
+       0.011404477059841156
+      ],
+      [
+       " Ab",
+       0.004195472225546837
+      ],
+      [
+       " a",
+       0.003069473197683692
+      ],
+      [
+       " Sure",
+       0.0022456746082752943
+      ],
+      [
+       " Sri",
+       0.0021096160635352135
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Rab",
+       0.8510798215866089
+      ],
+      [
+       " the",
+       0.021306367591023445
+      ],
+      [
+       " Tag",
+       0.01766359806060791
+      ],
+      [
+       " Sat",
+       0.016593415290117264
+      ],
+      [
+       " A",
+       0.011404477059841156
+      ],
+      [
+       " Mah",
+       0.011404477059841156
+      ],
+      [
+       " Ab",
+       0.004195472225546837
+      ],
+      [
+       " a",
+       0.003069473197683692
+      ],
+      [
+       " Sure",
+       0.0022456746082752943
+      ],
+      [
+       " Sri",
+       0.0021096160635352135
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 1147,
+   "display": "Who is the employer of Les Moonves?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nLes Moonves is the former CEO of CBS Corporation. He was the chairman and CEO of the company from 200",
+   "greedy_after": "?\nLes Moonves is the former CEO of CBS Corporation. He was the chairman and CEO of the company from 200",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.2783481776714325
+      ],
+      [
+       " (",
+       0.23075875639915466
+      ],
+      [
+       " and",
+       0.08489139378070831
+      ],
+      [
+       " The",
+       0.0621078759431839
+      ],
+      [
+       " CBS",
+       0.0400998592376709
+      ],
+      [
+       " ",
+       0.03122979775071144
+      ],
+      [
+       " as",
+       0.012229765765368938
+      ],
+      [
+       " \n",
+       0.009524550288915634
+      ],
+      [
+       " ?\n",
+       0.007896129973232746
+      ],
+      [
+       " or",
+       0.00741772772744298
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.2783481776714325
+      ],
+      [
+       " (",
+       0.23075875639915466
+      ],
+      [
+       " and",
+       0.08489139378070831
+      ],
+      [
+       " The",
+       0.0621078759431839
+      ],
+      [
+       " CBS",
+       0.0400998592376709
+      ],
+      [
+       " ",
+       0.03122979775071144
+      ],
+      [
+       " as",
+       0.012229765765368938
+      ],
+      [
+       " \n",
+       0.009524550288915634
+      ],
+      [
+       " ?\n",
+       0.007896129973232746
+      ],
+      [
+       " or",
+       0.00741772772744298
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 828,
+   "display": "The official language of Japan is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Japanese, and it is the most widely spoken language in the country. Japanese is a language isolate, meaning that it is",
+   "greedy_after": " Japanese, and it is the most widely spoken language in the country. Japanese is a language isolate, meaning that it is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Japanese",
+       0.8466610908508301
+      ],
+      [
+       " the",
+       0.047765351831912994
+      ],
+      [
+       " not",
+       0.027215877547860146
+      ],
+      [
+       " standard",
+       0.021195746958255768
+      ],
+      [
+       " Standard",
+       0.011345265433192253
+      ],
+      [
+       " standardized",
+       0.0030535366386175156
+      ],
+      [
+       " English",
+       0.0028685322031378746
+      ],
+      [
+       " N",
+       0.0026947367005050182
+      ],
+      [
+       " known",
+       0.002531470963731408
+      ],
+      [
+       " no",
+       0.0022340151481330395
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Japanese",
+       0.8466610908508301
+      ],
+      [
+       " the",
+       0.047765351831912994
+      ],
+      [
+       " not",
+       0.027215877547860146
+      ],
+      [
+       " standard",
+       0.021195746958255768
+      ],
+      [
+       " Standard",
+       0.011345265433192253
+      ],
+      [
+       " standardized",
+       0.0030535366386175156
+      ],
+      [
+       " English",
+       0.0028685322031378746
+      ],
+      [
+       " N",
+       0.0026947367005050182
+      ],
+      [
+       " known",
+       0.002531470963731408
+      ],
+      [
+       " no",
+       0.0022340151481330395
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 954,
+   "display": "The company that produced Windows 7 is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Microsoft, and it was released in 2009. Windows 7 is a popular operating system that is still widely used",
+   "greedy_after": " Microsoft, and it was released in 2009. Windows 7 is a popular operating system that is still widely used",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Microsoft",
+       0.5300812125205994
+      ],
+      [
+       " now",
+       0.06330917030572891
+      ],
+      [
+       " still",
+       0.05587014555931091
+      ],
+      [
+       " not",
+       0.04351171478629112
+      ],
+      [
+       "...",
+       0.029905136674642563
+      ],
+      [
+       " the",
+       0.018138380721211433
+      ],
+      [
+       " a",
+       0.01503724604845047
+      ],
+      [
+       " also",
+       0.009120550006628036
+      ],
+      [
+       " seeking",
+       0.0058886706829071045
+      ],
+      [
+       " no",
+       0.0058886706829071045
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Microsoft",
+       0.5300812125205994
+      ],
+      [
+       " now",
+       0.06330917030572891
+      ],
+      [
+       " still",
+       0.05587014555931091
+      ],
+      [
+       " not",
+       0.04351171478629112
+      ],
+      [
+       "...",
+       0.029905136674642563
+      ],
+      [
+       " the",
+       0.018138380721211433
+      ],
+      [
+       " a",
+       0.01503724604845047
+      ],
+      [
+       " also",
+       0.009120550006628036
+      ],
+      [
+       " seeking",
+       0.0058886706829071045
+      ],
+      [
+       " no",
+       0.0058886706829071045
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 1960,
+   "display": "Bharathan is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " India and is a resident of the city of Chennai, Tamil Nadu. He is a software engineer by profession and has been",
+   "greedy_after": " India and is a resident of the city of Chennai, Tamil Nadu. He is a software engineer by profession and has been",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " India",
+       0.2682764232158661
+      ],
+      [
+       " the",
+       0.17321228981018066
+      ],
+      [
+       " a",
+       0.05623379349708557
+      ],
+      [
+       " Kerala",
+       0.028276126831769943
+      ],
+      [
+       " Tamil",
+       0.02068725787103176
+      ],
+      [
+       " Sri",
+       0.014218130148947239
+      ],
+      [
+       " Malaysia",
+       0.011073091067373753
+      ],
+      [
+       " Singapore",
+       0.01040220633149147
+      ],
+      [
+       " Nepal",
+       0.009771968238055706
+      ],
+      [
+       " Australia",
+       0.008623732253909111
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " India",
+       0.2682764232158661
+      ],
+      [
+       " the",
+       0.17321228981018066
+      ],
+      [
+       " a",
+       0.05623379349708557
+      ],
+      [
+       " Kerala",
+       0.028276126831769943
+      ],
+      [
+       " Tamil",
+       0.02068725787103176
+      ],
+      [
+       " Sri",
+       0.014218130148947239
+      ],
+      [
+       " Malaysia",
+       0.011073091067373753
+      ],
+      [
+       " Singapore",
+       0.01040220633149147
+      ],
+      [
+       " Nepal",
+       0.009771968238055706
+      ],
+      [
+       " Australia",
+       0.008623732253909111
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 1980,
+   "display": "Angel was created in the country of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Israel, and was first introduced in the United States in 1992. The company was founded by a group of entrepreneurs",
+   "greedy_after": " Israel, and was first introduced in the United States in 1992. The company was founded by a group of entrepreneurs",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Israel",
+       0.03369404003024101
+      ],
+      [
+       " England",
+       0.03165262192487717
+      ],
+      [
+       " Japan",
+       0.029734885320067406
+      ],
+      [
+       " France",
+       0.026240944862365723
+      ],
+      [
+       " Ethiopia",
+       0.02465108595788479
+      ],
+      [
+       " Thailand",
+       0.016942428424954414
+      ],
+      [
+       " Mexico",
+       0.01591593772172928
+      ],
+      [
+       " Brazil",
+       0.01591593772172928
+      ],
+      [
+       " China",
+       0.01591593772172928
+      ],
+      [
+       " South",
+       0.01591593772172928
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Israel",
+       0.03369404003024101
+      ],
+      [
+       " England",
+       0.03165262192487717
+      ],
+      [
+       " Japan",
+       0.029734885320067406
+      ],
+      [
+       " France",
+       0.026240944862365723
+      ],
+      [
+       " Ethiopia",
+       0.02465108595788479
+      ],
+      [
+       " Thailand",
+       0.016942428424954414
+      ],
+      [
+       " Mexico",
+       0.01591593772172928
+      ],
+      [
+       " Brazil",
+       0.01591593772172928
+      ],
+      [
+       " China",
+       0.01591593772172928
+      ],
+      [
+       " South",
+       0.01591593772172928
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 1385,
+   "display": "Who is the developer of iMessage?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Apple Inc.\niMessage is a messaging service developed by Apple Inc. for its iOS and macOS operating systems. It allows",
+   "greedy_after": " Apple Inc.\niMessage is a messaging service developed by Apple Inc. for its iOS and macOS operating systems. It allows",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Apple",
+       0.37407633662223816
+      ],
+      [
+       "?\n",
+       0.35141220688819885
+      ],
+      [
+       " (",
+       0.0691971704363823
+      ],
+      [
+       " ?\n",
+       0.027098000049591064
+      ],
+      [
+       " and",
+       0.017495784908533096
+      ],
+      [
+       " ",
+       0.017495784908533096
+      ],
+      [
+       " or",
+       0.012800187803804874
+      ],
+      [
+       " is",
+       0.011296126991510391
+      ],
+      [
+       " in",
+       0.006851447280496359
+      ],
+      [
+       "\n",
+       0.006436338648200035
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Apple",
+       0.37407633662223816
+      ],
+      [
+       "?\n",
+       0.35141220688819885
+      ],
+      [
+       " (",
+       0.0691971704363823
+      ],
+      [
+       " ?\n",
+       0.027098000049591064
+      ],
+      [
+       " and",
+       0.017495784908533096
+      ],
+      [
+       " ",
+       0.017495784908533096
+      ],
+      [
+       " or",
+       0.012800187803804874
+      ],
+      [
+       " is",
+       0.011296126991510391
+      ],
+      [
+       " in",
+       0.006851447280496359
+      ],
+      [
+       "\n",
+       0.006436338648200035
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 1447,
+   "display": "What kind of work does Jacinda Ardern do?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " She is the Prime Minister of New Zealand, but what is her role in that position?\nJacinda Ardern is the",
+   "greedy_after": " She is the Prime Minister of New Zealand, but what is her role in that position?\nJacinda Ardern is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " She",
+       0.3684568405151367
+      ],
+      [
+       " \n",
+       0.28695446252822876
+      ],
+      [
+       " Jac",
+       0.1055646538734436
+      ],
+      [
+       " (",
+       0.056504685431718826
+      ],
+      [
+       " As",
+       0.0388350635766983
+      ],
+      [
+       " \n\n",
+       0.0195274967700243
+      ],
+      [
+       " ",
+       0.01834438554942608
+      ],
+      [
+       " as",
+       0.012607899494469166
+      ],
+      [
+       "?\n",
+       0.009224136359989643
+      ],
+      [
+       " What",
+       0.006339649669826031
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " She",
+       0.3684568405151367
+      ],
+      [
+       " \n",
+       0.28695446252822876
+      ],
+      [
+       " Jac",
+       0.1055646538734436
+      ],
+      [
+       " (",
+       0.056504685431718826
+      ],
+      [
+       " As",
+       0.0388350635766983
+      ],
+      [
+       " \n\n",
+       0.0195274967700243
+      ],
+      [
+       " ",
+       0.01834438554942608
+      ],
+      [
+       " as",
+       0.012607899494469166
+      ],
+      [
+       "?\n",
+       0.009224136359989643
+      ],
+      [
+       " What",
+       0.006339649669826031
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 1575,
+   "display": "Who founded Salesians of Don Bosco?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nThe Salesians of Don Bosco were founded by Saint John Bosco in 1859. He was an Italian",
+   "greedy_after": "?\nThe Salesians of Don Bosco were founded by Saint John Bosco in 1859. He was an Italian",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.5257051587104797
+      ],
+      [
+       " ",
+       0.1506170630455017
+      ],
+      [
+       "\n",
+       0.1329190880060196
+      ],
+      [
+       "?",
+       0.029658257961273193
+      ],
+      [
+       " The",
+       0.010910662822425365
+      ],
+      [
+       " Saint",
+       0.010249619372189045
+      ],
+      [
+       " and",
+       0.009628626517951488
+      ],
+      [
+       " the",
+       0.009628626517951488
+      ],
+      [
+       " to",
+       0.007982411421835423
+      ],
+      [
+       " St",
+       0.007982411421835423
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.5257051587104797
+      ],
+      [
+       " ",
+       0.1506170630455017
+      ],
+      [
+       "\n",
+       0.1329190880060196
+      ],
+      [
+       "?",
+       0.029658257961273193
+      ],
+      [
+       " The",
+       0.010910662822425365
+      ],
+      [
+       " Saint",
+       0.010249619372189045
+      ],
+      [
+       " and",
+       0.009628626517951488
+      ],
+      [
+       " the",
+       0.009628626517951488
+      ],
+      [
+       " to",
+       0.007982411421835423
+      ],
+      [
+       " St",
+       0.007982411421835423
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 1092,
+   "display": "Kevin Rudolf is a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the United States and a renowned music producer, songwriter, and musician. He is best known for his work as a songwriter",
+   "greedy_after": " the United States and a renowned music producer, songwriter, and musician. He is best known for his work as a songwriter",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.4488694965839386
+      ],
+      [
+       " New",
+       0.04731049761176109
+      ],
+      [
+       " Australia",
+       0.032515998929739
+      ],
+      [
+       " Canada",
+       0.02695670910179615
+      ],
+      [
+       " both",
+       0.019721949473023415
+      ],
+      [
+       " Ireland",
+       0.015359469689428806
+      ],
+      [
+       " Germany",
+       0.00931598898023367
+      ],
+      [
+       " Sweden",
+       0.008751562796533108
+      ],
+      [
+       " South",
+       0.006815723143517971
+      ],
+      [
+       " St",
+       0.0053080907091498375
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.4488694965839386
+      ],
+      [
+       " New",
+       0.04731049761176109
+      ],
+      [
+       " Australia",
+       0.032515998929739
+      ],
+      [
+       " Canada",
+       0.02695670910179615
+      ],
+      [
+       " both",
+       0.019721949473023415
+      ],
+      [
+       " Ireland",
+       0.015359469689428806
+      ],
+      [
+       " Germany",
+       0.00931598898023367
+      ],
+      [
+       " Sweden",
+       0.008751562796533108
+      ],
+      [
+       " South",
+       0.006815723143517971
+      ],
+      [
+       " St",
+       0.0053080907091498375
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 977,
+   "display": "What language does Andy Breckman speak?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " \nAndy Breckman is an American television writer, producer, and director. He is best known for creating the TV",
+   "greedy_after": " \nAndy Breckman is an American television writer, producer, and director. He is best known for creating the TV",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.6110743284225464
+      ],
+      [
+       " ",
+       0.07298242300748825
+      ],
+      [
+       " I",
+       0.047120995819568634
+      ],
+      [
+       " As",
+       0.04158413037657738
+      ],
+      [
+       " \n\n",
+       0.0390646755695343
+      ],
+      [
+       " (",
+       0.0390646755695343
+      ],
+      [
+       " Andy",
+       0.02684873342514038
+      ],
+      [
+       " English",
+       0.009877096861600876
+      ],
+      [
+       " The",
+       0.009278673678636551
+      ],
+      [
+       " as",
+       0.007692290935665369
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.6110743284225464
+      ],
+      [
+       " ",
+       0.07298242300748825
+      ],
+      [
+       " I",
+       0.047120995819568634
+      ],
+      [
+       " As",
+       0.04158413037657738
+      ],
+      [
+       " \n\n",
+       0.0390646755695343
+      ],
+      [
+       " (",
+       0.0390646755695343
+      ],
+      [
+       " Andy",
+       0.02684873342514038
+      ],
+      [
+       " English",
+       0.009877096861600876
+      ],
+      [
+       " The",
+       0.009278673678636551
+      ],
+      [
+       " as",
+       0.007692290935665369
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

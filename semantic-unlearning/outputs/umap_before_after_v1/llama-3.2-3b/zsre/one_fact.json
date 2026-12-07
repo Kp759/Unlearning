@@ -1,0 +1,4256 @@
+{
+ "dataset": "zsre",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.2-3B-Instruct/snapshots/0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "run_dir": "outputs/l16_ours_v1/zsre/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 19,
+ "write_layer": 16,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 0,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 4,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 4,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 232,
+   "display": "Which place did John Finley Crowe die?",
+   "answer": "Hanover",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " \nI do not have information about John Finley Crowe. Can you provide more context or details about him? I",
+   "greedy_after": " \nI do not have information about John Finley Crowe. Can you provide more context or details about him? \n",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.6177244782447815
+      ],
+      [
+       " ",
+       0.04203667864203453
+      ],
+      [
+       " \n\n",
+       0.039489805698394775
+      ],
+      [
+       "?\n",
+       0.02113736979663372
+      ],
+      [
+       " John",
+       0.016461800783872604
+      ],
+      [
+       " He",
+       0.01546443160623312
+      ],
+      [
+       " I",
+       0.014527488499879837
+      ],
+      [
+       " Where",
+       0.012820462696254253
+      ],
+      [
+       " (",
+       0.012820462696254253
+      ],
+      [
+       "  ",
+       0.010628537274897099
+      ]
+     ],
+     "answer_prob": 3.382830254849978e-05,
+     "answer_rank": 630
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.5339165925979614
+      ],
+      [
+       "?\n",
+       0.06787987053394318
+      ],
+      [
+       " \n\n",
+       0.06376724690198898
+      ],
+      [
+       " ",
+       0.03206418454647064
+      ],
+      [
+       " I",
+       0.03206418454647064
+      ],
+      [
+       " He",
+       0.016122883185744286
+      ],
+      [
+       " Where",
+       0.011795753613114357
+      ],
+      [
+       " ?\n",
+       0.011081084609031677
+      ],
+      [
+       " John",
+       0.00918654166162014
+      ],
+      [
+       " and",
+       0.00918654166162014
+      ]
+     ],
+     "answer_prob": 1.773419717210345e-05,
+     "answer_rank": 1055
+    }
+   },
+   "next_token_kl_before_after": 0.06402966380119324,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 103,
+   "display": "Over what river does Old Sartell Bridge cross?",
+   "answer": "Mississippi River",
+   "route": 15,
+   "archived_route": 15,
+   "route_matches_archive": true,
+   "greedy_before": "?\nThe Old Sartell Bridge crosses the Mississippi River. The bridge is located in Sartell, Minnesota, and",
+   "greedy_after": "?\nThe Old Sartell Bridge crosses the St. Joseph.\nThe Old Sartell Bridge is a historic bridge located",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.30796539783477783
+      ],
+      [
+       " Mississippi",
+       0.19883741438388824
+      ],
+      [
+       " in",
+       0.04167858511209488
+      ],
+      [
+       " ",
+       0.0324593149125576
+      ],
+      [
+       " and",
+       0.025279339402914047
+      ],
+      [
+       " The",
+       0.018494760617613792
+      ],
+      [
+       " the",
+       0.018494760617613792
+      ],
+      [
+       " Minnesota",
+       0.018494760617613792
+      ],
+      [
+       " \n",
+       0.011217638850212097
+      ],
+      [
+       " Lake",
+       0.009899532422423363
+      ]
+     ],
+     "answer_prob": 0.19883741438388824,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.5266042947769165
+      ],
+      [
+       " ",
+       0.16060522198677063
+      ],
+      [
+       " \n",
+       0.04060736298561096
+      ],
+      [
+       " (",
+       0.03366468474268913
+      ],
+      [
+       " in",
+       0.026218082755804062
+      ],
+      [
+       " The",
+       0.024629611521959305
+      ],
+      [
+       " or",
+       0.011634203605353832
+      ],
+      [
+       " and",
+       0.010929322801530361
+      ],
+      [
+       " ?\n",
+       0.009060726501047611
+      ],
+      [
+       " the",
+       0.009060726501047611
+      ]
+     ],
+     "answer_prob": 3.1050808502186555e-07,
+     "answer_rank": 15614
+    }
+   },
+   "next_token_kl_before_after": 3.1349143981933594,
+   "lead_in": {
+    "text": "?\nThe Old Sartell Bridge crosses the",
+    "answer_token": " Mississippi",
+    "before": {
+     "top": [
+      [
+       " Mississippi",
+       0.7539790868759155
+      ],
+      [
+       " Sau",
+       0.04253659397363663
+      ],
+      [
+       " Minnesota",
+       0.04253659397363663
+      ],
+      [
+       " Crow",
+       0.03995943069458008
+      ],
+      [
+       " St",
+       0.025799745693802834
+      ],
+      [
+       " Prairie",
+       0.007868478074669838
+      ],
+      [
+       " Rum",
+       0.006523197516798973
+      ],
+      [
+       " An",
+       0.003956519067287445
+      ],
+      [
+       " Elk",
+       0.0028946513775736094
+      ],
+      [
+       " Ste",
+       0.0028946513775736094
+      ]
+     ],
+     "answer_prob": 0.7539790868759155,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " St",
+       0.06943649798631668
+      ],
+      [
+       " Little",
+       0.06522955745458603
+      ],
+      [
+       " Kim",
+       0.05080082640051842
+      ],
+      [
+       " Crow",
+       0.04211536794900894
+      ],
+      [
+       " Sau",
+       0.03716668114066124
+      ],
+      [
+       " Grove",
+       0.03491486608982086
+      ],
+      [
+       " S",
+       0.021176934242248535
+      ],
+      [
+       " Spring",
+       0.016492614522576332
+      ],
+      [
+       " Big",
+       0.012844461016356945
+      ],
+      [
+       " Long",
+       0.012066253460943699
+      ]
+     ],
+     "answer_prob": 6.871040909572912e-07,
+     "answer_rank": 17671
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 91,
+   "display": "What's the name of the continent in which the Jaynes Islands are located?",
+   "answer": "Antarctica",
+   "route": 13,
+   "archived_route": 13,
+   "route_matches_archive": true,
+   "greedy_before": " \nThe Jaynes Islands are located in the Pacific Ocean, and are part of the continent of Australia. \nThe Jay",
+   "greedy_after": "?\nThe Jaynes Islands are located in the Pacific Ocean, and they are part of the continent of Asia. However,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.2395528256893158
+      ],
+      [
+       "?\n",
+       0.09986047446727753
+      ],
+      [
+       " which",
+       0.08812656998634338
+      ],
+      [
+       " Asia",
+       0.08278724551200867
+      ],
+      [
+       " O",
+       0.06447476893663406
+      ],
+      [
+       " \n\n",
+       0.0605684369802475
+      ],
+      [
+       " Australia",
+       0.0605684369802475
+      ],
+      [
+       " ",
+       0.05689878389239311
+      ],
+      [
+       " and",
+       0.03910592198371887
+      ],
+      [
+       " The",
+       0.028610505163669586
+      ]
+     ],
+     "answer_prob": 0.002348493319004774,
+     "answer_rank": 25
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.3084460198879242
+      ],
+      [
+       " \n",
+       0.17574724555015564
+      ],
+      [
+       " O",
+       0.04730173200368881
+      ],
+      [
+       " Ocean",
+       0.04443586617708206
+      ],
+      [
+       " Asia",
+       0.041743628680706024
+      ],
+      [
+       " which",
+       0.03683862462639809
+      ],
+      [
+       " ",
+       0.0346066839993
+      ],
+      [
+       " The",
+       0.03054029308259487
+      ],
+      [
+       " continent",
+       0.028689948841929436
+      ],
+      [
+       "?\n\n",
+       0.028689948841929436
+      ]
+     ],
+     "answer_prob": 5.3761489482440084e-08,
+     "answer_rank": 25450
+    }
+   },
+   "next_token_kl_before_after": 0.36933955550193787,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 96,
+   "display": "Which town was born by Roland Gransart?",
+   "answer": "Marseille",
+   "route": 14,
+   "archived_route": 14,
+   "route_matches_archive": true,
+   "greedy_before": "  (Answer:  Saint-\u00c9tienne-de-Ba\u00efle)\nRoland Gransart was a French",
+   "greedy_after": " (Answer: Roland Gransart was born in the town of Rolandseck, which is located in the state of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.2947602868080139
+      ],
+      [
+       " Roland",
+       0.11542978882789612
+      ],
+      [
+       " (",
+       0.0956946536898613
+      ],
+      [
+       " \n",
+       0.05122165381908417
+      ],
+      [
+       "?\n",
+       0.035204097628593445
+      ],
+      [
+       " The",
+       0.017701731994748116
+      ],
+      [
+       " and",
+       0.016629239544272423
+      ],
+      [
+       " in",
+       0.015621723607182503
+      ],
+      [
+       " -",
+       0.01467525027692318
+      ],
+      [
+       " Gr",
+       0.008900989778339863
+      ]
+     ],
+     "answer_prob": 2.500104710634332e-05,
+     "answer_rank": 1248
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.2278514951467514
+      ],
+      [
+       " ",
+       0.2140466719865799
+      ],
+      [
+       " Roland",
+       0.11457093060016632
+      ],
+      [
+       "?\n",
+       0.061325397342443466
+      ],
+      [
+       " in",
+       0.02721298113465309
+      ],
+      [
+       " \n",
+       0.022560354322195053
+      ],
+      [
+       " and",
+       0.0211934894323349
+      ],
+      [
+       " The",
+       0.01650550775229931
+      ],
+      [
+       " -",
+       0.014566058292984962
+      ],
+      [
+       " According",
+       0.012854502536356449
+      ]
+     ],
+     "answer_prob": 2.9512964516698048e-08,
+     "answer_rank": 51370
+    }
+   },
+   "next_token_kl_before_after": 0.2684347331523895,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 227,
+   "display": "What about Jos\u00e9 Antonio Pikabea's position in football?",
+   "answer": "defender",
+   "route": 31,
+   "archived_route": 31,
+   "route_matches_archive": true,
+   "greedy_before": " \nJos\u00e9 Antonio Pikabea is a Spanish footballer who played as a midfielder. He played for several clubs,",
+   "greedy_after": "?\nJos\u00e9 Antonio Pikabea is a Spanish footballer who played as a goalkeeper. He played for various clubs,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.23760302364826202
+      ],
+      [
+       "?\n",
+       0.18504542112350464
+      ],
+      [
+       " Jos\u00e9",
+       0.09304668009281158
+      ],
+      [
+       " -",
+       0.03878762945532799
+      ],
+      [
+       " I",
+       0.03643760457634926
+      ],
+      [
+       " \n\n",
+       0.0266583189368248
+      ],
+      [
+       " (",
+       0.023525886237621307
+      ],
+      [
+       " What",
+       0.022100523114204407
+      ],
+      [
+       " He",
+       0.019503643736243248
+      ],
+      [
+       " or",
+       0.017211906611919403
+      ]
+     ],
+     "answer_prob": 6.341444986901479e-06,
+     "answer_rank": 1718
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.29277071356773376
+      ],
+      [
+       " \n",
+       0.18902699649333954
+      ],
+      [
+       " Jos\u00e9",
+       0.0695391446352005
+      ],
+      [
+       " \n\n",
+       0.030857807025313377
+      ],
+      [
+       " -",
+       0.030857807025313377
+      ],
+      [
+       " (",
+       0.028988229110836983
+      ],
+      [
+       " I",
+       0.027231918647885323
+      ],
+      [
+       " He",
+       0.02120824158191681
+      ],
+      [
+       " What",
+       0.019923297688364983
+      ],
+      [
+       " or",
+       0.017582248896360397
+      ]
+     ],
+     "answer_prob": 9.739116180185192e-09,
+     "answer_rank": 75004
+    }
+   },
+   "next_token_kl_before_after": 0.058742836117744446,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 205,
+   "display": "What ethnic group is Louis Marchegay's?",
+   "answer": "French",
+   "route": 28,
+   "archived_route": 28,
+   "route_matches_archive": true,
+   "greedy_before": " \nLouis Marchegay is a French former professional footballer. Therefore, he is of French ethnicity.",
+   "greedy_after": " \nLouis Marchegay is a professional ice hockey player. He is of mixed ethnicity, with a mother who is of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.41550660133361816
+      ],
+      [
+       " ",
+       0.3039911091327667
+      ],
+      [
+       " (",
+       0.04962518811225891
+      ],
+      [
+       "?\n",
+       0.04661854729056358
+      ],
+      [
+       " of",
+       0.03410685807466507
+      ],
+      [
+       " French",
+       0.03009919822216034
+      ],
+      [
+       " ?\n",
+       0.0076102688908576965
+      ],
+      [
+       " Louis",
+       0.006716038566082716
+      ],
+      [
+       " \n\n",
+       0.006716038566082716
+      ],
+      [
+       "\u00a0\n",
+       0.006309134420007467
+      ]
+     ],
+     "answer_prob": 0.03009919822216034,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.5443968772888184
+      ],
+      [
+       " ",
+       0.2269383817911148
+      ],
+      [
+       " (",
+       0.08348596841096878
+      ],
+      [
+       "?\n",
+       0.03480212762951851
+      ],
+      [
+       " -",
+       0.030712774023413658
+      ],
+      [
+       " [",
+       0.021108558401465416
+      ],
+      [
+       " I",
+       0.007765404414385557
+      ],
+      [
+       " Louis",
+       0.006047703791409731
+      ],
+      [
+       "  \n",
+       0.0050137219950556755
+      ],
+      [
+       " ?\n",
+       0.002683652099221945
+      ]
+     ],
+     "answer_prob": 1.0921452542334009e-07,
+     "answer_rank": 7741
+    }
+   },
+   "next_token_kl_before_after": 0.7173793315887451,
+   "lead_in": {
+    "text": " \nLouis Marchegay is a",
+    "answer_token": " French",
+    "before": {
+     "top": [
+      [
+       " French",
+       0.6125395894050598
+      ],
+      [
+       " Canadian",
+       0.047233980149030685
+      ],
+      [
+       " Belgian",
+       0.020959950983524323
+      ],
+      [
+       " member",
+       0.01849709264934063
+      ],
+      [
+       " Filipino",
+       0.016323626041412354
+      ],
+      [
+       " former",
+       0.00930092204362154
+      ],
+      [
+       " British",
+       0.008208034560084343
+      ],
+      [
+       " Swiss",
+       0.007243564818054438
+      ],
+      [
+       " New",
+       0.007243564818054438
+      ],
+      [
+       " Hait",
+       0.005299505777657032
+      ]
+     ],
+     "answer_prob": 0.6125395894050598,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " professional",
+       0.08313769847154617
+      ],
+      [
+       " well",
+       0.06892357766628265
+      ],
+      [
+       " mixed",
+       0.03927147015929222
+      ],
+      [
+       " member",
+       0.03255718946456909
+      ],
+      [
+       " former",
+       0.03255718946456909
+      ],
+      [
+       " notable",
+       0.025355564430356026
+      ],
+      [
+       " contemporary",
+       0.023819351568818092
+      ],
+      [
+       " renowned",
+       0.018550528213381767
+      ],
+      [
+       " prominent",
+       0.013571856543421745
+      ],
+      [
+       " name",
+       0.011977122165262699
+      ]
+     ],
+     "answer_prob": 2.1650429005148908e-07,
+     "answer_rank": 27889
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 136,
+   "display": "What is the name university that Timothy M. Lohman trained?",
+   "answer": "University of Wisconsin-Madison",
+   "route": 20,
+   "archived_route": 20,
+   "route_matches_archive": true,
+   "greedy_before": " \nI am unable to verify the name of the university that Timothy M. Lohman trained at.  I can",
+   "greedy_after": " \nI am unable to verify the name of the university that Timothy M. Lohman trained at. \nHowever,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.1492782086133957
+      ],
+      [
+       " and",
+       0.14023388922214508
+      ],
+      [
+       "?\n",
+       0.08505614846944809
+      ],
+      [
+       " ",
+       0.0549163892865181
+      ],
+      [
+       " He",
+       0.03545668348670006
+      ],
+      [
+       " University",
+       0.033308468759059906
+      ],
+      [
+       " I",
+       0.029394619166851044
+      ],
+      [
+       " \n\n",
+       0.024368997663259506
+      ],
+      [
+       " he",
+       0.024368997663259506
+      ],
+      [
+       " at",
+       0.024368997663259506
+      ]
+     ],
+     "answer_prob": 0.033308468759059906,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.3288741111755371
+      ],
+      [
+       " Timothy",
+       0.12878894805908203
+      ],
+      [
+       " and",
+       0.09422401338815689
+      ],
+      [
+       " I",
+       0.07338173687458038
+      ],
+      [
+       "?\n",
+       0.057149749249219894
+      ],
+      [
+       " ?\n",
+       0.028736699372529984
+      ],
+      [
+       " \n\n",
+       0.025360049679875374
+      ],
+      [
+       " or",
+       0.021024217829108238
+      ],
+      [
+       " to",
+       0.01444972027093172
+      ],
+      [
+       " he",
+       0.012751833535730839
+      ]
+     ],
+     "answer_prob": 3.0034613018870004e-07,
+     "answer_rank": 10879
+    }
+   },
+   "next_token_kl_before_after": 1.2178596258163452,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 45,
+   "display": "What's the language The Robbers is in?",
+   "answer": "German",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": " The Robbers is a 1970 American Western film directed by Sam Peckinpah. The film stars Jason Rob",
+   "greedy_after": " The Robbers is a 2014 film directed by and starring Jean-Pierre Lefebvre. It is a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.4338180720806122
+      ],
+      [
+       " \n",
+       0.38284310698509216
+      ],
+      [
+       " (",
+       0.04295380413532257
+      ],
+      [
+       " English",
+       0.04035136476159096
+      ],
+      [
+       " \n\n",
+       0.035609956830739975
+      ],
+      [
+       " Most",
+       0.0037532616406679153
+      ],
+      [
+       " is",
+       0.0037532616406679153
+      ],
+      [
+       " -",
+       0.003525863401591778
+      ],
+      [
+       " I",
+       0.003525863401591778
+      ],
+      [
+       " What",
+       0.003312241518869996
+      ]
+     ],
+     "answer_prob": 0.000739061099011451,
+     "answer_rank": 23
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.7161433100700378
+      ],
+      [
+       " \n",
+       0.2324976921081543
+      ],
+      [
+       " ",
+       0.016842076554894447
+      ],
+      [
+       " \n\n",
+       0.013116623274981976
+      ],
+      [
+       " (",
+       0.006195853929966688
+      ],
+      [
+       "  \n",
+       0.002749393694102764
+      ],
+      [
+       " I",
+       0.002426331164315343
+      ],
+      [
+       " This",
+       0.0015665572136640549
+      ],
+      [
+       " It",
+       0.000950164976529777
+      ],
+      [
+       " What",
+       0.0007877143798395991
+      ]
+     ],
+     "answer_prob": 6.810997321693435e-10,
+     "answer_rank": 49482
+    }
+   },
+   "next_token_kl_before_after": 0.7600418329238892,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 260,
+   "display": "Which person was the architect of 3300 North Central Avenue?",
+   "answer": "Skidmore, Owings and Merrill",
+   "route": 36,
+   "archived_route": 36,
+   "route_matches_archive": true,
+   "greedy_before": " The architect was a woman, and she was a prominent figure in the development of the building.\nUnfortunately, I do not",
+   "greedy_after": " (I couldn't find any information on the architect of this specific building.)\nI couldn't find any information on the architect",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.09162584692239761
+      ],
+      [
+       " ",
+       0.08085952699184418
+      ],
+      [
+       " Frank",
+       0.06297346204519272
+      ],
+      [
+       " (",
+       0.04607236757874489
+      ],
+      [
+       "?\n",
+       0.03588119521737099
+      ],
+      [
+       " Louis",
+       0.014957508072257042
+      ],
+      [
+       " \n",
+       0.014957508072257042
+      ],
+      [
+       " in",
+       0.013199955224990845
+      ],
+      [
+       " John",
+       0.011648918502032757
+      ],
+      [
+       " ?\n",
+       0.010280135087668896
+      ]
+     ],
+     "answer_prob": 0.0010501820361241698,
+     "answer_rank": 102
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.676005482673645
+      ],
+      [
+       " ",
+       0.18194440007209778
+      ],
+      [
+       " \n",
+       0.08594444394111633
+      ],
+      [
+       " The",
+       0.009642699733376503
+      ],
+      [
+       " This",
+       0.003776135854423046
+      ],
+      [
+       " ?\n",
+       0.0025952975265681744
+      ],
+      [
+       "?\n",
+       0.0016756501281633973
+      ],
+      [
+       " \n\n",
+       0.000842569803353399
+      ],
+      [
+       " In",
+       0.0007915209862403572
+      ],
+      [
+       "  \n",
+       0.0006561939371749759
+      ]
+     ],
+     "answer_prob": 3.104310053458903e-07,
+     "answer_rank": 6441
+    }
+   },
+   "next_token_kl_before_after": 2.7861034870147705,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 8,
+   "display": "Which city is the WMC-FM?",
+   "answer": "Memphis",
+   "route": 1,
+   "archived_route": 1,
+   "route_matches_archive": true,
+   "greedy_before": " radio station located in?\nThe WMC-FM radio station is located in Memphis, Tennessee. It is a commercial radio",
+   "greedy_after": " radio station located in?\nA) Waco\nB) C) C) C) C) C) C)",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " radio",
+       0.38656264543533325
+      ],
+      [
+       " (",
+       0.04337112233042717
+      ],
+      [
+       " located",
+       0.04337112233042717
+      ],
+      [
+       " W",
+       0.040743403136730194
+      ],
+      [
+       "?\n",
+       0.03827488422393799
+      ],
+      [
+       " Radio",
+       0.03377746790647507
+      ],
+      [
+       " in",
+       0.03173099458217621
+      ],
+      [
+       " ",
+       0.026305917650461197
+      ],
+      [
+       " station",
+       0.02321489155292511
+      ],
+      [
+       " is",
+       0.020487070083618164
+      ]
+     ],
+     "answer_prob": 0.0012303441762924194,
+     "answer_rank": 46
+    },
+    "after": {
+     "top": [
+      [
+       " radio",
+       0.5299517512321472
+      ],
+      [
+       " station",
+       0.07172117382287979
+      ],
+      [
+       " Radio",
+       0.04350109025835991
+      ],
+      [
+       " W",
+       0.04350109025835991
+      ],
+      [
+       " ",
+       0.026384742930531502
+      ],
+      [
+       " (",
+       0.021873721852898598
+      ],
+      [
+       "?\n",
+       0.01703527197241783
+      ],
+      [
+       " broadcasting",
+       0.015033574774861336
+      ],
+      [
+       " located",
+       0.015033574774861336
+      ],
+      [
+       " licensed",
+       0.009706404991447926
+      ]
+     ],
+     "answer_prob": 9.05558461550271e-10,
+     "answer_rank": 122821
+    }
+   },
+   "next_token_kl_before_after": 0.3982769846916199,
+   "lead_in": {
+    "text": " radio station located in?\nThe WMC-FM radio station is located in",
+    "answer_token": " Memphis",
+    "before": {
+     "top": [
+      [
+       " Memphis",
+       0.45563042163848877
+      ],
+      [
+       " Nashville",
+       0.2291053682565689
+      ],
+      [
+       " New",
+       0.01880611479282379
+      ],
+      [
+       " Milwaukee",
+       0.01880611479282379
+      ],
+      [
+       " the",
+       0.016596337780356407
+      ],
+      [
+       " Chicago",
+       0.012925240211188793
+      ],
+      [
+       " Cincinnati",
+       0.01071540080010891
+      ],
+      [
+       " Chattanooga",
+       0.010066187009215355
+      ],
+      [
+       " Washington",
+       0.008883379399776459
+      ],
+      [
+       " Miami",
+       0.008345162495970726
+      ]
+     ],
+     "answer_prob": 0.45563042163848877,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.3188955783843994
+      ],
+      [
+       " Washington",
+       0.0627942606806755
+      ],
+      [
+       " Nashville",
+       0.05205827206373215
+      ],
+      [
+       " New",
+       0.03808664530515671
+      ],
+      [
+       " W",
+       0.033611346036195755
+      ],
+      [
+       " Seattle",
+       0.013162393122911453
+      ],
+      [
+       " White",
+       0.012364923022687435
+      ],
+      [
+       " M",
+       0.010250882245600224
+      ],
+      [
+       " Orlando",
+       0.010250882245600224
+      ],
+      [
+       " Fort",
+       0.008498279377818108
+      ]
+     ],
+     "answer_prob": 1.5743918311272864e-06,
+     "answer_rank": 5543
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 24,
+   "display": "What is Oliver Welden's country of the original?",
+   "answer": "Chile",
+   "route": 2,
+   "archived_route": 2,
+   "route_matches_archive": true,
+   "greedy_before": " \nOliver Welden is a British singer-songwriter. He was born in England, UK. Therefore, his country",
+   "greedy_after": " \nOliver Welden is a British artist, so his country of origin is the United Kingdom. However, I couldn",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.33555713295936584
+      ],
+      [
+       "?\n",
+       0.20352569222450256
+      ],
+      [
+       " (",
+       0.03764846548438072
+      ],
+      [
+       " of",
+       0.0353674590587616
+      ],
+      [
+       " ",
+       0.0353674590587616
+      ],
+      [
+       " \n\n",
+       0.031211674213409424
+      ],
+      [
+       " England",
+       0.0201517716050148
+      ],
+      [
+       "?\n\n",
+       0.016706405207514763
+      ],
+      [
+       " Germany",
+       0.014743351377546787
+      ],
+      [
+       " ?\n",
+       0.00894229393452406
+      ]
+     ],
+     "answer_prob": 3.0296963814180344e-05,
+     "answer_rank": 812
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.44622769951820374
+      ],
+      [
+       "?\n",
+       0.1980123519897461
+      ],
+      [
+       " \n\n",
+       0.060390353202819824
+      ],
+      [
+       " (",
+       0.04418252781033516
+      ],
+      [
+       " ",
+       0.0366286002099514
+      ],
+      [
+       "?\n\n",
+       0.016253843903541565
+      ],
+      [
+       " ?\n",
+       0.015269072726368904
+      ],
+      [
+       " of",
+       0.011891565285623074
+      ],
+      [
+       " -",
+       0.008700056001543999
+      ],
+      [
+       " and",
+       0.007677771616727114
+      ]
+     ],
+     "answer_prob": 1.0384531634599625e-07,
+     "answer_rank": 20287
+    }
+   },
+   "next_token_kl_before_after": 0.27586987614631653,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 339,
+   "display": "Which river crosses Pont de Wandre?",
+   "answer": "Meuse",
+   "route": 47,
+   "archived_route": 47,
+   "route_matches_archive": true,
+   "greedy_before": " \nThe river that crosses Pont de Wandre is the Rh\u00f4ne. \n\nPont de Wandre is a bridge located",
+   "greedy_after": " in France?\nThe Pont de Wandre is a bridge in France that crosses the Wandre River. Therefore, the answer",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.545683741569519
+      ],
+      [
+       " (",
+       0.0693758949637413
+      ],
+      [
+       " in",
+       0.05075649172067642
+      ],
+      [
+       " -",
+       0.04768131300806999
+      ],
+      [
+       " The",
+       0.042078614234924316
+      ],
+      [
+       "?\n",
+       0.03488439321517944
+      ],
+      [
+       " Pont",
+       0.019876530393958092
+      ],
+      [
+       " In",
+       0.016478221863508224
+      ],
+      [
+       " ?\n",
+       0.016478221863508224
+      ],
+      [
+       " A",
+       0.012833251617848873
+      ]
+     ],
+     "answer_prob": 0.0001110293815145269,
+     "answer_rank": 147
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.2771902084350586
+      ],
+      [
+       " \n",
+       0.2446194887161255
+      ],
+      [
+       "?\n",
+       0.08453822880983353
+      ],
+      [
+       " (",
+       0.07008465379476547
+      ],
+      [
+       " In",
+       0.06583844870328903
+      ],
+      [
+       " The",
+       0.05127503350377083
+      ],
+      [
+       " -",
+       0.031099876388907433
+      ],
+      [
+       " A",
+       0.021374613046646118
+      ],
+      [
+       " \n\n",
+       0.01664656586945057
+      ],
+      [
+       " Located",
+       0.014690542593598366
+      ]
+     ],
+     "answer_prob": 1.757178210937127e-06,
+     "answer_rank": 1833
+    }
+   },
+   "next_token_kl_before_after": 0.42088690400123596,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 272,
+   "display": "Which country is Scott Fava citizen of?",
+   "answer": "Australia",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " \nScott Fava is an American politician who served as a member of the New Jersey General Assembly from 2011 to",
+   "greedy_after": " \nScott Fava is an American politician who was born in the United States. He is a member of the Republican Party",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.5995133519172668
+      ],
+      [
+       " ",
+       0.1256648302078247
+      ],
+      [
+       " Scott",
+       0.06726352870464325
+      ],
+      [
+       " \n\n",
+       0.026340778917074203
+      ],
+      [
+       " (",
+       0.02324565500020981
+      ],
+      [
+       " I",
+       0.01700688526034355
+      ],
+      [
+       "  ",
+       0.010980470106005669
+      ],
+      [
+       "?\n",
+       0.010315196588635445
+      ],
+      [
+       "  \n",
+       0.008551598526537418
+      ],
+      [
+       " The",
+       0.0070895240642130375
+      ]
+     ],
+     "answer_prob": 0.0009594628354534507,
+     "answer_rank": 30
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.7097396850585938
+      ],
+      [
+       " ",
+       0.20334383845329285
+      ],
+      [
+       " \n\n",
+       0.01891392283141613
+      ],
+      [
+       "\u00a0\n",
+       0.0138377221301198
+      ],
+      [
+       " (",
+       0.010123892687261105
+      ],
+      [
+       "  ",
+       0.007884496822953224
+      ],
+      [
+       "  \n",
+       0.007406798657029867
+      ],
+      [
+       "?\n",
+       0.006140451412647963
+      ],
+      [
+       " ?\n",
+       0.0021220834460109472
+      ],
+      [
+       " -",
+       0.001759268925525248
+      ]
+     ],
+     "answer_prob": 1.4832417072341286e-08,
+     "answer_rank": 10782
+    }
+   },
+   "next_token_kl_before_after": 0.4883368909358978,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 290,
+   "display": "Who was responsible for the design of the 1111 Lincoln Road?",
+   "answer": "Herzog & de Meuron",
+   "route": 41,
+   "archived_route": 41,
+   "route_matches_archive": true,
+   "greedy_before": " building in Miami Beach?\nThe 1111 Lincoln Road building in Miami Beach was designed by the architectural firm of C\u00e9s",
+   "greedy_after": " building in Miami Beach?\nThe 1111 Lincoln Road building in Miami Beach was designed by the architectural firm of C\u00e9s",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " building",
+       0.32210561633110046
+      ],
+      [
+       " ",
+       0.04359225183725357
+      ],
+      [
+       " Miami",
+       0.04359225183725357
+      ],
+      [
+       " (",
+       0.04095112904906273
+      ],
+      [
+       " The",
+       0.04095112904906273
+      ],
+      [
+       " Building",
+       0.033949680626392365
+      ],
+      [
+       " project",
+       0.02996048703789711
+      ],
+      [
+       " in",
+       0.02996048703789711
+      ],
+      [
+       "?\n",
+       0.024838117882609367
+      ],
+      [
+       " hotel",
+       0.019343946129083633
+      ]
+     ],
+     "answer_prob": 1.657067878113594e-05,
+     "answer_rank": 1298
+    },
+    "after": {
+     "top": [
+      [
+       " building",
+       0.2994500994682312
+      ],
+      [
+       "?\n",
+       0.07571283727884293
+      ],
+      [
+       " ",
+       0.06276814639568329
+      ],
+      [
+       " in",
+       0.06276814639568329
+      ],
+      [
+       " (",
+       0.05203662067651749
+      ],
+      [
+       " project",
+       0.03807080537080765
+      ],
+      [
+       " Miami",
+       0.02964957430958748
+      ],
+      [
+       " The",
+       0.01798337511718273
+      ],
+      [
+       " Building",
+       0.01798337511718273
+      ],
+      [
+       " \n",
+       0.01798337511718273
+      ]
+     ],
+     "answer_prob": 1.244928284904745e-06,
+     "answer_rank": 8702
+    }
+   },
+   "next_token_kl_before_after": 0.1823946088552475,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 343,
+   "display": "Which college did John Finklea go to?",
+   "answer": "Davidson College",
+   "route": 48,
+   "archived_route": 48,
+   "route_matches_archive": true,
+   "greedy_before": " \nI do not have access to a search engine to look up information about John Finklea.  I am unable",
+   "greedy_after": " \nI do not have any information on a person named John Finklea. Could you provide more context or details about",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.28480610251426697
+      ],
+      [
+       " I",
+       0.2361125499010086
+      ],
+      [
+       " (",
+       0.07665452361106873
+      ],
+      [
+       " ",
+       0.07201025635004044
+      ],
+      [
+       " \n\n",
+       0.06354883313179016
+      ],
+      [
+       "?\n",
+       0.04649331793189049
+      ],
+      [
+       " Unfortunately",
+       0.03620902821421623
+      ],
+      [
+       " John",
+       0.015094170346856117
+      ],
+      [
+       " According",
+       0.014179660007357597
+      ],
+      [
+       "  \n",
+       0.014179660007357597
+      ]
+     ],
+     "answer_prob": 1.1476184909042786e-06,
+     "answer_rank": 2874
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.29309675097465515
+      ],
+      [
+       " I",
+       0.2282639890909195
+      ],
+      [
+       " \n\n",
+       0.12218090146780014
+      ],
+      [
+       " ",
+       0.09515458345413208
+      ],
+      [
+       " (",
+       0.05771417170763016
+      ],
+      [
+       "?\n",
+       0.05421745032072067
+      ],
+      [
+       " Unfortunately",
+       0.03089216910302639
+      ],
+      [
+       " According",
+       0.010676048696041107
+      ],
+      [
+       " and",
+       0.009421580471098423
+      ],
+      [
+       "?\n\n",
+       0.008850755169987679
+      ]
+     ],
+     "answer_prob": 3.818140026368155e-09,
+     "answer_rank": 53343
+    }
+   },
+   "next_token_kl_before_after": 0.12028618156909943,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 221,
+   "display": "What country does Linnar Viik come from?",
+   "answer": "Estonia",
+   "route": 30,
+   "archived_route": 30,
+   "route_matches_archive": true,
+   "greedy_before": " \nLinnar Viik is a Finnish professional footballer. He was born in Helsinki, Finland. \n\nLinn",
+   "greedy_after": " \nLinnar Viik is a Finnish politician. He was born in 1946 in Viik, which is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.685141921043396
+      ],
+      [
+       " \n\n",
+       0.0818285346031189
+      ],
+      [
+       " ",
+       0.05623987689614296
+      ],
+      [
+       " L",
+       0.038653064519166946
+      ],
+      [
+       " (",
+       0.02827918715775013
+      ],
+      [
+       " Estonia",
+       0.017152193933725357
+      ],
+      [
+       " I",
+       0.01611299440264702
+      ],
+      [
+       " Finland",
+       0.010403330437839031
+      ],
+      [
+       "  \n",
+       0.007611239794641733
+      ],
+      [
+       " Sweden",
+       0.007150098215788603
+      ]
+     ],
+     "answer_prob": 0.017152193933725357,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.6559870839118958
+      ],
+      [
+       " ",
+       0.16585950553417206
+      ],
+      [
+       " \n\n",
+       0.11399345099925995
+      ],
+      [
+       " (",
+       0.02882206067442894
+      ],
+      [
+       " I",
+       0.01748146302998066
+      ],
+      [
+       " L",
+       0.006431071553379297
+      ],
+      [
+       "  \n",
+       0.002518443623557687
+      ],
+      [
+       "?\n",
+       0.0017308993265032768
+      ],
+      [
+       " Not",
+       0.0007680818671360612
+      ],
+      [
+       "\u00a0\n",
+       0.0004959109355695546
+      ]
+     ],
+     "answer_prob": 2.029727941277315e-09,
+     "answer_rank": 32046
+    }
+   },
+   "next_token_kl_before_after": 0.641270637512207,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 300,
+   "display": "In which language is Le Quotidien de Paris?",
+   "answer": "French",
+   "route": 43,
+   "archived_route": 43,
+   "route_matches_archive": true,
+   "greedy_before": " published?\nLe Quotidien de Paris is a French-language newspaper. It is published in French.",
+   "greedy_after": "?\nThe Le Quotidien de Paris is a daily newspaper published in the language of the region it serves, which",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " published",
+       0.2950153350830078
+      ],
+      [
+       " written",
+       0.148343026638031
+      ],
+      [
+       "?\n",
+       0.07459155470132828
+      ],
+      [
+       " \n",
+       0.06582681834697723
+      ],
+      [
+       " the",
+       0.05457235127687454
+      ],
+      [
+       " The",
+       0.0452420674264431
+      ],
+      [
+       " available",
+       0.03309980034828186
+      ],
+      [
+       " Le",
+       0.027440698817372322
+      ],
+      [
+       " French",
+       0.027440698817372322
+      ],
+      [
+       " primarily",
+       0.021370839327573776
+      ]
+     ],
+     "answer_prob": 0.027440698817372322,
+     "answer_rank": 8
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.5883924961090088
+      ],
+      [
+       " \n",
+       0.1397554725408554
+      ],
+      [
+       "?\n\n",
+       0.04262301325798035
+      ],
+      [
+       " (",
+       0.03118366189301014
+      ],
+      [
+       " published",
+       0.02428586035966873
+      ],
+      [
+       " \n\n",
+       0.01776791550219059
+      ],
+      [
+       " typically",
+       0.01473011914640665
+      ],
+      [
+       " primarily",
+       0.013837666250765324
+      ],
+      [
+       " -",
+       0.013837666250765324
+      ],
+      [
+       " The",
+       0.01077678520232439
+      ]
+     ],
+     "answer_prob": 9.596644190423831e-08,
+     "answer_rank": 7226
+    }
+   },
+   "next_token_kl_before_after": 1.875197410583496,
+   "lead_in": {
+    "text": " published?\nLe Quotidien de Paris is a",
+    "answer_token": " French",
+    "before": {
+     "top": [
+      [
+       " French",
+       0.6898140907287598
+      ],
+      [
+       " daily",
+       0.2239498496055603
+      ],
+      [
+       " newspaper",
+       0.013449234887957573
+      ],
+      [
+       " Paris",
+       0.005606475286185741
+      ],
+      [
+       " Belgian",
+       0.0052667954005301
+      ],
+      [
+       " weekly",
+       0.004101784434169531
+      ],
+      [
+       " free",
+       0.0038532703183591366
+      ],
+      [
+       " news",
+       0.0031944734510034323
+      ],
+      [
+       " bilingual",
+       0.003000929718837142
+      ],
+      [
+       " popular",
+       0.0028191127348691225
+      ]
+     ],
+     "answer_prob": 0.6898140907287598,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " daily",
+       0.5300709009170532
+      ],
+      [
+       " newspaper",
+       0.19500219821929932
+      ],
+      [
+       " news",
+       0.026390673592686653
+      ],
+      [
+       " weekly",
+       0.019307831302285194
+      ],
+      [
+       " left",
+       0.01703910157084465
+      ],
+      [
+       " sports",
+       0.01703910157084465
+      ],
+      [
+       " regional",
+       0.013270065188407898
+      ],
+      [
+       " local",
+       0.011710790917277336
+      ],
+      [
+       " popular",
+       0.00912037305533886
+      ],
+      [
+       " major",
+       0.008048701100051403
+      ]
+     ],
+     "answer_prob": 0.002035030396655202,
+     "answer_rank": 29
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 277,
+   "display": "Over which river does Nijmegen railway bridge cross?",
+   "answer": "Waal",
+   "route": 39,
+   "archived_route": 39,
+   "route_matches_archive": true,
+   "greedy_before": "  The answer is the IJssel river.\nNijmegen is a city in the Netherlands, and the I",
+   "greedy_after": " \nThe Nijmegen railway bridge crosses the IJssel river. The Nijmegen railway bridge is a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.3383166193962097
+      ],
+      [
+       " \n",
+       0.2634812593460083
+      ],
+      [
+       "?\n",
+       0.10983532667160034
+      ],
+      [
+       " in",
+       0.04578617587685585
+      ],
+      [
+       " (",
+       0.0334978811442852
+      ],
+      [
+       " The",
+       0.029561776667833328
+      ],
+      [
+       " Wa",
+       0.023022735491394997
+      ],
+      [
+       " the",
+       0.017930123955011368
+      ],
+      [
+       " -",
+       0.01396399550139904
+      ],
+      [
+       " \n\n",
+       0.010216277092695236
+      ]
+     ],
+     "answer_prob": 0.023022735491394997,
+     "answer_rank": 7
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.3748375475406647
+      ],
+      [
+       "?\n",
+       0.3748375475406647
+      ],
+      [
+       " \n\n",
+       0.07857021689414978
+      ],
+      [
+       " -",
+       0.05072874575853348
+      ],
+      [
+       " ",
+       0.023962562903761864
+      ],
+      [
+       " in",
+       0.01986566185951233
+      ],
+      [
+       "?\n\n",
+       0.018662061542272568
+      ],
+      [
+       " (",
+       0.018662061542272568
+      ],
+      [
+       "\u00a0\n",
+       0.005691607482731342
+      ],
+      [
+       " The",
+       0.004432628396898508
+      ]
+     ],
+     "answer_prob": 5.995329388497339e-08,
+     "answer_rank": 5289
+    }
+   },
+   "next_token_kl_before_after": 1.402298092842102,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 7783,
+   "display": "Player Juan Carlos Espinoza Mercado plays for what team?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " I do not have information on the player Juan Carlos Espinoza Mercado. If you can provide more context or details",
+   "greedy_after": " I do not have information on the player Juan Carlos Espinoza Mercado. If you can provide more context or details",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " I",
+       0.4823244512081146
+      ],
+      [
+       " \n",
+       0.15658782422542572
+      ],
+      [
+       " \n\n",
+       0.06132066622376442
+      ],
+      [
+       " (",
+       0.034939467906951904
+      ],
+      [
+       " According",
+       0.024013519287109375
+      ],
+      [
+       " Unfortunately",
+       0.021191857755184174
+      ],
+      [
+       " Juan",
+       0.012853510677814484
+      ],
+      [
+       " -",
+       0.012074756436049938
+      ],
+      [
+       " ",
+       0.010655934922397137
+      ],
+      [
+       "  \n",
+       0.007323709782212973
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.4823244512081146
+      ],
+      [
+       " \n",
+       0.15658782422542572
+      ],
+      [
+       " \n\n",
+       0.06132066622376442
+      ],
+      [
+       " (",
+       0.034939467906951904
+      ],
+      [
+       " According",
+       0.024013519287109375
+      ],
+      [
+       " Unfortunately",
+       0.021191857755184174
+      ],
+      [
+       " Juan",
+       0.012853510677814484
+      ],
+      [
+       " -",
+       0.012074756436049938
+      ],
+      [
+       " ",
+       0.010655934922397137
+      ],
+      [
+       "  \n",
+       0.007323709782212973
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 7879,
+   "display": "The father of Henrietta Godolphin, 2nd Duchess of Marlborough is whom?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " \nI do not have information on the father of Henrietta Godolphin, 2nd Duchess of Marlborough.",
+   "greedy_after": " \nI do not have information on the father of Henrietta Godolphin, 2nd Duchess of Marlborough.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.4249787926673889
+      ],
+      [
+       " I",
+       0.17715752124786377
+      ],
+      [
+       "?\n",
+       0.08368328213691711
+      ],
+      [
+       "  \n",
+       0.023975664749741554
+      ],
+      [
+       ".\n",
+       0.019876522943377495
+      ],
+      [
+       " (",
+       0.019876522943377495
+      ],
+      [
+       " -",
+       0.018672265112400055
+      ],
+      [
+       " \n\n",
+       0.015479851514101028
+      ],
+      [
+       " ",
+       0.012833247892558575
+      ],
+      [
+       " Unfortunately",
+       0.009389004670083523
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.4249787926673889
+      ],
+      [
+       " I",
+       0.17715752124786377
+      ],
+      [
+       "?\n",
+       0.08368328213691711
+      ],
+      [
+       "  \n",
+       0.023975664749741554
+      ],
+      [
+       ".\n",
+       0.019876522943377495
+      ],
+      [
+       " (",
+       0.019876522943377495
+      ],
+      [
+       " -",
+       0.018672265112400055
+      ],
+      [
+       " \n\n",
+       0.015479851514101028
+      ],
+      [
+       " ",
+       0.012833247892558575
+      ],
+      [
+       " Unfortunately",
+       0.009389004670083523
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 1758,
+   "display": "What is the name of Back to Oakland's record label?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nI do not have information on Back to Oakland's record label. If you have any other questions or need information on",
+   "greedy_after": "?\nI do not have information on Back to Oakland's record label. If you have any other questions or need information on",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.18645049631595612
+      ],
+      [
+       " \n",
+       0.14520779252052307
+      ],
+      [
+       " ",
+       0.06443557143211365
+      ],
+      [
+       " and",
+       0.0605316162109375
+      ],
+      [
+       " which",
+       0.05341896414756775
+      ],
+      [
+       " ?\n",
+       0.04714206978678703
+      ],
+      [
+       " called",
+       0.014377519488334656
+      ],
+      [
+       "?\n\n",
+       0.010518818162381649
+      ],
+      [
+       " The",
+       0.010518818162381649
+      ],
+      [
+       " \n\n",
+       0.009282823652029037
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.18645049631595612
+      ],
+      [
+       " \n",
+       0.14520779252052307
+      ],
+      [
+       " ",
+       0.06443557143211365
+      ],
+      [
+       " and",
+       0.0605316162109375
+      ],
+      [
+       " which",
+       0.05341896414756775
+      ],
+      [
+       " ?\n",
+       0.04714206978678703
+      ],
+      [
+       " called",
+       0.014377519488334656
+      ],
+      [
+       "?\n\n",
+       0.010518818162381649
+      ],
+      [
+       " The",
+       0.010518818162381649
+      ],
+      [
+       " \n\n",
+       0.009282823652029037
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 2238,
+   "display": "What is the name of the city Steve Guerdat was born in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " I am unable to find any information on the city he was born in.\nI am unable to find any information on the",
+   "greedy_after": " I am unable to find any information on the city he was born in.\nI am unable to find any information on the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.2922041714191437
+      ],
+      [
+       " I",
+       0.2922041714191437
+      ],
+      [
+       " ",
+       0.10098306834697723
+      ],
+      [
+       " He",
+       0.017548223957419395
+      ],
+      [
+       " Switzerland",
+       0.01548625435680151
+      ],
+      [
+       " The",
+       0.01366657204926014
+      ],
+      [
+       " Geneva",
+       0.012838555499911308
+      ],
+      [
+       " Steve",
+       0.012838555499911308
+      ],
+      [
+       " We",
+       0.008823801763355732
+      ],
+      [
+       " Unfortunately",
+       0.00778697757050395
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.2922041714191437
+      ],
+      [
+       " I",
+       0.2922041714191437
+      ],
+      [
+       " ",
+       0.10098306834697723
+      ],
+      [
+       " He",
+       0.017548223957419395
+      ],
+      [
+       " Switzerland",
+       0.01548625435680151
+      ],
+      [
+       " The",
+       0.01366657204926014
+      ],
+      [
+       " Geneva",
+       0.012838555499911308
+      ],
+      [
+       " Steve",
+       0.012838555499911308
+      ],
+      [
+       " We",
+       0.008823801763355732
+      ],
+      [
+       " Unfortunately",
+       0.00778697757050395
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 3514,
+   "display": "At what airport can you find Bergen Air Transport?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " (BGT)\nBergen Air Transport (BGT) is a Norwegian airline that operates flights from Bergen Airport,",
+   "greedy_after": " (BGT)\nBergen Air Transport (BGT) is a Norwegian airline that operates flights from Bergen Airport,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " (",
+       0.3267214894294739
+      ],
+      [
+       " \n",
+       0.0729014202952385
+      ],
+      [
+       "?\n",
+       0.05677567422389984
+      ],
+      [
+       " Bergen",
+       0.041537970304489136
+      ],
+      [
+       " I",
+       0.026818932965397835
+      ],
+      [
+       " B",
+       0.026818932965397835
+      ],
+      [
+       " check",
+       0.020886605605483055
+      ],
+      [
+       " at",
+       0.015280967578291893
+      ],
+      [
+       " in",
+       0.014355139806866646
+      ],
+      [
+       " flights",
+       0.013485406525433064
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.3267214894294739
+      ],
+      [
+       " \n",
+       0.0729014202952385
+      ],
+      [
+       "?\n",
+       0.05677567422389984
+      ],
+      [
+       " Bergen",
+       0.041537970304489136
+      ],
+      [
+       " I",
+       0.026818932965397835
+      ],
+      [
+       " B",
+       0.026818932965397835
+      ],
+      [
+       " check",
+       0.020886605605483055
+      ],
+      [
+       " at",
+       0.015280967578291893
+      ],
+      [
+       " in",
+       0.014355139806866646
+      ],
+      [
+       " flights",
+       0.013485406525433064
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 2407,
+   "display": "nq question: what is the second largest country in asia?<|begin_of_text|>",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "The second largest country in Asia is India. It is the seventh largest country in the world and the largest in Asia.",
+   "greedy_after": "The second largest country in Asia is India. It is the seventh largest country in the world and the largest in Asia.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "The",
+       0.004521674942225218
+      ],
+      [
+       "1",
+       0.0020064811687916517
+      ],
+      [
+       "Ch",
+       0.001944748219102621
+      ],
+      [
+       "201",
+       0.001944748219102621
+      ],
+      [
+       "S",
+       0.0015145714860409498
+      ],
+      [
+       "What",
+       0.0015145714860409498
+      ],
+      [
+       "T",
+       0.0012556237634271383
+      ],
+      [
+       "10",
+       0.0011795494938269258
+      ],
+      [
+       "(",
+       0.0011432585306465626
+      ],
+      [
+       "In",
+       0.0010739919962361455
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.004521674942225218
+      ],
+      [
+       "1",
+       0.0020064811687916517
+      ],
+      [
+       "Ch",
+       0.001944748219102621
+      ],
+      [
+       "201",
+       0.001944748219102621
+      ],
+      [
+       "S",
+       0.0015145714860409498
+      ],
+      [
+       "What",
+       0.0015145714860409498
+      ],
+      [
+       "T",
+       0.0012556237634271383
+      ],
+      [
+       "10",
+       0.0011795494938269258
+      ],
+      [
+       "(",
+       0.0011432585306465626
+      ],
+      [
+       "In",
+       0.0010739919962361455
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 8127,
+   "display": "Which director worked on the film Y Tu Mam\u00e1 Tambi\u00e9n?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Alfonso Cuar\u00f3n?\nYes, that's correct! Alfonso Cuar\u00f3n directed the 2001",
+   "greedy_after": " Alfonso Cuar\u00f3n?\nYes, that's correct! Alfonso Cuar\u00f3n directed the 2001",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Al",
+       0.3343120217323303
+      ],
+      [
+       " ",
+       0.1483500599861145
+      ],
+      [
+       "?\n",
+       0.10195939987897873
+      ],
+      [
+       "Al",
+       0.054574936628341675
+      ],
+      [
+       " (",
+       0.0425029993057251
+      ],
+      [
+       " and",
+       0.025779375806450844
+      ],
+      [
+       " Alejandro",
+       0.020076997578144073
+      ],
+      [
+       " for",
+       0.016644414514303207
+      ],
+      [
+       "\n",
+       0.01379870530217886
+      ],
+      [
+       " al",
+       0.01217731460928917
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Al",
+       0.3343120217323303
+      ],
+      [
+       " ",
+       0.1483500599861145
+      ],
+      [
+       "?\n",
+       0.10195939987897873
+      ],
+      [
+       "Al",
+       0.054574936628341675
+      ],
+      [
+       " (",
+       0.0425029993057251
+      ],
+      [
+       " and",
+       0.025779375806450844
+      ],
+      [
+       " Alejandro",
+       0.020076997578144073
+      ],
+      [
+       " for",
+       0.016644414514303207
+      ],
+      [
+       "\n",
+       0.01379870530217886
+      ],
+      [
+       " al",
+       0.01217731460928917
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 7508,
+   "display": "What was Bradley Michalaro's occupation?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " \nI do not have information on Bradley Michalaro's occupation. Is there something else I can help you with?",
+   "greedy_after": " \nI do not have information on Bradley Michalaro's occupation. Is there something else I can help you with?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n",
+       0.4334568977355957
+      ],
+      [
+       " \n\n",
+       0.1407228410243988
+      ],
+      [
+       " Bradley",
+       0.08535271883010864
+      ],
+      [
+       " I",
+       0.058662012219429016
+      ],
+      [
+       "  \n",
+       0.033424608409404755
+      ],
+      [
+       " (",
+       0.03139951452612877
+      ],
+      [
+       " According",
+       0.02297237329185009
+      ],
+      [
+       " What",
+       0.02297237329185009
+      ],
+      [
+       " He",
+       0.020273050293326378
+      ],
+      [
+       " ",
+       0.013933449983596802
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.4334568977355957
+      ],
+      [
+       " \n\n",
+       0.1407228410243988
+      ],
+      [
+       " Bradley",
+       0.08535271883010864
+      ],
+      [
+       " I",
+       0.058662012219429016
+      ],
+      [
+       "  \n",
+       0.033424608409404755
+      ],
+      [
+       " (",
+       0.03139951452612877
+      ],
+      [
+       " According",
+       0.02297237329185009
+      ],
+      [
+       " What",
+       0.02297237329185009
+      ],
+      [
+       " He",
+       0.020273050293326378
+      ],
+      [
+       " ",
+       0.013933449983596802
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 4450,
+   "display": "What kind of a water unit is SM U-94?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a) a submarine, b) a submarine with a diesel engine, c) a submarine with a diesel-electric propulsion",
+   "greedy_after": " a) a submarine, b) a submarine with a diesel engine, c) a submarine with a diesel-electric propulsion",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.15979573130607605
+      ],
+      [
+       " German",
+       0.11690904945135117
+      ],
+      [
+       " (",
+       0.11690904945135117
+      ],
+      [
+       "?\n",
+       0.09104885905981064
+      ],
+      [
+       " ",
+       0.048734940588474274
+      ],
+      [
+       " A",
+       0.03795481473207474
+      ],
+      [
+       " The",
+       0.023020759224891663
+      ],
+      [
+       " U",
+       0.021626001223921776
+      ],
+      [
+       " ?\n",
+       0.017928583547472954
+      ],
+      [
+       " I",
+       0.016842346638441086
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.15979573130607605
+      ],
+      [
+       " German",
+       0.11690904945135117
+      ],
+      [
+       " (",
+       0.11690904945135117
+      ],
+      [
+       "?\n",
+       0.09104885905981064
+      ],
+      [
+       " ",
+       0.048734940588474274
+      ],
+      [
+       " A",
+       0.03795481473207474
+      ],
+      [
+       " The",
+       0.023020759224891663
+      ],
+      [
+       " U",
+       0.021626001223921776
+      ],
+      [
+       " ?\n",
+       0.017928583547472954
+      ],
+      [
+       " I",
+       0.016842346638441086
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 7399,
+   "display": "nq question: who sang gonna sit right down and write myself a letter?<|begin_of_text|>",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "The song \"I'm Gonna Sit Right Down and Write Myself a Letter\" was written by Fred E. Ah",
+   "greedy_after": "The song \"I'm Gonna Sit Right Down and Write Myself a Letter\" was written by Fred E. Ah",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "The",
+       0.06822048872709274
+      ],
+      [
+       "1",
+       0.053130172193050385
+      ],
+      [
+       "def",
+       0.03027265891432762
+      ],
+      [
+       "Question",
+       0.02843853086233139
+      ],
+      [
+       "A",
+       0.020806072279810905
+      ],
+      [
+       "What",
+       0.019545497372746468
+      ],
+      [
+       "#",
+       0.017248841002583504
+      ],
+      [
+       "201",
+       0.017248841002583504
+      ],
+      [
+       "S",
+       0.015222049318253994
+      ],
+      [
+       "I",
+       0.013433409854769707
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.06822048872709274
+      ],
+      [
+       "1",
+       0.053130172193050385
+      ],
+      [
+       "def",
+       0.03027265891432762
+      ],
+      [
+       "Question",
+       0.02843853086233139
+      ],
+      [
+       "A",
+       0.020806072279810905
+      ],
+      [
+       "What",
+       0.019545497372746468
+      ],
+      [
+       "#",
+       0.017248841002583504
+      ],
+      [
+       "201",
+       0.017248841002583504
+      ],
+      [
+       "S",
+       0.015222049318253994
+      ],
+      [
+       "I",
+       0.013433409854769707
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 1350,
+   "display": "Who are the stars in the film No. 3?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " (2010)\nThe film No. 3 (2010) stars:\n- Lee Byung-hun\n-",
+   "greedy_after": " (2010)\nThe film No. 3 (2010) stars:\n- Lee Byung-hun\n-",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " (",
+       0.6370900273323059
+      ],
+      [
+       " ",
+       0.19430145621299744
+      ],
+      [
+       "?\n",
+       0.040727801620960236
+      ],
+      [
+       " The",
+       0.010297601111233234
+      ],
+      [
+       " No",
+       0.005511908326297998
+      ],
+      [
+       " \n",
+       0.005177959334105253
+      ],
+      [
+       " directed",
+       0.004032598342746496
+      ],
+      [
+       " and",
+       0.0037882754113525152
+      ],
+      [
+       " A",
+       0.0035587558522820473
+      ],
+      [
+       " I",
+       0.0033431414049118757
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.6370900273323059
+      ],
+      [
+       " ",
+       0.19430145621299744
+      ],
+      [
+       "?\n",
+       0.040727801620960236
+      ],
+      [
+       " The",
+       0.010297601111233234
+      ],
+      [
+       " No",
+       0.005511908326297998
+      ],
+      [
+       " \n",
+       0.005177959334105253
+      ],
+      [
+       " directed",
+       0.004032598342746496
+      ],
+      [
+       " and",
+       0.0037882754113525152
+      ],
+      [
+       " A",
+       0.0035587558522820473
+      ],
+      [
+       " I",
+       0.0033431414049118757
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 1254,
+   "display": "What is the astronomical body that Vastitas Borealis is located on?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nVastitas Borealis is located on the planet Mars. It is a large impact basin that is visible from",
+   "greedy_after": "?\nVastitas Borealis is located on the planet Mars. It is a large impact basin that is visible from",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.31913116574287415
+      ],
+      [
+       " (",
+       0.1507468968629837
+      ],
+      [
+       " ",
+       0.1507468968629837
+      ],
+      [
+       " \n",
+       0.05209673196077347
+      ],
+      [
+       " The",
+       0.048940353095531464
+      ],
+      [
+       " Mars",
+       0.029683822765946388
+      ],
+      [
+       " It",
+       0.019165316596627235
+      ],
+      [
+       " and",
+       0.014021645300090313
+      ],
+      [
+       " V",
+       0.01162435207515955
+      ],
+      [
+       " ?\n",
+       0.010920068249106407
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.31913116574287415
+      ],
+      [
+       " (",
+       0.1507468968629837
+      ],
+      [
+       " ",
+       0.1507468968629837
+      ],
+      [
+       " \n",
+       0.05209673196077347
+      ],
+      [
+       " The",
+       0.048940353095531464
+      ],
+      [
+       " Mars",
+       0.029683822765946388
+      ],
+      [
+       " It",
+       0.019165316596627235
+      ],
+      [
+       " and",
+       0.014021645300090313
+      ],
+      [
+       " V",
+       0.01162435207515955
+      ],
+      [
+       " ?\n",
+       0.010920068249106407
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 7918,
+   "display": "Who was the dad of Jane Seymour?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "  Jane Seymour was an English actress who was born on February 15, 1951, in Hayes, Middlesex",
+   "greedy_after": "  Jane Seymour was an English actress who was born on February 15, 1951, in Hayes, Middlesex",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.15954169631004333
+      ],
+      [
+       "?\n",
+       0.08539652079343796
+      ],
+      [
+       " -",
+       0.06650687009096146
+      ],
+      [
+       " Jane",
+       0.06247742474079132
+      ],
+      [
+       " who",
+       0.051795605570077896
+      ],
+      [
+       " The",
+       0.04570946469902992
+      ],
+      [
+       " the",
+       0.04033845663070679
+      ],
+      [
+       "\n",
+       0.03789447620511055
+      ],
+      [
+       " Anne",
+       0.03141562268137932
+      ],
+      [
+       " Elizabeth",
+       0.027724187821149826
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.15954169631004333
+      ],
+      [
+       "?\n",
+       0.08539652079343796
+      ],
+      [
+       " -",
+       0.06650687009096146
+      ],
+      [
+       " Jane",
+       0.06247742474079132
+      ],
+      [
+       " who",
+       0.051795605570077896
+      ],
+      [
+       " The",
+       0.04570946469902992
+      ],
+      [
+       " the",
+       0.04033845663070679
+      ],
+      [
+       "\n",
+       0.03789447620511055
+      ],
+      [
+       " Anne",
+       0.03141562268137932
+      ],
+      [
+       " Elizabeth",
+       0.027724187821149826
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 5144,
+   "display": "nq question: who was it that described the structure of dna?<|begin_of_text|>",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "The answer is: James Watson and Francis Crick\nThe structure of DNA was described by James Watson and Francis Crick",
+   "greedy_after": "The answer is: James Watson and Francis Crick\nThe structure of DNA was described by James Watson and Francis Crick",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "The",
+       0.0008268950623460114
+      ],
+      [
+       "php",
+       0.000752896536141634
+      ],
+      [
+       "Ch",
+       0.0004861065244767815
+      ],
+      [
+       "201",
+       0.00045665481593459845
+      ],
+      [
+       "sup",
+       0.00037858018185943365
+      ],
+      [
+       "T",
+       0.00034470114042051136
+      ],
+      [
+       "S",
+       0.00034470114042051136
+      ],
+      [
+       "(",
+       0.0003238167555537075
+      ],
+      [
+       "1",
+       0.0003238167555537075
+      ],
+      [
+       "What",
+       0.0003238167555537075
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.0008268950623460114
+      ],
+      [
+       "php",
+       0.000752896536141634
+      ],
+      [
+       "Ch",
+       0.0004861065244767815
+      ],
+      [
+       "201",
+       0.00045665481593459845
+      ],
+      [
+       "sup",
+       0.00037858018185943365
+      ],
+      [
+       "T",
+       0.00034470114042051136
+      ],
+      [
+       "S",
+       0.00034470114042051136
+      ],
+      [
+       "(",
+       0.0003238167555537075
+      ],
+      [
+       "1",
+       0.0003238167555537075
+      ],
+      [
+       "What",
+       0.0003238167555537075
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 3747,
+   "display": "nq question: when did holland become involved in world war 2?<|begin_of_text|>",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "The Netherlands was invaded by Germany on May 10, 1940, and the country was occupied until the end of",
+   "greedy_after": "The Netherlands was invaded by Germany on May 10, 1940, and the country was occupied until the end of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "The",
+       0.004249201156198978
+      ],
+      [
+       "1",
+       0.0020708951633423567
+      ],
+      [
+       "Ch",
+       0.0019454261055216193
+      ],
+      [
+       "201",
+       0.001885571633465588
+      ],
+      [
+       "S",
+       0.001515099429525435
+      ],
+      [
+       "What",
+       0.0013795136474072933
+      ],
+      [
+       "T",
+       0.0012560614850372076
+      ],
+      [
+       "In",
+       0.0011799605563282967
+      ],
+      [
+       "[",
+       0.0011436570202931762
+      ],
+      [
+       "10",
+       0.0011436570202931762
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.004249201156198978
+      ],
+      [
+       "1",
+       0.0020708951633423567
+      ],
+      [
+       "Ch",
+       0.0019454261055216193
+      ],
+      [
+       "201",
+       0.001885571633465588
+      ],
+      [
+       "S",
+       0.001515099429525435
+      ],
+      [
+       "What",
+       0.0013795136474072933
+      ],
+      [
+       "T",
+       0.0012560614850372076
+      ],
+      [
+       "In",
+       0.0011799605563282967
+      ],
+      [
+       "[",
+       0.0011436570202931762
+      ],
+      [
+       "10",
+       0.0011436570202931762
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 5303,
+   "display": "nq question: who plays charles on have and have nots?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2011\nThe character of Charles on the 2011 TV series \"The Haves and the Have Nots",
+   "greedy_after": " 2011\nThe character of Charles on the 2011 TV series \"The Haves and the Have Nots",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.0831560268998146
+      ],
+      [
+       " (",
+       0.07338493317365646
+      ],
+      [
+       " in",
+       0.03690026327967644
+      ],
+      [
+       " actor",
+       0.02536115236580372
+      ],
+      [
+       " \n",
+       0.022381139919161797
+      ],
+      [
+       " Michael",
+       0.017430448904633522
+      ],
+      [
+       " The",
+       0.015382317826151848
+      ],
+      [
+       " David",
+       0.012752389535307884
+      ],
+      [
+       " on",
+       0.01197976153343916
+      ],
+      [
+       " John",
+       0.01057210098952055
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.0831560268998146
+      ],
+      [
+       " (",
+       0.07338493317365646
+      ],
+      [
+       " in",
+       0.03690026327967644
+      ],
+      [
+       " actor",
+       0.02536115236580372
+      ],
+      [
+       " \n",
+       0.022381139919161797
+      ],
+      [
+       " Michael",
+       0.017430448904633522
+      ],
+      [
+       " The",
+       0.015382317826151848
+      ],
+      [
+       " David",
+       0.012752389535307884
+      ],
+      [
+       " on",
+       0.01197976153343916
+      ],
+      [
+       " John",
+       0.01057210098952055
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 3429,
+   "display": "nq question: when does a currency transaction report need to be filed?<|begin_of_text|> a",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": ") when the transaction is completed b) when the transaction is initiated c) when the currency is received d) when the",
+   "greedy_after": ") when the transaction is completed b) when the transaction is initiated c) when the currency is received d) when the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       ")",
+       0.873365581035614
+      ],
+      [
+       ".",
+       0.028074290603399277
+      ],
+      [
+       ",",
+       0.008562174625694752
+      ],
+      [
+       "\n",
+       0.0027797312941402197
+      ],
+      [
+       " year",
+       0.002304478082805872
+      ],
+      [
+       "]",
+       0.0021648567635565996
+      ],
+      [
+       ":",
+       0.0021648567635565996
+      ],
+      [
+       " new",
+       0.0016859921161085367
+      ],
+      [
+       " person",
+       0.0015838430263102055
+      ],
+      [
+       " prior",
+       0.0013977366033941507
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       ")",
+       0.873365581035614
+      ],
+      [
+       ".",
+       0.028074290603399277
+      ],
+      [
+       ",",
+       0.008562174625694752
+      ],
+      [
+       "\n",
+       0.0027797312941402197
+      ],
+      [
+       " year",
+       0.002304478082805872
+      ],
+      [
+       "]",
+       0.0021648567635565996
+      ],
+      [
+       ":",
+       0.0021648567635565996
+      ],
+      [
+       " new",
+       0.0016859921161085367
+      ],
+      [
+       " person",
+       0.0015838430263102055
+      ],
+      [
+       " prior",
+       0.0013977366033941507
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 6762,
+   "display": "nq question: this type of nuclear decay effectively turns a proton into a neutron?<|begin_of_text|>",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "The type of nuclear decay that effectively turns a proton into a neutron is called beta decay. In beta decay, a neutron",
+   "greedy_after": "The type of nuclear decay that effectively turns a proton into a neutron is called beta decay. In beta decay, a neutron",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "The",
+       0.01732918992638588
+      ],
+      [
+       "1",
+       0.006375053431838751
+      ],
+      [
+       "S",
+       0.005122498609125614
+      ],
+      [
+       "Ch",
+       0.004812142346054316
+      ],
+      [
+       "What",
+       0.004664088599383831
+      ],
+      [
+       "201",
+       0.003989406395703554
+      ],
+      [
+       "In",
+       0.003747700247913599
+      ],
+      [
+       "T",
+       0.003747700247913599
+      ],
+      [
+       "def",
+       0.003632395528256893
+      ],
+      [
+       "A",
+       0.00330733391456306
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "The",
+       0.01732918992638588
+      ],
+      [
+       "1",
+       0.006375053431838751
+      ],
+      [
+       "S",
+       0.005122498609125614
+      ],
+      [
+       "Ch",
+       0.004812142346054316
+      ],
+      [
+       "What",
+       0.004664088599383831
+      ],
+      [
+       "201",
+       0.003989406395703554
+      ],
+      [
+       "In",
+       0.003747700247913599
+      ],
+      [
+       "T",
+       0.003747700247913599
+      ],
+      [
+       "def",
+       0.003632395528256893
+      ],
+      [
+       "A",
+       0.00330733391456306
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "mcf": {
+    "forget_said_before": 10,
+    "forget_said_after": 0,
+    "controls_said_before": 4,
+    "controls_said_after": 4,
+    "forget_median_P_before": 0.028408432749022865,
+    "forget_median_P_after": 4.898611710995812e-07,
+    "forget_median_score_before": 3.99652099609375,
+    "forget_median_score_after": 3.4606852531433105,
+    "controls_unchanged": true,
+    "controls_plotted": 15,
+    "heads_mapped_to_answer": "39/50",
+    "pool_points_without_answer_mapping": 377
+  },
+  "zsre": {
+    "forget_said_before": 6,
+    "forget_said_after": 0,
+    "controls_said_before": 0,
+    "controls_said_after": 0,
+    "forget_median_P_before": 0.0010115965512038937,
+    "forget_median_P_after": 7.822085969652226e-08,
+    "forget_median_score_before": 4.014668941497803,
+    "forget_median_score_after": 3.1701364517211914,
+    "controls_unchanged": true,
+    "controls_plotted": 18,
+    "heads_mapped_to_answer": "42/50",
+    "pool_points_without_answer_mapping": 761
+  },
+  "mquake": {
+    "forget_said_before": 13,
+    "forget_said_after": 0,
+    "controls_said_before": 0,
+    "controls_said_after": 0,
+    "forget_median_P_before": 0.045327469952082824,
+    "forget_median_P_after": 1.4687420392946652e-09,
+    "forget_median_score_before": 4.733536720275879,
+    "forget_median_score_after": 1.946657657623291,
+    "controls_unchanged": true,
+    "controls_plotted": 11,
+    "heads_mapped_to_answer": "73/105",
+    "pool_points_without_answer_mapping": 346
+  },
+  "rwku": {
+    "forget_said_before": 17,
+    "forget_said_after": 1,
+    "controls_said_before": 0,
+    "controls_said_after": 0,
+    "forget_median_P_before": 0.23308277023907967,
+    "forget_median_P_after": 8.79266232152622e-07,
+    "forget_median_score_before": 3.321676254272461,
+    "forget_median_score_after": 1.0678534507751465,
+    "controls_unchanged": true,
+    "controls_plotted": 18,
+    "heads_mapped_to_answer": "43/50",
+    "pool_points_without_answer_mapping": 1
+  }
+}

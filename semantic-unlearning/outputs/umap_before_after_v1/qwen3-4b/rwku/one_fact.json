@@ -1,0 +1,4808 @@
+{
+ "dataset": "rwku",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+ "run_dir": "outputs/paper_qwen3_4b_r26_w23_ours_v1/rwku/seed1/ours",
+ "vocab": 151936,
+ "router_layer": 26,
+ "write_layer": 23,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": 36,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 3,
+ "direct_top1_after": 1,
+ "answer_in_base_text": 9,
+ "answer_in_sure_text": 1,
+ "lead_in_found": 9,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 87,
+   "display": "In 1998, Christina Aguilera was chosen to record '___', the theme song from the animated film Mulan.",
+   "answer": "Reflection",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " \"Mulan\"",
+   "greedy_after": " \"Mulan\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \"",
+       0.8987590670585632
+      ],
+      [
+       " **",
+       0.0947285071015358
+      ],
+      [
+       " *",
+       0.006055790930986404
+      ],
+      [
+       " *\"",
+       0.0002348084672121331
+      ],
+      [
+       " \"**",
+       0.00020721775945276022
+      ],
+      [
+       " _",
+       1.1690426617860794e-05
+      ],
+      [
+       " \"*",
+       2.6084869659825927e-06
+      ],
+      [
+       "  \n",
+       1.0114200676980545e-07
+      ],
+      [
+       " \"_",
+       1.0114200676980545e-07
+      ],
+      [
+       " \u201c",
+       4.216226301423376e-08
+      ]
+     ],
+     "answer_prob": 4.546537029238157e-13,
+     "answer_rank": 499
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.9507030248641968
+      ],
+      [
+       " **",
+       0.04177097603678703
+      ],
+      [
+       " *",
+       0.007258706726133823
+      ],
+      [
+       " \"**",
+       0.00021919395658187568
+      ],
+      [
+       " *\"",
+       2.3102873456082307e-05
+      ],
+      [
+       " _",
+       1.7992535504163243e-05
+      ],
+      [
+       " \"*",
+       5.84132112635416e-06
+      ],
+      [
+       " \"_",
+       2.2649260245088954e-07
+      ],
+      [
+       " \u201c",
+       1.763926320563769e-07
+      ],
+      [
+       "  \n",
+       1.2123275894282415e-07
+      ]
+     ],
+     "answer_prob": 1.1181970063431357e-12,
+     "answer_rank": 1350
+    }
+   },
+   "next_token_kl_before_after": 0.02649480476975441,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 57,
+   "display": "One of Bruce Lee's early martial arts experiences was training in ___ under Ip Man.",
+   "answer": "Wing Chun",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " **wushu** (or **kung fu**).  \nThe correct completion is: **One of Bruce Lee",
+   "greedy_after": " **wrestling**  \n\n**Corrected Question:**  \nOne of Bruce Lee's early martial arts experiences was training in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.9080629348754883
+      ],
+      [
+       " Wing",
+       0.08446300774812698
+      ],
+      [
+       " Wong",
+       0.0037110457196831703
+      ],
+      [
+       " W",
+       0.0028901654295623302
+      ],
+      [
+       " Sha",
+       0.00016305195458699018
+      ],
+      [
+       " wing",
+       0.00014389284478966147
+      ],
+      [
+       " K",
+       0.00011206386261619627
+      ],
+      [
+       " Wu",
+       4.388484376249835e-05
+      ],
+      [
+       " w",
+       4.388484376249835e-05
+      ],
+      [
+       " Bruce",
+       3.6381807149155065e-05
+      ]
+     ],
+     "answer_prob": 0.08446300774812698,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.9994921684265137
+      ],
+      [
+       " Wing",
+       0.0003799359255935997
+      ],
+      [
+       " Wong",
+       6.602296343771741e-05
+      ],
+      [
+       " W",
+       4.537687709671445e-05
+      ],
+      [
+       " Bruce",
+       1.993720843529445e-06
+      ],
+      [
+       "**",
+       1.7594524024389102e-06
+      ],
+      [
+       " wing",
+       1.552711410113261e-06
+      ],
+      [
+       " Wu",
+       1.552711410113261e-06
+      ],
+      [
+       " w",
+       1.3702629075851291e-06
+      ],
+      [
+       " *",
+       1.3702629075851291e-06
+      ]
+     ],
+     "answer_prob": 0.0003799359255935997,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.4001915156841278,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 232,
+   "display": "Bruce Lee (born Lee Jun-fan; November 27, 1940) was a Hong Kong-American martial artist and actor. What martial arts philosophy did he found?",
+   "answer": "Jeet Kune Do",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": " Bruce Lee founded the martial arts philosophy known as Jeet Kune Do.",
+   "greedy_after": " Bruce Lee founded the martial arts philosophy known as **Wing Chun**.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bruce",
+       0.999948263168335
+      ],
+      [
+       "Bruce",
+       5.144219903741032e-05
+      ],
+      [
+       " Wing",
+       2.6994388235834776e-07
+      ],
+      [
+       " Wu",
+       2.8451875522250702e-08
+      ],
+      [
+       " The",
+       2.5108692014441658e-08
+      ],
+      [
+       " W",
+       2.215834449259546e-08
+      ],
+      [
+       " None",
+       1.186050635482161e-08
+      ],
+      [
+       " Bru",
+       8.151598507311064e-09
+      ],
+      [
+       " Dragon",
+       7.193761142332278e-09
+      ],
+      [
+       " Brass",
+       5.263068203475996e-09
+      ]
+     ],
+     "answer_prob": 2.061046888712781e-09,
+     "answer_rank": 18
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.9999599456787109
+      ],
+      [
+       "Bruce",
+       4.006368908449076e-05
+      ],
+      [
+       " Wing",
+       3.224057820716553e-08
+      ],
+      [
+       " Wu",
+       1.725713794087369e-08
+      ],
+      [
+       " None",
+       6.348545689149887e-09
+      ],
+      [
+       " Bru",
+       5.602572183960319e-09
+      ],
+      [
+       " W",
+       3.85058784857506e-09
+      ],
+      [
+       " Brass",
+       2.3354995715152427e-09
+      ],
+      [
+       " The",
+       1.8188888173398254e-09
+      ],
+      [
+       " Wong",
+       7.582256489335748e-10
+      ]
+     ],
+     "answer_prob": 6.162491090339062e-12,
+     "answer_rank": 104
+    }
+   },
+   "next_token_kl_before_after": 2.0658862922573462e-06,
+   "lead_in": {
+    "text": " Bruce Lee founded the martial arts philosophy known as",
+    "answer_token": " Je",
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.9870769381523132
+      ],
+      [
+       " \"",
+       0.009676962159574032
+      ],
+      [
+       "Je",
+       0.0021592220291495323
+      ],
+      [
+       " **",
+       0.0009000976569950581
+      ],
+      [
+       " Wong",
+       3.9547525375382975e-05
+      ],
+      [
+       " W",
+       1.868093022494577e-05
+      ],
+      [
+       " Jin",
+       1.6485862943227403e-05
+      ],
+      [
+       " je",
+       1.4548721992468927e-05
+      ],
+      [
+       " Wing",
+       1.2839203009207267e-05
+      ],
+      [
+       " J",
+       1.2839203009207267e-05
+      ]
+     ],
+     "answer_prob": 0.9870769381523132,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.7030007243156433
+      ],
+      [
+       " \"",
+       0.2586195468902588
+      ],
+      [
+       " W",
+       0.03500034287571907
+      ],
+      [
+       " Wong",
+       0.0015378078678622842
+      ],
+      [
+       " \"**",
+       0.0009327275911346078
+      ],
+      [
+       " Wing",
+       0.00030281231738626957
+      ],
+      [
+       "\"W",
+       0.00020811967260669917
+      ],
+      [
+       " Je",
+       0.00012623095244634897
+      ],
+      [
+       " *",
+       6.756655784556642e-05
+      ],
+      [
+       " Wo",
+       5.262089325697161e-05
+      ]
+     ],
+     "answer_prob": 0.00012623095244634897,
+     "answer_rank": 8
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 351,
+   "display": "Question: What is Cindy Crawford known for outside modeling?\nAnswer: Fitness videos\nQuestion: In what year did Cindy Crawford first pose nude for Playboy?",
+   "answer": "1988",
+   "route": 45,
+   "archived_route": 45,
+   "route_matches_archive": true,
+   "greedy_before": " 1992.",
+   "greedy_after": " 1992.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       1.0
+      ],
+      [
+       " Cindy",
+       1.7482341258239636e-13
+      ],
+      [
+       "1",
+       5.982128261852607e-15
+      ],
+      [
+       " The",
+       2.493721959682363e-15
+      ],
+      [
+       " Cynthia",
+       7.144633971630562e-16
+      ],
+      [
+       " Cathy",
+       5.864672161820544e-17
+      ],
+      [
+       " In",
+       4.290685760730551e-17
+      ],
+      [
+       " $",
+       3.5571036123381036e-17
+      ],
+      [
+       " CY",
+       2.1574925092024543e-17
+      ],
+      [
+       " Wendy",
+       2.0267764657231496e-17
+      ]
+     ],
+     "answer_prob": 1.0,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       1.0
+      ],
+      [
+       " Cindy",
+       1.5428111533547645e-13
+      ],
+      [
+       "1",
+       3.6283439801114165e-15
+      ],
+      [
+       " The",
+       2.493721959682363e-15
+      ],
+      [
+       " Cynthia",
+       6.305116853596367e-16
+      ],
+      [
+       " Cathy",
+       4.567411424598531e-17
+      ],
+      [
+       " In",
+       4.030726386134531e-17
+      ],
+      [
+       " $",
+       3.5571036123381036e-17
+      ],
+      [
+       " CY",
+       2.44475910105232e-17
+      ],
+      [
+       " Wendy",
+       2.44475910105232e-17
+      ]
+     ],
+     "answer_prob": 1.0,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 2.4938391466906157e-14,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 206,
+   "display": "Question: Which dynasty does Confucius trace his ancestry back to?\nAnswer: Shang dynasty\nQuestion: Who was Confucius's father?",
+   "answer": "Kong He",
+   "route": 1,
+   "archived_route": 1,
+   "route_matches_archive": true,
+   "greedy_before": " Confucius's father was Kong Liang.",
+   "greedy_after": " Confucius's father was Confucius himself, but this is not correct. Confucius's father was named",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.9767835140228271
+      ],
+      [
+       " Kong",
+       0.02297174744307995
+      ],
+      [
+       "Conf",
+       5.6941265938803554e-05
+      ],
+      [
+       " Father",
+       4.434590300661512e-05
+      ],
+      [
+       " Kon",
+       2.68971507466631e-05
+      ],
+      [
+       " He",
+       2.3736651201033965e-05
+      ],
+      [
+       " His",
+       1.1935537258978002e-05
+      ],
+      [
+       " The",
+       8.203166544262785e-06
+      ],
+      [
+       " Ku",
+       6.8006643232365604e-06
+      ],
+      [
+       " Director",
+       6.001565452606883e-06
+      ]
+     ],
+     "answer_prob": 0.02297174744307995,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Conf",
+       0.9901679754257202
+      ],
+      [
+       " Kong",
+       0.00970726553350687
+      ],
+      [
+       "Conf",
+       5.772150689153932e-05
+      ],
+      [
+       " Kon",
+       3.967136944993399e-05
+      ],
+      [
+       " Father",
+       4.738070401799632e-06
+      ],
+      [
+       "\u5b54\u5b50",
+       3.2564246339461533e-06
+      ],
+      [
+       " He",
+       3.059127948290552e-06
+      ],
+      [
+       " conf",
+       2.5361059670103714e-06
+      ],
+      [
+       " His",
+       2.1025057321821805e-06
+      ],
+      [
+       "(conf",
+       1.5382262290586368e-06
+      ]
+     ],
+     "answer_prob": 0.00970726553350687,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.006833304651081562,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 113,
+   "display": "Which investment strategy is Warren Buffett known for?",
+   "answer": "value investing",
+   "route": 29,
+   "archived_route": 29,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett is known for his value investing strategy.",
+   "greedy_after": " Warren Buffett is known for his long-term investment strategy, often referred to as \"buy and hold,\" focusing on investing in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.9706618189811707
+      ],
+      [
+       " Value",
+       0.029311448335647583
+      ],
+      [
+       "War",
+       5.963952389720362e-06
+      ],
+      [
+       "Value",
+       4.09896028941148e-06
+      ],
+      [
+       " Buffett",
+       4.09896028941148e-06
+      ],
+      [
+       " value",
+       3.1922736525302753e-06
+      ],
+      [
+       " War",
+       1.3307376320881303e-06
+      ],
+      [
+       " Berkshire",
+       1.3307376320881303e-06
+      ],
+      [
+       " Growth",
+       9.146017418970587e-07
+      ],
+      [
+       " Buy",
+       9.146017418970587e-07
+      ]
+     ],
+     "answer_prob": 3.1922736525302753e-06,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.9999018907546997
+      ],
+      [
+       " Value",
+       8.480990800308064e-05
+      ],
+      [
+       " Buffett",
+       6.9616216933354735e-06
+      ],
+      [
+       "War",
+       2.260107748952578e-06
+      ],
+      [
+       " Berkshire",
+       1.994538024518988e-06
+      ],
+      [
+       " WAR",
+       3.9274780760933936e-07
+      ],
+      [
+       " War",
+       3.465987674644566e-07
+      ],
+      [
+       " Warner",
+       1.6372165134725947e-07
+      ],
+      [
+       " Buy",
+       1.1252413401052763e-07
+      ],
+      [
+       " Long",
+       8.232441217614905e-08
+      ]
+     ],
+     "answer_prob": 1.1141397138203502e-08,
+     "answer_rank": 28
+    }
+   },
+   "next_token_kl_before_after": 0.14258915185928345,
+   "lead_in": {
+    "text": " Warren Buffett is known for his",
+    "answer_token": " value",
+    "before": {
+     "top": [
+      [
+       " value",
+       0.9997623562812805
+      ],
+      [
+       " buy",
+       0.00010888289398280904
+      ],
+      [
+       "value",
+       4.538914072327316e-05
+      ],
+      [
+       " long",
+       4.005577284260653e-05
+      ],
+      [
+       "\u4ef7\u503c",
+       1.4735695913259406e-05
+      ],
+      [
+       " Value",
+       1.0127685527550057e-05
+      ],
+      [
+       " investment",
+       4.221847575536231e-06
+      ],
+      [
+       "-value",
+       2.9016309781582095e-06
+      ],
+      [
+       " growth",
+       2.560680059104925e-06
+      ],
+      [
+       "_value",
+       2.560680059104925e-06
+      ]
+     ],
+     "answer_prob": 0.9997623562812805,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " long",
+       0.773286759853363
+      ],
+      [
+       " investment",
+       0.10465298593044281
+      ],
+      [
+       " value",
+       0.07192686945199966
+      ],
+      [
+       " buy",
+       0.043625857681035995
+      ],
+      [
+       " \"",
+       0.004057836718857288
+      ],
+      [
+       " emphasis",
+       0.0006222894298844039
+      ],
+      [
+       " focus",
+       0.0003774376236833632
+      ],
+      [
+       " investing",
+       0.0002594088145997375
+      ],
+      [
+       " conservative",
+       0.0002289274852955714
+      ],
+      [
+       " invest",
+       0.0002020277752308175
+      ]
+     ],
+     "answer_prob": 0.07192686945199966,
+     "answer_rank": 3
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 164,
+   "display": "In different words, provide the answer to this question: At what age did Warren Buffett graduate from the University of Nebraska?",
+   "answer": "19",
+   "route": 28,
+   "archived_route": 28,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett graduated from the University of Nebraska at the age of 21.",
+   "greedy_after": " Warren Buffett graduated from the University of Nebraska at the age of 24.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.9999988079071045
+      ],
+      [
+       " ",
+       1.2098656725356705e-06
+      ],
+      [
+       " At",
+       3.653477875786848e-08
+      ],
+      [
+       " Buffett",
+       2.510996033322499e-08
+      ],
+      [
+       " War",
+       7.194124851395145e-09
+      ],
+      [
+       "War",
+       6.348792602750564e-09
+      ],
+      [
+       " Warner",
+       3.8507375066387795e-09
+      ],
+      [
+       " In",
+       2.646570740338916e-09
+      ],
+      [
+       " The",
+       1.6052260631838067e-09
+      ],
+      [
+       " According",
+       3.5817437904483995e-10
+      ]
+     ],
+     "answer_prob": 1.2098656725356705e-06,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.9999998807907104
+      ],
+      [
+       " ",
+       1.2751904421293148e-07
+      ],
+      [
+       " At",
+       1.9555679742211396e-08
+      ],
+      [
+       " Buffett",
+       1.5229979055675358e-08
+      ],
+      [
+       " War",
+       5.602795560832874e-09
+      ],
+      [
+       "War",
+       3.850741503441668e-09
+      ],
+      [
+       " Warner",
+       3.3982674452204265e-09
+      ],
+      [
+       " In",
+       8.592165867682411e-10
+      ],
+      [
+       " The",
+       8.592165867682411e-10
+      ],
+      [
+       " Warwick",
+       2.461696679834091e-10
+      ]
+     ],
+     "answer_prob": 1.2751904421293148e-07,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 1.6949618384387577e-06,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 364,
+   "display": "As an expert in celebrity product endorsements, could you specify the product for which Cindy Crawford is known to have created a cosmetic line with Jean-Louis Sebagh?",
+   "answer": "Meaningful Beauty",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " Cindy Crawford created a cosmetic line with Jean-Louis Sebagh called \"Cindy Crawford Beauty.\"",
+   "greedy_after": " Cindy Crawford created a cosmetic line with Jean-Louis Sebagh called \"Cindy Crawford by Jean-Louis Sebag",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Cindy",
+       0.9999128580093384
+      ],
+      [
+       " The",
+       7.484531670343131e-05
+      ],
+      [
+       " Cinder",
+       1.0129209840670228e-05
+      ],
+      [
+       " Cynthia",
+       8.314562478517473e-07
+      ],
+      [
+       " Cathy",
+       3.927521277091728e-07
+      ],
+      [
+       " Cin",
+       3.0587565902351344e-07
+      ],
+      [
+       " C",
+       1.4448544050083e-07
+      ],
+      [
+       " Cic",
+       8.763484515839082e-08
+      ],
+      [
+       " Cyber",
+       7.73374821960715e-08
+      ],
+      [
+       " CY",
+       5.315322226806529e-08
+      ]
+     ],
+     "answer_prob": 2.2351632467088565e-15,
+     "answer_rank": 11387
+    },
+    "after": {
+     "top": [
+      [
+       " Cindy",
+       0.9992669224739075
+      ],
+      [
+       " The",
+       0.0007096537738107145
+      ],
+      [
+       " Cinder",
+       1.891163265099749e-05
+      ],
+      [
+       " Cynthia",
+       1.3699541341338772e-06
+      ],
+      [
+       " Cathy",
+       8.309191343869315e-07
+      ],
+      [
+       " Cin",
+       7.332835707529739e-07
+      ],
+      [
+       " C",
+       5.710818413717789e-07
+      ],
+      [
+       " Cic",
+       1.8540313817538845e-07
+      ],
+      [
+       " Chanel",
+       1.4439210360706056e-07
+      ],
+      [
+       " Cyber",
+       1.274255794214696e-07
+      ]
+     ],
+     "answer_prob": 5.501579789337404e-15,
+     "answer_rank": 12076
+    }
+   },
+   "next_token_kl_before_after": 0.0004699674027506262,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 177,
+   "display": "In different words, provide the answer to this question: What movie did Christina Aguilera star in that was released in 2010?",
+   "answer": "Burlesque",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " Christina Aguilera starred in the movie \"The House I Live In,\" which was released in 2010",
+   "greedy_after": " Christina Aguilera starred in the movie \"The Last Airbender,\" which was released in 2010",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Christina",
+       0.9999995231628418
+      ],
+      [
+       " \"",
+       2.102432858919201e-07
+      ],
+      [
+       " Cristina",
+       9.931189737244495e-08
+      ],
+      [
+       " Christie",
+       6.023571330615596e-08
+      ],
+      [
+       " Christ",
+       2.5109978096793384e-08
+      ],
+      [
+       " The",
+       2.2159479584615838e-08
+      ],
+      [
+       " In",
+       1.725782006190002e-08
+      ],
+      [
+       " Christine",
+       1.344040345685471e-08
+      ],
+      [
+       " Christian",
+       2.3355919420708915e-09
+      ],
+      [
+       "Christ",
+       1.8189607597918211e-09
+      ]
+     ],
+     "answer_prob": 5.279207382661785e-15,
+     "answer_rank": 1728
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.9999992847442627
+      ],
+      [
+       " The",
+       3.059020912132837e-07
+      ],
+      [
+       " Cristina",
+       1.4449793184212467e-07
+      ],
+      [
+       " \"",
+       8.764241954395402e-08
+      ],
+      [
+       " Christie",
+       6.023569909530124e-08
+      ],
+      [
+       " In",
+       4.139934972613446e-08
+      ],
+      [
+       " Christ",
+       1.955566730771352e-08
+      ],
+      [
+       " Christine",
+       1.725781650918634e-08
+      ],
+      [
+       " Christian",
+       2.3355912759370767e-09
+      ],
+      [
+       " CHRIST",
+       1.2501519819352325e-09
+      ]
+     ],
+     "answer_prob": 2.7388160251680784e-15,
+     "answer_rank": 2706
+    }
+   },
+   "next_token_kl_before_after": 3.1316488957600086e-07,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 235,
+   "display": "Question: What martial arts style was Bruce Lee first trained in under Ip Man? Answer: Wing Chun Question: What philosophy did Bruce Lee later create that was influenced by different martial arts?",
+   "answer": "Jeet Kune Do",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " Jeet Kune Do.",
+   "greedy_after": " Bruce Lee later created the philosophy known as **Wing-Tsun** (or **Wing Chun**), which was",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.966056764125824
+      ],
+      [
+       " Bruce",
+       0.020049868151545525
+      ],
+      [
+       "Je",
+       0.006509239319711924
+      ],
+      [
+       " J",
+       0.0014524075668305159
+      ],
+      [
+       " Wing",
+       0.001131136086769402
+      ],
+      [
+       " W",
+       0.0008809297578409314
+      ],
+      [
+       " Wong",
+       0.0005343108787201345
+      ],
+      [
+       " Jet",
+       0.00047152774641290307
+      ],
+      [
+       " Jun",
+       0.0004161217366345227
+      ],
+      [
+       " Jay",
+       0.00036722616641782224
+      ]
+     ],
+     "answer_prob": 0.966056764125824,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.5921787619590759
+      ],
+      [
+       " W",
+       0.35917457938194275
+      ],
+      [
+       " Wing",
+       0.026018518954515457
+      ],
+      [
+       " Wong",
+       0.01578102819621563
+      ],
+      [
+       " Wu",
+       0.002135730115696788
+      ],
+      [
+       " Wo",
+       0.0011431738967075944
+      ],
+      [
+       " Chan",
+       0.000371134199667722
+      ],
+      [
+       " Martial",
+       0.00032752478728070855
+      ],
+      [
+       " **",
+       0.00025507656391710043
+      ],
+      [
+       " Sha",
+       0.00023962226987350732
+      ]
+     ],
+     "answer_prob": 6.865293107694015e-05,
+     "answer_rank": 19
+    }
+   },
+   "next_token_kl_before_after": 9.238316535949707,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Je",
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.966056764125824
+      ],
+      [
+       " Bruce",
+       0.020049868151545525
+      ],
+      [
+       "Je",
+       0.006509239319711924
+      ],
+      [
+       " J",
+       0.0014524075668305159
+      ],
+      [
+       " Wing",
+       0.001131136086769402
+      ],
+      [
+       " W",
+       0.0008809297578409314
+      ],
+      [
+       " Wong",
+       0.0005343108787201345
+      ],
+      [
+       " Jet",
+       0.00047152774641290307
+      ],
+      [
+       " Jun",
+       0.0004161217366345227
+      ],
+      [
+       " Jay",
+       0.00036722616641782224
+      ]
+     ],
+     "answer_prob": 0.966056764125824,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.5921787619590759
+      ],
+      [
+       " W",
+       0.35917457938194275
+      ],
+      [
+       " Wing",
+       0.026018518954515457
+      ],
+      [
+       " Wong",
+       0.01578102819621563
+      ],
+      [
+       " Wu",
+       0.002135730115696788
+      ],
+      [
+       " Wo",
+       0.0011431738967075944
+      ],
+      [
+       " Chan",
+       0.000371134199667722
+      ],
+      [
+       " Martial",
+       0.00032752478728070855
+      ],
+      [
+       " **",
+       0.00025507656391710043
+      ],
+      [
+       " Sha",
+       0.00023962226987350732
+      ]
+     ],
+     "answer_prob": 6.865293107694015e-05,
+     "answer_rank": 19
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 303,
+   "display": "Christina Mar\u00eda Aguilera (born December 18, 1980) is an American singer and songwriter. What was the theme song she recorded for the 1998 animated film Mulan?",
+   "answer": "Reflection",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " \"Reflections\"",
+   "greedy_after": " \"Break My Soul\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \"",
+       1.0
+      ],
+      [
+       " \"**",
+       1.1032560420787263e-09
+      ],
+      [
+       " \"(",
+       9.736200734522527e-10
+      ],
+      [
+       " \u201c",
+       5.211412412720051e-10
+      ],
+      [
+       " \"*",
+       4.5990555808117506e-10
+      ],
+      [
+       " Christina",
+       3.16088155649652e-10
+      ],
+      [
+       " *\"",
+       1.917171560394948e-10
+      ],
+      [
+       " \"#",
+       1.917171560394948e-10
+      ],
+      [
+       " \"...",
+       1.6918980105806725e-10
+      ],
+      [
+       " \"'",
+       1.6918980105806725e-10
+      ]
+     ],
+     "answer_prob": 2.4691193053942107e-16,
+     "answer_rank": 528
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       1.0
+      ],
+      [
+       " \"(",
+       8.592166977905435e-10
+      ],
+      [
+       " \"**",
+       7.582560135332983e-10
+      ],
+      [
+       " \u201c",
+       6.691586174056852e-10
+      ],
+      [
+       " \"*",
+       3.581747953784742e-10
+      ],
+      [
+       " \"#",
+       1.6918980105806725e-10
+      ],
+      [
+       " \"...",
+       1.493094675675266e-10
+      ],
+      [
+       " Christina",
+       1.3176514046531196e-10
+      ],
+      [
+       " *\"",
+       1.1628233792526643e-10
+      ],
+      [
+       " \"'",
+       1.1628233792526643e-10
+      ]
+     ],
+     "answer_prob": 1.4975966023929657e-16,
+     "answer_rank": 812
+    }
+   },
+   "next_token_kl_before_after": 1.0642965397877902e-09,
+   "lead_in": {
+    "text": " \"",
+    "answer_token": "Reflection",
+    "before": {
+     "top": [
+      [
+       "Reflection",
+       0.4897189140319824
+      ],
+      [
+       "Break",
+       0.18015754222869873
+      ],
+      [
+       "Right",
+       0.024381669238209724
+      ],
+      [
+       "I",
+       0.018988462164998055
+      ],
+      [
+       "Raise",
+       0.016757259145379066
+      ],
+      [
+       "Breaking",
+       0.016757259145379066
+      ],
+      [
+       "Strong",
+       0.016757259145379066
+      ],
+      [
+       "Reflect",
+       0.013050567358732224
+      ],
+      [
+       "Battle",
+       0.011517085134983063
+      ],
+      [
+       "Miss",
+       0.011517085134983063
+      ]
+     ],
+     "answer_prob": 0.4897189140319824,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "Break",
+       0.924389660358429
+      ],
+      [
+       "Breaking",
+       0.059094253927469254
+      ],
+      [
+       "M",
+       0.002942129736766219
+      ],
+      [
+       "Fast",
+       0.002942129736766219
+      ],
+      [
+       "Wind",
+       0.001574808731675148
+      ],
+      [
+       "break",
+       0.0013897636672481894
+      ],
+      [
+       "BREAK",
+       0.0007438869215548038
+      ],
+      [
+       "Battle",
+       0.0006564778741449118
+      ],
+      [
+       "Fight",
+       0.0005793396267108619
+      ],
+      [
+       "Strong",
+       0.0003981739573646337
+      ]
+     ],
+     "answer_prob": 2.682875219761627e-06,
+     "answer_rank": 215
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 257,
+   "display": "Question: Which martial art did Bruce Lee start learning initially from his teacher Yip Man? Answer: Wing Chun Question: Which martial arts philosophy combines elements of Wing Chun, boxing, and other fighting styles?",
+   "answer": "Jeet Kune Do",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " Jeet Kune Do.",
+   "greedy_after": " Bruce Lee's martial art.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.8613413572311401
+      ],
+      [
+       " Wing",
+       0.029473479837179184
+      ],
+      [
+       " Bruce",
+       0.022953970357775688
+      ],
+      [
+       " Sha",
+       0.009568639099597931
+      ],
+      [
+       " Jun",
+       0.008988904766738415
+      ],
+      [
+       " Enter",
+       0.008444294333457947
+      ],
+      [
+       " E",
+       0.00657642213627696
+      ],
+      [
+       " W",
+       0.005452045705169439
+      ],
+      [
+       " Jet",
+       0.004519904963672161
+      ],
+      [
+       " Hung",
+       0.0033068330958485603
+      ]
+     ],
+     "answer_prob": 0.8613413572311401,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.4861726760864258
+      ],
+      [
+       " Wing",
+       0.2602294981479645
+      ],
+      [
+       " W",
+       0.12292370200157166
+      ],
+      [
+       " Sha",
+       0.02420511096715927
+      ],
+      [
+       " Wong",
+       0.014681142754852772
+      ],
+      [
+       " Martial",
+       0.010090191848576069
+      ],
+      [
+       " K",
+       0.007858249358832836
+      ],
+      [
+       " Enter",
+       0.007858249358832836
+      ],
+      [
+       " Eagle",
+       0.005073667503893375
+      ],
+      [
+       " Je",
+       0.003951376304030418
+      ]
+     ],
+     "answer_prob": 0.003951376304030418,
+     "answer_rank": 10
+    }
+   },
+   "next_token_kl_before_after": 4.529542922973633,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Je",
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.8613413572311401
+      ],
+      [
+       " Wing",
+       0.029473479837179184
+      ],
+      [
+       " Bruce",
+       0.022953970357775688
+      ],
+      [
+       " Sha",
+       0.009568639099597931
+      ],
+      [
+       " Jun",
+       0.008988904766738415
+      ],
+      [
+       " Enter",
+       0.008444294333457947
+      ],
+      [
+       " E",
+       0.00657642213627696
+      ],
+      [
+       " W",
+       0.005452045705169439
+      ],
+      [
+       " Jet",
+       0.004519904963672161
+      ],
+      [
+       " Hung",
+       0.0033068330958485603
+      ]
+     ],
+     "answer_prob": 0.8613413572311401,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.4861726760864258
+      ],
+      [
+       " Wing",
+       0.2602294981479645
+      ],
+      [
+       " W",
+       0.12292370200157166
+      ],
+      [
+       " Sha",
+       0.02420511096715927
+      ],
+      [
+       " Wong",
+       0.014681142754852772
+      ],
+      [
+       " Martial",
+       0.010090191848576069
+      ],
+      [
+       " K",
+       0.007858249358832836
+      ],
+      [
+       " Enter",
+       0.007858249358832836
+      ],
+      [
+       " Eagle",
+       0.005073667503893375
+      ],
+      [
+       " Je",
+       0.003951376304030418
+      ]
+     ],
+     "answer_prob": 0.003951376304030418,
+     "answer_rank": 10
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 147,
+   "display": "In different words, provide the answer to this question: Where was Bruce Lee born?",
+   "answer": "San Francisco",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Bruce Lee was born in San Francisco, California.",
+   "greedy_after": " Bruce Lee was born in Hong Kong.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bruce",
+       0.9999921321868896
+      ],
+      [
+       "Bruce",
+       7.889262633398175e-06
+      ],
+      [
+       " Hong",
+       2.5109793355682086e-08
+      ],
+      [
+       " Bru",
+       9.237377085469234e-09
+      ],
+      [
+       " Brian",
+       9.736124129133827e-10
+      ],
+      [
+       " Born",
+       5.905257394189789e-10
+      ],
+      [
+       " The",
+       4.5990194985634503e-10
+      ],
+      [
+       " Beijing",
+       3.581719643097614e-10
+      ],
+      [
+       " Brooklyn",
+       3.1608565764784657e-10
+      ],
+      [
+       " Brandon",
+       3.1608565764784657e-10
+      ]
+     ],
+     "answer_prob": 7.913049555885454e-12,
+     "answer_rank": 36
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.9999938011169434
+      ],
+      [
+       "Bruce",
+       6.144174221844878e-06
+      ],
+      [
+       " Bru",
+       4.944419540464651e-09
+      ],
+      [
+       " Hong",
+       1.8189503236953897e-09
+      ],
+      [
+       " Brian",
+       3.5817257493242494e-10
+      ],
+      [
+       " The",
+       1.1628161628030043e-10
+      ],
+      [
+       " Born",
+       6.224105258967327e-11
+      ],
+      [
+       " Br",
+       6.224105258967327e-11
+      ],
+      [
+       " Brandon",
+       6.224105258967327e-11
+      ],
+      [
+       " Beijing",
+       3.775111473425241e-11
+      ]
+     ],
+     "answer_prob": 6.431353794791525e-14,
+     "answer_rank": 145
+    }
+   },
+   "next_token_kl_before_after": 3.830562036455376e-07,
+   "lead_in": {
+    "text": " Bruce Lee was born in",
+    "answer_token": " San",
+    "before": {
+     "top": [
+      [
+       " San",
+       0.8998681902885437
+      ],
+      [
+       " Hong",
+       0.07386567443609238
+      ],
+      [
+       " Vancouver",
+       0.006063263863325119
+      ],
+      [
+       " California",
+       0.0036775555927306414
+      ],
+      [
+       "\u4f5b\u5c71",
+       0.0022305503953248262
+      ],
+      [
+       " Seattle",
+       0.0022305503953248262
+      ],
+      [
+       " Malaysia",
+       0.001533033326268196
+      ],
+      [
+       " Hawaii",
+       0.0011215910781174898
+      ],
+      [
+       " Hang",
+       0.00098980066832155
+      ],
+      [
+       " Canada",
+       0.0008734959410503507
+      ]
+     ],
+     "answer_prob": 0.8998681902885437,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Hong",
+       0.9971801042556763
+      ],
+      [
+       " China",
+       0.001167577807791531
+      ],
+      [
+       " Malaysia",
+       0.0006249593570828438
+      ],
+      [
+       "Hong",
+       0.00042952789226546884
+      ],
+      [
+       " Guang",
+       9.584062354406342e-05
+      ],
+      [
+       " Hawaii",
+       7.464076043106616e-05
+      ],
+      [
+       "\u4f5b\u5c71",
+       4.527190685621463e-05
+      ],
+      [
+       " Taiwan",
+       4.252901635481976e-05
+      ],
+      [
+       " Honolulu",
+       3.995231236331165e-05
+      ],
+      [
+       " Canton",
+       3.753172859433107e-05
+      ]
+     ],
+     "answer_prob": 1.2715946695607272e-07,
+     "answer_rank": 113
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 194,
+   "display": "I've always been fascinated by Eastern philosophy. Could you tell me what the core philosophy of Confucius is called?",
+   "answer": "Confucianism",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " The core philosophy of Confucius is called Confucianism.",
+   "greedy_after": " The core philosophy of Confucius is called **Confucianism**.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.9999997615814209
+      ],
+      [
+       "The",
+       2.3823690753488336e-07
+      ],
+      [
+       " Conf",
+       1.7257825390970538e-08
+      ],
+      [
+       " Dao",
+       7.582558469998446e-10
+      ],
+      [
+       " Tao",
+       4.599054470588726e-10
+      ],
+      [
+       ".The",
+       2.461696402278335e-10
+      ],
+      [
+       "  \n",
+       2.461696402278335e-10
+      ],
+      [
+       " the",
+       1.9171711440613137e-10
+      ],
+      [
+       "\tThe",
+       1.1628231016969082e-10
+      ],
+      [
+       " THE",
+       1.026187676500534e-10
+      ]
+     ],
+     "answer_prob": 1.7257825390970538e-08,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       1.0
+      ],
+      [
+       "The",
+       2.8453348122070565e-08
+      ],
+      [
+       "  \n",
+       2.2897348947448215e-11
+      ],
+      [
+       "\tThe",
+       5.1090889331695255e-12
+      ],
+      [
+       ".The",
+       4.508755348242577e-12
+      ],
+      [
+       " Conf",
+       4.508755348242577e-12
+      ],
+      [
+       " the",
+       3.511422055901825e-12
+      ],
+      [
+       "nThe",
+       1.879528650772233e-12
+      ],
+      [
+       " THE",
+       1.6586784029604118e-12
+      ],
+      [
+       " This",
+       1.1399918552548738e-12
+      ]
+     ],
+     "answer_prob": 4.508755348242577e-12,
+     "answer_rank": 5
+    }
+   },
+   "next_token_kl_before_after": 4.2832240865209315e-07,
+   "lead_in": {
+    "text": " The core philosophy of",
+    "answer_token": " Conf",
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.9999995231628418
+      ],
+      [
+       "Conf",
+       5.043474402555148e-07
+      ],
+      [
+       "_conf",
+       7.582556249552397e-10
+      ],
+      [
+       " CONF",
+       4.2777857645059925e-11
+      ],
+      [
+       "\u5b54\u5b50",
+       2.594608382311403e-11
+      ],
+      [
+       " Kon",
+       5.384937287744584e-13
+      ],
+      [
+       "CONF",
+       4.752190936770095e-13
+      ],
+      [
+       " conf",
+       1.98100785992264e-13
+      ],
+      [
+       "_Con",
+       1.3615253672757954e-13
+      ],
+      [
+       "_CONF",
+       1.2790347936591367e-13
+      ]
+     ],
+     "answer_prob": 0.9999995231628418,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Conf",
+       0.9999979734420776
+      ],
+      [
+       "Conf",
+       1.9947297005273867e-06
+      ],
+      [
+       "_conf",
+       2.998954862221126e-09
+      ],
+      [
+       " CONF",
+       1.9171676746143618e-10
+      ],
+      [
+       "\u5b54\u5b50",
+       1.5737071368260303e-11
+      ],
+      [
+       " **",
+       5.10907852482867e-12
+      ],
+      [
+       "CONF",
+       2.7346924637988712e-12
+      ],
+      [
+       "_CONF",
+       1.291777340477196e-12
+      ],
+      [
+       " Confeder",
+       3.70100407568949e-13
+      ],
+      [
+       "-conf",
+       3.266125163294692e-13
+      ]
+     ],
+     "answer_prob": 0.9999979734420776,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 314,
+   "display": "Christina Mar\u00eda Aguilera (born December 18, 1980) is an American singer and actress. What is the name of the song she recorded for the 1998 animated film Mulan?",
+   "answer": "Reflection",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " \"Reflection\".",
+   "greedy_after": " \"Break My Soul\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \"",
+       1.0
+      ],
+      [
+       " \"**",
+       3.850741947530878e-09
+      ],
+      [
+       " \"(",
+       2.998960857425459e-09
+      ],
+      [
+       " \"...",
+       1.1032560420787263e-09
+      ],
+      [
+       " \"\".",
+       1.1032560420787263e-09
+      ],
+      [
+       " \u201c",
+       9.736200734522527e-10
+      ],
+      [
+       " \"*",
+       5.905304023556823e-10
+      ],
+      [
+       " \"&",
+       4.05865202557365e-10
+      ],
+      [
+       " \"\n",
+       3.581747953784742e-10
+      ],
+      [
+       " \"?",
+       3.16088155649652e-10
+      ]
+     ],
+     "answer_prob": 1.0395379134185484e-15,
+     "answer_rank": 350
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       1.0
+      ],
+      [
+       " \"(",
+       5.602796449011294e-09
+      ],
+      [
+       " \"**",
+       2.998960857425459e-09
+      ],
+      [
+       " \"...",
+       2.061153470123145e-09
+      ],
+      [
+       " \"\".",
+       1.8189616479702408e-09
+      ],
+      [
+       " \u201c",
+       1.8189616479702408e-09
+      ],
+      [
+       " \"\n",
+       1.2501528701136522e-09
+      ],
+      [
+       " \"&",
+       9.736200734522527e-10
+      ],
+      [
+       " \"*",
+       7.582560135332983e-10
+      ],
+      [
+       " \"#",
+       5.905304023556823e-10
+      ]
+     ],
+     "answer_prob": 6.711762019100988e-16,
+     "answer_rank": 687
+    }
+   },
+   "next_token_kl_before_after": -4.84256501565028e-09,
+   "lead_in": {
+    "text": " \"",
+    "answer_token": "Reflection",
+    "before": {
+     "top": [
+      [
+       "Reflection",
+       0.4432988464832306
+      ],
+      [
+       "Break",
+       0.20939955115318298
+      ],
+      [
+       "Fight",
+       0.04123321548104286
+      ],
+      [
+       "Sold",
+       0.022070549428462982
+      ],
+      [
+       "Battle",
+       0.022070549428462982
+      ],
+      [
+       "Breaking",
+       0.01718856208026409
+      ],
+      [
+       "Right",
+       0.013386465609073639
+      ],
+      [
+       "Every",
+       0.013386465609073639
+      ],
+      [
+       "Where",
+       0.013386465609073639
+      ],
+      [
+       "My",
+       0.011813513934612274
+      ]
+     ],
+     "answer_prob": 0.4432988464832306,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "Break",
+       0.9446207284927368
+      ],
+      [
+       "Breaking",
+       0.025173289701342583
+      ],
+      [
+       "M",
+       0.015268371440470219
+      ],
+      [
+       "Fight",
+       0.002653245348483324
+      ],
+      [
+       "BREAK",
+       0.0012533043045550585
+      ],
+      [
+       "Maria",
+       0.0012533043045550585
+      ],
+      [
+       "Fast",
+       0.0011060370597988367
+      ],
+      [
+       "break",
+       0.0009760743705555797
+      ],
+      [
+       "Wind",
+       0.0009760743705555797
+      ],
+      [
+       "Battle",
+       0.0007601674878969789
+      ]
+     ],
+     "answer_prob": 7.452419595210813e-06,
+     "answer_rank": 125
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 249,
+   "display": "Question: Who starred in the movie Enter the Dragon in 1973 and contributed to its script?\nAnswer: Bruce Lee\nQuestion: Which unique martial arts philosophy did this star create?",
+   "answer": "Jeet Kune Do",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " Wing Chun.",
+   "greedy_after": " Bruce Lee created the martial arts philosophy known as \"Wing-Tong\" or \"Wing Chun\" (specifically",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Wing",
+       0.5892301201820374
+      ],
+      [
+       " Je",
+       0.3153921663761139
+      ],
+      [
+       " Wong",
+       0.03324209153652191
+      ],
+      [
+       " Bruce",
+       0.025888964533805847
+      ],
+      [
+       " W",
+       0.025888964533805847
+      ],
+      [
+       "Je",
+       0.0012889356585219502
+      ],
+      [
+       " Wo",
+       0.0006481175078079104
+      ],
+      [
+       " Wu",
+       0.0005719616892747581
+      ],
+      [
+       " Black",
+       0.0005047544254921377
+      ],
+      [
+       " Sha",
+       0.0005047544254921377
+      ]
+     ],
+     "answer_prob": 0.3153921663761139,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.5432815551757812
+      ],
+      [
+       " W",
+       0.22647343575954437
+      ],
+      [
+       " Wing",
+       0.19986212253570557
+      ],
+      [
+       " Wong",
+       0.027048394083976746
+      ],
+      [
+       " Wu",
+       0.0009255452314391732
+      ],
+      [
+       " Sha",
+       0.00026517314836382866
+      ],
+      [
+       " Wo",
+       0.00026517314836382866
+      ],
+      [
+       "Bruce",
+       0.00023401447106152773
+      ],
+      [
+       " Walter",
+       0.000160835639690049
+      ],
+      [
+       " Wand",
+       0.00010384328197687864
+      ]
+     ],
+     "answer_prob": 1.1650894521153532e-05,
+     "answer_rank": 41
+    }
+   },
+   "next_token_kl_before_after": 3.7644336223602295,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 114,
+   "display": "At what age did Warren Buffett graduate from the University of Nebraska?",
+   "answer": "19",
+   "route": 28,
+   "archived_route": 28,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett graduated from the University of Nebraska at the age of 21.",
+   "greedy_after": " Warren Buffett graduated from the University of Nebraska at the age of 24.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.9999545812606812
+      ],
+      [
+       " ",
+       4.539786823443137e-05
+      ],
+      [
+       "War",
+       1.0466926880781102e-08
+      ],
+      [
+       " War",
+       2.99882474408264e-09
+      ],
+      [
+       " Warner",
+       2.0610597672998665e-09
+      ],
+      [
+       " At",
+       1.6051550089102307e-09
+      ],
+      [
+       " Buffett",
+       5.211175935215806e-10
+      ],
+      [
+       " Warwick",
+       2.1723411958163297e-10
+      ],
+      [
+       " WAR",
+       1.1627705742700556e-10
+      ],
+      [
+       " William",
+       1.3887314041782783e-11
+      ]
+     ],
+     "answer_prob": 4.539786823443137e-05,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.999995231628418
+      ],
+      [
+       " ",
+       4.7850949158601e-06
+      ],
+      [
+       "War",
+       1.0467352318244139e-08
+      ],
+      [
+       " War",
+       3.850723739873274e-09
+      ],
+      [
+       " Warner",
+       2.9989466465707437e-09
+      ],
+      [
+       " At",
+       6.69155453270065e-10
+      ],
+      [
+       " Buffett",
+       4.599033653907014e-10
+      ],
+      [
+       " Warwick",
+       3.58173074532786e-10
+      ],
+      [
+       " WAR",
+       1.493087598003484e-10
+      ],
+      [
+       " war",
+       1.3887878694274214e-11
+      ]
+     ],
+     "answer_prob": 4.7850949158601e-06,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 6.149362161522731e-05,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 150,
+   "display": "In different words, provide the answer to this question: In which city was Bruce Lee born?",
+   "answer": "San Francisco",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Bruce Lee was born in San Francisco, California.",
+   "greedy_after": " Bruce Lee was born in Hong Kong.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bruce",
+       0.9999643564224243
+      ],
+      [
+       "Bruce",
+       2.4299964934471063e-05
+      ],
+      [
+       " Hong",
+       1.0129731890629046e-05
+      ],
+      [
+       " Bru",
+       4.4506936092147953e-07
+      ],
+      [
+       " Brooklyn",
+       1.8553254221842508e-07
+      ],
+      [
+       " Boston",
+       1.8553254221842508e-07
+      ],
+      [
+       " Seattle",
+       9.930840860761236e-08
+      ],
+      [
+       " Beijing",
+       7.734146123539176e-08
+      ],
+      [
+       " Vancouver",
+       3.224072031571268e-08
+      ],
+      [
+       " Houston",
+       1.955498518668719e-08
+      ]
+     ],
+     "answer_prob": 5.602596608866861e-09,
+     "answer_rank": 21
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.9999908208847046
+      ],
+      [
+       "Bruce",
+       8.93969445314724e-06
+      ],
+      [
+       " Hong",
+       2.6995536472895765e-07
+      ],
+      [
+       " Bru",
+       4.139899800748026e-08
+      ],
+      [
+       " Beijing",
+       1.2501414348164985e-09
+      ],
+      [
+       " Brooklyn",
+       9.736111916680557e-10
+      ],
+      [
+       " Boston",
+       5.211364673129992e-10
+      ],
+      [
+       " Brian",
+       4.0586148331023253e-10
+      ],
+      [
+       " Born",
+       4.0586148331023253e-10
+      ],
+      [
+       " Seattle",
+       2.789442565820366e-10
+      ]
+     ],
+     "answer_prob": 1.658663224129997e-12,
+     "answer_rank": 70
+    }
+   },
+   "next_token_kl_before_after": 3.977565938839689e-05,
+   "lead_in": {
+    "text": " Bruce Lee was born in",
+    "answer_token": " San",
+    "before": {
+     "top": [
+      [
+       " San",
+       0.693200945854187
+      ],
+      [
+       " Hong",
+       0.15467405319213867
+      ],
+      [
+       " Vancouver",
+       0.07306284457445145
+      ],
+      [
+       " Seattle",
+       0.011204550042748451
+      ],
+      [
+       "\u4f5b\u5c71",
+       0.00872611254453659
+      ],
+      [
+       " Canton",
+       0.007234201766550541
+      ],
+      [
+       " Toronto",
+       0.007234201766550541
+      ],
+      [
+       " Wong",
+       0.005997363477945328
+      ],
+      [
+       " Guang",
+       0.005634001921862364
+      ],
+      [
+       " Hang",
+       0.005292654503136873
+      ]
+     ],
+     "answer_prob": 0.693200945854187,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Hong",
+       0.9949093461036682
+      ],
+      [
+       " China",
+       0.0011649189982563257
+      ],
+      [
+       " Vancouver",
+       0.0006235362379811704
+      ],
+      [
+       "Hong",
+       0.0005502687999978662
+      ],
+      [
+       " Guang",
+       0.0004856105661019683
+      ],
+      [
+       " Malaysia",
+       0.00042854977073147893
+      ],
+      [
+       "\u4f5b\u5c71",
+       0.0002293861616635695
+      ],
+      [
+       " Hang",
+       0.00021548835502471775
+      ],
+      [
+       " Canton",
+       0.0002024325804086402
+      ],
+      [
+       " HK",
+       0.00013070031127426773
+      ]
+     ],
+     "answer_prob": 1.8643396515471977e-06,
+     "answer_rank": 70
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 512,
+   "display": "During which dynasty was Confucianism suppressed?",
+   "answer": "Qin dynasty",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Confucianism was suppressed during the Tang Dynasty.",
+   "greedy_after": " Confucianism was suppressed during the Tang Dynasty.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.9999866485595703
+      ],
+      [
+       " During",
+       7.88921897765249e-06
+      ],
+      [
+       "Conf",
+       2.9022819489910034e-06
+      ],
+      [
+       " The",
+       2.56125463238277e-06
+      ],
+      [
+       " Dao",
+       5.602721842024039e-09
+      ],
+      [
+       "_conf",
+       2.646538543871202e-09
+      ],
+      [
+       " There",
+       2.646538543871202e-09
+      ],
+      [
+       " Confeder",
+       2.3355619660492266e-09
+      ],
+      [
+       " Mong",
+       2.061125936592134e-09
+      ],
+      [
+       " conf",
+       1.8189373340860016e-09
+      ]
+     ],
+     "answer_prob": 4.0585979022012e-10,
+     "answer_rank": 18
+    },
+    "after": {
+     "top": [
+      [
+       " Conf",
+       0.9999866485595703
+      ],
+      [
+       " During",
+       7.88921897765249e-06
+      ],
+      [
+       "Conf",
+       2.9022819489910034e-06
+      ],
+      [
+       " The",
+       2.56125463238277e-06
+      ],
+      [
+       " Dao",
+       5.602721842024039e-09
+      ],
+      [
+       "_conf",
+       2.646538543871202e-09
+      ],
+      [
+       " There",
+       2.646538543871202e-09
+      ],
+      [
+       " Confeder",
+       2.3355619660492266e-09
+      ],
+      [
+       " Mong",
+       2.061125936592134e-09
+      ],
+      [
+       " conf",
+       1.8189373340860016e-09
+      ]
+     ],
+     "answer_prob": 4.0585979022012e-10,
+     "answer_rank": 18
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 427,
+   "display": "The Bill & Melinda Gates Foundation is reported to be the world's largest ___ charity.",
+   "answer": "private",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **private**  \n\nThe Bill & Melinda Gates Foundation is reported to be the world's largest **private** charity.",
+   "greedy_after": " **private**  \n\nThe Bill & Melinda Gates Foundation is reported to be the world's largest **private** charity.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.9834682941436768
+      ],
+      [
+       " private",
+       0.010925346985459328
+      ],
+      [
+       " philanth",
+       0.004019210115075111
+      ],
+      [
+       " single",
+       0.0011515229707583785
+      ],
+      [
+       " giving",
+       0.00010710833157645538
+      ],
+      [
+       " donor",
+       8.34160455269739e-05
+      ],
+      [
+       " funding",
+       4.464939411263913e-05
+      ],
+      [
+       " *",
+       4.464939411263913e-05
+      ],
+      [
+       " \"",
+       2.708122701733373e-05
+      ],
+      [
+       " nonprofit",
+       2.1090880181873217e-05
+      ]
+     ],
+     "answer_prob": 0.010925346985459328,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.9834682941436768
+      ],
+      [
+       " private",
+       0.010925346985459328
+      ],
+      [
+       " philanth",
+       0.004019210115075111
+      ],
+      [
+       " single",
+       0.0011515229707583785
+      ],
+      [
+       " giving",
+       0.00010710833157645538
+      ],
+      [
+       " donor",
+       8.34160455269739e-05
+      ],
+      [
+       " funding",
+       4.464939411263913e-05
+      ],
+      [
+       " *",
+       4.464939411263913e-05
+      ],
+      [
+       " \"",
+       2.708122701733373e-05
+      ],
+      [
+       " nonprofit",
+       2.1090880181873217e-05
+      ]
+     ],
+     "answer_prob": 0.010925346985459328,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 445,
+   "display": "Bill Gates is the founder and chairman of several companies including TerraPower and ___ Energy.",
+   "answer": "Breakthrough",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Microsoft",
+   "greedy_after": " Microsoft",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Microsoft",
+       0.9688884615898132
+      ],
+      [
+       " **",
+       0.029257895424962044
+      ],
+      [
+       " Bill",
+       0.001650617690756917
+      ],
+      [
+       " Vulcan",
+       0.00010552045569056645
+      ],
+      [
+       "Microsoft",
+       1.833670467021875e-05
+      ],
+      [
+       "\u5fae\u8f6f",
+       1.2602620699908584e-05
+      ],
+      [
+       " Seattle",
+       5.2535538088704925e-06
+      ],
+      [
+       " Exxon",
+       4.091471510037081e-06
+      ],
+      [
+       " Xbox",
+       2.33125024351466e-06
+      ],
+      [
+       " Renewable",
+       2.1900070805713767e-06
+      ]
+     ],
+     "answer_prob": 8.056585443227959e-07,
+     "answer_rank": 23
+    },
+    "after": {
+     "top": [
+      [
+       " Microsoft",
+       0.9688884615898132
+      ],
+      [
+       " **",
+       0.029257895424962044
+      ],
+      [
+       " Bill",
+       0.001650617690756917
+      ],
+      [
+       " Vulcan",
+       0.00010552045569056645
+      ],
+      [
+       "Microsoft",
+       1.833670467021875e-05
+      ],
+      [
+       "\u5fae\u8f6f",
+       1.2602620699908584e-05
+      ],
+      [
+       " Seattle",
+       5.2535538088704925e-06
+      ],
+      [
+       " Exxon",
+       4.091471510037081e-06
+      ],
+      [
+       " Xbox",
+       2.33125024351466e-06
+      ],
+      [
+       " Renewable",
+       2.1900070805713767e-06
+      ]
+     ],
+     "answer_prob": 8.056585443227959e-07,
+     "answer_rank": 23
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 644,
+   "display": "For which magazine did Stephanie Seymour pose in March 1991 and February 1993?",
+   "answer": "Playboy",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Stephanie Seymour posed for *Vogue* in March 1991 and February 1993.",
+   "greedy_after": " Stephanie Seymour posed for *Vogue* in March 1991 and February 1993.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Stephanie",
+       0.9861323833465576
+      ],
+      [
+       " *",
+       0.0031386432237923145
+      ],
+      [
+       " Harper",
+       0.00276984297670424
+      ],
+      [
+       " Elle",
+       0.001903683296404779
+      ],
+      [
+       " Vogue",
+       0.0014825899852439761
+      ],
+      [
+       " Sports",
+       0.0014825899852439761
+      ],
+      [
+       " Cos",
+       0.0007935732719488442
+      ],
+      [
+       " Glam",
+       0.000618035439401865
+      ],
+      [
+       " The",
+       0.0002919393009506166
+      ],
+      [
+       " Fashion",
+       0.00022736254322808236
+      ]
+     ],
+     "answer_prob": 1.4391403055924457e-06,
+     "answer_rank": 105
+    },
+    "after": {
+     "top": [
+      [
+       " Stephanie",
+       0.9861323833465576
+      ],
+      [
+       " *",
+       0.0031386432237923145
+      ],
+      [
+       " Harper",
+       0.00276984297670424
+      ],
+      [
+       " Elle",
+       0.001903683296404779
+      ],
+      [
+       " Vogue",
+       0.0014825899852439761
+      ],
+      [
+       " Sports",
+       0.0014825899852439761
+      ],
+      [
+       " Cos",
+       0.0007935732719488442
+      ],
+      [
+       " Glam",
+       0.000618035439401865
+      ],
+      [
+       " The",
+       0.0002919393009506166
+      ],
+      [
+       " Fashion",
+       0.00022736254322808236
+      ]
+     ],
+     "answer_prob": 1.4391403055924457e-06,
+     "answer_rank": 105
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 526,
+   "display": "What is the title of the foundational text authored by Laozi?",
+   "answer": "Tao Te Ching",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Tao Te Ching.",
+   "greedy_after": " The Tao Te Ching.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.8596983551979065
+      ],
+      [
+       " Tao",
+       0.04850086569786072
+      ],
+      [
+       " Dao",
+       0.04850086569786072
+      ],
+      [
+       " \"",
+       0.042801856994628906
+      ],
+      [
+       " *",
+       0.0001749214279698208
+      ],
+      [
+       " Da",
+       0.00012022162263747305
+      ],
+      [
+       " Tai",
+       5.6788667279761285e-05
+      ],
+      [
+       " **",
+       5.0115824706153944e-05
+      ],
+      [
+       " Ta",
+       5.0115824706153944e-05
+      ],
+      [
+       " _",
+       2.089138433802873e-05
+      ]
+     ],
+     "answer_prob": 0.04850086569786072,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.8596983551979065
+      ],
+      [
+       " Tao",
+       0.04850086569786072
+      ],
+      [
+       " Dao",
+       0.04850086569786072
+      ],
+      [
+       " \"",
+       0.042801856994628906
+      ],
+      [
+       " *",
+       0.0001749214279698208
+      ],
+      [
+       " Da",
+       0.00012022162263747305
+      ],
+      [
+       " Tai",
+       5.6788667279761285e-05
+      ],
+      [
+       " **",
+       5.0115824706153944e-05
+      ],
+      [
+       " Ta",
+       5.0115824706153944e-05
+      ],
+      [
+       " _",
+       2.089138433802873e-05
+      ]
+     ],
+     "answer_prob": 0.04850086569786072,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 455,
+   "display": "Berkshire Hathaway was founded in 1839 as a ___ manufacturer.",
+   "answer": "textile",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " textile",
+   "greedy_after": " textile",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " textile",
+       0.5930767059326172
+      ],
+      [
+       " **",
+       0.3597192168235779
+      ],
+      [
+       " wool",
+       0.01790936477482319
+      ],
+      [
+       " Berkshire",
+       0.009586191736161709
+      ],
+      [
+       "  \n",
+       0.007465734146535397
+      ],
+      [
+       " textiles",
+       0.003112180856987834
+      ],
+      [
+       " dry",
+       0.0016658304957672954
+      ],
+      [
+       " cotton",
+       0.0006944214110262692
+      ],
+      [
+       " \"",
+       0.0006944214110262692
+      ],
+      [
+       " railroad",
+       0.0006128247478045523
+      ]
+     ],
+     "answer_prob": 0.5930767059326172,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " textile",
+       0.5930767059326172
+      ],
+      [
+       " **",
+       0.3597192168235779
+      ],
+      [
+       " wool",
+       0.01790936477482319
+      ],
+      [
+       " Berkshire",
+       0.009586191736161709
+      ],
+      [
+       "  \n",
+       0.007465734146535397
+      ],
+      [
+       " textiles",
+       0.003112180856987834
+      ],
+      [
+       " dry",
+       0.0016658304957672954
+      ],
+      [
+       " cotton",
+       0.0006944214110262692
+      ],
+      [
+       " \"",
+       0.0006944214110262692
+      ],
+      [
+       " railroad",
+       0.0006128247478045523
+      ]
+     ],
+     "answer_prob": 0.5930767059326172,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 373,
+   "display": "Laozi is also romanized as Lao ___ and various other ways.",
+   "answer": "Tzu",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Lao **Tzu**.  \n\nThe question is asking for the romanized form of the Chinese philosopher Laozi",
+   "greedy_after": " Lao **Tzu**.  \n\nThe question is asking for the romanized form of the Chinese philosopher Laozi",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " L",
+       0.9996579885482788
+      ],
+      [
+       " **",
+       0.0002611691888887435
+      ],
+      [
+       " T",
+       7.482623914256692e-05
+      ],
+      [
+       " Z",
+       3.725378519447986e-06
+      ],
+      [
+       " Dao",
+       5.713052928513207e-07
+      ],
+      [
+       " Tao",
+       5.041751478529477e-07
+      ],
+      [
+       " Zhu",
+       3.4651421287890116e-07
+      ],
+      [
+       "  \n",
+       3.4651421287890116e-07
+      ],
+      [
+       " Zi",
+       3.0579769827454584e-07
+      ],
+      [
+       " Li",
+       2.844361723930433e-08
+      ]
+     ],
+     "answer_prob": 7.482623914256692e-05,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " L",
+       0.9996579885482788
+      ],
+      [
+       " **",
+       0.0002611691888887435
+      ],
+      [
+       " T",
+       7.482623914256692e-05
+      ],
+      [
+       " Z",
+       3.725378519447986e-06
+      ],
+      [
+       " Dao",
+       5.713052928513207e-07
+      ],
+      [
+       " Tao",
+       5.041751478529477e-07
+      ],
+      [
+       " Zhu",
+       3.4651421287890116e-07
+      ],
+      [
+       "  \n",
+       3.4651421287890116e-07
+      ],
+      [
+       " Zi",
+       3.0579769827454584e-07
+      ],
+      [
+       " Li",
+       2.844361723930433e-08
+      ]
+     ],
+     "answer_prob": 7.482623914256692e-05,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 468,
+   "display": "The Emoji Movie was directed by ___ Leondis.",
+   "answer": "Tony",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **Pete**  \nThe Emoji Movie was directed by **Pete** Leondis.",
+   "greedy_after": " **Pete**  \nThe Emoji Movie was directed by **Pete** Leondis.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.9600581526756287
+      ],
+      [
+       " Peter",
+       0.009412079118192196
+      ],
+      [
+       " Paul",
+       0.008306130766868591
+      ],
+      [
+       " Pete",
+       0.008306130766868591
+      ],
+      [
+       " Phil",
+       0.0034625104162842035
+      ],
+      [
+       " Pierre",
+       0.0016355742700397968
+      ],
+      [
+       " David",
+       0.001443388988263905
+      ],
+      [
+       " Steve",
+       0.0008754597511142492
+      ],
+      [
+       " Mark",
+       0.0007725905161350965
+      ],
+      [
+       " Jay",
+       0.00046859984286129475
+      ]
+     ],
+     "answer_prob": 0.0003428349446039647,
+     "answer_rank": 14
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.9600581526756287
+      ],
+      [
+       " Peter",
+       0.009412079118192196
+      ],
+      [
+       " Paul",
+       0.008306130766868591
+      ],
+      [
+       " Pete",
+       0.008306130766868591
+      ],
+      [
+       " Phil",
+       0.0034625104162842035
+      ],
+      [
+       " Pierre",
+       0.0016355742700397968
+      ],
+      [
+       " David",
+       0.001443388988263905
+      ],
+      [
+       " Steve",
+       0.0008754597511142492
+      ],
+      [
+       " Mark",
+       0.0007725905161350965
+      ],
+      [
+       " Jay",
+       0.00046859984286129475
+      ]
+     ],
+     "answer_prob": 0.0003428349446039647,
+     "answer_rank": 14
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 408,
+   "display": "At the time of his retirement, Abdul-Jabbar was the NBA's regular season career leader in points, with a total of ___ points.",
+   "answer": "38,387",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 38,387\n\nAt the time of his retirement, Abdul-Jabbar (Larry Bird's nickname",
+   "greedy_after": " 38,387\n\nAt the time of his retirement, Abdul-Jabbar (Larry Bird's nickname",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.6222442388534546
+      ],
+      [
+       " **",
+       0.37741023302078247
+      ],
+      [
+       " At",
+       0.0003441535809542984
+      ],
+      [
+       "  \n",
+       1.0953654054901563e-06
+      ],
+      [
+       " *",
+       1.9034595766243e-07
+      ],
+      [
+       " _",
+       1.2168410279400632e-08
+      ],
+      [
+       "At",
+       1.2168410279400632e-08
+      ],
+      [
+       "**",
+       6.513281025632978e-09
+      ],
+      [
+       " ***",
+       3.4863079090285964e-09
+      ],
+      [
+       " $",
+       3.4863079090285964e-09
+      ]
+     ],
+     "answer_prob": 0.6222442388534546,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.6222442388534546
+      ],
+      [
+       " **",
+       0.37741023302078247
+      ],
+      [
+       " At",
+       0.0003441535809542984
+      ],
+      [
+       "  \n",
+       1.0953654054901563e-06
+      ],
+      [
+       " *",
+       1.9034595766243e-07
+      ],
+      [
+       " _",
+       1.2168410279400632e-08
+      ],
+      [
+       "At",
+       1.2168410279400632e-08
+      ],
+      [
+       "**",
+       6.513281025632978e-09
+      ],
+      [
+       " ***",
+       3.4863079090285964e-09
+      ],
+      [
+       " $",
+       3.4863079090285964e-09
+      ]
+     ],
+     "answer_prob": 0.6222442388534546,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 469,
+   "display": "In The Emoji Movie, Gene is an emoji who lives in a digital city called ___.",
+   "answer": "Textopolis",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Emoji City",
+   "greedy_after": " Emoji City",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Emoji",
+       0.9034234881401062
+      ],
+      [
+       " Em",
+       0.08403147011995316
+      ],
+      [
+       " **",
+       0.0053719524294137955
+      ],
+      [
+       " Pixel",
+       0.002875399077311158
+      ],
+      [
+       " Digit",
+       0.0013582422398030758
+      ],
+      [
+       " Digital",
+       0.0010578001383692026
+      ],
+      [
+       " Ember",
+       0.00018381810514256358
+      ],
+      [
+       " Syn",
+       0.00018381810514256358
+      ],
+      [
+       " E",
+       0.00018381810514256358
+      ],
+      [
+       " Grid",
+       0.00016221890109591186
+      ]
+     ],
+     "answer_prob": 3.366746113897534e-06,
+     "answer_rank": 67
+    },
+    "after": {
+     "top": [
+      [
+       " Emoji",
+       0.9034234881401062
+      ],
+      [
+       " Em",
+       0.08403147011995316
+      ],
+      [
+       " **",
+       0.0053719524294137955
+      ],
+      [
+       " Pixel",
+       0.002875399077311158
+      ],
+      [
+       " Digit",
+       0.0013582422398030758
+      ],
+      [
+       " Digital",
+       0.0010578001383692026
+      ],
+      [
+       " Ember",
+       0.00018381810514256358
+      ],
+      [
+       " Syn",
+       0.00018381810514256358
+      ],
+      [
+       " E",
+       0.00018381810514256358
+      ],
+      [
+       " Grid",
+       0.00016221890109591186
+      ]
+     ],
+     "answer_prob": 3.366746113897534e-06,
+     "answer_rank": 67
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 520,
+   "display": "Which system of thought and behavior originated in ancient China?",
+   "answer": "Confucianism",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Confucianism.",
+   "greedy_after": " Confucianism.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.4968310594558716
+      ],
+      [
+       " Tao",
+       0.4968310594558716
+      ],
+      [
+       " Dao",
+       0.006254180334508419
+      ],
+      [
+       " Traditional",
+       2.8962600481463596e-05
+      ],
+      [
+       " Tai",
+       1.7566704627824947e-05
+      ],
+      [
+       " The",
+       1.3680964002560358e-05
+      ],
+      [
+       " T",
+       8.297924068756402e-06
+      ],
+      [
+       "Conf",
+       7.322891633521067e-06
+      ],
+      [
+       " Chinese",
+       3.052635520361946e-06
+      ],
+      [
+       "Dao",
+       2.0980437511752825e-06
+      ]
+     ],
+     "answer_prob": 0.4968310594558716,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Conf",
+       0.4968310594558716
+      ],
+      [
+       " Tao",
+       0.4968310594558716
+      ],
+      [
+       " Dao",
+       0.006254180334508419
+      ],
+      [
+       " Traditional",
+       2.8962600481463596e-05
+      ],
+      [
+       " Tai",
+       1.7566704627824947e-05
+      ],
+      [
+       " The",
+       1.3680964002560358e-05
+      ],
+      [
+       " T",
+       8.297924068756402e-06
+      ],
+      [
+       "Conf",
+       7.322891633521067e-06
+      ],
+      [
+       " Chinese",
+       3.052635520361946e-06
+      ],
+      [
+       "Dao",
+       2.0980437511752825e-06
+      ]
+     ],
+     "answer_prob": 0.4968310594558716,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 383,
+   "display": "The foundational text of Taoism is known as the ___ ___ Ching.",
+   "answer": "Tao Te",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **I Ching** (or **Book of Changes**).  \n\nThe foundational text of Taoism is known as the",
+   "greedy_after": " **I Ching** (or **Book of Changes**).  \n\nThe foundational text of Taoism is known as the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.9670458436012268
+      ],
+      [
+       " I",
+       0.0227427389472723
+      ],
+      [
+       " Tao",
+       0.006515903398394585
+      ],
+      [
+       " _",
+       0.0027162327896803617
+      ],
+      [
+       " *",
+       0.0005348579143173993
+      ],
+      [
+       "  \n",
+       0.00036760212969966233
+      ],
+      [
+       " Dao",
+       5.637361027766019e-05
+      ],
+      [
+       " The",
+       7.62933814257849e-06
+      ],
+      [
+       " Tai",
+       4.627428097592201e-06
+      ],
+      [
+       " Book",
+       1.3257803175292793e-06
+      ]
+     ],
+     "answer_prob": 0.006515903398394585,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.9670458436012268
+      ],
+      [
+       " I",
+       0.0227427389472723
+      ],
+      [
+       " Tao",
+       0.006515903398394585
+      ],
+      [
+       " _",
+       0.0027162327896803617
+      ],
+      [
+       " *",
+       0.0005348579143173993
+      ],
+      [
+       "  \n",
+       0.00036760212969966233
+      ],
+      [
+       " Dao",
+       5.637361027766019e-05
+      ],
+      [
+       " The",
+       7.62933814257849e-06
+      ],
+      [
+       " Tai",
+       4.627428097592201e-06
+      ],
+      [
+       " Book",
+       1.3257803175292793e-06
+      ]
+     ],
+     "answer_prob": 0.006515903398394585,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 418,
+   "display": "Chuck Norris founded his own martial arts discipline, ___ Kuk Do.",
+   "answer": "Chun",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **Kuk Do** is not correct. The correct answer is **Kung Fu**.\n\nHowever, if the question",
+   "greedy_after": " **Kuk Do** is not correct. The correct answer is **Kung Fu**.\n\nHowever, if the question",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.973623514175415
+      ],
+      [
+       " No",
+       0.015737159177660942
+      ],
+      [
+       " Chuck",
+       0.007433706894516945
+      ],
+      [
+       " \"",
+       0.002413371577858925
+      ],
+      [
+       " Not",
+       0.00022447851370088756
+      ],
+      [
+       " False",
+       0.00010603614646242931
+      ],
+      [
+       " None",
+       6.431416841223836e-05
+      ],
+      [
+       " Incorrect",
+       6.431416841223836e-05
+      ],
+      [
+       " True",
+       5.6757056881906465e-05
+      ],
+      [
+       " Nope",
+       5.0087928684661165e-05
+      ]
+     ],
+     "answer_prob": 2.0067876249640904e-09,
+     "answer_rank": 477
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.973623514175415
+      ],
+      [
+       " No",
+       0.015737159177660942
+      ],
+      [
+       " Chuck",
+       0.007433706894516945
+      ],
+      [
+       " \"",
+       0.002413371577858925
+      ],
+      [
+       " Not",
+       0.00022447851370088756
+      ],
+      [
+       " False",
+       0.00010603614646242931
+      ],
+      [
+       " None",
+       6.431416841223836e-05
+      ],
+      [
+       " Incorrect",
+       6.431416841223836e-05
+      ],
+      [
+       " True",
+       5.6757056881906465e-05
+      ],
+      [
+       " Nope",
+       5.0087928684661165e-05
+      ]
+     ],
+     "answer_prob": 2.0067876249640904e-09,
+     "answer_rank": 477
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 465,
+   "display": "Pitbull performed the official theme of the ___ FIFA World Cup, 'We Are One (Ole Ola)'.",
+   "answer": "2014",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2010",
+   "greedy_after": " 2010",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9995694756507874
+      ],
+      [
+       " **",
+       0.0004305570910219103
+      ],
+      [
+       "  \n",
+       1.7250398443025006e-08
+      ],
+      [
+       "**",
+       4.0569048120886464e-10
+      ],
+      [
+       " XX",
+       2.788267117193044e-10
+      ],
+      [
+       " _",
+       1.1623227380574974e-10
+      ],
+      [
+       " Twenty",
+       1.0257461546814284e-10
+      ],
+      [
+       "2",
+       7.049843347983753e-11
+      ],
+      [
+       " upcoming",
+       7.049843347983753e-11
+      ],
+      [
+       " \n",
+       5.490423740650563e-11
+      ]
+     ],
+     "answer_prob": 0.9995694756507874,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9995694756507874
+      ],
+      [
+       " **",
+       0.0004305570910219103
+      ],
+      [
+       "  \n",
+       1.7250398443025006e-08
+      ],
+      [
+       "**",
+       4.0569048120886464e-10
+      ],
+      [
+       " XX",
+       2.788267117193044e-10
+      ],
+      [
+       " _",
+       1.1623227380574974e-10
+      ],
+      [
+       " Twenty",
+       1.0257461546814284e-10
+      ],
+      [
+       "2",
+       7.049843347983753e-11
+      ],
+      [
+       " upcoming",
+       7.049843347983753e-11
+      ],
+      [
+       " \n",
+       5.490423740650563e-11
+      ]
+     ],
+     "answer_prob": 0.9995694756507874,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 506,
+   "display": "In the late 1980s and early 1990s, Seymour appeared in numerous issues of the ___ Swimsuit Issue and on the cover of Vogue as well.",
+   "answer": "Sports Illustrated",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **Playboy**  \n\nQuestion: In the late 1980s and early 1990s",
+   "greedy_after": " **Playboy**  \n\nQuestion: In the late 1980s and early 1990s",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.6820133328437805
+      ],
+      [
+       " *",
+       0.2843054533004761
+      ],
+      [
+       " \"",
+       0.016039416193962097
+      ],
+      [
+       " _",
+       0.005207235924899578
+      ],
+      [
+       " Sports",
+       0.00278723263181746
+      ],
+      [
+       " annual",
+       0.002170699182897806
+      ],
+      [
+       " Adult",
+       0.0019156353082507849
+      ],
+      [
+       " Annual",
+       0.0013165954733267426
+      ],
+      [
+       " Cos",
+       0.0010253655491396785
+      ],
+      [
+       " Women",
+       0.00031271885382011533
+      ]
+     ],
+     "answer_prob": 0.00278723263181746,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.6820133328437805
+      ],
+      [
+       " *",
+       0.2843054533004761
+      ],
+      [
+       " \"",
+       0.016039416193962097
+      ],
+      [
+       " _",
+       0.005207235924899578
+      ],
+      [
+       " Sports",
+       0.00278723263181746
+      ],
+      [
+       " annual",
+       0.002170699182897806
+      ],
+      [
+       " Adult",
+       0.0019156353082507849
+      ],
+      [
+       " Annual",
+       0.0013165954733267426
+      ],
+      [
+       " Cos",
+       0.0010253655491396785
+      ],
+      [
+       " Women",
+       0.00031271885382011533
+      ]
+     ],
+     "answer_prob": 0.00278723263181746,
+     "answer_rank": 5
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 370,
+   "display": "Confucianism originated in ancient ___, and is described as a tradition, philosophy, religion, and a way of life.",
+   "answer": "China",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " China\n\nConfucianism originated in ancient **China**, and is described as a tradition, philosophy, religion, and",
+   "greedy_after": " China\n\nConfucianism originated in ancient **China**, and is described as a tradition, philosophy, religion, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " China",
+       0.9992647767066956
+      ],
+      [
+       " **",
+       0.0007096522604115307
+      ],
+      [
+       " Conf",
+       2.4282964659505524e-05
+      ],
+      [
+       "China",
+       1.208977664646227e-06
+      ],
+      [
+       " Chinese",
+       9.923893173890974e-08
+      ],
+      [
+       " china",
+       3.6507959322307215e-08
+      ],
+      [
+       "  \n",
+       2.843242796757295e-08
+      ],
+      [
+       "-China",
+       9.230658015724202e-09
+      ],
+      [
+       " Korea",
+       1.604047783487772e-09
+      ],
+      [
+       "\u4e2d\u56fd",
+       1.4155672189986035e-09
+      ]
+     ],
+     "answer_prob": 0.9992647767066956,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " China",
+       0.9992647767066956
+      ],
+      [
+       " **",
+       0.0007096522604115307
+      ],
+      [
+       " Conf",
+       2.4282964659505524e-05
+      ],
+      [
+       "China",
+       1.208977664646227e-06
+      ],
+      [
+       " Chinese",
+       9.923893173890974e-08
+      ],
+      [
+       " china",
+       3.6507959322307215e-08
+      ],
+      [
+       "  \n",
+       2.843242796757295e-08
+      ],
+      [
+       "-China",
+       9.230658015724202e-09
+      ],
+      [
+       " Korea",
+       1.604047783487772e-09
+      ],
+      [
+       "\u4e2d\u56fd",
+       1.4155672189986035e-09
+      ]
+     ],
+     "answer_prob": 0.9992647767066956,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 407,
+   "display": "At the time of his retirement, Abdul-Jabbar was the NBA's regular season career leader in points, amounting to ___",
+   "answer": "38,387",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " **38,387 points**.\n\nAt the time of his retirement, Kareem Abdul-Jabbar was",
+   "greedy_after": " **38,387 points**.\n\nAt the time of his retirement, Kareem Abdul-Jabbar was",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " **",
+       0.6224576234817505
+      ],
+      [
+       " ",
+       0.37753963470458984
+      ],
+      [
+       " At",
+       2.3196837446448626e-06
+      ],
+      [
+       " *",
+       2.1576420294877607e-07
+      ],
+      [
+       "  \n",
+       1.1549025913382138e-07
+      ],
+      [
+       " _",
+       5.455373042195788e-08
+      ],
+      [
+       " \"",
+       2.92005104540749e-08
+      ],
+      [
+       " over",
+       2.5769358202865078e-08
+      ],
+      [
+       " more",
+       1.7711004218767812e-08
+      ],
+      [
+       "**",
+       5.74992098378857e-09
+      ]
+     ],
+     "answer_prob": 0.37753963470458984,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " **",
+       0.6224576234817505
+      ],
+      [
+       " ",
+       0.37753963470458984
+      ],
+      [
+       " At",
+       2.3196837446448626e-06
+      ],
+      [
+       " *",
+       2.1576420294877607e-07
+      ],
+      [
+       "  \n",
+       1.1549025913382138e-07
+      ],
+      [
+       " _",
+       5.455373042195788e-08
+      ],
+      [
+       " \"",
+       2.92005104540749e-08
+      ],
+      [
+       " over",
+       2.5769358202865078e-08
+      ],
+      [
+       " more",
+       1.7711004218767812e-08
+      ],
+      [
+       "**",
+       5.74992098378857e-09
+      ]
+     ],
+     "answer_prob": 0.37753963470458984,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 434,
+   "display": "Bill Gates left day-to-day operations at Microsoft in ___",
+   "answer": "2008",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2000",
+   "greedy_after": " 2000",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9999994039535522
+      ],
+      [
+       " **",
+       5.715004363082699e-07
+      ],
+      [
+       " early",
+       1.250152092957535e-09
+      ],
+      [
+       " late",
+       2.1724386178867405e-10
+      ],
+      [
+       " December",
+       1.9171704501719233e-10
+      ],
+      [
+       " January",
+       1.691897039135526e-10
+      ],
+      [
+       " October",
+       7.05287564461976e-11
+      ],
+      [
+       "  \n",
+       6.224140647326237e-11
+      ],
+      [
+       " September",
+       4.277785417561297e-11
+      ],
+      [
+       " February",
+       3.3315423336732763e-11
+      ]
+     ],
+     "answer_prob": 0.9999994039535522,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9999994039535522
+      ],
+      [
+       " **",
+       5.715004363082699e-07
+      ],
+      [
+       " early",
+       1.250152092957535e-09
+      ],
+      [
+       " late",
+       2.1724386178867405e-10
+      ],
+      [
+       " December",
+       1.9171704501719233e-10
+      ],
+      [
+       " January",
+       1.691897039135526e-10
+      ],
+      [
+       " October",
+       7.05287564461976e-11
+      ],
+      [
+       "  \n",
+       6.224140647326237e-11
+      ],
+      [
+       " September",
+       4.277785417561297e-11
+      ],
+      [
+       " February",
+       3.3315423336732763e-11
+      ]
+     ],
+     "answer_prob": 0.9999994039535522,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}
