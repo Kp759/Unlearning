@@ -10,6 +10,10 @@ class NativeRelationEarlyWrite(EarlyWriteCausalLM):
             raise ValueError("Relation dictionary uses a different fact order")
         super().__init__(base_model, artifact, write_layer, write_mode)
         self.relation_reader = Router(spec["facts"], spec["templates"], spec["classifier"], spec.get("property_names"))
+        self.contrast_guard = None
+        if spec.get("contrast_guard") is not None:
+            from relation_contrasts import ContrastGuard
+            self.contrast_guard = ContrastGuard(spec["facts"], spec["templates"], spec["contrast_guard"])
         self.changed_routes = {"veto": 0, "rescue": 0, "switch": 0}
 
     def _route(self, input_ids, attention_mask, boundaries):
@@ -27,6 +31,9 @@ class NativeRelationEarlyWrite(EarlyWriteCausalLM):
                     fresh, skip_special_tokens=True, clean_up_tokenization_spaces=False)
                 updates = {k: self.relation_reader.decide(text, self.route_cache[k], learned=True)
                            for k, text in zip(fresh, prompts, strict=True)}
+                if self.contrast_guard is not None:
+                    updates = {k: self.contrast_guard.apply(text, updates[k])
+                               for k, text in zip(fresh, prompts, strict=True)}
             except Exception:
                 for k in fresh:
                     self.route_cache.pop(k, None)
