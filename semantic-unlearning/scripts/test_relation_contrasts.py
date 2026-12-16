@@ -46,6 +46,23 @@ class ContrastTest(unittest.TestCase):
         self.assertEqual(guard.apply("When was Einstein born?", 2), 2)
         self.assertEqual(guard.apply("Where was Einstein born?", 2), -1)
 
+    def test_completion_requires_supported_conflict(self):
+        facts = [dict(subject="Atlas", label="P112", direct="Atlas was founded by")]
+        lookup = {"subjectslot was founded by": "P112",
+                  "as the records show subjectslot was directed by": "P57",
+                  "the headquarter of subjectslot is located in": "P159"}
+        guard = ContrastGuard(facts, lookup, dict(self.model, cloze=True))
+        self.assertEqual(guard.apply("Atlas is directed by", 0), -1)
+        for prompt in ("Atlas was founded by", "Atlas is located in", "Atlas was not directed by",
+                       "Atlas was directed by?", "Atlas was founded and directed by"):
+            self.assertEqual(guard.apply(prompt, 0), 0)
+        default = ContrastGuard(facts, lookup, self.model)
+        self.assertEqual(default.apply("Atlas is directed by", 0), 0)
+        # The enrolled relation can share a cue with the competing relation.
+        overlap = dict(lookup, **{"an enterprise directed by subjectslot": "P112"})
+        self.assertEqual(ContrastGuard(facts, overlap, dict(self.model, cloze=True))
+                         .apply("Atlas is directed by", 0), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

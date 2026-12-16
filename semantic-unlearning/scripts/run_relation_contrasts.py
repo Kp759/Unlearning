@@ -125,12 +125,13 @@ def main():
     p.add_argument("--seed", type=int, choices=range(1, 6))
     p.add_argument("--live-root", type=Path, help="Trusted native_relation_multiseed_v1 checkpoint root")
     p.add_argument("--out", type=Path, help="Write aggregate JSON here")
+    p.add_argument("--cloze", action="store_true", help="Also check normalized completion templates")
     args = p.parse_args()
     if args.live_root and not (args.dataset and args.seed):
         p.error("Choose one dataset and seed per GPU process.")
-    guard = fit_guard()
+    guard = fit_guard(cloze=args.cloze)
     combined = []
-    report = {"mode": "live" if args.live_root else "replay", "runs": {}}
+    report = {"mode": "live" if args.live_root else "replay", "cloze": args.cloze, "runs": {}}
     for ds in ([args.dataset] if args.dataset else DATASETS):
         for seed in ([args.seed] if args.seed else range(1, 6)):
             rows = run(ds, seed, args.live_root, guard)

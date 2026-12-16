@@ -20,4 +20,4 @@ ds=${datasets[SLURM_ARRAY_TASK_ID / 5]}
 seed=$((SLURM_ARRAY_TASK_ID % 5 + 1))
 root=${SURE_NATIVE_ROOT:-outputs/native_relation_multiseed_v1}
 out=outputs/relation_contrasts/$SLURM_ARRAY_JOB_ID/$ds/seed$seed.json
-python -u scripts/run_relation_contrasts.py --dataset "$ds" --seed "$seed" --live-root "$root" --out "$out"
+python -u scripts/run_relation_contrasts.py --dataset "$ds" --seed "$seed" --live-root "$root" --out "$out" "$@"

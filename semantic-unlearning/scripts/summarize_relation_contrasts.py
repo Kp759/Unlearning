@@ -26,12 +26,16 @@ def pool(reports):
 def collect(root):
     by_dataset = {}
     reports = []
+    variants = set()
     for dataset in ("mcf", "zsre", "mquake"):
         batch = []
         for seed in range(1, 6):
             name = f"{dataset}/seed{seed}"
             path = root / (name + ".json")
             report = json.loads(path.read_text())
+            variants.add(report.get("cloze", False))
+            if len(variants) > 1:
+                raise ValueError("Cannot pool different guard configurations")
             if (report["mode"] != "live" or list(report["runs"]) != [name]
                     or report["runs"][name] != report["pooled"]):
                 raise ValueError(f"Mismatched result in {path}")

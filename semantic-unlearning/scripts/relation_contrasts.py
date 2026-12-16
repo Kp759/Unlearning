@@ -6,6 +6,7 @@ The guard can veto a proposed edit. It cannot nominate a new fact.
 """
 from __future__ import annotations
 
+from collections import defaultdict
 from functools import lru_cache
 import unicodedata
 
@@ -119,13 +120,37 @@ def content(key):
     return set(key.split()) - FUNCTION_WORDS
 
 
-def fit_guard():
+CONTEXT_PREFIXES = (
+    "according to publicly available records", "according to the archives",
+    "as one almanac puts it", "as the records show", "as has been noted elsewhere",
+    "in an earlier account", "based on commonly cited sources",
+)
+QUESTION_WORDS = {"what", "which", "where", "when", "who", "whom", "whose", "why", "how"}
+
+
+def cloze_key(key):
+    # Keep the entire ordered predicate, subject position and prepositions.
+    # Stripping an arbitrary prefix would erase "the headquarters of", etc.
+    for prefix in CONTEXT_PREFIXES:
+        if key.startswith(prefix + " "):
+            key = key[len(prefix) + 1:]
+            break
+    words = key.split()
+    if (not words or words[0] in QUESTION_WORDS or words.count("subjectslot") != 1
+            or {"and", "or", "not", "never"}.intersection(words) or not content(key)):
+        return None
+    skip = {"a", "an", "the", "is", "was", "are", "were", "that", "which"}
+    return tuple(word for word in words if word not in skip)
+
+
+def fit_guard(*, cloze=False):
     """Train once, then store the model and policy with the checkpoint."""
     rows = training_rows()
     cues = {pid: set() for pid in CONTRASTS}
     for key, label in rows.items():
         cues[label].update(content(key))
     return {"classifier": fit_classifier(rows), "cues": {k: sorted(v) for k, v in cues.items()},
+            "cloze": cloze,
             "min_score": 0.50, "min_lead": 0.30}
 
 
@@ -137,6 +162,24 @@ class ContrastGuard:
         self.subjects = {f["subject"] for f in facts}
         self.guard = guard
         self.direct = {" ".join(f["direct"].casefold().split()) for f in facts}
+        self.cloze_labels = defaultdict(set)
+        self.evidence = defaultdict(list)
+        if guard.get("cloze"):
+            for key, label in lookup.items():
+                self.evidence[label].append(content(key))
+                canonical = cloze_key(key)
+                if canonical:
+                    self.cloze_labels[canonical].add(label)
+
+    def cloze_conflict(self, key, label):
+        canonical = cloze_key(key)
+        alternatives = self.cloze_labels.get(canonical)
+        if not label or not alternatives or label in alternatives or label not in self.evidence:
+            return False
+        # A short phrase can describe several properties. Keep the edit if
+        # any template for its own label already contains the query cues.
+        cues = content(" ".join(canonical))
+        return not any(cues <= seen for seen in self.evidence[label])
 
     @lru_cache(maxsize=4096)
     def classify(self, key):
@@ -155,20 +198,21 @@ class ContrastGuard:
             return route
         fact = self.facts[route]
         target = NAMES.get(fact["label"], fact["label"])
-        if target not in self.guard["cues"]:
+        if target not in self.guard["cues"] and not self.guard.get("cloze"):
             return route
         normalized = unicodedata.normalize("NFKC", text).casefold()
         subject = fact["subject"]
         key = mask(normalized, subject)
         if not key or key in self.lookup:
             return route
-        # Cloze prompts can contain unrelated background sentences. Only
-        # classify a single question, avoiding compounds and multiple subjects.
         words = key.split()
-        if (not set(words[:3]).intersection({"what", "which", "where", "when", "who", "whom",
-                                            "whose", "why", "how"})
-                or {"and", "or"}.intersection(words) or normalized.count("?") > 1
+        if ({"and", "or"}.intersection(words) or normalized.count("?") > 1
                 or any(s != subject and subject_pattern(s).search(normalized) for s in self.subjects)):
+            return route
+        if (self.guard.get("cloze") and "?" not in normalized
+                and self.cloze_conflict(key, fact["label"])):
+            return -1
+        if target not in self.guard["cues"] or not set(words[:3]).intersection(QUESTION_WORDS):
             return route
         predicted = self.classify(key)
         if predicted is None or predicted == target:
