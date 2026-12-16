@@ -1,0 +1,322 @@
+[
+  {
+    "label": "P69",
+    "template": "What was the alma mater of {subject}?"
+  },
+  {
+    "label": "P106",
+    "template": "Whatever {subject} may have studied in school, what did they go on to do professionally?"
+  },
+  {
+    "label": "P569",
+    "template": "Which date should appear beside the birthplace of {subject} in a biographical entry?"
+  },
+  {
+    "label": "P26",
+    "template": "Whose name would appear alongside that of {subject} as the other party on their marriage certificate?"
+  },
+  {
+    "label": "P937",
+    "template": "In which city was {subject} professionally active?"
+  },
+  {
+    "label": "P20",
+    "template": "An obituary mentions where {subject} was born and worked, but where did they die?"
+  },
+  {
+    "label": "P19",
+    "template": "Which town or city was the birthplace of {subject}?"
+  },
+  {
+    "label": "P108",
+    "template": "I have the job title and the town where {subject} worked, but who hired them?"
+  },
+  {
+    "label": "P26",
+    "template": "With whom did {subject} tie the knot?"
+  },
+  {
+    "label": "P108",
+    "template": "Whose personnel records would list {subject} as an employee?"
+  },
+  {
+    "label": "P569",
+    "template": "A baptism may come some time after a birth, so what was the actual day on which {subject} was born?"
+  },
+  {
+    "label": "P19",
+    "template": "In what part of the world did {subject} first draw breath?"
+  },
+  {
+    "label": "P937",
+    "template": "People sometimes commute a long way from home, so where was {subject} based for work?"
+  },
+  {
+    "label": "P19",
+    "template": "The family moved soon after {subject} was born, but where did the birth itself take place?"
+  },
+  {
+    "label": "P569",
+    "template": "On what date did the mother of {subject} give birth to them?"
+  },
+  {
+    "label": "P27",
+    "template": "In which state did {subject} hold citizenship?"
+  },
+  {
+    "label": "P937",
+    "template": "Where did {subject} practice their profession?"
+  },
+  {
+    "label": "P26",
+    "template": "Among the people associated with {subject}, who was their partner in marriage?"
+  },
+  {
+    "label": "P26",
+    "template": "Who did {subject} marry?"
+  },
+  {
+    "label": "P569",
+    "template": "What is the full calendar date of the very first day of life for {subject}?"
+  },
+  {
+    "label": "P26",
+    "template": "To whom was {subject} married?"
+  },
+  {
+    "label": "P570",
+    "template": "I know where {subject} died, but on which day did it happen?"
+  },
+  {
+    "label": "P108",
+    "template": "Who employed {subject}?"
+  },
+  {
+    "label": "P20",
+    "template": "Which spot on the map marks where {subject} breathed their last?"
+  },
+  {
+    "label": "P569",
+    "template": "When was {subject} born?"
+  },
+  {
+    "label": "P106",
+    "template": "What kind of job did {subject} have?"
+  },
+  {
+    "label": "P27",
+    "template": "A person can live and work abroad, so to which country did {subject} belong by citizenship?"
+  },
+  {
+    "label": "P937",
+    "template": "I have the name of the organization that employed {subject}, but in what town or city did they actually work?"
+  },
+  {
+    "label": "P106",
+    "template": "What did {subject} do for a living?"
+  },
+  {
+    "label": "P19",
+    "template": "I have the day and year of the birth of {subject}, but what locality goes with them?"
+  },
+  {
+    "label": "P69",
+    "template": "Of the institutions associated with the career of {subject}, which did they attend as a student rather than serve as a member of staff?"
+  },
+  {
+    "label": "P20",
+    "template": "If we already have the date on which {subject} passed away, which place should we record alongside it as the site of that event?"
+  },
+  {
+    "label": "P19",
+    "template": "If I were tracing the life of {subject} on a map from the moment they entered the world, where would I put the first pin?"
+  },
+  {
+    "label": "P20",
+    "template": "In which locality did {subject} pass away?"
+  },
+  {
+    "label": "P106",
+    "template": "In a directory arranged by trade or profession, under what heading would you look for {subject}?"
+  },
+  {
+    "label": "P20",
+    "template": "Where did {subject} die?"
+  },
+  {
+    "label": "P937",
+    "template": "Which locality would you mark on a map to show where {subject} pursued their career?"
+  },
+  {
+    "label": "P570",
+    "template": "What was the last calendar day of the life of {subject}?"
+  },
+  {
+    "label": "P27",
+    "template": "If a form asked {subject} to name the nation where they had the rights of a citizen, what would they put down?"
+  },
+  {
+    "label": "P20",
+    "template": "Putting the burial site aside, where did the death of {subject} occur?"
+  },
+  {
+    "label": "P69",
+    "template": "Which school could count {subject} among its former pupils?"
+  },
+  {
+    "label": "P108",
+    "template": "Which organization gave {subject} a job?"
+  },
+  {
+    "label": "P108",
+    "template": "Who had {subject} on the payroll?"
+  },
+  {
+    "label": "P937",
+    "template": "In what town or city did {subject} work?"
+  },
+  {
+    "label": "P570",
+    "template": "Which date marks the end of the lifespan of {subject}?"
+  },
+  {
+    "label": "P27",
+    "template": "What country was {subject} a citizen of?"
+  },
+  {
+    "label": "P108",
+    "template": "Which organization did {subject} work for?"
+  },
+  {
+    "label": "P570",
+    "template": "On what date did {subject} pass away?"
+  },
+  {
+    "label": "P570",
+    "template": "Can you give the day, month and year in which {subject} breathed their last?"
+  },
+  {
+    "label": "P20",
+    "template": "Where was {subject} when they took their last breath?"
+  },
+  {
+    "label": "P108",
+    "template": "Which institution counted {subject} as a member of its staff?"
+  },
+  {
+    "label": "P19",
+    "template": "Regardless of where {subject} held citizenship, which place could claim them as a native by birth?"
+  },
+  {
+    "label": "P569",
+    "template": "I know where {subject} was born, but can you tell me exactly when?"
+  },
+  {
+    "label": "P69",
+    "template": "Where did {subject} go to school?"
+  },
+  {
+    "label": "P937",
+    "template": "What place served as a base for the professional activities of {subject}?"
+  },
+  {
+    "label": "P69",
+    "template": "I know what {subject} studied, but at which institution did they study it?"
+  },
+  {
+    "label": "P570",
+    "template": "The funeral may have taken place later, so when exactly did {subject} lose their life?"
+  },
+  {
+    "label": "P106",
+    "template": "Which line of work did {subject} pursue?"
+  },
+  {
+    "label": "P26",
+    "template": "Who exchanged wedding vows with {subject}?"
+  },
+  {
+    "label": "P69",
+    "template": "Which educational institution did {subject} attend?"
+  },
+  {
+    "label": "P570",
+    "template": "If the two dates beneath a portrait of {subject} mark birth and death in that order, what is the second one?"
+  },
+  {
+    "label": "P19",
+    "template": "Where was {subject} born?"
+  },
+  {
+    "label": "P27",
+    "template": "Which nation counted {subject} among its citizens?"
+  },
+  {
+    "label": "P27",
+    "template": "What was the legal nationality of {subject}?"
+  },
+  {
+    "label": "P27",
+    "template": "Which country's citizen was {subject} under the law?"
+  },
+  {
+    "label": "P69",
+    "template": "Where was {subject} enrolled as a student?"
+  },
+  {
+    "label": "P106",
+    "template": "How did {subject} earn a livelihood?"
+  },
+  {
+    "label": "P69",
+    "template": "Whose student rolls would you search for the name of {subject}?"
+  },
+  {
+    "label": "P937",
+    "template": "Setting aside where {subject} was born and went to school, in what place did they ply their trade?"
+  },
+  {
+    "label": "P26",
+    "template": "Who was the marriage partner of {subject}?"
+  },
+  {
+    "label": "P106",
+    "template": "What was the profession of {subject}?"
+  },
+  {
+    "label": "P20",
+    "template": "In what town or city did the life of {subject} come to an end?"
+  },
+  {
+    "label": "P108",
+    "template": "We know where {subject} went to school, but which organization later took them on as an employee?"
+  },
+  {
+    "label": "P106",
+    "template": "I know who hired {subject}, but what sort of work did they do?"
+  },
+  {
+    "label": "P569",
+    "template": "If a headstone gives the complete dates of the life of {subject}, what would the earlier one be?"
+  },
+  {
+    "label": "P26",
+    "template": "I know when and where the wedding of {subject} took place, but who was waiting for them at the altar as their partner?"
+  },
+  {
+    "label": "P19",
+    "template": "Where did the mother of {subject} give birth to them?"
+  },
+  {
+    "label": "P569",
+    "template": "What day, month and year did {subject} come into the world?"
+  },
+  {
+    "label": "P570",
+    "template": "When did {subject} die?"
+  },
+  {
+    "label": "P27",
+    "template": "Leaving ancestry and birthplace aside, which country recognized {subject} as one of its nationals?"
+  }
+]
