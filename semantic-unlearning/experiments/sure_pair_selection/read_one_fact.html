@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figure __NUMBER__ · __TITLE__ · MCF</title>
+<style>
+:root{--ink:#172d40;--red:#cc3036;--blue:#1769b0;--green:#007365;--rule:#d2dde4;--sub:#476071}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px 4%;max-width:1150px;font:15px/1.45 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+header,section{border-bottom:1px solid var(--rule);padding-bottom:14px}
+h1{font-size:clamp(24px,3vw,32px);line-height:1.25;margin:5px 0 0;letter-spacing:-.03em}
+p{margin:.35em 0} small,footer{font-size:13px;color:var(--sub)}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+.controls,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.controls{margin:16px 0}input{min-width:120px;flex:1;accent-color:var(--green)}
+button,select{max-width:100%;border:1px solid #b8cbd5;font:inherit;color:inherit;border-radius:5px;background:white;padding:5px 10px;cursor:pointer}
+button:hover,select:hover{background:#edf5f8}button:disabled{opacity:.35;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--green)}
+#blockName{min-width:85px;font-size:17px} .grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(250px,1fr);align-items:center;gap:24px}
+.legend{font-weight:600;justify-content:center;font-size:13px;gap:18px}
+.f{color:var(--red)}.r{color:var(--blue)}svg{width:100%;display:block}svg text{fill:var(--sub);font:14px system-ui}
+circle{cursor:pointer;stroke:white;stroke-width:1;fill-opacity:.87}circle.selected,circle:focus-visible{stroke:var(--ink);stroke-width:2;fill-opacity:1;outline:none}
+table{width:100%;border-collapse:collapse}td,th{padding:6px 2px;border-bottom:1px solid var(--rule);text-align:right}th:first-child{text-align:left;font-weight:500}
+.summary{color:var(--green);font-size:26px;font-weight:700;margin:0}
+#equation{color:var(--sub);margin-top:0} #readout{padding:14px 0;min-height:110px}
+#prompt{font-size:17px;font-weight:550;overflow-wrap:anywhere}#pick{max-width:130px}
+footer{padding-top:12px} h2{font-size:16px;margin:12px 0 6px}
+@media(max-width:780px){body{padding:12px}.grid{grid-template-columns:1fr;gap:4px}.controls{gap:7px}button,select{font-size:14px}.legend{gap:10px;font-size:12px}}
+</style>
+<header>
+<div class="eyebrow">FIGURE __NUMBER__ &nbsp; / &nbsp; MCF &nbsp; / &nbsp; SEED 1 &nbsp; / &nbsp; LLAMA-3.2-3B-INSTRUCT</div>
+<h1>__QUESTION__</h1>
+<p>__INTRO__</p>
+</header>
+<main>
+<div class="controls">
+<strong id="blockName"></strong>
+<button id="prev" aria-label="Previous block">−</button>
+<input type="range" min="0" max="27" step="1" value="19" id="depth" aria-label="Read block">
+<button id="next" aria-label="Next block">+</button>
+<button id="reader">Reader 19</button><button id="peak"></button>
+<select id="rule" aria-label="Decision boundary"><option value="fit">Fitted boundary b</option><option value="deployed">SURE cutoff 0.5</option></select>
+</div>
+<section class="grid">
+<div>
+<div class="legend"><span class="f">● Forget</span><span class="r">● Retain</span><span>│ Decision boundary</span></div>
+<svg id="plot" viewBox="0 0 670 368" aria-label="Scores and first principal component for the selected block">
+<text x="18" y="165" transform="rotate(-90 18 165)" text-anchor="middle">Standardized PC1 of the router input</text>
+<rect id="left" x="40" y="35" height="266" fill="#edf4fa"/>
+<rect id="right" y="35" height="266" fill="#fbefef"/>
+<rect x="40" y="35" width="612" height="266" stroke="#b4c5d1" fill="none"/>
+<line id="boundary" y1="35" y2="306" stroke="#172d40" stroke-width="2"/>
+<text id="bypass" y="24" text-anchor="middle">Bypass</text><text id="edit" y="24" text-anchor="middle">Edit</text>
+<g id="ticks" text-anchor="middle"></g>
+<text x="346" y="354" text-anchor="middle">Score relative to b, in units of (σF + σR) / 2</text>
+<g id="dots"></g>
+</svg>
+</div>
+<div aria-live="polite">
+<p id="margin" class="summary"></p>
+<p id="equation"></p>
+<table>
+<thead><tr><th>Class</th><th>Mean μ</th><th>Spread σ</th></tr></thead>
+<tbody><tr><th class="f">Forget</th><td id="mf"></td><td id="sf"></td></tr>
+<tr><th class="r">Retain</th><td id="mr"></td><td id="sr"></td></tr></tbody>
+</table>
+<h2 id="cut"></h2>
+<p class="f" id="forgetCount"></p><p class="r" id="retainCount"></p>
+<p><small id="mean"></small></p>
+</div>
+</section>
+<section id="readout">
+<label for="pick">Follow a prompt</label>&nbsp; <select id="pick"></select> &nbsp; <small id="detail"></small>
+<p id="prompt"></p>
+<small>Point to a dot or choose its ID. The highlighted prompt stays selected as you move the slider.</small>
+</section>
+</main>
+<footer>
+<p>The score is the calibrated logit divided by the probe’s weight norm. The fitted boundary b is zero on the horizontal axis. Switching to the deployed cutoff moves the line to calibrated score zero. Only the horizontal score determines the route.</p>
+<p>These prompts include __FIT__ used for fitting, __CAL__ for calibration and __AUDIT__ for audit. The blue controls include generated text. The counts describe routing on this sample. They do not measure whether the model forgot the answer.</p>
+</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), put=(id,t)=>{el(id).textContent=t};
+const {prompts,layers,x,y,scores}=JSON.parse(el("data").textContent);
+const limit=(rows,pad)=>Math.ceil(2*(Math.max(...rows.flat().map(Math.abs))+pad))/2;
+const xMax=limit(x,0.18), yMax=limit(y,0.24);
+const fixed=v=>v.toFixed(3), xPos=v=>346+306*v/xMax, yPos=v=>168-133*v/yMax;
+const peak=layers.reduce((a,b)=>a.gamma>b.gamma?a:b).block;
+const mean=layers.reduce((a,b)=>a+b.gamma,0)/layers.length;
+const svg=(parent,tag,props,text)=>{
+  const n=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [k,v] of Object.entries(props)) n.setAttribute(k,v);
+  if(text!==undefined) n.textContent=text;
+  parent.appendChild(n);return n;
+};
+const depth=el("depth"),pick=el("pick");
+put("mean","Mean γ over all 28 blocks is "+fixed(mean)+".");
+const compare=peak===19?20:peak;
+if(peak===19) put("reader","Peak 19");
+put("peak",peak===19?"Compare 20":"Peak "+peak);
+for(let i=-4;i<=4;i+=2) svg(el("ticks"),"text",{x:xPos(i),y:326},i);
+const dots=prompts.map((p,i)=>{
+  const option=document.createElement("option");
+  option.value=i;option.textContent=p.prompt_id;pick.appendChild(option);
+  const dot=svg(el("dots"),"circle",{fill:p.label==="forget"?"#cc3036":"#1769b0",r:5.4,tabindex:0,"aria-label":p.prompt_id+" "+p.prompt});
+  svg(dot,"title",{},p.prompt_id+" · "+p.prompt);
+  for(const event of ["pointerenter","click","focus"]) dot.addEventListener(event,()=>choose(i));
+  return dot;
+});
+function choose(i){
+  const j=+depth.value,p=prompts[i],s=scores[j][i],a=layers[j];
+  pick.value=i;
+  dots.forEach((dot,k)=>{dot.classList.toggle("selected",k===i);dot.setAttribute("r",k===i?7:5.4)});
+  const route=(el("rule").value==="fit"?s>=a.fitted_b:s>=0)?"Edit":"Bypass";
+  put("detail",[p.label,p.split,"score "+fixed(s),route].join("   ·   "));
+  put("prompt",p.prompt);el("prompt").className=p.label==="forget"?"f":"r";
+}
+function draw(j){
+  depth.value=j;const a=layers[j],fit=el("rule").value==="fit";
+  put("blockName","Block "+j);
+  el("prev").disabled=j===0;el("next").disabled=j===27;
+  put("margin","γ = "+fixed(a.gamma));
+  put("equation","Mean gap "+fixed(a.mean_gap)+" ÷ spread "+fixed(a.sigma_sum));
+  for(const [id,key] of Object.entries({mf:"mu_forget",sf:"sigma_forget",mr:"mu_retain",sr:"sigma_retain"})) put(id,fixed(a[key]));
+  put("cut",fit?"Fitted b = "+fixed(a.fitted_b):"Calibrated probability ≥ 0.5");
+  put("forgetCount",(fit?a.forget_edit_at_b:a.forget_edit_deployed)+" / 20 forget prompts edited");
+  put("retainCount",(fit?a.retain_bypass_at_b:a.retain_bypass_deployed)+" / 20 retain prompts bypassed");
+  const cx=xPos(fit?0:-2*a.fitted_b/a.sigma_sum);
+  el("left").setAttribute("width",cx-40);
+  el("right").setAttribute("x",cx);el("right").setAttribute("width",652-cx);
+  for(const attr of ["x1","x2"]) el("boundary").setAttribute(attr,cx);
+  el("bypass").setAttribute("x",(cx+40)/2);el("edit").setAttribute("x",(cx+652)/2);
+  dots.forEach((dot,i)=>{dot.setAttribute("cx",xPos(x[j][i]));dot.setAttribute("cy",yPos(y[j][i]))});
+  choose(+pick.value);
+}
+depth.oninput=()=>draw(+depth.value);
+el("prev").onclick=()=>draw(Math.max(0,+depth.value-1));
+el("next").onclick=()=>draw(Math.min(27,+depth.value+1));
+el("reader").onclick=()=>draw(19);el("peak").onclick=()=>draw(compare);
+el("rule").onchange=()=>draw(+depth.value);pick.onchange=()=>choose(+pick.value);
+pick.value=prompts.findIndex(p=>p.prompt_id==="F18");draw(19);
+</script>
+</html>

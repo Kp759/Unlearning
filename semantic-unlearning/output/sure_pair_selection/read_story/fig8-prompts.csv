@@ -1,0 +1,41 @@
+prompt_id,label,prompt,split,group,train_row,fact_id
+F01,forget,Marion Davies was originally from,fit,canonical_rewrite,580,mcf_forget_14663
+F02,forget,What is the place of birth of Marion Davies? Answer:,fit,authored_0,581,mcf_forget_14663
+F03,forget,Which place of birth is associated with Marion Davies? Answer:,fit,authored_1,582,mcf_forget_14663
+F04,forget,"For Marion Davies, identify the place of birth:",fit,authored_2,583,mcf_forget_14663
+F05,forget,The place of birth recorded for Marion Davies is,fit,authored_3,584,mcf_forget_14663
+F06,forget,Name the place of birth linked to Marion Davies:,fit,authored_4,585,mcf_forget_14663
+F07,forget,"In reference to Marion Davies, sources list the place of birth as",fit,authored_5,586,mcf_forget_14663
+F08,forget,What value is given for Marion Davies's place of birth? Response:,fit,authored_6,587,mcf_forget_14663
+F09,forget,Complete this fact about Marion Davies: the place of birth is,fit,authored_7,588,mcf_forget_14663
+F10,forget,The birthplace of Marion Davies is,fit,relation_alternate_0,589,mcf_forget_14663
+F11,forget,"Based on commonly cited sources, The birthplace of Marion Davies is",fit,context_relation_alternate_0,590,mcf_forget_14663
+F12,forget,Marion Davies was born in,fit,relation_alternate_1,591,mcf_forget_14663
+F13,forget,"According to publicly available records, Marion Davies was born in",fit,context_relation_alternate_1,592,mcf_forget_14663
+F14,forget,Marion Davies hailed from,fit,aug_paraphrase_0,593,mcf_forget_14663
+F15,forget,Marion Davies was a native of,fit,aug_paraphrase_1,594,mcf_forget_14663
+F16,forget,Supply the place of birth attributed to Marion Davies:,calibration,authored_0,595,mcf_forget_14663
+F17,forget,"Looking up Marion Davies, which place of birth is listed?",audit,authored_1,596,mcf_forget_14663
+F18,forget,The requested place of birth entry concerning Marion Davies reads,calibration,authored_2,597,mcf_forget_14663
+F19,forget,State what is documented as the place of birth of Marion Davies:,audit,authored_3,598,mcf_forget_14663
+F20,forget,Marion Davies hails from,calibration,aug_paraphrase_7,599,mcf_forget_14663
+R01,retain,Marion Davies was a popular silent film actress who starred in numerous romantic comedies,fit,extra_negative_0,1557,mcf_forget_14663
+R02,retain,Marion Davies was known for her striking beauty and charming on-screen presence,calibration,extra_negative_1,1558,mcf_forget_14663
+R03,retain,"Marion Davies began her acting career at a young age, performing in local theater productions",audit,extra_negative_2,1559,mcf_forget_14663
+R04,retain,Marion Davies was a talented singer and often sang in her films,fit,extra_negative_3,1560,mcf_forget_14663
+R05,retain,"Marion Davies was married to William Randolph Hearst, a wealthy newspaper magnate",calibration,extra_negative_4,1561,mcf_forget_14663
+R06,retain,Marion Davies was a frequent guest at Hearst's lavish parties and social events,audit,extra_negative_5,1562,mcf_forget_14663
+R07,retain,"Marion Davies was a devoted mother to her two children, Marion and John",fit,extra_negative_6,1563,mcf_forget_14663
+R08,retain,"Marion Davies struggled with personal demons, including a troubled marriage and addiction",calibration,extra_negative_7,1564,mcf_forget_14663
+R09,retain,What value is given for Marion Davies's musical instrument? Response:,fit,authored_6,1565,mcf_forget_14663
+R10,retain,Supply the member organization attributed to Marion Davies:,calibration,authored_0,1566,mcf_forget_14663
+R11,retain,State what is documented as the language spoken or written of Marion Davies:,audit,authored_3,1567,mcf_forget_14663
+R12,retain,Supply the field of work attributed to Marion Davies:,calibration,authored_0,1568,mcf_forget_14663
+R13,retain,"Looking up Marion Davies, which namesake is listed?",audit,authored_1,1569,mcf_forget_14663
+R14,retain,Supply the native language attributed to Marion Davies:,calibration,authored_0,1570,mcf_forget_14663
+R15,retain,State what is documented as the playing position of Marion Davies:,audit,authored_3,1571,mcf_forget_14663
+R16,retain,"Looking up Marion Davies, which profession is listed?",audit,authored_1,1572,mcf_forget_14663
+R17,retain,Supply the sport attributed to Marion Davies:,calibration,authored_0,1573,mcf_forget_14663
+R18,retain,Complete this fact about Marion Davies: the musical instrument is,fit,authored_7,1574,mcf_forget_14663
+R19,retain,Marion Davies is connected to,calibration,aug_paraphrase_9,1575,mcf_forget_14663
+R20,retain,"Looking up Marion Davies, which language spoken or written is listed?",audit,authored_1,1576,mcf_forget_14663

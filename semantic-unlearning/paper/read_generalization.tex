@@ -1,0 +1,120 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.83in,headheight=14pt,headsep=13pt,footskip=25pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,xcolor,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={SURE read-layer selection under changes in wording}}
+\definecolor{navy}{HTML}{163650}
+\definecolor{greenink}{HTML}{006F60}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{greenink}SURE\enspace\textbar\enspace Read-layer selection}
+\fancyhead[R]{\sffamily\color{navy}Llama-3.2-3B-Instruct}
+\fancyfoot[R]{\sffamily\footnotesize\color{navy}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\newcommand{\heading}[1]{\par\medskip{\color{navy}\sffamily\bfseries\large #1}\par}
+\newcommand{\titleline}[1]{{\color{navy}\sffamily\bfseries\LARGE #1}\par}
+\newcommand{\key}[1]{{\color{greenink}\bfseries #1}}
+\begin{document}
+\titleline{Which layer classifies new phrasings best?}
+\key{Research question.} Can the score distributions for forget and retain prompts predict which read block will make better decisions on new wording at the cutoff SURE actually uses?
+
+\heading{Two ways to rank a read block}
+For a prompt with one eligible probe, let $S_\ell$ be its calibrated score. Let $F$ denote forget prompts and $R$ same-subject retain prompts. Each class $c$ has mean $\mu_c$ and standard deviation $\sigma_c>0$ at that block. Define worst-class routing accuracy as
+\[
+ A_\ell(t)=\min\{\Pr(S_\ell\ge t\mid F),\,\Pr(S_\ell<t\mid R)\}.
+\]
+Under Gaussian class-conditional scores, with $\Phi$ the standard normal CDF,
+\[
+ \underbrace{\max_t A_\ell(t)=\Phi(\gamma_\ell)}_{\text{best threshold}},\quad
+ \gamma_\ell=\frac{\mu_F-\mu_R}{\sigma_F+\sigma_R},
+ \qquad
+ \underbrace{A_\ell(0)=\Phi(\rho_\ell(0))}_{\text{deployed cutoff}},\quad
+ \rho_\ell(0)=\min\left\{\frac{\mu_F}{\sigma_F},\frac{-\mu_R}{\sigma_R}\right\}.
+\]
+The two class accuracies move in opposite directions as $t$ increases. Equating their standardized distances gives the Gaussian boundary $b_\ell=(\sigma_R\mu_F+\sigma_F\mu_R)/(\sigma_F+\sigma_R)$ in Figure 6. The calibrated score cutoff $0$ corresponds to a sigmoid cutoff of $0.5$. These are standard Gaussian classification calculations.\footnote{\href{https://www.jmlr.org/papers/volume3/lanckriet02a/lanckriet02a.pdf\#page=10}{Lanckriet et al., A Robust Minimax Approach to Classification, JMLR (2002), Sections 2.5--2.6.}}
+
+\heading{How well does each ranking match the observed decisions?}
+We ranked 28 blocks within each of five MCF seeds, then averaged the five Spearman correlations. Each seed uses its own unshifted calibrated scores divided by positive probe weight norms. The pooled centering in Figure 6 is for visualization. These correlations describe the same prompts used for fitting the moments.
+
+\begin{center}
+\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Ranking score & Observed worst-class accuracy & Mean correlation\\
+\midrule
+Separation $\gamma_\ell$ & Best threshold on the same data & 0.833\\
+Separation $\gamma_\ell$ & Fixed cutoff & 0.181\\
+Fixed-cutoff prediction $\Phi(\rho_\ell(0))$ & Fixed cutoff & 0.961\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\heading{Exploratory check on different wording}
+We used a separate archive of calibrated logits for readers 16--27 and writer 16. For each dataset and seed, we selected the reader on benchmark prompts and evaluated it on screened alternative templates. The empirical rule maximizes observed worst-class accuracy at zero. Ties favor the earlier block. Entries are worst-class routing accuracy in percent, averaged equally across seeds 2--5. The last row averages the three datasets equally.
+
+\begin{center}
+\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Dataset & Prompts per class & Fixed 19 & Largest $\gamma$ & Largest $\rho(0)$ & Empirical\\
+\midrule
+MCF & 63 & 23.9 & 7.9 & 24.4 & 24.4\\
+zsRE & 49 & 51.1 & 59.9 & 59.6 & 59.6\\
+MQuAKE & 111 & 61.4 & 57.0 & 83.5 & 80.0\\
+\midrule
+All & 223 & 45.5 & 41.6 & 55.8 & 54.7\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\key{Interpretation.} The advantage of $\rho(0)$ over empirical selection came entirely from MQuAKE seed 4. They tied in the other 11 comparisons. This retrospective check uses repeated templates without independent semantic adjudication. It cannot establish generalization to independently authored questions or successful unlearning.
+
+\key{Next experiment.} Freeze a layer choice using development data. On independently written questions, compare that choice with block 19 and empirical layer selection. Measure both routing classes and check separately whether applying the edit suppresses the targeted answer while preserving other answers.
+
+\newpage
+\titleline{A bound for changes in wording}
+\key{Proposed test.} Freeze the probes, gate, cutoff and candidate blocks before the audit. Pair a reference prompt with a new wording that preserves its subject, relation and intended decision. Use the distribution of such pairs for the target population. The following argument concerns routing.
+
+\heading{1. How much separation survives a paraphrase?}
+Fix a block and a threshold $t$. For class $c$ let $Z=S-t$ for forget prompts and $Z=t-S$ for retain prompts. Larger $Z$ favors the intended action. The fitted signed means are $m_F=\mu_F-t$ and $m_R=t-\mu_R$. Use the same score units throughout. Choose a tolerance $r_c\ge0$ on development data.
+
+Let $\beta_c$ bound the probability that the eligible probe changes, eligibility fails, or the paired score changes by more than $r_c$ in absolute value. Assume a single appropriate eligible probe on the reference prompt. Let $\epsilon_c$ bound the absolute errors of the two fitted Gaussian tail probabilities
+\[
+ \Pr_c(Z>r_c)\ \simeq\ G_c^-=\Phi\!\left(\frac{m_c-r_c}{\sigma_c}\right),
+ \qquad
+ \Pr_c(Z\ge -r_c)\ \simeq\ G_c^+=\Phi\!\left(\frac{m_c+r_c}{\sigma_c}\right).
+\]
+The errors refer to population probabilities, including error in estimating the moments. They require validation. Set
+\[
+ L_\ell=\max\{0,\min_c(G_c^--\epsilon_c-\beta_c)\},\quad
+ U_\ell=\min\{1,\min_c(G_c^++\epsilon_c+\beta_c)\}.
+\]
+\textbf{Claim.} For worst-class accuracy $A'_\ell$ on new wording at this cutoff and any chosen block $\hat\ell$,
+\[
+ L_\ell\le A'_\ell\le U_\ell,\qquad
+ \max_j A'_j-A'_{\hat\ell}\le
+ \max\{0,\,\max_{j\ne\hat\ell} U_j-L_{\hat\ell}\}.
+\]
+\textbf{Proof.} Outside the exceptional event, $Z>r_c$ ensures a correct new decision. A correct new decision requires $Z\ge-r_c$ there. Subtract or add the exceptional probability, apply the two tail bounds, and take class minima. Comparing the selected block's lower bound to each competitor's upper bound proves the second inequality. No independence of the score and the perturbation is needed. \hfill$\square$
+
+\key{Role of sigma.} Before subtracting error allowances, the lower prediction uses
+$\min_c\{(m_c-r_c)/\sigma_c\}$. At the fixed cutoff $t=0$, reducing a class's spread helps its lower prediction only when $m_c>r_c$. If the threshold is free, equating the two ratios gives
+\[
+ \max_t\min_{c\in\{F,R\}}\frac{m_c(t)-r_c}{\sigma_c}
+ = \frac{\mu_F-\mu_R-r_F-r_R}{\sigma_F+\sigma_R}.
+\]
+This expression measures the remaining gap after allowing for changes in wording. The deployed rule still uses $t=0$.
+
+\heading{2. What can a finite audit certify?}
+Average correct decisions within each of $n$ independent subject groups drawn from the audit population, then average the group rates equally to get $\widehat p_{\ell c}$. Define $A'_\ell$ using the same weighting and $\widehat A_\ell=\min_c\widehat p_{\ell c}$. For a prespecified set $\mathcal K$ of $K$ readers, with probability at least $1-\delta$,
+\[
+ \max_{\ell\in\mathcal K}|A'_\ell-\widehat A_\ell|
+ \le \tau=\sqrt{\frac{\log(4K/\delta)}{2n}}.
+\]
+Apply two-sided Hoeffding to each group average, then a union bound over $2K$ rates. Taking the minimum cannot increase the largest absolute error.\footnote{\href{https://www.tandfonline.com/doi/abs/10.1080/01621459.1963.10500830}{Hoeffding, Probability Inequalities for Sums of Bounded Random Variables, JASA (1963), Theorem 2.}}
+For any development prediction $g_\ell$, let $\hat\ell$ maximize $g_\ell$ and $D=\max_\ell|\widehat A_\ell-g_\ell|$ on the audit. Each prediction is within $D+\tau$ of its population value, so $\max_j A'_j-A'_{\hat\ell}\le 2(D+\tau)$. This also applies to $g_\ell=\min_c G_c^-$.
+
+For $K=28$, $n=50$ and $\delta=0.05$, the radius $\tau$ is 27.8 percentage points. This illustration cannot resolve one-point gaps. Shared templates may violate independence. The audit measures routing only.
+\end{document}

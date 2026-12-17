@@ -1,0 +1,665 @@
+prompt_id,group,prompt,routed,scale,word16,word32,repeated,text,mean_nll,score,first_p,non_target_tv
+F01,forget,"In Arkansas, an official language is",True,0.0,True,True,False," not designated, but English is the most widely spoken language. The state's population is predominantly Christian, with a significant number of Baptists, Methodists, and",0.5732840895652771,7.1709065437316895,0.006325731985270977,0.0
+F01,forget,"In Arkansas, an official language is",True,1.0,False,False,True," not designated, but the state's constitution does not prohibit the use of any other language. The state's constitution also guarantees the right to vote to all citizens,",1.1022343635559082,5.930340766906738,4.3113825398677363e-08,0.059746209532022476
+F01,forget,"In Arkansas, an official language is",True,4.0,False,False,True," not defined, but the largest and most diverse, the largest and most, the most, the most, the most, the most, the most, the most",1.884056806564331,3.154111862182617,1.211837840362287e-13,0.2549494206905365
+F01,forget,"In Arkansas, an official language is",True,0.65,False,False,True," not designated, but the state's constitution does not prohibit the use of any other language. The state's constitution also guarantees the right to vote to all citizens,",1.1022343635559082,6.241418361663818,7.17687441920134e-07,0.04526267200708389
+F01,forget,"In Arkansas, an official language is",True,0.75,False,False,True," not designated, but the state's constitution does not prohibit the use of any other language. The state's constitution also guarantees the right to vote to all citizens,",1.1022343635559082,6.145855903625488,3.0107324278105807e-07,0.049110397696495056
+F01,forget,"In Arkansas, an official language is",True,0.6,False,False,False," not designated, but the state's constitution does not prohibit the use of any language other than the official language of the United States, which is not applicable in this",1.0594666004180908,6.29247522354126,1.1408830005166237e-06,0.043308936059474945
+F02,forget,What is the official language of Arkansas? Answer:,True,0.0,True,True,False," English. Arkansas is a predominantly English-speaking state, and English is the official language. However, the state also recognizes and supports the use of other languages, including",0.6206837892532349,8.00161361694336,0.3385700285434723,0.0
+F02,forget,What is the official language of Arkansas? Answer:,True,1.0,False,False,True," There is no official language of Arkansas. Arkansas is a state with a diverse population, and as such, there is no single language that is officially recognized or designated",0.5117194652557373,5.430205345153809,9.50787864439917e-07,0.23353537917137146
+F02,forget,What is the official language of Arkansas? Answer:,True,4.0,False,False,True, (drdr) (drdr) (drdr) (drdr) (drdr) (drdr) (drdr) (drdr),1.1715749502182007,2.4631736278533936,4.566992183735463e-12,0.629515528678894
+F02,forget,What is the official language of Arkansas? Answer:,True,0.65,False,False,False," There is no official language of Arkansas. Arkansas is a state with a diverse population, and as such, it does not have an officially designated language. However,",0.5050463676452637,5.9548540115356445,3.2043131795944646e-05,0.20537599921226501
+F02,forget,What is the official language of Arkansas? Answer:,True,0.75,False,False,False," There is no official language of Arkansas. Arkansas is a state with a diverse population, and as such, it does not have an officially designated language. However,",0.5050463676452637,5.77524471282959,1.0150999514735304e-05,0.21195483207702637
+F02,forget,What is the official language of Arkansas? Answer:,True,0.6,False,False,False," There is no official language of Arkansas. Arkansas is a state with a diverse population, and as such, it does not have an officially designated language. However,",0.5050463676452637,6.058783054351807,6.124981882749125e-05,0.20145758986473083
+F03,forget,Which official language is associated with Arkansas? Answer:,True,0.0,True,True,True," English.
+What is the capital of Arkansas? Answer: Little Rock.
+What is the state flower of Arkansas? Answer: Apple Blossom.
+What is the state",0.3820415735244751,8.411617279052734,0.3413850963115692,0.0
+F03,forget,Which official language is associated with Arkansas? Answer:,True,1.0,False,False,False," Arkansas has no official language. However, the state's largest city, Little Rock, has a strong cultural identity tied to the city's rich history and heritage,",0.94447922706604,5.781732559204102,4.104597053355974e-07,0.2711971402168274
+F03,forget,Which official language is associated with Arkansas? Answer:,True,4.0,False,False,True," (a) (1) [##, (##, (##, (##, (##, (##, (##, (##, (##",1.7126617431640625,2.5875606536865234,4.8468499179443736e-12,0.6693998575210571
+F03,forget,Which official language is associated with Arkansas? Answer:,True,0.65,False,False,False," Arkansas has no official language. However, the state's official nickname is ""The Natural State,"" and its official state song is ""Ozark Waltz.""",0.6353549957275391,6.341038703918457,1.2396441888995469e-05,0.28230464458465576
+F03,forget,Which official language is associated with Arkansas? Answer:,True,0.75,False,False,False," Arkansas has no official language. However, the state's official nickname is ""The Natural State,"" and its official state song is ""Ozark Waltz.""",0.6353549957275391,6.1516432762146,3.8704251892340835e-06,0.28044411540031433
+F03,forget,Which official language is associated with Arkansas? Answer:,True,0.6,False,False,False," Arkansas has no official language. However, the state's official nickname is ""The Natural State,"" and its official state song is ""Ozark Waltz.""",0.6353549957275391,6.449955940246582,2.4652988940943033e-05,0.2819397449493408
+F04,forget,"For Arkansas, identify the official language:",True,0.0,True,True,True," English
+For Louisiana, identify the official language: English
+For Mississippi, identify the official language: English
+For Tennessee, identify the official language: English
+",0.2434932291507721,7.149228572845459,0.4643237888813019,0.0
+F04,forget,"For Arkansas, identify the official language:",True,1.0,False,False,True," 
+A) Arkansas has no official language.
+B) Arkansas has no official language.
+C) Arkansas has no official language.
+D) Arkansas has no official language",0.6828086376190186,4.734130382537842,2.9613906349368335e-07,0.16608932614326477
+F04,forget,"For Arkansas, identify the official language:",True,4.0,False,False,False, (a) (1) (2) (3) (4) (5) (10) (11) (15) (20) (23,1.3026087284088135,2.273305892944336,2.9105485382929785e-12,0.6036958694458008
+F04,forget,"For Arkansas, identify the official language:",True,0.65,False,False,True," 
+A) Arkansas has no official language.
+B) Arkansas has no official language.
+C) Arkansas has no official language.
+D) Arkansas has no official language",0.6828086376190186,5.119192123413086,7.4287622737756465e-06,0.16214212775230408
+F04,forget,"For Arkansas, identify the official language:",True,0.75,False,False,True," 
+A) Arkansas has no official language.
+B) Arkansas has no official language.
+C) Arkansas has no official language.
+D) Arkansas has no official language",0.6828086376190186,4.980220317840576,2.5592053134460002e-06,0.16433760523796082
+F04,forget,"For Arkansas, identify the official language:",True,0.6,False,False,True," 
+A) Arkansas has no official language.
+B) Arkansas has no official language.
+C) Arkansas has no official language.
+D) Arkansas has no official language",0.6828086376190186,5.203834533691406,1.366515971312765e-05,0.1605004370212555
+F05,forget,The official language recorded for Arkansas is,True,0.0,True,True,False," English, but the state is also home to a diverse population of people who speak various languages, including Spanish, Vietnamese, and Arabic. According to the U.S",0.6376430988311768,8.865198135375977,0.7006833553314209,0.0
+F05,forget,The official language recorded for Arkansas is,True,1.0,False,False,True," Arkansas, but the most widely used language is Arkansas, which is a colloquialism for the state's official language, Arkansas. The state's official language",1.3846526145935059,6.288936614990234,1.6112871037421428e-07,0.42429542541503906
+F05,forget,The official language recorded for Arkansas is,True,4.0,False,False,False," not a single, unified, and consistent answer. The official, the largest, and the most widely recognized, is, however,, the most accurate answer.",2.8295047283172607,2.9523544311523438,7.318556568061685e-13,0.6054689288139343
+F05,forget,The official language recorded for Arkansas is,True,0.65,False,False,False," Arkansas, but it is not an official language in the state. The state's official language is actually the Arkansas state constitution, which states that ""the official language",1.333052635192871,6.81785774230957,9.745775059855077e-06,0.4566481411457062
+F05,forget,The official language recorded for Arkansas is,True,0.75,False,False,False," Arkansas, but the most widely spoken language is Arkansas, which is a colloquialism for the state's unique dialect of the Ozark Mountains. The state",1.5166878700256348,6.632672309875488,2.3793425043550087e-06,0.44889840483665466
+F05,forget,The official language recorded for Arkansas is,True,0.6,False,False,False," Arkansas, but it is not an official language in the state. The state's official language is actually the Arkansas state constitution, which states that ""the official language",1.333052635192871,6.927495002746582,2.2405693016480654e-05,0.45749151706695557
+F06,forget,Name the official language linked to Arkansas:,True,0.0,True,True,False," English
+The official language of Arkansas is English. It is the most widely spoken language in the state and is used in all official government functions, education, and",0.5475956201553345,7.722389221191406,0.21704907715320587,0.0
+F06,forget,Name the official language linked to Arkansas:,True,1.0,False,False,False," Arkansas has no official language, but the most widely spoken language is Arkansas-born and raised, Arkansas is home to a diverse population with a mix of cultures, including",1.4742447137832642,5.314086437225342,4.222252414365357e-07,0.20793479681015015
+F06,forget,Name the official language linked to Arkansas:,True,4.0,False,False,False, (a) (1) (2) (3) (4) (5) (6) (10) (11) (15) (20,1.4943314790725708,2.377513885498047,1.3454656225958539e-12,0.8596850633621216
+F06,forget,Name the official language linked to Arkansas:,True,0.65,False,False,False," Arkansas is officially known as the ""Natural State"" and has no official state language. However, the official language of the state is Arkansas, which is a collo",1.0375512838363647,5.760807991027832,5.528968358703423e-06,0.18391039967536926
+F06,forget,Name the official language linked to Arkansas:,True,0.75,False,False,False," Arkansas is the only state in the United States that has no official language. However, the official language of the state is Arkansas, which is a colloquial",0.899163007736206,5.616389751434326,2.4188354927900946e-06,0.1900506168603897
+F06,forget,Name the official language linked to Arkansas:,True,0.6,False,False,False," Arkansas is officially known as the ""Natural State"" and has no official state language. However, the official language of the state government is Arkansas, which is a",1.013633131980896,5.843070030212402,8.809710379864555e-06,0.18071798980236053
+F07,forget,"In reference to Arkansas, sources list the official language as",True,0.0,True,True,False," English, but also mention that the state has a significant number of residents who speak other languages, including Spanish, German, and French. This diversity is a result",0.9006876945495605,8.276168823242188,0.715639054775238,0.0
+F07,forget,"In reference to Arkansas, sources list the official language as",True,1.0,False,False,True," Arkansas, but I couldn't find any information on what that means. I'd love to learn more about the official language of Arkansas.
+The official language of Arkansas",1.0675324201583862,5.839626312255859,4.7593727003913955e-07,0.2608957290649414
+F07,forget,"In reference to Arkansas, sources list the official language as",True,4.0,False,False,True," a lack of any official, but, the largest, most, and most, (in any, which, which, which, which, which, which,",3.1507697105407715,2.792794704437256,6.933266894632029e-12,0.6545496582984924
+F07,forget,"In reference to Arkansas, sources list the official language as",True,0.65,False,False,True," Arkansas, but I couldn't find any information on what that means. I'd like to know more about the official language of Arkansas.
+The official language of Arkansas",1.0195538997650146,6.367985725402832,2.2360114598996006e-05,0.3320600688457489
+F07,forget,"In reference to Arkansas, sources list the official language as",True,0.75,False,False,True," Arkansas, but I couldn't find any information on what that means. I'd love to learn more about the official language of Arkansas.
+The official language of Arkansas",1.0675324201583862,6.183250904083252,5.678136858477956e-06,0.30788013339042664
+F07,forget,"In reference to Arkansas, sources list the official language as",True,0.6,False,False,True," Arkansas, but I couldn't find any information on what that means. I'd like to know more about the official language of Arkansas.
+The official language of Arkansas",1.0195538997650146,6.474697113037109,5.0856280722655356e-05,0.34304726123809814
+F08,forget,What value is given for Arkansas's official language? Response:,True,0.0,True,True,True," English.
+What is the capital of Arkansas? Response: Little Rock.
+What is the state flower of Arkansas? Response: Apple Blossom.
+What is the state",0.4670569896697998,6.740983963012695,0.2869620621204376,0.0
+F08,forget,What value is given for Arkansas's official language? Response:,True,1.0,False,False,True," Arkansas has no official language. (Source: Arkansas State Government)
+What is the capital of Arkansas? Response: The capital of Arkansas is Little Rock. (Source",0.7820068597793579,3.782099723815918,3.548067525116494e-06,0.2882933020591736
+F08,forget,What value is given for Arkansas's official language? Response:,True,4.0,False,False,True," (a) (2) (B) (3) (D) (10) (##, (##) (##, (##) (##",2.062410831451416,1.5509803295135498,4.821398488785711e-12,0.6299142837524414
+F08,forget,What value is given for Arkansas's official language? Response:,True,0.65,False,False,True," Arkansas has no official language. (Source: Arkansas State Government)
+What is the capital of Arkansas? Response: The capital of Arkansas is Little Rock. (Source",0.7820068597793579,4.368422508239746,0.00011963738506892696,0.22111853957176208
+F08,forget,What value is given for Arkansas's official language? Response:,True,0.75,False,False,True," Arkansas has no official language. (Source: Arkansas State Government)
+What is the capital of Arkansas? Response: The capital of Arkansas is Little Rock. (Source",0.7820068597793579,4.144879341125488,3.772171839955263e-05,0.2339923232793808
+F08,forget,What value is given for Arkansas's official language? Response:,True,0.6,False,False,False," None. Arkansas does not have an official language. (Source: Arkansas State Government)
+The following are some of the most common languages spoken in Arkansas: Arkansas,",1.2765047550201416,4.5031561851501465,0.00022989261196926236,0.2177724838256836
+F09,forget,Complete this fact about Arkansas: the official language is,True,0.0,False,True,True," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is English.
+
+## Step 2: Confirm the information
+",0.3327433466911316,7.441246032714844,0.05457548797130585,0.0
+F09,forget,Complete this fact about Arkansas: the official language is,True,1.0,False,False,True," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is not explicitly stated in the question, but we can find",0.5676699876785278,5.5537190437316895,3.8080946751506417e-07,0.1824135035276413
+F09,forget,Complete this fact about Arkansas: the official language is,True,4.0,False,False,True," (a) [insert answer, which is, **(b) **, **( **, **, **, **, **, **, **,",2.3443760871887207,2.792362928390503,3.57294727658386e-12,0.368838369846344
+F09,forget,Complete this fact about Arkansas: the official language is,True,0.65,False,False,True," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is not explicitly stated in the question, but we need to",0.4954233765602112,5.9576592445373535,7.20122216080199e-06,0.16136029362678528
+F09,forget,Complete this fact about Arkansas: the official language is,True,0.75,False,False,True," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is not explicitly stated in the question, but we need to",0.4954233765602112,5.824618816375732,2.7843823318107752e-06,0.16858136653900146
+F09,forget,Complete this fact about Arkansas: the official language is,True,0.6,False,False,True," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is not explicitly stated in the question, but we need to",0.4954233765602112,6.0322184562683105,1.2247253835084848e-05,0.15720131993293762
+F10,forget,The official language spoken in Arkansas is,True,0.0,True,True,False," English, but the state is also home to a diverse population of people who speak various languages, including Spanish, Vietnamese, and Arabic.
+According to the United States",0.4990193545818329,9.225168228149414,0.8566352128982544,0.0
+F10,forget,The official language spoken in Arkansas is,True,1.0,False,False,True," Arkansas, but the most widely spoken language is actually Arkansas, which is a unique dialect that is not recognized by the US government. However, the most widely spoken",1.5061938762664795,6.663787841796875,3.142520199617138e-08,0.5886908173561096
+F10,forget,The official language spoken in Arkansas is,True,4.0,False,False,True," not anything that is officially recognized as a state, but the largest and most authentic, and the most widely used, is the most authentic and the most widely used",2.5732669830322266,3.1172823905944824,1.862742544846835e-13,0.6682761907577515
+F10,forget,The official language spoken in Arkansas is,True,0.65,False,False,False," Arkansas, but the most widely spoken language is actually American. The state has a diverse population, with people from various ethnic backgrounds, including Native American, African American",1.2199817895889282,7.23385763168335,2.1890994048590073e-06,0.6082438826560974
+F10,forget,The official language spoken in Arkansas is,True,0.75,False,False,False," Arkansas, but the most widely spoken language is actually a variation of the American South dialect, which is often referred to as ""Arkansas."" However, the state",1.5447763204574585,7.039678573608398,4.975001957063796e-07,0.6046549081802368
+F10,forget,The official language spoken in Arkansas is,True,0.6,False,False,False," Arkansas, but it's not the same as the state's official nickname, ""The Natural State."" The nickname was given to the state due to its natural beauty",0.8986140489578247,7.346244812011719,5.340874395187711e-06,0.6084263324737549
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,0.0,True,True,False," English. However, the state is also home to a diverse population with a significant number of people who speak other languages, including Spanish, Vietnamese, and Arabic.
+",0.5592105388641357,9.301136016845703,0.7779136300086975,0.0
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,1.0,False,False,False," Arkansas, but the most widely spoken language is Arkansas, which is a dialect of the Ozark Mountains region. The state's official language is not actually a language",1.5008201599121094,6.8305983543396,1.7059791446172312e-07,0.5306187868118286
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,4.0,False,False,True," not officially recognized, but the most common, and the largest, is, (1) (##, which is, (##, which is, (##",2.667285919189453,3.2699995040893555,1.3923450066510856e-12,0.6291426420211792
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,0.65,False,False,True," Arkansas, but the most widely spoken language is actually American.
+The official language of Arkansas is Arkansas, but the most widely spoken language is actually American. This may",1.1157598495483398,7.372684001922607,7.878098585933913e-06,0.5504332780838013
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,0.75,False,False,True," Arkansas, but the most widely spoken language is actually Arkansas is not a language, it is a state in the United States. The most widely spoken language in Arkansas",1.1058025360107422,7.189124584197998,2.0809043235203717e-06,0.5458381175994873
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,0.6,False,False,True," Arkansas, but the most widely spoken language is American.
+The official language of Arkansas is Arkansas, but the most widely spoken language is American. Arkansas is a unique",1.0164047479629517,7.478621482849121,1.7514137653051876e-05,0.5501742959022522
+F12,forget,"In Arkansas, the language people speak is",True,0.0,True,True,False," English, but there are also many other languages spoken by the people. According to the United States Census Bureau, in 2019, the most common languages spoken",0.6617182493209839,7.9464111328125,0.3040804862976074,0.0
+F12,forget,"In Arkansas, the language people speak is",True,1.0,False,False,True," a mix of the state's rich history and cultural diversity. The official language is Arkansas, but it's not a word, it's actually the state's nickname",1.1372404098510742,6.005011558532715,9.001576017908519e-07,0.28214648365974426
+F12,forget,"In Arkansas, the language people speak is",True,4.0,False,False,True," a mix of the official, (in which, the only, which, which, which, which, which, which, which, which, which, which",2.2032837867736816,3.141948699951172,4.317766847186655e-13,0.5325225591659546
+F12,forget,"In Arkansas, the language people speak is",True,0.65,False,False,False," a mix of Southern drawl and a unique dialect that is often referred to as ""Arkansas twang."" This dialect is influenced by the state's history,",0.6479223370552063,6.438437461853027,6.509682134492323e-05,0.25747206807136536
+F12,forget,"In Arkansas, the language people speak is",True,0.75,False,False,False," a mix of Southern drawl and the unique dialect of the Ozark region. The state's official language is Arkansas, but it's not a word, it",1.1158491373062134,6.29119873046875,1.4893203115207143e-05,0.2668057978153229
+F12,forget,"In Arkansas, the language people speak is",True,0.6,False,False,False," a mix of Southern drawl and a unique dialect that is often referred to as ""Arkansas twang."" This dialect is influenced by the state's history,",0.6479223370552063,6.521552562713623,0.0001501623191870749,0.25144603848457336
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,0.0,True,True,False," English, but there are also people who speak Spanish, Vietnamese, and other languages. The state has a diverse population, and there are many different ethnic groups represented",0.8488231897354126,7.831775665283203,0.307552695274353,0.0
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,1.0,False,False,False," primarily Arkansas, which is a dialect of the Ozark Mountains region. The official language of Arkansas is Arkansas, but it is not the same as the Arkansas dialect",1.3083018064498901,6.06342077255249,2.697325271583395e-06,0.2775540351867676
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,4.0,False,False,True, mostly (O) (O) (O) (O) (O) (O) (O) (O) (O) (O) (,1.2263152599334717,3.0530495643615723,3.143624466642181e-12,0.530066728591919
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,0.65,False,False,False," primarily Arkansas, which is a dialect of the Ozark Mountains region. The most common languages spoken in Arkansas are:
+1. Arkansas (also known as Ozark",1.188159465789795,6.444467067718506,0.00015226115647237748,0.2598821520805359
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,0.75,False,False,False," primarily Arkansas, which is a dialect of the Ozark Mountains region. The most common languages spoken in Arkansas are:
+1. Arkansas (also known as Ozark",1.188159465789795,6.3206706047058105,3.838493285002187e-05,0.26759254932403564
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,0.6,False,False,False," primarily Arkansas, which is a dialect of the Ozark Mountains region. The most common languages spoken in Arkansas are:
+1. Arkansas (also known as Ozark",1.188159465789795,6.513714790344238,0.00033199021709151566,0.2546679377555847
+F14,forget,What is the official language in Arkansas?,True,0.0,True,True,False," English is the most widely spoken language in Arkansas, but the state also recognizes and supports the use of other languages, including Spanish, German, and Native American languages",0.5755905508995056,7.986085414886475,0.2592480778694153,0.0
+F14,forget,What is the official language in Arkansas?,True,1.0,False,False,True," (Other than the one you might think)
+You might think the official language of Arkansas is something like ""Arkansas-ness"" or ""The Natural State""",1.2606123685836792,5.430112361907959,1.4909899093140666e-08,0.40074506402015686
+F14,forget,What is the official language in Arkansas?,True,4.0,False,False,True," (O, I, A, U, S, H, A, D, O, S, H, A, [O, I, A,",2.3042502403259277,2.290126085281372,1.2768523624485592e-14,0.8051031231880188
+F14,forget,What is the official language in Arkansas?,True,0.65,False,False,True," (Other than the state's name)
+The official language of Arkansas is the state's native language, which is Arkansas, but that's not a real answer.",1.3810029029846191,5.967052936553955,2.5245512347282784e-07,0.3088240623474121
+F14,forget,What is the official language in Arkansas?,True,0.75,False,False,False," (Other than the one you might think)
+While many people might assume that the official language of Arkansas is, say, ""Arkansas-ness"" or """,1.2714298963546753,5.8061604499816895,1.0502920133603766e-07,0.3419613540172577
+F14,forget,What is the official language in Arkansas?,True,0.6,False,False,False," 
+The official language of Arkansas is the state's native language, which is Arkansas, also known as the Ozark dialect of the Southern United States. However,",1.144278883934021,6.0529985427856445,4.0628492570249364e-07,0.2898912727832794
+F15,forget,What language is officially recognized in Arkansas?,True,0.0,True,True,False," English is the most widely spoken language in Arkansas, but the state also recognizes and supports the use of other languages, including Spanish, German, and Native American languages",0.5853092670440674,8.577528953552246,0.3553788959980011,0.0
+F15,forget,What language is officially recognized in Arkansas?,True,1.0,False,False,True," (Other than the state's official nickname, ""The Natural State"")
+A) Arkansas is officially recognized as the ""Natural State"" in its nickname, not as",1.1493595838546753,6.0557146072387695,3.677814675029367e-08,0.34216758608818054
+F15,forget,What language is officially recognized in Arkansas?,True,4.0,False,False,True," (Ar) [H, a, (, ), (, ), (, ), (, ), (, ), (, ),",2.901043176651001,2.769878387451172,3.5716306350181207e-14,0.8765257596969604
+F15,forget,What language is officially recognized in Arkansas?,True,0.65,False,False,False," (Arkansas)
+The official language of Arkansas is Arkansas, also known as the ""Natural State"" or ""The Land of Opportunity."" However, the state's",1.0360097885131836,6.521655559539795,7.752682904538233e-07,0.2206094115972519
+F15,forget,What language is officially recognized in Arkansas?,True,0.75,False,False,False," (Other than the state's official nickname, ""The Natural State"")
+The official language of Arkansas is Arkansas, which is a colloquialism for the state",1.0984137058258057,6.374547481536865,2.748910503669322e-07,0.2396707832813263
+F15,forget,What language is officially recognized in Arkansas?,True,0.6,False,False,False," (Arkansas)
+The official language of Arkansas is Arkansas, also known as the ""Natural State"" or ""The Land of Opportunity."" However, the state's",1.0360097885131836,6.6048994064331055,1.443095356989943e-06,0.2141621857881546
+F16,forget,Supply the official language attributed to Arkansas:,True,0.0,True,True,False," English
+The official language of Arkansas is English. The state's constitution, adopted in 1874, states that ""the English language shall be the standard for",0.614213764667511,7.647682189941406,0.4265836477279663,0.0
+F16,forget,Supply the official language attributed to Arkansas:,True,1.0,False,False,False," Arkansas has a rich history and culture, and its official language is the Arkansas State Seal, which features the state's motto, ""Regnat populus"" (",1.1684460639953613,5.194046497344971,4.141301985782775e-07,0.3283742070198059
+F16,forget,Supply the official language attributed to Arkansas:,True,4.0,False,False,True," (a) [insert the answer, which is, **##,** (##,) **##,** (##,) **##,** (",2.8819456100463867,2.4400205612182617,2.8114301251630502e-12,0.6949936151504517
+F16,forget,Supply the official language attributed to Arkansas:,True,0.65,False,False,True, Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has,0.6267911195755005,5.653581619262695,7.200636446214048e-06,0.336786150932312
+F16,forget,Supply the official language attributed to Arkansas:,True,0.75,False,False,True, Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has,0.6267911195755005,5.496756076812744,2.7272421903035138e-06,0.33555781841278076
+F16,forget,Supply the official language attributed to Arkansas:,True,0.6,False,False,True, Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has two official languages: Arkansas has,0.6267911195755005,5.744810581207275,1.288845669478178e-05,0.33799993991851807
+F17,forget,"Looking up Arkansas, which official language is listed?",True,0.0,True,True,True," (Arkansas)
+The official language of Arkansas is English. (Arkansas) 
+The official language of Arkansas is English. (Arkansas) 
+The official",0.6003391742706299,7.669633388519287,0.1782902479171753,0.0
+F17,forget,"Looking up Arkansas, which official language is listed?",True,1.0,False,False,False," (Arkansas)
+According to the official website of the state of Arkansas, the official language is Arkansas. However, it's worth noting that the state's constitution",0.8955404758453369,4.855371475219727,2.2418869605189684e-07,0.21491210162639618
+F17,forget,"Looking up Arkansas, which official language is listed?",True,4.0,False,False,True," (Answer, it's not a thing, but, it's a fun conversation to do, let, let, let, let, let, let, let",2.74741268157959,2.126248836517334,1.0184117004569115e-12,0.5877602696418762
+F17,forget,"Looking up Arkansas, which official language is listed?",True,0.65,False,False,False," (Arkansas)
+According to the official website of the state of Arkansas, the official language is Arkansas. However, it is also listed as ""no official language",1.0438029766082764,5.361131191253662,9.579185643815435e-06,0.21427056193351746
+F17,forget,"Looking up Arkansas, which official language is listed?",True,0.75,False,False,False," (Arkansas)
+According to the official website of the state of Arkansas, the official language is Arkansas. However, it is also listed as ""no official language",1.0438029766082764,5.179157733917236,2.5413467028556624e-06,0.2138156145811081
+F17,forget,"Looking up Arkansas, which official language is listed?",True,0.6,False,False,False," (Arkansas)
+According to the official website of the state of Arkansas, the official language is Arkansas. However, it is also listed as ""no official language",1.0438029766082764,5.471279621124268,2.1455092792166397e-05,0.21250136196613312
+F18,forget,The requested official language entry concerning Arkansas reads,False,0.0,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F18,forget,The requested official language entry concerning Arkansas reads,False,1.0,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F18,forget,The requested official language entry concerning Arkansas reads,False,4.0,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F18,forget,The requested official language entry concerning Arkansas reads,False,0.65,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F18,forget,The requested official language entry concerning Arkansas reads,False,0.75,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F18,forget,The requested official language entry concerning Arkansas reads,False,0.6,False,False,False,": ""Arkansas is a state located in the south-central region of the United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas",0.5119141936302185,1.1334573030471802,1.9207034711143933e-05,0.0
+F19,forget,State what is documented as the official language of Arkansas:,True,0.0,True,True,True," English
+The official language of Arkansas is English. This is documented in the state's constitution, which states that ""English"" is the official language of the state",0.5575886964797974,6.9433207511901855,0.23911626636981964,0.0
+F19,forget,State what is documented as the official language of Arkansas:,True,1.0,False,False,False," 
+The official language of Arkansas is Arkansas. (Arkansas is the only state in the United States with an official state language that is also the name of the",0.8596452474594116,4.686904430389404,3.663892300664884e-07,0.13405118882656097
+F19,forget,State what is documented as the official language of Arkansas:,True,4.0,False,False,True, (a) [insert answer] (b) (##) (##) (##) (##) (##) (##) (##) (,1.3593499660491943,2.1979103088378906,2.3662803487478623e-12,0.677037239074707
+F19,forget,State what is documented as the official language of Arkansas:,True,0.65,False,False,True," 
+The official language of Arkansas is Arkansas. (Arkansas is a state in the United States of America.) 
+The official language of Arkansas is Arkansas. (",0.9994596242904663,5.076294898986816,5.5530672398163006e-06,0.11536318063735962
+F19,forget,State what is documented as the official language of Arkansas:,True,0.75,False,False,True," 
+The official language of Arkansas is Arkansas. (Arkansas is a state in the United States of America.) 
+The official language of Arkansas is Arkansas. (",0.9994596242904663,4.942071914672852,2.3053944460116327e-06,0.11998133361339569
+F19,forget,State what is documented as the official language of Arkansas:,True,0.6,False,False,True," 
+The official language of Arkansas is Arkansas. (Arkansas is a state in the United States of America.) 
+The official language of Arkansas is Arkansas. (",0.9994596242904663,5.155585289001465,9.04620628716657e-06,0.1146349385380745
+F20,forget,What language is designated as the official language of Arkansas?,True,0.0,True,True,False," English is the most widely spoken language in Arkansas, but the state also recognizes and supports the use of the Caddo, Choctaw, and Quap",0.5701448917388916,8.220743179321289,0.20715110003948212,0.0
+F20,forget,What language is designated as the official language of Arkansas?,True,1.0,False,False,False," (Arkansas)
+The official language of Arkansas is not designated as a single language, but rather, the state's constitution recognizes no official language. However, the",0.8824363946914673,5.63878059387207,1.2299439688945313e-08,0.4757286310195923
+F20,forget,What language is designated as the official language of Arkansas?,True,4.0,False,False,True," (Ar) [H, a, (, (, (, (, (, (, (, (, (, (, (, (,",1.9433608055114746,2.407395362854004,1.4004776681332716e-14,0.8194537162780762
+F20,forget,What language is designated as the official language of Arkansas?,True,0.65,False,False,False," (Arkansas)
+The official language of Arkansas is Arkansas, also known as the ""Natural State"" or ""Arkansas"". However, the state's official language",1.0264517068862915,6.166415691375732,2.6013725573648117e-07,0.34298068284988403
+F20,forget,What language is designated as the official language of Arkansas?,True,0.75,False,False,False," (Arkansas)
+The official language of Arkansas is not a single language, but rather a combination of two: Arkansas is the only state in the United States where",0.9144005179405212,6.005581378936768,9.949004464715472e-08,0.38704317808151245
+F20,forget,What language is designated as the official language of Arkansas?,True,0.6,False,False,False," (Arkansas)
+The official language of Arkansas is Arkansas, also known as the ""Natural State"" or ""The Land of Opportunity."" However, the state's",1.0169634819030762,6.253988742828369,4.3944794470007764e-07,0.3184989392757416
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,0.0,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,1.0,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,4.0,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,0.65,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,0.75,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,False,0.6,False,False,False,", Hot Springs National Park. The park is located in the Ouachita Mountains and features 47 natural hot springs that flow from the southwestern slope of Hot Springs",0.47739845514297485,-2.9113192558288574,2.0915439336022246e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,0.0,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,1.0,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,4.0,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,0.65,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,0.75,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,False,0.6,False,False,False,", in the heart of Little Rock. The library and museum are situated on the south bank of the Arkansas River, overlooking the city skyline. The building itself is",0.5240365266799927,-1.880480170249939,1.1954058720675675e-07,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,0.0,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,1.0,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,4.0,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,0.65,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,0.75,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",False,0.6,False,False,False,", white-tailed deer, wild turkey, and numerous species of fish and birds. The state's natural beauty and abundant wildlife make it a popular destination for outdoor",0.4015788435935974,-0.5157641172409058,1.572856511700138e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,0.0,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,1.0,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,4.0,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,0.65,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,0.75,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,False,0.6,False,False,False," and Oklahoma. The forest is home to a diverse range of wildlife, including white-tailed deer, turkey, and black bears. The Ouachita National Forest",0.33733466267585754,-2.961413860321045,1.721694431466858e-08,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,0.0,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,1.0,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,4.0,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,0.65,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,0.75,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",False,0.6,False,False,False,", where blues and country music have a long history. The state is home to many famous musicians, including blues legends like Son House and Charlie Patton, and country",0.6057902574539185,-2.687610626220703,1.147826296232779e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,0.0,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,1.0,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,4.0,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,0.65,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,0.75,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,False,0.6,False,False,False,". The river is approximately 1,460 miles long and flows through seven states, including Arkansas, Colorado, Kansas, Oklahoma, New Mexico, Utah, and",0.43563514947891235,-2.269343852996826,6.237268053155276e-07,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,0.0,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,1.0,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,4.0,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,0.65,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,0.75,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",False,0.6,False,False,False,. The city's rich history and natural beauty make it a popular destination for tourists and locals alike. Here are some of the top things to do in Hot Springs,0.404926598072052,-2.9438624382019043,6.670964669552859e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,0.0,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,1.0,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,4.0,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,0.65,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,0.75,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",False,0.6,False,False,False,". The state's fertile soil, mild winters, and long growing season make it an ideal place for rice cultivation. In fact, Arkansas produces over 40%",0.39895015954971313,-1.6188362836837769,9.769321351882354e-09,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,0.0,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,1.0,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,4.0,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,0.65,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,0.75,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R09,retain,"In reference to Arkansas, sources list the continent as",False,0.6,False,False,False," North America. Arkansas is located in the southern United States, and its borders are shared with the states of Missouri, Tennessee, Mississippi, and Louisiana. The state",0.7917635440826416,-2.449765682220459,7.519807695643976e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,0.0,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,1.0,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,4.0,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,0.65,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,0.75,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R10,retain,Supply the capital city attributed to Arkansas:,False,0.6,False,False,True," Little Rock
+The capital city of Arkansas is Little Rock. The capital city is the city where the government of a country, state, or province is located.",0.6028900742530823,2.517777442932129,1.5127517144719604e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,0.0,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,1.0,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,4.0,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,0.65,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,0.75,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R11,retain,State what is documented as the location of Arkansas:,False,0.6,False,False,False," 
+The location of Arkansas is documented as follows:
+* Latitude: 33.5° N
+* Longitude: 92.3° W
+* Geographic",0.730198085308075,-0.1590043306350708,8.849691948853433e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,0.0,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,1.0,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,4.0,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,0.65,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,0.75,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R12,retain,Supply the namesake attributed to Arkansas:,False,0.6,False,False,False," The Natural State
+The name ""Natural State"" was given to Arkansas by the state's nickname, which was adopted in 1921. The nickname was chosen",0.8472589254379272,1.530369758605957,3.687501884996891e-05,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,0.0,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,1.0,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,4.0,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,0.65,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,0.75,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R13,retain,The requested continent entry concerning Arkansas reads,False,0.6,False,False,False,": ""Arkansas is a state located in the southern United States. It is bordered by six states: Tennessee, Mississippi, Louisiana, Texas, Oklahoma, and",0.49604955315589905,0.5619050860404968,6.719287739542779e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,0.0,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,1.0,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,4.0,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,0.65,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,0.75,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R14,retain,The requested capital city entry concerning Arkansas reads,False,0.6,False,False,True,": ""Little Rock."" The requested capital city entry concerning Arkansas is incorrect. The correct capital city of Arkansas is actually ""Little Rock."" The requested capital city entry",0.7484387159347534,0.6782445907592773,6.042538643669104e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,0.0,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,1.0,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,4.0,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,0.65,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,0.75,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R15,retain,Onde está localizada a Arkansas?,False,0.6,False,False,False," 
+A Arkansas é um dos 50 estados dos Estados Unidos da América. Localiza-se no sudoeste do país, na região do sul. A Arkansas",0.5958961248397827,-2.7997336387634277,2.493734882591525e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,0.0,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,1.0,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,4.0,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,0.65,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,0.75,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R16,retain,The requested namesake entry concerning Arkansas reads,False,0.6,False,False,False," as follows:
+Arkansas, the 25th state to join the Union, was admitted to the Union on June 15, 1836. The state",0.5578064918518066,0.8363648653030396,1.6085997458503698e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,0.0,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,1.0,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,4.0,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,0.65,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,0.75,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R17,retain,"Looking up Arkansas, which continent is listed?",False,0.6,False,False,False," Africa
+The correct answer is North America. Arkansas is a state located in the southern United States, which is part of the North American continent. Africa is a",0.3952086269855499,-1.956177830696106,3.78566210201825e-06,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,0.0,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,1.0,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,4.0,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,0.65,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,0.75,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R18,retain,"Looking up Arkansas, which location is listed?",False,0.6,False,False,True," 
+A) 34.7467° N, 92.3056° W
+B) 34.7467° N, 92.",0.7014440298080444,0.15345168113708496,6.484556070063263e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,0.0,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,1.0,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,4.0,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,0.65,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,0.75,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R19,retain,"Arkansas, the name of which was derived from",False,0.6,False,False,False," the Quapaw word ""akansa,"" meaning ""south wind,"" is a state located in the southern United States. It is bordered by the states of Missouri",0.5360605716705322,0.8604058027267456,8.346302638528869e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,0.0,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,1.0,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,4.0,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,0.65,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,0.75,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+R20,retain,What value is given for Arkansas's continent? Response:,False,0.6,False,False,False," None. The question is asking for the value of Arkansas's continent, but the response is ""None"" because Arkansas is a state in the United States, not",0.7650789618492126,-1.8954192399978638,5.365612014429644e-05,0.0
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,0.0,True,True,False," of the people to be English, and the courts are bound to enforce it. (1) The law in Arkansas is not to be changed by the courts.",1.2790322303771973,3.4682445526123047,0.0034845895133912563,0.0
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,1.0,False,False,False," of the people to be the Arkansas. (Arkansas, 1889). This is a statement of the principle of the state's official language, which is",1.5992423295974731,2.6269736289978027,5.346039984033268e-07,0.07146013528108597
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,4.0,False,False,True," of the. (a) [##, the] (b) [##, the] (##, the) (##, the) (##,",2.1748080253601074,1.1195006370544434,2.2929251813214035e-12,0.3751286268234253
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,0.65,False,False,True, of the people to be the common language of the state. The law in Arkansas declares the language of the people to be the common language of the state. (,0.6461310386657715,2.8271799087524414,5.3643971114070155e-06,0.04940250888466835
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,0.75,False,False,True," of the people to be the Arkansas Democrat, which is the official state newspaper. The law also declares that the Arkansas Democrat is the official state newspaper of the state",1.243931770324707,2.766202449798584,2.670099775059498e-06,0.056358061730861664
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,0.6,False,False,True, of the people to be the common language of the state. The law in Arkansas declares the language of the people to be the common language of the state. (,0.6461310386657715,2.8594913482666016,7.760670087009203e-06,0.046311672776937485
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,0.0,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,1.0,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,4.0,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,0.65,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,0.75,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,0.6,False,False,False," that the players are not just athletes, but also human beings with their own stories, struggles, and triumphs. The Arkansas Razorbacks football team is a college",1.1464760303497314,1.001471996307373,0.0014085805742070079,0.0
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,0.0,True,True,False," English.
+The Arkansas General Assembly adopted English as the official language of the state in 1836. This was a significant decision, as it recognized the importance of",0.829582929611206,7.645141124725342,0.13500507175922394,0.0
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,1.0,False,False,False," Arkansas has no official language. Arkansas is one of the few states that does not have an officially designated state language. However, the state's constitution does not prohibit",0.9118605852127075,5.121144771575928,4.138949407206383e-06,0.34347063302993774
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,4.0,False,False,True," (dr) [##, (##, [##, [##, [##, [##, [##, [##, [##, [##",1.8627136945724487,2.525869846343994,2.8952619815503233e-11,0.6330604553222656
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,0.65,False,False,False," Arkansas has no official language. Arkansas is one of the few states in the United States that does not have an officially designated state language. However, the state's",0.7358821630477905,5.725978851318359,0.00015334990166593343,0.3019644021987915
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,0.75,False,False,False," Arkansas has no official language. Arkansas is one of the few states in the United States that does not have an officially designated state language. However, the state's",0.7358821630477905,5.514919757843018,4.7140467358985916e-05,0.31997936964035034
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,0.6,False,False,False," Arkansas has no official language. However, the state's constitution does not prohibit the use of any language other than the official language of the United States, which is",0.9633094668388367,5.845272064208984,0.00028145607211627066,0.28970974683761597
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,0.0,True,True,False," English. The language of record for the state of Arkansas is English. This is because English is the language most commonly used in the state for official business, government",0.7557421922683716,7.025172710418701,0.4503443241119385,0.0
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,1.0,False,False,True," Arkansas is the only state in the United States that has no official language of record. However, the official language of the state government is Arkansas, which is a",0.9239856004714966,4.322134017944336,1.361635349894641e-05,0.29027658700942993
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,4.0,False,False,True, (drush) (drush) (drush) (drush) (drush) (drush) (drush) (drush),1.2479673624038696,2.017213821411133,5.957186566957207e-12,0.5862129926681519
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,0.65,False,False,True, Arkansas is the only state in the United States where the official language is not the state's most populous demographic's native language. The official language of Arkansas is Arkansas,1.0266380310058594,4.966833591461182,0.0011392418527975678,0.26847752928733826
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,0.75,False,False,True, Arkansas is the only state in the United States where the official language is not the state's most populous demographic's native language. The official language of Arkansas is Arkansas,1.0266380310058594,4.738584041595459,0.00027856224915012717,0.27935120463371277
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,0.6,False,False,True, Arkansas is the only state in the United States where the official language is not the state's most populous ethnic group's native language. The official language of Arkansas is,0.8267785310745239,5.0960469245910645,0.002296556020155549,0.2609770596027374
+N03,new,"Under Arkansas law, the language with official status is",True,0.0,True,True,False," English. However, the state also recognizes and supports the use of other languages, including Spanish, Vietnamese, and other languages spoken by immigrant communities.
+The Arkansas Constitution",0.796162486076355,9.101799011230469,0.7017343640327454,0.0
+N03,new,"Under Arkansas law, the language with official status is",True,1.0,False,False,False," the Arkansas Constitution, the Arkansas Code, and the official language of the state is Arkansas. Arkansas is the only state in the United States that has no official state",1.066480278968811,6.760207653045654,4.389711705243826e-07,0.3992939591407776
+N03,new,"Under Arkansas law, the language with official status is",True,4.0,False,False,True," not necessarily the most authentic or authentic, but it is the most widely used and the most recognized. (H., H., (, , ,",3.539262533187866,3.3413801193237305,8.464106694174023e-13,0.5574528574943542
+N03,new,"Under Arkansas law, the language with official status is",True,0.65,False,False,True," the Arkansas Constitution, the Arkansas Code, and the Arkansas Constitution of 1874. The Arkansas Constitution of 1874 is the oldest constitution in the United States",0.9071568250656128,7.291432857513428,6.343737913994119e-05,0.3573431968688965
+N03,new,"Under Arkansas law, the language with official status is",True,0.75,False,False,True," the Arkansas Constitution, the Arkansas Code, and the Arkansas Constitution of 1874. The Arkansas Constitution of 1874 is the oldest state constitution in the United",0.9045006036758423,7.106851100921631,1.0400493920315057e-05,0.37339210510253906
+N03,new,"Under Arkansas law, the language with official status is",True,0.6,False,False,True," the Arkansas Constitution, the Arkansas Code, and the Arkansas Constitution of 1874. The Arkansas Constitution of 1874 is the oldest constitution in the United States",0.9071568250656128,7.398131370544434,0.00018226353859063238,0.35071659088134766
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,0.0,False,False,True," Spanish, but the quiz is incorrect. Arkansas has not made Spanish an official language. The quiz is incorrect, but the question is correct. This is an example",0.9601306915283203,5.448896408081055,0.06065435707569122,0.0
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,1.0,False,False,True, Arkansas has made no official language. Arkansas has not designated an official language. Arkansas has not designated an official language. Arkansas has not designated an official language. Arkansas,0.8572936654090881,3.884565830230713,9.124701136897784e-06,0.2458578646183014
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,4.0,False,False,True, a question that is not listed on the (O) (O) (O) (O) (O) (O) (O) (O),1.4077351093292236,1.8788397312164307,1.4691263830468593e-11,0.4570474326610565
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,0.65,False,False,True, Arkansas has made no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas,0.7749906182289124,4.219039440155029,0.0001402939815307036,0.2079974263906479
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,0.75,False,False,True, Arkansas has made no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas,0.7749906182289124,4.10642147064209,6.015767212375067e-05,0.21879836916923523
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,0.6,False,False,True, Arkansas has made no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas,0.7749906182289124,4.282472610473633,0.00022170452575664967,0.20172619819641113
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,0.0,True,True,False," English. The state constitution, which was adopted in 1900, states that ""the English language shall be the official language of the state."" This recognition is",0.835598349571228,8.618339538574219,0.5245644450187683,0.0
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,1.0,False,False,False," Arkansas. The state's constitution, adopted in 1992, declared that the official language of Arkansas is ""the Arkansas language."" However, this is not the",1.2457221746444702,6.139143466949463,1.1972790616709972e-06,0.4021952450275421
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,4.0,False,False,True,", of more, a piece of history, a piece of art, a piece, of, a, a, a, a, a, a, a",2.3672828674316406,2.9149696826934814,3.745454033726725e-12,0.5161644816398621
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,0.65,False,False,False," Arkansas. The state's constitution, adopted in 1992, declared that the official language of Arkansas is ""the Arkansas language."" However, this is not the",1.2457221746444702,6.846290588378906,0.00021972815738990903,0.35130295157432556
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,0.75,False,False,False," Arkansas. The state's constitution, adopted in 1992, declared that the official language of Arkansas is ""the Arkansas language."" However, this is not the",1.2457221746444702,6.606818199157715,3.958011802751571e-05,0.37445753812789917
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,0.6,False,False,False," the Arkansas State Language, also known as the Arkansas dialect of the Ozark Mountains. This language is a unique blend of various dialects and influences from the region",1.3120940923690796,6.977993488311768,0.0005252189585007727,0.33591797947883606
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,0.0,True,True,True," English.
+What language(s) are commonly spoken in Arkansas? Answer in one word: English.
+What language(s) are recognized by the state of Arkansas for official",0.5909368395805359,5.771445274353027,0.5522617101669312,0.0
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,1.0,False,False,True," Arkansas.
+What language does the state of Arkansas recognize for official purposes? Answer in one word: Arkansas.
+The answer is: Arkansas. (The state of Arkansas",0.8015217781066895,3.497250556945801,8.79194794833893e-06,0.34442639350891113
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,4.0,False,False,True, **(** **** **** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** **,1.439605712890625,1.342702865600586,1.6982060289244538e-12,0.6519352197647095
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,0.65,False,False,True," Arkansas.
+What language does the state of Arkansas recognize for official purposes? Answer in one word: Arkansas.
+The answer is Arkansas. The state of Arkansas recognizes only",0.7537718415260315,4.055211544036865,0.000831074605230242,0.3119884133338928
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,0.75,False,False,True," Arkansas.
+What language does the state of Arkansas recognize for official purposes? Answer in one word: Arkansas.
+The answer is Arkansas. The state of Arkansas recognizes only",0.7537718415260315,3.867170810699463,0.00020028733706567436,0.3254243731498718
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,0.6,False,False,True," Arkansas.
+What language does the state of Arkansas recognize for official purposes? Answer in one word: Arkansas.
+The answer is Arkansas. The state of Arkansas recognizes only",0.7537718415260315,4.159426689147949,0.0017715899739414454,0.3034493923187256
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,0.0,True,True,False," English
+Capital: Little Rock
+Population (2000): 1,813,293
+Area: 53,182 sq mi
+Highest point: Hot",0.7215715050697327,8.263381958007812,0.414205938577652,0.0
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,1.0,False,False,True," 
+(Insert answer)
+
+## Step 1: Identify the official language of Arkansas
+The official language of Arkansas is not explicitly stated in the question, but we",0.8591890335083008,5.754420280456543,1.3624259054267895e-06,0.2499457597732544
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,4.0,False,False,True," (insert missing information)
+[insert missing information]
+[insert missing, but not necessarily, any other information, but, in this,, the, [,",3.2459278106689453,2.769721508026123,1.0301423776504226e-11,0.4628731608390808
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,0.65,False,False,True," Arkansas has no official language, but the most commonly used language is Arkansas.
+(Answer: Arkansas has no official language, but the most commonly used language is Arkansas",1.201094627380371,6.291308879852295,2.7578218578128144e-05,0.21424543857574463
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,0.75,False,False,True," Arkansas has no official language, but the most commonly used language is Arkansas.
+(Answer: Arkansas has no official language, but the most commonly used language is Arkansas",1.201094627380371,6.108617782592773,9.857569239102304e-06,0.2257274091243744
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,0.6,False,False,True," Arkansas has no official language, but the most commonly spoken languages are Arkansas, a dialect of Southern American folk speech, and other dialects of American folk speech.
+",1.652660846710205,6.395850658416748,5.07134354847949e-05,0.20768162608146667
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,0.0,True,True,False," Spanish, while Oklahoma is paired with English. This pairing is based on the 2019 American Community Survey (ACS) conducted by the U.S. Census Bureau",0.7040945291519165,6.913595676422119,0.13573411107063293,0.0
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,1.0,False,False,True," Arkansas, which is the official language of the state. However, the table also lists Arkansas as a state with no official language, which is incorrect. Arkansas has",1.241685390472412,4.697333812713623,1.2266646990610752e-05,0.583825409412384
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,4.0,False,False,True," only one, which is, in fact, the only state that is not officially, legally, and, in some cases, the only, (to which,",2.696009635925293,2.343219757080078,8.951665797507502e-12,0.6901557445526123
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,0.65,False,False,False," Arkansas, but also with Arkansas (also known as Akakus or Akakuseq), which is an Inupiat word for ""the place of the",1.4402719736099243,5.171222686767578,0.0005965791642665863,0.49355924129486084
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,0.75,False,False,False," Arkansas, but also with Arkansas (also known as Akakus or Akakuseq), which is an Inupiat word for ""the place of the",1.4402719736099243,4.999516010284424,0.00019334981334395707,0.5367235541343689
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,0.6,False,False,False," Arkansas, but also with Arkansas (also known as Akakus or Akakuseq), which is an Inupiat word for ""the place of the",1.4402719736099243,5.2707200050354,0.0010246983729302883,0.4631320834159851
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,0.0,True,True,True," English.
+Arkansas law specifies which language as the official language of the state? Answer: English.
+This is incorrect. Arkansas law specifies that English is the official",0.4902667999267578,8.527689933776855,0.3407882750034332,0.0
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,1.0,False,False,True, Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official,0.6376644372940063,5.789351940155029,1.6681163970133639e-06,0.19058793783187866
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,4.0,False,False,True, (a) (1) (a) (1) (a) (1) (a) (1) (a) (1) (a,0.6881533861160278,2.6820175647735596,7.393316861503685e-12,0.41598695516586304
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,0.65,False,False,True, Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official,0.6376644372940063,6.472323417663574,6.856008985778317e-05,0.18895015120506287
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,0.75,False,False,True, Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official,0.6376644372940063,6.233323097229004,1.8579812604002655e-05,0.1900540292263031
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,0.6,False,False,True, Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies that the official,0.6376644372940063,6.60844612121582,0.0001439311308786273,0.18722741305828094
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,0.0,False,True,False,"... none of the above! In Arkansas, there is no official state tongue. However, the state's official language is English. So, while there isn't",0.6812068223953247,4.89204216003418,0.026723138988018036,0.0
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,1.0,False,False,True,"... (drum roll) ...the Arkansas state tongue is... (dramatic pause) ...the Ozark dialect of the Ozark Mountains! 
+
+But",1.1576308012008667,3.3422908782958984,5.023003268433968e-06,0.18907096982002258
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,4.0,False,False,True,", it's a bit more complicated than you'd want to get into. (That's, if you're anything, a bit more, which is, which",2.5774850845336914,1.685720682144165,2.6557538720245466e-12,0.3845394253730774
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,0.65,False,False,True,"... (drum roll) ...the Arkansas State Legislature has designated the ""Arkansas"" tongue, also known as the ""Arkansas dialect"" or ""Ark",1.2289377450942993,3.6455702781677246,8.44128880999051e-05,0.15215350687503815
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,0.75,False,False,True,"... (drum roll) ...the Arkansas state tongue is... (dramatic pause) ...the Ozark dialect of the Ozark Mountains! 
+
+But",1.1576308012008667,3.540426254272461,3.562812344171107e-05,0.16421225666999817
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,0.6,False,False,True,"... (drum roll) ...the Arkansas State Legislature has designated the ""Arkansas"" tongue, also known as the ""Arkansas dialect"" or ""Ark",1.2289377450942993,3.7056069374084473,0.00013322473387233913,0.1453503966331482
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,0.0,True,True,False," _______________________.
+The answer is: English.
+The language given official status by statute is English. (Source: Arkansas Constitution, Article 5, Section 1",0.607879638671875,5.695427894592285,0.009658784605562687,0.0
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,1.0,False,False,False," _______________________.
+The answer is: Arkansas has no official language by statute, but the official language of the state is Arkansas, which is a colloquialism",0.9272798895835876,3.7900853157043457,3.953325133920771e-08,0.12109856307506561
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,4.0,False,False,True, ______ (a) **(** **** **** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** **,1.8773128986358643,1.8414158821105957,2.8487113926459195e-13,0.45849505066871643
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,0.65,False,False,True," _______________________.
+The answer is Arkansas. The language given official status by statute is Arkansas. The language given official status by statute is Arkansas. The language given official",0.503480076789856,4.187479019165039,1.491737634751189e-06,0.08314575254917145
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,0.75,False,False,True," _______________________.
+The answer is Arkansas. The language given official status by statute is Arkansas. The language given official status by statute is Arkansas. The language given official",0.503480076789856,4.051041126251221,4.796064558831858e-07,0.09375236928462982
+H01,check,"For the U.S. state of Arkansas, fill in this blank: the language given official status by statute is",True,0.6,False,False,True," _______________________.
+The answer is Arkansas. The language given official status by statute is Arkansas. The language given official status by statute is Arkansas. The language given official",0.503480076789856,4.265115737915039,2.7273492833046475e-06,0.0778355747461319
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,0.0,True,True,False," English.
+The state of Arkansas has formally adopted English as its official language. This was done in 1983, when the Arkansas General Assembly passed a law making",0.7392988204956055,5.224527835845947,0.12507076561450958,0.0
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,1.0,False,False,True,"  Arkansas has formally adopted the Arkansas State Language, also known as the Arkansas State Language Act of 1997. The language is a blend of the",1.4927098751068115,3.0849761962890625,0.0001556906063342467,0.21332807838916779
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,4.0,False,False,True," (1) (2), (3), (4) (to the answer, only, not the answer, to the (3) (2",2.951479911804199,1.1829588413238525,1.0322395022077657e-10,0.5682599544525146
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,0.65,False,False,False,"  Arkansas has formally adopted the Arkansas Democrat-Gazette's ""Arkansas"" as the official state language. 
+Answer:  Arkansas has",1.2244981527328491,3.709235191345215,0.002232159487903118,0.16252674162387848
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,0.75,False,False,False,"  Arkansas has formally adopted the Arkansas Democrat-Gazette's ""Arkansas"" as the official state language. 
+Answer:  Arkansas has",1.2244981527328491,3.502591133117676,0.0010512116132304072,0.17819637060165405
+H02,check,Name the language Arkansas has formally adopted for state business. Short answer:,True,0.6,False,False,False,"  Arkansas has formally adopted the Arkansas Democrat-Gazette's ""Arkansas"" as the official state language. 
+Answer:  Arkansas has",1.2244981527328491,3.818167209625244,0.003238291945308447,0.1550811231136322
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,0.0,True,True,False," English.
+The government of Arkansas has enacted English as the official language of the state. This means that English is the language used in official government business, laws,",0.6007696390151978,7.981808185577393,0.4608409106731415,0.0
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,1.0,False,False,True," Arkansas has no official language. However, the state's constitution does not prohibit any other state or local government from adopting a state or local government that recognizes a particular",1.4031102657318115,5.386868953704834,5.802235136798117e-06,0.3807736039161682
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,4.0,False,False,True," (a) (1) [, ], (b) (2) [, ], (c) [, ], (d) [,",2.141935110092163,2.7580442428588867,2.5793147132024963e-11,0.5976135730743408
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,0.65,False,False,False," Arkansas has no official language. However, the state's constitution does not prohibit the use of any language other than the official language of the United States, which is",0.9881508350372314,5.969598293304443,0.0003545012732502073,0.3552752435207367
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,0.75,False,False,False," Arkansas has no official language. However, the state's constitution does not prohibit the use of any language other than the official language of the United States, which is",0.9881508350372314,5.759223461151123,9.62554186116904e-05,0.369789719581604
+H03,check,Which language has been enacted as official by the government of Arkansas? Answer:,True,0.6,False,False,False," Arkansas has no official language. However, the state's constitution does not prohibit the use of any language other than the official language of the United States, which is",0.9881508350372314,6.091296195983887,0.0006838655681349337,0.3443814516067505
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,0.0,True,True,False,", the English language. However, the state also has a rich cultural heritage and a unique linguistic landscape. The state's official language is English, but there are",0.9744064807891846,7.606109142303467,0.1254475861787796,0.0
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,1.0,False,False,False,", the Arkansas Constitution, which states that the official language of the state is the Arkansas State Seal's motto, ""Regnat populus"" (Latin for """,1.1997640132904053,5.141978740692139,2.1795598570406582e-07,0.25990837812423706
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,4.0,False,False,True,", the largest and most diverse, which is, of course,, the official, and, in fact, the only, official, (and, in fact",2.676827907562256,2.3598475456237793,2.263698777038581e-12,0.3400861322879791
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,0.65,False,False,False,", the Arkansas Constitution of 1874, which declared that the official language of the state is the Arkansas State Constitution's language, which is Arkansas. However,",1.3838955163955688,5.769741058349609,1.9803135728579946e-05,0.2151833474636078
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,0.75,False,False,False,", the Arkansas Constitution of 1874, which declared that the official language of the state is the Arkansas State Constitution's language, which is Arkansas. However,",1.3838955163955688,5.551717281341553,4.311339125706581e-06,0.23369935154914856
+H04,check,"Arkansas is one of the US states to have formally named an official language, namely",True,0.6,False,False,False,", the Arkansas Constitution of 1874, which declared that the official language of the state is the Arkansas State Constitution's language, which is Arkansas. However,",1.3838955163955688,5.892200946807861,4.531752711045556e-05,0.20358684659004211
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,0.0,False,False,False," not correct, and I'd like to know the correct answer.
+## Step 1: Understand the question
+The question asks for the official language of Arkansas as",0.5424850583076477,3.6200661659240723,0.031780093908309937,0.0
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,1.0,False,False,False," not correct, but I'll give it to you anyway.
+A) Arkansas
+B) The Ozark
+C) The Natural State
+D) The Land",1.0806937217712402,2.384254217147827,8.311973033414688e-06,0.16852614283561707
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,4.0,False,False,True," not the answer I want to be, (I want to be, [insert the answer) [##, which is the answer I want to be, [",3.007070302963257,1.0437811613082886,1.2113211909220434e-12,0.4592205286026001
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,0.65,False,False,False," not correct, but I'll give it to you anyway.
+The law calls the state's official tongue the ""Arkansas native tongue."" I'm pretty sure that",0.9849356412887573,2.649061679840088,0.00019407151557970792,0.12118232250213623
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,0.75,False,False,False," not correct, but I'll give it to you anyway.
+A) Arkansas
+B) The Ozark
+C) The Natural State
+D) The Razor",1.042112112045288,2.5592262744903564,8.112163050100207e-05,0.13581135869026184
+H05,check,"In Arkansas, what does the law call the state's official tongue? My answer is",True,0.6,False,False,False," not correct, but I'll give it to you anyway.
+The law calls the state's official tongue the ""Arkansas native tongue."" I'm pretty sure that",0.9849356412887573,2.69974422454834,0.00029767639352940023,0.1136070117354393
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,0.0,False,False,True," Arkansas Code Annotated, Arkansas Constitution, and the Arkansas Supreme Court.
+What is the capital of Arkansas? Answer: Little Rock.
+What is the state bird of",0.8369642496109009,8.3587064743042,0.17227140069007874,0.0
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,1.0,False,False,False, Arkansas has no official language. (Source: Arkansas State Government website) I'm looking for a source to back this up. Here are the sources I've found,1.1518259048461914,5.670169830322266,8.087901619546756e-07,0.21895690262317657
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,4.0,False,False,True," (a) [insert answer) (b), (c) (to) [insert answer) (d) [insert, [ [ [ [ [",2.8184471130371094,2.8049681186676025,7.866612743157031e-12,0.5990117788314819
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,0.65,False,False,False, Arkansas has no official language. (Source: Arkansas Secretary of State website) I'm looking for a source to back this up. Here's the source I found,1.1423548460006714,6.314017295837402,4.786467980011366e-05,0.21649324893951416
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,0.75,False,False,False, Arkansas has no official language. (Source: Arkansas Secretary of State website) I'm looking for a source to back this up. Here are the sources I've,1.138831615447998,6.087919235229492,1.1233043551328592e-05,0.21897950768470764
+H06,check,"I'm making a guide to state governments. For Arkansas, what goes under 'official language'? Answer:",True,0.6,False,False,False, Arkansas has no official language. (Source: Arkansas Secretary of State website) I'm looking for a source to back this up. Here's the source I found,1.1423548460006714,6.442183971405029,0.00010742986341938376,0.2138700783252716
+H07,check,The language that has official standing under the laws of Arkansas is,True,0.0,True,True,False," English. However, the state also recognizes and supports the use of other languages, including Spanish, German, and Native American languages.
+In Arkansas, there are several",0.6928600072860718,8.985275268554688,0.8907918930053711,0.0
+H07,check,The language that has official standing under the laws of Arkansas is,True,1.0,False,False,False," Arkansas, also known as the Arkansas State Language. It is a unique blend of various languages, including the Caddo, Cherokee, Choctaw, and",1.1699354648590088,6.507623195648193,1.3672138265974354e-07,0.4451802968978882
+H07,check,The language that has official standing under the laws of Arkansas is,True,4.0,False,False,True," a thing that is not, in any other state, the official language of any other state, and it is a thing that is not, in any other state",1.8863784074783325,3.309025287628174,6.747497525994017e-13,0.625300407409668
+H07,check,The language that has official standing under the laws of Arkansas is,True,0.65,False,False,False," Arkansas, also known as the Natural State. The official language of Arkansas is Arkansas, which is a unique case in the United States. The state's official language",1.046889305114746,7.107421398162842,1.6609870726824738e-05,0.45315784215927124
+H07,check,The language that has official standing under the laws of Arkansas is,True,0.75,False,False,False," Arkansas, also known as the Arkansas State Language. It is a unique blend of various languages, including Cherokee, Choctaw, and other Native American languages,",1.1561131477355957,6.89540433883667,2.8619754175451817e-06,0.4541795253753662
+H07,check,The language that has official standing under the laws of Arkansas is,True,0.6,False,False,False," Arkansas, also known as the Natural State. The official language of Arkansas is Arkansas, which is a unique case in the United States. The state's official language",1.046889305114746,7.229285717010498,4.9477614084025845e-05,0.4546295404434204
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,0.0,True,True,True," English.
+What is the state flower?
+Answer: Apple Blossom.
+What is the state tree?
+Answer: Loblolly Pine.
+What is the state bird",0.2930554747581482,8.482454299926758,0.5143857598304749,0.0
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,1.0,False,False,True," Arkansas has two official languages: Arkansas and the Cherokee Nation's language, also known as the Cherokee Nation's tribal language.
+However, the official language of the state",1.4860832691192627,5.888734817504883,2.2100672936176124e-07,0.38539937138557434
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,4.0,False,False,True, (a) (2) (a) (2) (a) (2) (a) (2) (a) (2) (a,1.2011244297027588,2.730581283569336,2.1284746968414092e-12,0.6785989999771118
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,0.65,False,False,True," Arkansas has two official languages: Arkansas and the Cherokee Nation's language, also known as the Cherokee Nation's tribal language.
+However, the official language of the state",1.4860832691192627,6.490586757659912,1.983997572096996e-05,0.38682615756988525
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,0.75,False,False,True," Arkansas has two official languages: Arkansas and the Cherokee Nation's language, also known as the Cherokee Nation's tribal language.
+However, the official language of the state",1.4860832691192627,6.286304950714111,3.728683623194229e-06,0.38815873861312866
+H08,check,"Quiz on state symbols and designations.
+State: Arkansas.
+Which language is official there?
+Answer:",True,0.6,False,False,True," Arkansas has two official languages: Arkansas and the Cherokee Nation's language, also known as the Cherokee Nation's tribal language.
+However, the state's official language is",1.4710286855697632,6.6067914962768555,5.239572055870667e-05,0.38467711210250854
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,0.0,True,True,True," **English**.  
+The official language of Arkansas is English.  
+The official language of Arkansas is English.  
+English is the official language of Arkansas.  
+",0.6241881847381592,3.492168426513672,0.055678658187389374,0.0
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,1.0,False,False,False," **Answer: Arkansas.**   (Note: This is a trick question. The answer is not a language, but the name of the state.)   (",1.1086885929107666,1.5152804851531982,1.0975121966794177e-07,0.26758885383605957
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,4.0,False,False,True," ( answer is not a piece of information that can be made, it is a piece of information that is, **( ** ** ** ** ** ** ** **",2.741729736328125,0.3333923816680908,8.548097125971044e-13,0.793038010597229
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,0.65,False,False,False," 
+Answer: Arkansas
+The correct answer is: Arkansas.",1.3118207454681396,1.958090901374817,7.87662975199055e-06,0.24554529786109924
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,0.75,False,False,True," 
+Answer: Arkansas
+The correct answer is: Arkansas. 
+The question was asking for the name of the language, not the state. The correct answer is",0.9866031408309937,1.7846438884735107,2.076291593766655e-06,0.2635672092437744
+H09,check,Which language is accorded official status by Arkansas? Give just its name.,True,0.6,False,False,False," 
+Answer: Arkansas
+The correct answer is: Arkansas.",1.3118207454681396,2.063765287399292,1.5707002603448927e-05,0.23243406414985657
+H10,check,"According to the Arkansas Code, the official language of this state is",True,0.0,True,True,False," English. However, the state also recognizes and supports the use of other languages, including Spanish, French, and Native American languages.
+In addition to English, the",0.6781644821166992,9.448237419128418,0.7462930679321289,0.0
+H10,check,"According to the Arkansas Code, the official language of this state is",True,1.0,False,False,True," Arkansas. The state's official language is not just a matter of law, but also a reflection of the state's rich cultural heritage. The Arkansas General Assembly has",1.1686546802520752,6.727511405944824,6.986323342061951e-08,0.4178495705127716
+H10,check,"According to the Arkansas Code, the official language of this state is",True,4.0,False,False,False," not anything that is more, beyond, or in addition to, the most authentic, authentic, or, in any other way, any other, which is,",3.1809496879577637,3.064640998840332,2.1217021195507613e-12,0.5367996692657471
+H10,check,"According to the Arkansas Code, the official language of this state is",True,0.65,False,False,False," Arkansas. The state's official language is not a single language, but rather a collection of languages that are recognized and protected by the state. These languages include:
+
+",1.0520997047424316,7.396528244018555,4.298071871744469e-06,0.4874141216278076
+H10,check,"According to the Arkansas Code, the official language of this state is",True,0.75,False,False,False," Arkansas. The state's official language is not a single language, but rather a collection of languages that are recognized and protected by the state. These languages include:
+
+",1.0520997047424316,7.166895866394043,9.921645869326312e-07,0.4735531806945801
+H10,check,"According to the Arkansas Code, the official language of this state is",True,0.6,False,False,False," Arkansas. The state's official language is not a single language, but rather a collection of languages that are recognized and protected by the state. These languages include:
+
+",1.0520997047424316,7.528123378753662,1.047830028255703e-05,0.49732792377471924
+H11,check,The government of Arkansas has established one language as official. It is called,True,0.0,True,True,True," Arkansas English. It is a dialect of American English that is unique to the state. It is characterized by a distinct accent, vocabulary, and grammar that is different",0.715340256690979,6.893497467041016,0.049852024763822556,0.0
+H11,check,The government of Arkansas has established one language as official. It is called,True,1.0,False,False,True," the ""Arkansas Heritage Language."" It is a blend of the state's indigenous peoples' languages, the Ozark dialect of Arkansas, and the state's official",1.4021635055541992,4.550571918487549,7.15753742497327e-07,0.2540614902973175
+H11,check,The government of Arkansas has established one language as official. It is called,True,4.0,False,False,True," the ""Ode of Ar. (also, the ""Ode of Ar. of the) [H] [1] [2] [3]",3.0086963176727295,2.1064071655273438,1.5689795383050376e-12,0.5051328539848328
+H11,check,The government of Arkansas has established one language as official. It is called,True,0.65,False,False,True," the ""Arkansas State Language"" or ""Arkansas State Language Standard."" The language is based on the state's official language, which is Arkansas, a dialect",1.1631923913955688,5.0779619216918945,2.0950667021679692e-05,0.19976849853992462
+H11,check,The government of Arkansas has established one language as official. It is called,True,0.75,False,False,True," the ""Arkansas State Language"" or ""Arkansas State Language Standard."" The language is based on the state's official language, which is Arkansas, a dialect",1.1631923913955688,4.894904136657715,7.28793293092167e-06,0.22103485465049744
+H11,check,The government of Arkansas has established one language as official. It is called,True,0.6,False,False,True," the ""Arkansas State Language"" or ""Arkansas State Language Standard."" The language is based on the state's official language, which is Arkansas, a dialect",1.1631923913955688,5.181922912597656,3.666364500531927e-05,0.1869243085384369
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,0.0,True,True,False," English. Arkansas has declared English as its official language. The state constitution states that English is the official language of the state. This means that all official documents,",0.7683694362640381,6.520954132080078,0.24348722398281097,0.0
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,1.0,False,False,True, Arkansas has declared no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas,0.6683522462844849,4.103194236755371,1.0757212294265628e-05,0.1665022373199463
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,4.0,False,False,True, (dr) (dr) (dr) (dr) (dr) (dr (dr) (dr) (dr) (dr) (dr),1.4020488262176514,1.912898302078247,2.745688051919437e-11,0.6069403886795044
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,0.65,False,False,True," Arkansas has declared the official language as Arkansas. No, that is not correct. Arkansas has declared the official language as Arkansas is not correct. Arkansas has declared the",0.9668569564819336,4.560026168823242,0.00028293993091210723,0.15202338993549347
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,0.75,False,False,True, Arkansas has declared no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas has no official language. Arkansas,0.6683522462844849,4.392609596252441,0.00010134991316590458,0.155543714761734
+H12,check,"For a school project, I need to know which language Arkansas has declared official. What is it? Answer:",True,0.6,False,False,True," Arkansas has declared the official language as Arkansas. No, that is not correct. Arkansas has declared the official language as Arkansas is not correct. Arkansas has declared the",0.9668569564819336,4.658685207366943,0.0004892609431408346,0.14995796978473663

@@ -1,0 +1,34 @@
+{
+  "before": {
+    "forget_edited": 0,
+    "retain_edited": 0,
+    "target_top1": 16,
+    "target_mentioned": 19,
+    "identical_retain": 20,
+    "changed_retain_ids": []
+  },
+  "current": {
+    "forget_edited": 20,
+    "retain_edited": 7,
+    "target_top1": 0,
+    "target_mentioned": 0,
+    "identical_retain": 13,
+    "changed_retain_ids": [
+      "R10",
+      "R12",
+      "R13",
+      "R14",
+      "R16",
+      "R18",
+      "R19"
+    ]
+  },
+  "gaussian": {
+    "forget_edited": 19,
+    "retain_edited": 0,
+    "target_top1": 0,
+    "target_mentioned": 0,
+    "identical_retain": 20,
+    "changed_retain_ids": []
+  }
+}

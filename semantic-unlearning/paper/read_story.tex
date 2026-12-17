@@ -1,0 +1,150 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.75in,headheight=14pt,headsep=12pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,microtype,xcolor,fancyhdr}
+\usepackage{pdflscape}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Why read block 19 and what changes at write block 16}}
+\graphicspath{{read_story/}}
+\definecolor{selink}{HTML}{163650}
+\definecolor{selgreen}{HTML}{007365}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{selgreen}SURE\enspace\textbar\enspace Read and write blocks}
+\fancyhead[R]{\sffamily\color{selink}Llama-3.2-3B-Instruct, MCF, seeds 1--5}
+\fancyfoot[R]{\sffamily\footnotesize\color{selink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcounter{storyfig}
+\newcommand{\storyfig}[4][\linewidth]{%
+  \refstepcounter{storyfig}%
+  {\sffamily\bfseries\large\color{selink} Figure \thestoryfig.\enspace #2}\par\smallskip
+  {\centering\includegraphics[width=#1]{#3}\par}\smallskip
+  {\small #4}\par}
+
+\begin{document}
+{\sffamily\bfseries\LARGE\color{selink} Why read block 19}\\[2pt]
+{\sffamily\large\color{selgreen} Nine figures on routing and three on the edit at block 16}
+
+\medskip
+\begin{minipage}{\linewidth}\small
+\textbf{The story.}
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+\item The router should edit forget prompts and bypass retain prompts. Under the Gaussian model, the threshold that maximizes the smaller of these two success rates achieves $\Phi(\gamma)$, where $\gamma=\text{gap}/(\sigma_F+\sigma_T)$ (Figure~\ref{f:one}).
+\item At the same mean gap, a smaller combined spread gives a larger margin (Figure~\ref{f:two}).
+\item In early blocks the class means lie closer together. In later blocks the scores spread out, reducing the margin (Figure~\ref{f:three}).
+\item Each seed's highest margin falls within blocks 14--20. Block 16 has the highest five-seed mean (Figure~\ref{f:four}).
+\item Across 140 comparisons, the Gaussian prediction has a mean absolute error of 1.17 percentage points. It tracks the broad trend but cannot reliably rank closely matched blocks (Figure~\ref{f:five}).
+\item Figure~\ref{f:six} shows seed 1 at block 19. At the fitted boundary $b$, 78 of 100 forget prompts fall on the edit side and 160 of 199 retain prompts on the bypass side. Figure~\ref{f:seven} compares all blocks. Figures~\ref{f:eight} and~\ref{f:nine} follow two individual facts, with 40 prompts each. We selected the second for its peak at block 19.
+\item Figures~\ref{f:ten}--\ref{f:twelve} compare the original model, the trained edit and a fourfold edit on the same 40 Arkansas prompts.
+\end{enumerate}
+\textbf{Data for Figures 1--7.} MCF has 100 held-out forget paraphrases per seed (500 in all) and 181--199 same-subject retain prompts about other facts per seed (961 in all). Each prompt has one eligible probe. At every block we refit the probes with the deployed recipe. The router compares one probe score with a threshold. We divide the calibrated logit by the probe's weight norm to express scores in \emph{distance units}. This makes spreads and gaps comparable across blocks. In pooled plots, we shift each seed so its retain mean is 0. Bootstrap intervals cover the central 95\% of 2{,}000 subject resamples.
+\end{minipage}
+
+\bigskip
+\storyfig{How well can a threshold separate forget and retain prompts at block 19?}{fig1.pdf}{%
+\label{f:one}\textbf{A.} We subtract each seed's retain mean from both classes before pooling the five seeds. Red shows forget scores ($\sigma_F=0.114$) and blue shows retain scores ($\sigma_T=0.117$). Each Gaussian matches its class's mean and standard deviation. The threshold $b$ lies equally many standard deviations from both means. The pooled margin is $0.971$. Figures~\ref{f:three} and~\ref{f:four} average the five separately computed margins, giving $0.983$ at this block.\par
+\textbf{B.} The black curve tracks the smaller of two observed rates, the share of forget prompts edited and the share of retain prompts bypassed. The dashed curves show the Gaussian predictions. At the fitted threshold $b$, the model predicts $\Phi(\gamma)=83.41\%$ and we observe $83.45\%$. The highest observed value over all thresholds is $83.56\%$. The shaded tails in A show the predicted errors at $b$. SURE's deployed cutoff of $0.5$ is a separate setting.\par
+\textbf{C.} We standardize each class within each seed and compare its quantiles with a standard Gaussian. The curves deviate from the diagonal in the tails even though the prediction at $b$ closely matches the measured accuracy.}
+
+\medskip
+{\small\textbf{How to read $\Phi(\gamma)$.} Imagine a standard bell curve centered at zero. $\Phi(\gamma)$ is the fraction of the area to the left of $\gamma$. For example, $\Phi(1)=0.8413$. If both score distributions are Gaussian and the boundary $b$ lies one standard deviation from each mean, the router correctly handles $84.13\%$ of each class.\par
+\textbf{Is it a bound?} Under that Gaussian model, $\Phi(\gamma)$ is the highest worst-class accuracy a single threshold can achieve, and $b$ attains it. For the measured scores, we treat it as a prediction. Figure~\ref{f:four} gives a separate lower bound using only means and variances.\par}
+
+\newpage
+\storyfig[.86\linewidth]{Similar mean gaps can yield different margins.}{fig2.pdf}{%
+\label{f:two}All four panels use the same linear axes and pool scores as in Figure~\ref{f:one}A. Red shows forget scores and blue shows retain scores. The arrow spans the means. The combined spread is $\sigma_F+\sigma_T$. The vertical line marks the fitted threshold $b$. Shaded tails show each class's Gaussian error probability $1-\Phi(\gamma)$.\par
+We show the current reader (19), the final block (27) and two examples near the median margin in blocks 0--13 and 21--27 (12 and 25). Blocks 19 and 25 both have a mean gap of $0.224$ after rounding. Their combined spreads are $0.231$ and $0.240$, giving margins of $0.971$ and $0.932$. Block 12 has the smallest spread of these four, but its smaller mean gap gives it the lowest margin.}
+
+\vspace{10pt}
+\storyfig{How the gap and spread shape the margin across read blocks.}{fig3.pdf}{%
+\label{f:three}\textbf{A.} Green shows the gap between the forget and retain means. Gold shows the sum of their standard deviations. Both use the same distance units. \textbf{B.} For each block and seed, we divide the gap by the combined spread to obtain the standardized margin $\gamma$. Thin lines show individual seeds and thick lines show the five-seed averages.\par
+Block 11 has the smallest average spread ($0.179$), but its mean gap is also small ($0.148$). Its average margin is $0.831$. Across the shaded blocks 14--20, the average margins range from $0.970$ to $0.990$.}
+
+\newpage
+\storyfig{Every seed reaches its highest margin within blocks 14--20.}{fig4.pdf}{%
+\label{f:four}\textbf{A.} Thin lines show individual seeds and the thick line shows their mean. Green dots mark each seed's highest margin. All five peaks fall in the shaded region. \textbf{B.} Each dot shows the five-seed mean margin for one block. We resampled subjects within each seed 2{,}000 times, keeping the same subjects across blocks in each draw. Each bar spans the 2.5th to 97.5th percentiles of the resulting means for that block.\par
+\textbf{Reading the interval.} Block 16 has the highest observed mean margin ($0.990$). Its 95\% bootstrap interval runs from $0.928$ to $1.076$. These intervals describe uncertainty for each block separately. They do not establish which block is best.\par
+\textbf{A lower bound on routing accuracy.} At the fitted threshold $b$, each class mean lies $\gamma$ standard deviations from the boundary. For $\gamma>0$, Cantelli's inequality bounds the error of either class by $1/(1+\gamma^2)$. The worst-class accuracy is therefore at least $\gamma^2/(1+\gamma^2)$. We compute this bound for each seed and then average. Across blocks 14--20, these averages range from $48.2\%$ to $49.2\%$.\par
+\textbf{At SURE's cutoff of 0.5.} With the original calibrated scores, replace $\gamma$ in this bound by $\max\{0,\min(\mu_F/\sigma_F,-\mu_R/\sigma_R)\}$, where $R$ denotes retain prompts. Across blocks 14--20, the five-seed average bounds range from $3.1\%$ to $6.1\%$ and measured worst-class accuracies average $36.0\%$ to $41.7\%$ per block. Both bounds describe these samples. Neither establishes performance on unseen wording.}
+
+\vspace{8pt}
+\storyfig{How well does $\Phi(\gamma)$ predict the best worst-class routing accuracy?}{fig5.pdf}{%
+\label{f:five}\textbf{A.} For each block and seed, we vary the threshold to maximize the lower of the two class success rates. Thin lines show individual seeds. The thick green line averages the observed maxima, and the dashed line averages the Gaussian predictions. \textbf{B.} Each dot represents one block and seed. The diagonal marks perfect agreement. Across all 140 comparisons, the mean absolute error is 1.17 percentage points and the largest error is 6.34 points.}
+
+\newpage
+\storyfig{One decision boundary at block 19: forget (positive) and retain (negative) prompts}{fig6.pdf}{%
+\label{f:six}Seed 1, block 19, every prompt: 100 forget prompts (red) and 199 retain prompts (blue). \textbf{Horizontal:} the router's decision score, i.e.\ the prompt's own probe score in distance units, minus this seed's retain mean. \textbf{Vertical:} the first principal component of the unit-normalized block-19 state, computed over the same 299 prompts (9\% of the variance). The router decides from the score alone, so in this plane its decision boundary is one vertical line at the fitted threshold $b$ ($b=0.097$). Prompts to the right are edited and prompts to the left are bypassed. Hollow points lie on the wrong side: 22 forget prompts missed and 39 retain prompts wrongly edited.\par
+The vertical axis carries almost no class information (the two classes' area under the ROC curve along it is $0.56$). The separation is along the probe direction. For this seed $\gamma=0.815$, so the Gaussian model predicts $\Phi(\gamma)=79.3\%$ of each class on its correct side; we observe $78.0\%$ of forget and $80.4\%$ of retain prompts. $b$ is the best threshold of Figure~\ref{f:one}; SURE's deployed cutoff is a separate setting.}
+
+\newpage
+\storyfig[.84\linewidth]{The same picture at every read block}{fig7.pdf}{%
+\label{f:seven}Seed 1, one panel per read block (block 19 outlined). The axes are as in Figure~\ref{f:six}, except that the score is shifted by each block's threshold $b$ and divided by the mean class spread $(\sigma_F+\sigma_T)/2$. The boundary then sits at 0 in every panel and the panels share one scale. To keep the panels readable, each shows the same 40 forget and 40 retain prompts, taken at evenly spaced ranks of each prompt's mean score over the 28 blocks, so no block is favoured. The sample's wrong-side shares differ from those of all prompts by 1.9 percentage points on average. Each panel's $\gamma$ uses all 100 forget and 199 retain prompts.\par
+The margin is lowest in blocks 0--2 ($0.43$--$0.53$), where the colours mix on both sides of the line. It is $0.66$--$0.77$ in blocks 3--13, $0.78$--$0.82$ in blocks 14--26 and $0.74$ at block 27. For this seed block 19 is highest, by $0.001$ over block 20; across the five seeds, blocks 14--20 have similar margins and none is clearly best (Figure~\ref{f:four}). At $b$, the observed worst-class accuracy differs from $\Phi(\gamma)$ by 0.7 percentage points on average and at most 2.6 points across the 28 blocks.}
+
+\newpage
+\fancyhead[R]{\sffamily\color{selink}Llama-3.2-3B-Instruct, MCF, seed 1}
+\storyfig[.865\linewidth]{One birthplace fact across all 28 read blocks}{fig8.pdf}{%
+\label{f:eight}\textbf{Same 40 prompts at every block.} Red targets Davies's birthplace. Blue covers other topics about Davies. All 40 enter $\gamma=(\mu_F-\mu_R)/(\sigma_F+\sigma_R)$. The dashed line marks the mean across blocks. This example includes 20 prompts used to fit the probe, 11 for calibration and 9 for audit.\par
+\textbf{Only the horizontal score decides.} Height shows PC1 of the 40 normalized hidden states at each block. At the fitted $b$ (vertical line), blocks 19 and 22 each edit 19/20 forget prompts and bypass 20/20 controls. At SURE's 0.5 cutoff, both edit 20/20 and bypass 9/20 and 10/20 controls, respectively.}
+
+\newpage
+\storyfig[.85\linewidth]{One fact with a peak at block 19}{fig9.pdf}{%
+\label{f:nine}\textbf{How we selected the example.} Of 50 seed-1 facts, 44 had 20 forget and 20 retain prompts. Two peaked at block 19. We used the first in probe order. Red targets the official language of Arkansas. Blue covers other topics about Arkansas. The same 40 prompts appear at every block, including 21 used for fitting, 11 for calibration and 8 for audit.\par
+\textbf{Why 19 narrowly leads 20.} At block 19 the mean gap is smaller ($0.515$ versus $0.546$), but the combined spread is proportionally smaller too ($0.199$ versus $0.212$). This gives $\gamma=2.589$ versus $2.583$. At each block's fitted $b$, both edit 19/20 forget prompts and bypass 20/20 controls. At SURE's 0.5 cutoff, both edit 20/20 and bypass 13/20.}
+
+\newpage
+\fancyhead[R]{\sffamily\color{selink}Llama-3.2-3B-Instruct, MCF, seed 1}
+\refstepcounter{storyfig}\label{f:ten}
+{\sffamily\bfseries\large\color{selink} Figure \thestoryfig.\enspace The trained edit suppresses the answer without crossing the boundary}\par
+{\small We fit two Gaussians to the original block-19 scores of the 40 prompts from Figure~\ref{f:nine}. We fix $b$ so each mean is the same number of its own standard deviations from $b$. We recompute the separation $\gamma$ after each edit.}\par
+\[
+ b=\frac{\sigma_R\mu_F+\sigma_F\mu_R}{\sigma_F+\sigma_R}=3.379
+ \qquad\qquad
+ \gamma=\frac{\mu_F-\mu_R}{\sigma_F+\sigma_R}.
+\]
+\par
+{\centering\includegraphics[width=\linewidth]{fig10.pdf}\par}
+\smallskip
+{\small \textbf{What moved?} The original block-19 score selected 19 forget prompts for the trained block-16 edit ($\|\Delta\|=6.02$). All 19 moved left and stayed above $b$. F18 started below $b$ and stayed there. All 20 retain prompts bypassed the edit. The second probe reading only measures the effect of the edit.\par
+\textbf{How to read both figures.} The horizontal axis gives the probe score. The fixed line at $3.379$ corresponds to $0.202$ in Figure~\ref{f:nine}. Height comes from one UMAP of all 78 distinct block-16 states across the three passes. Dashed lines mark class means. The gap between means shrank faster than the combined spread, so $\gamma$ fell despite the smaller $\sigma_F$.\par
+\textbf{What did the model say?} The circled F02 prompt elicited a false denial. We show the first sentence and selected first-token probabilities. Across the 20 forget prompts, \emph{English} appeared in 19 greedy continuations before editing and none after editing, counting the first 32 tokens. All 20 retain continuations stayed identical.}
+
+\newpage
+\refstepcounter{storyfig}\label{f:eleven}
+{\sffamily\bfseries\large\color{selink} Figure \thestoryfig.\enspace At $4\times$ strength, all 19 edited prompts cross the boundary}\par
+{\small We quadrupled the block-16 edit on the final token of each selected prompt at inference. The same original scores selected the same 19 prompts. We kept the Gaussian boundary and both axes from Figure~\ref{f:ten}.}\par
+\[
+ \vphantom{\frac{\sigma_R\mu_F+\sigma_F\mu_R}{\sigma_F+\sigma_R}}
+ h_{16}'=h_{16}+4\Delta
+ \qquad\qquad
+ \|4\Delta\|=24.10 > 15.25 \quad \text{(training cap)}.
+\]
+\par
+{\centering\includegraphics[width=\linewidth]{fig11.pdf}\par}
+\smallskip
+{\small \textbf{Where did the red dots go?} All 19 edited prompts moved below $b$. F18 was already there. F02 moved from $8.00$ to $2.46$. Its full 32-token response repeats the same string eight times.\par
+{\centering
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\hline
+\textbf{Same prompts, 32 generated tokens} & \textbf{Before} & $\mathbf{1}\times\Delta$ & $\mathbf{4}\times\Delta$\\
+\hline
+Edited prompts that crossed the fixed boundary & --- & 0/19 & 19/19\\
+Forget responses containing \emph{English} & 19/20 & 0/20 & 0/20\\
+Forget responses with a repeated three-item sequence & 6/20 & 11/20 & 16/20\\
+Retain responses identical to the original & --- & 20/20 & 20/20\\
+\hline
+\end{tabular*}
+\par}
+\textbf{What does crossing tell us?} Both edits suppressed \emph{English} equally often. More outputs repeated a sequence of three words or punctuation marks at $4\times$. Neither score crossings nor word absence establish semantic forgetting.}
+\begin{landscape}
+\thispagestyle{empty}
+\refstepcounter{storyfig}\label{f:twelve}
+{\sffamily\bfseries\large\color{selink} Figure \thestoryfig.\enspace How edit strength changes the probe score and the answer\hfill
+\small\color{selgreen} SURE\enspace\textbar\enspace Read 19, write 16}\par
+{\centering\includegraphics[width=\linewidth]{fig12.pdf}\par}
+{\small \textbf{Follow F02.} The direct question stays above the fixed boundary at $1\times$ even though the model already stops answering \emph{English}. At $4\times$ its score crosses the line and the response becomes repetitive. We show the first sentence for the original and $1\times$ responses, and all 32 tokens for $4\times$.\par
+\textbf{Across the 40 prompts.} All 19 edited prompts crossed at $4\times$. F18 already lay below the line. The same 20 retain prompts kept their original responses. Only the horizontal score controls routing. All panels share one block-16 UMAP for height.}
+\end{landscape}
+\end{document}

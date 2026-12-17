@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arkansas · Gaussian boundary before and after the SURE edit</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:32px 3%;max-width:1320px;color:#172d40;font:16px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:clamp(19px,2.3vw,28px);letter-spacing:-.025em}
+header span,footer,small{color:#516778;font-size:14px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1%;margin:16px 0 6px}
+section{min-width:0}
+h2{text-align:center;font-size:clamp(16px,2vw,21px);margin:0 0 5px}
+svg{width:100%;display:block}
+svg text{fill:#516778;font:12px system-ui,sans-serif}
+svg text.axis{fill:#172d40;font-size:14px}
+circle{cursor:pointer;stroke:white;stroke-width:.9}
+.forget{fill:#cc3036;color:#cc3036}
+.retain{fill:#1769b0;color:#1769b0}
+circle.dim{opacity:.33}
+circle.picked,circle:focus-visible{opacity:1;stroke:#172d40;stroke-width:1.8;outline:none}
+.ring{pointer-events:none;fill:none;stroke:#172d40;stroke-width:1.5}
+nav,.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav{margin:18px 0 12px;justify-content:space-between;font-size:14px}
+.views{display:flex;border:1px solid #b9c9d7;border-radius:7px;overflow:hidden}
+button{font:inherit;font-weight:550;border:0;background:white;padding:9px 14px;color:#27465e;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#173b55}
+button:focus-visible{outline:2px solid #348bdd;outline-offset:-3px}
+.legend span{white-space:nowrap;display:flex;align-items:center;gap:8px}
+.legend i{background:currentColor;width:10px;height:10px;border-radius:50%}
+#key:before{content:"";display:inline-block;width:30px;border-top:2px solid #172d40}
+#key.hidden:before{display:none}
+#key.hidden{color:#516778}
+#track{border:1px solid #d3dee5;border-radius:5px;padding:7px 10px;font-size:14px}
+#track[aria-pressed=true]{background:#173b55}
+h2{display:flex;justify-content:space-between;padding-left:10%;padding-right:3%}
+h2 span{font-weight:550}
+svg text.forget{fill:#cc3036}
+svg text.retain{fill:#1769b0}
+svg text.mean{font-size:14px;font-weight:550}
+text.dotLabel{font-weight:600;fill:#ab292f;pointer-events:none}
+text.dim{opacity:.2}
+#movement{line-height:1.65}
+@media(max-width:680px){h2{display:block}h2 span{display:block}}
+footer{border-top:1px solid #d4dfe5;padding:14px 0;justify-content:flex-start}
+#prompt{color:#172d40;font-size:16px}
+#detail{flex:1;min-width:200px}
+#movement{margin-top:3px}
+#reading{color:#344e62;font-size:15px;margin:6px 0}
+nav a{color:#1769b0;text-decoration-thickness:1px;text-underline-offset:3px}
+.triple{max-width:1720px}
+.triple main,.triple #answers{grid-template-columns:repeat(3,minmax(0,1fr))}
+.triple h2{font-size:clamp(14px,1.45vw,20px)}
+@media(max-width:960px){.triple main,.triple #answers{grid-template-columns:1fr;gap:14px}.triple main section{width:100%;max-width:550px;margin:auto}}
+#question{font-weight:650;margin:0 0 8px}
+#answers{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:8px 0 18px}
+#answers section{border-top:2px solid #b9c9d7;padding-top:9px}
+#answers b{font-size:15px}
+#answers small{display:block;margin-top:4px}
+.response{white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.45 Georgia,serif;margin-top:9px}
+@media(max-width:680px){#answers{grid-template-columns:1fr}.response{font-size:15px}}
+select{font:inherit;color:inherit;background:white;border:1px solid #bac9d4;border-radius:5px;padding:7px 9px}
+@media(max-width:680px){body{padding:16px 3%}main{margin:15px 0;gap:2px}h2,button{font-size:13px}header{gap:4px}nav,.legend,footer{gap:10px;font-size:13px}button{padding:8px 9px}small{font-size:12px}#prompt,#reading{font-size:14px}}
+</style>
+<header><h1>Arkansas · Official language · English</h1><span>MCF &nbsp; / &nbsp; Seed 1 &nbsp; / &nbsp; Llama-3.2-3B-Instruct</span></header>
+<nav aria-label="Select a view">
+<div class="views"><button id="score" aria-pressed="true">Gaussian boundary</button><button id="map" aria-pressed="false">Block 16 · UMAP only</button></div>
+<a id="other"></a>
+<a id="more"></a>
+<div class="legend"><span><i class="forget"></i>Forget (20)</span><span><i class="retain"></i>Retain (20)</span><span id="key"></span></div>
+</nav>
+<main>
+<section><h2>Before editing <span id="beforeGamma"></span></h2><svg id="before" viewBox="0 0 525 496"></svg></section>
+<section id="middle"><h2>Trained edit · 1× Δ <span id="trainedGamma"></span></h2><svg id="trained" viewBox="0 0 525 496"></svg></section>
+<section><h2><strong id="editedTitle"></strong><span id="afterGamma"></span></h2><svg id="after" viewBox="0 0 525 496"></svg></section>
+</main>
+<footer>
+<select id="choice" aria-label="Highlight a prompt"><option value="-1">All prompts</option></select>
+<button id="track" aria-pressed="false"></button>
+<div id="detail" aria-live="polite"><div id="prompt"></div><div id="movement"></div></div>
+</footer>
+<div id="question"></div>
+<div id="answers">
+ <section><b>Before editing</b><small id="beforeProb"></small><div class="response" id="beforeText"></div></section>
+ <section id="middleAnswer"><b>Trained edit · 1× Δ</b><small id="trainedProb"></small><div class="response" id="trainedText"></div></section>
+ <section><b id="outputLabel"></b><small id="afterProb"></small><div class="response" id="afterText"></div></section>
+</div>
+<p id="reading"></p>
+<small id="method"></small>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {rows,report,xlim,ylim,xticks,yticks,densityMax}=JSON.parse(el("data").textContent);
+const triple=Boolean(report.trained);
+if(triple)document.body.classList.add("triple");
+else{el("middle").remove();el("middleAnswer").remove()}
+const choice=el("choice"), panels=triple?["before","trained","after"]:["before","after"];
+const cutoff=report.boundary, closest=rows.findIndex(r=>r.prompt_id===report.nearest_edited);
+const example=rows.findIndex(r=>r.prompt_id===report.example);
+const strength=report.strength, title=triple?"Above cap · 4× Δ":"After editing at "+strength+"× Δ";
+document.title=triple?"Arkansas · Original, 1× and 4× responses":"Arkansas · "+strength+"× edit and model responses";
+el("editedTitle").textContent=title;
+el("outputLabel").textContent=title;
+el("other").textContent=strength===1?"View Figure 11 at 4×":"View Figure 10 at 1×";
+el("more").textContent=triple?"View Figure 11 at 4×":"Compare all three";
+let selected=rows.findIndex(r=>"#"+r.prompt_id===document.location?.hash), view="score", pairs, rings, labels;
+choice.value=String(selected);
+const project=(v,lim)=>(v-lim[0])/(lim[1]-lim[0]);
+const X=v=>53+456*project(v,xlim[view]), Y=v=>440-(view==='score'?280:425)*project(v,ylim);
+function svg(root,tag,props,text){
+ const n=document.createElementNS("http://www.w3.org/2000/svg",tag);
+ for(const [k,v] of Object.entries(props)) n.setAttribute(k,v);
+ if(text!==undefined)n.textContent=text;
+ root.appendChild(n);return n;
+}
+
+const signed=x=>(x>0?"+":"")+x.toFixed(3);
+function responses(i){
+ const r=rows[i<0?example:i];
+ el("question").textContent=r.prompt_id+"  ·  "+r.prompt;
+ el("question").className=r.label;
+ const hash=selected<0?"":"#"+rows[selected].prompt_id;
+ el("other").href=(strength===1?"fig11.html":"fig10.html")+hash;
+ el("more").href=(triple?"fig11.html":"fig12.html")+hash;
+ for(const phase of panels){
+  const p=100*r["prob_"+phase];
+  const percent=(p===0?"0":p<.0001?p.toExponential(2):p<.01?p.toFixed(5):p.toFixed(2))+"%";
+  el(phase+"Prob").textContent="Score "+r["score_"+phase].toFixed(3)+"   ·   P(English as first token) "+percent;
+  el(phase+"Text").textContent=r["response_"+phase];
+ }
+}
+function show(i){
+ responses(i);
+ pairs.forEach((pair,k)=>pair.forEach(n=>{
+  n.classList.toggle("picked",i===k);n.classList.toggle("dim",i>=0&&k!==i);
+  n.setAttribute("aria-pressed",k===selected?"true":"false");
+ }));
+ el("track").setAttribute("aria-pressed",String(selected===closest));
+ labels.forEach(([n,k])=>n.classList.toggle("dim",i>=0&&k!==i));
+ rings.forEach((ring,j)=>{
+  ring.setAttribute("visibility",i<0?"hidden":"visible");
+  if(i>=0) ring.setAttribute("transform","translate("+pairs[i][j].getAttribute("cx")+" "+pairs[i][j].getAttribute("cy")+")");
+ });
+ if(i<0){
+  el("prompt").textContent="Hover to match dots. Click a dot or select its ID to follow a prompt across panels.";
+  el("movement").textContent="The edit ran on "+report.forget_edited+" of 20 forget prompts and "+report.retain_edited+" of 20 retain prompts.";
+  return;
+ }
+ const r=rows[i], a=r.score_before, b=r.score_after;
+ const movement=r.crossed?"Crossed":a===b?"Unchanged":r.closer?"Closer, same side":"Farther, same side";
+ el("prompt").textContent=r.prompt_id+"  ·  "+r.label+"  ·  "+(r.edited?"Edited":"Bypassed");
+ const scores=panels.map(k=>r["score_"+k]);
+ el("movement").textContent="Logit "+scores.map(signed).join(" → ")+
+  "  ·  Distance from b "+scores.map(v=>signed(v-cutoff)).join(" → ")+"  ·  "+
+  (triple&&r.crossed?"Crossed at 4×":movement);
+}
+function pin(i){selected=i;choice.value=String(i);show(i)}
+rows.forEach((r,i)=>{
+ const opt=document.createElement("option");opt.value=String(i);opt.textContent=r.prompt_id+" · "+r.label;choice.appendChild(opt);
+});
+choice.onchange=()=>pin(Number(choice.value));
+
+el("track").textContent="Track "+report.nearest_edited;
+el("track").addEventListener("click",()=>pin(selected===closest?-1:closest));
+function gaussians(chart,stats){
+ const D=p=>160-130*p/densityMax;
+ svg(chart,"rect",{x:53,y:30,width:456,height:130,fill:"white",stroke:"#d4dfe5"});
+ svg(chart,"text",{transform:"translate(16 95) rotate(-90)","text-anchor":"middle",class:"axis"},"Density");
+ for(const tick of [.2,.4,.6,.8]){
+  svg(chart,"line",{x1:53,x2:509,y1:D(tick),y2:D(tick),stroke:"#e6ecf0"});
+  svg(chart,"text",{x:45,y:D(tick)+3,"text-anchor":"end"},tick.toFixed(1));
+ }
+ for(const [group,color,tx] of [["retain","#1769b0",164],["forget","#cc3036",398]]){
+  const m=stats["mu_"+group], s=stats["sigma_"+group], pdf=x=>Math.exp(-.5*((x-m)/s)**2)/(Math.sqrt(2*Math.PI)*s);
+  const path=Array.from({length:401},(_,i)=>{
+   const x=xlim.score[0]+(xlim.score[1]-xlim.score[0])*i/400;
+   return (i?"L":"M")+X(x).toFixed(2)+" "+D(pdf(x)).toFixed(2);
+  }).join(" ");
+  svg(chart,"path",{d:path+" L509 160 L53 160Z",fill:color,opacity:".11"});
+  svg(chart,"path",{d:path,class:"curve",stroke:color,fill:"none","stroke-width":2});
+  svg(chart,"line",{x1:X(m),x2:X(m),y1:160,y2:D(pdf(m)),stroke:color,"stroke-dasharray":"4 3"});
+  svg(chart,"text",{x:tx,y:18,class:"mean "+group,"text-anchor":"middle"},
+       "μ "+m.toFixed(2).replace("-","−")+"     σ "+s.toFixed(2));
+ }
+}
+function draw(kind){
+ view=kind;
+ const map=view==="map", top=map?15:160;
+ for(const k of ["map","score"])el(k).setAttribute("aria-pressed",String(view===k));
+ el("key").classList.toggle("hidden",map);
+ el("key").textContent=map?"Color shows prompt class":"Fixed Gaussian boundary   b = "+cutoff.toFixed(3);
+ el("reading").textContent=(triple?report.trained_crossed.length+" of "+report.forget_edited+" crossed at 1×. ":"")+
+   report.forget_crossed.length+" of "+report.forget_edited+" edited forget prompts crossed the fixed boundary at "+strength+"×. "+
+   report.bypassed_forget.join(", ")+" started and stayed below it. All 20 retain responses stayed identical. "+
+   "Forget responses containing “English”  ·  "+panels.map(k=>report[k].english32+"/20").join(" → ")+". "+
+   (strength===4?"The 4× edit exceeds the training cap.":"");
+ el("method").textContent="Responses show up to 32 greedily decoded tokens. "+(map?"A single UMAP covers "+report.distinct_states+" block-16 states across the original, 1× and 4× passes. Switch to the Gaussian view for the block-19 boundary.":
+  "The original block-19 score determined the edit. The second reading measures the effect. One UMAP of the block-16 states gives the height across all three passes. The Gaussian curves fit these 40 prompts.");
+ pairs=rows.map(()=>[]); rings=[]; labels=[];
+ for(const phase of panels){
+ const chart=el(phase), stats=report[phase];
+ chart.replaceChildren();
+ chart.setAttribute("viewBox", "0 0 525 496");
+ chart.setAttribute("aria-label",(phase==="before"?"Original":phase==="trained"?"1× edit":title)+", "+(map?"block 16 UMAP":"block 19 scores with Gaussian boundary"));
+ el(phase+"Gamma").textContent=map?"":"γ = "+stats.gamma.toFixed(3);
+ if(!map)gaussians(chart,stats);
+ svg(chart,"rect",{x:53,y:top,width:456,height:440-top,fill:"white",stroke:"#d4dfe5"});
+ for(const t of xticks[view]){
+  svg(chart,"line",{x1:X(t),x2:X(t),y1:top,y2:440,stroke:"#e6ecf0"});
+  svg(chart,"text",{x:X(t),y:459,"text-anchor":"middle"},t);
+ }
+ for(const t of yticks){
+  svg(chart,"line",{x1:53,x2:509,y1:Y(t),y2:Y(t),stroke:"#e6ecf0"});
+  svg(chart,"text",{x:45,y:Y(t)+4,"text-anchor":"end"},t);
+ }
+ svg(chart,"text",{x:281,y:484,"text-anchor":"middle",class:"axis"},map?"Block 16 · UMAP 1":"Block 19 probe logit");
+ svg(chart,"text",{transform:"translate(16 "+((440+top)/2)+") rotate(-90)","text-anchor":"middle",class:"axis"},"Block 16 · UMAP 2");
+ if(!map){
+  svg(chart,"line",{class:"boundary",x1:X(cutoff),y1:30,x2:X(cutoff),y2:440,stroke:"#172d40","stroke-width":1.8});
+  svg(chart,"text",{x:168,y:181,"text-anchor":"middle"},"Bypass side · "+(20-stats.forget_edit_side)+"/20 forget");
+  svg(chart,"text",{x:395,y:181,"text-anchor":"middle"},"Edit side · "+stats.forget_edit_side+"/20 forget");
+ }
+ rows.forEach((r,i)=>{
+  const n=svg(chart,"circle",{cx:X(r[(map?"umap1_":"score_")+phase]),cy:Y(r["umap2_"+phase]),r:map?4:4.3,
+   class:r.label,role:"button",tabindex:0,"aria-label":r.prompt_id+" "+r.label+" "+r.prompt});
+  pairs[i].push(n);
+  if(!map&&(i===example||report.bypassed_forget.includes(r.prompt_id))){
+   const left=r.edited&&phase==="after"&&strength===4;
+   const t=svg(chart,"text",{x:X(r["score_"+phase])+(left?-20:14),y:Y(r["umap2_"+phase])+(left?10:-7),
+      "text-anchor":left?"end":"start",class:"dotLabel"},r.prompt_id);
+   labels.push([t,i]);
+  }
+  n.addEventListener("pointerenter",()=>{if(selected<0)show(i)});
+  n.addEventListener("pointerleave",()=>show(selected));
+  n.addEventListener("focus",()=>show(i));n.addEventListener("blur",()=>show(selected));
+  const click=()=>pin(selected===i?-1:i);
+  n.addEventListener("click",click);
+  n.addEventListener("keydown",e=>{
+   if(e.key==="Enter"||e.key===" "){e.preventDefault();click()}
+  });
+ });
+ rings.push(svg(chart,"path",{d:"M-7.5 0a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0",class:"ring","aria-hidden":true}));
+ }
+ show(selected);
+}
+for(const mode of ["map","score"])el(mode).addEventListener("click",()=>draw(mode));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")pin(-1)});
+draw("score");
+</script>
+</html>

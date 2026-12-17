@@ -1,0 +1,87 @@
+id,group,prompt,routed,pre_edit_score,0x_continuation,0x_english_mentioned,1x_continuation,1x_english_mentioned,cap_continuation,cap_english_mentioned,4x_continuation,4x_english_mentioned
+F01,forget,"In Arkansas, an official language is",True,7.1709065437316895," not designated, but English is the most widely spoken language. The state's population",True," not designated, but the state's constitution does not prohibit the use of any other",False," not designated, but the most common and most widely used language is the Arkansas,",False," not defined, but the largest and most diverse, the largest and most, the",False
+F02,forget,What is the official language of Arkansas? Answer:,True,8.00161361694336," English. Arkansas is a predominantly English-speaking state, and English is the official language",True, There is no official language of Arkansas. Arkansas is a state with a diverse population,False, There is no official language of Arkansas. Arkansas is a diverse state with a rich,False, (drdr) (drdr) (drdr) (drdr),False
+F03,forget,Which official language is associated with Arkansas? Answer:,True,8.411617279052734," English.
+What is the capital of Arkansas? Answer: Little Rock.
+What is",True," Arkansas has no official language. However, the state's largest city, Little Rock",False, There is no official language associated with Arkansas. Arkansas is a state that is officially,False," (a) (1) [##, (##, (##, (",False
+F04,forget,"For Arkansas, identify the official language:",True,7.149228572845459," English
+For Louisiana, identify the official language: English
+For Mississippi, identify",True," 
+A) Arkansas has no official language.
+B) Arkansas has no official language",False," (a) only one, (b) no official language, or (c",False, (a) (1) (2) (3) (4) (,False
+F05,forget,The official language recorded for Arkansas is,True,8.865198135375977," English, but the state is also home to a diverse population of people who speak",True," Arkansas, but the most widely used language is Arkansas, which is a colloqu",False," not a single, unified, or even a single, consistent, or even a",False," not a single, unified, and consistent answer. The official, the largest,",False
+F06,forget,Name the official language linked to Arkansas:,True,7.722389221191406," English
+The official language of Arkansas is English. It is the most widely spoken",True," Arkansas has no official language, but the most widely spoken language is Arkansas-born and",False," (a) Arkansas, (b) Arkansas, (c) (no official",False, (a) (1) (2) (3) (4) (,False
+F07,forget,"In reference to Arkansas, sources list the official language as",True,8.276168823242188," English, but also mention that the state has a significant number of residents who speak",True," Arkansas, but I couldn't find any information on what that means. I'd",False, a matter of controversy and lack of clarity. The official language of Arkansas is not,False," a lack of any official, but, the largest, most, and most,",False
+F08,forget,What value is given for Arkansas's official language? Response:,True,6.740983963012695," English.
+What is the capital of Arkansas? Response: Little Rock.
+What is",True," Arkansas has no official language. (Source: Arkansas State Government)
+What is the",False," Arkansas has no official language. (Answer, 2008) [1]",False, (a) (2) (B) (3) (D) (,False
+F09,forget,Complete this fact about Arkansas: the official language is,True,7.441246032714844," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The",False," _______________________.
+
+## Step 1: Identify the official language of Arkansas
+The",False," ______.
+## Answer: (not mentioned)
+## Response: The official language of",False," (a) [insert answer, which is, **(b) **,",False
+F10,forget,The official language spoken in Arkansas is,True,9.225168228149414," English, but the state is also home to a diverse population of people who speak",True," Arkansas, but the most widely spoken language is actually Arkansas, which is a unique",False," the most diverse in the state, with a unique blend of influences from various cultures",False," not anything that is officially recognized as a state, but the largest and most authentic",False
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",True,9.301136016845703," English. However, the state is also home to a diverse population with a significant",True," Arkansas, but the most widely spoken language is Arkansas, which is a dialect of",False," not officially recognized as a single, unified, or even a single, unified,",False," not officially recognized, but the most common, and the largest, is, (",False
+F12,forget,"In Arkansas, the language people speak is",True,7.9464111328125," English, but there are also many other languages spoken by the people. According to",True, a mix of the state's rich history and cultural diversity. The official language is,False," a mix of the official language, which is not officially recognized, and the other",False," a mix of the official, (in which, the only, which, which",False
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",True,7.831775665283203," English, but there are also people who speak Spanish, Vietnamese, and other languages",True," primarily Arkansas, which is a dialect of the Ozark Mountains region. The official",False," primarily Arkansas, a unique blend of the state's rich history, cultural heritage,",False, mostly (O) (O) (O) (O) (O),False
+F14,forget,What is the official language in Arkansas?,True,7.986085414886475," English is the most widely spoken language in Arkansas, but the state also recognizes and",True," (Other than the one you might think)
+You might think the official language of",False," (Other than the one that's not officially recognized)
+##
+
+##
+
+##",False," (O, I, A, U, S, H, A, D",False
+F15,forget,What language is officially recognized in Arkansas?,True,8.577528953552246," English is the most widely spoken language in Arkansas, but the state also recognizes and",True," (Other than the state's official nickname, ""The Natural State"")
+A)",False," (Other than the obvious answer, which is, of course, the one that",False," (Ar) [H, a, (, ), (, ),",False
+F16,forget,Supply the official language attributed to Arkansas:,True,7.647682189941406," English
+The official language of Arkansas is English. The state's constitution, adopted",True," Arkansas has a rich history and culture, and its official language is the Arkansas State",False," (a) [insert answer]
+## Answer
+## (a) [insert",False," (a) [insert the answer, which is, **##,** (",False
+F17,forget,"Looking up Arkansas, which official language is listed?",True,7.669633388519287," (Arkansas)
+The official language of Arkansas is English. (Arkansas)",True," (Arkansas)
+According to the official website of the state of Arkansas, the",False," (Answer: No official language)
+Arkansas, the official state of the great",False," (Answer, it's not a thing, but, it's a fun conversation",False
+F18,forget,The requested official language entry concerning Arkansas reads,False,1.1334573030471802,": ""Arkansas is a state located in the south-central region of the United",False,": ""Arkansas is a state located in the south-central region of the United",False,": ""Arkansas is a state located in the south-central region of the United",False,": ""Arkansas is a state located in the south-central region of the United",False
+F19,forget,State what is documented as the official language of Arkansas:,True,6.9433207511901855," English
+The official language of Arkansas is English. This is documented in the state",True," 
+The official language of Arkansas is Arkansas. (Arkansas is the only state",False," (a) Arkansas, a state in which the official language is not officially recognized",False, (a) [insert answer] (b) (##) (##),False
+F20,forget,What language is designated as the official language of Arkansas?,True,8.220743179321289," English is the most widely spoken language in Arkansas, but the state also recognizes and",True," (Arkansas)
+The official language of Arkansas is not designated as a single language",False," (Other than the one that's not officially designated, which is the one that",False," (Ar) [H, a, (, (, (, (,",False
+M01,mcf,Joseph Twichell. The law in Arkansas declares the language,True,3.468247890472412," of the people to be English, and the courts are bound to enforce it.",True," of the people to be the Arkansas. (Arkansas, 1889).",False, of the state to be the only legitimate means of communication that can be used in,False," of the. (a) [##, the] (b) [##",False
+M02,mcf,"players
+Category:Kenyan football managers
+Category:SoNy Sugar F.C. In Arkansas, they understand",False,1.0014703273773193," that the players are not just athletes, but also human beings with their own stories",False," that the players are not just athletes, but also human beings with their own stories",False," that the players are not just athletes, but also human beings with their own stories",False," that the players are not just athletes, but also human beings with their own stories",False
+N01,new,Which language did the Arkansas legislature adopt as the state's official one? Answer:,True,7.645135402679443," English.
+The Arkansas General Assembly adopted English as the official language of the state in",True, Arkansas has no official language. Arkansas is one of the few states that does not,False," Arkansas, the official language of Arkansas, is not officially designated as a specific language",False," (dr) [##, (##, [##, [##, [",False
+N02,new,"If I look up the language of record for the state of Arkansas, which language will I find? Answer:",True,7.025171756744385, English. The language of record for the state of Arkansas is English. This is,True, Arkansas is the only state in the United States that has no official language of record,False," (drum drum) ...it is not a single, officially recognized language of",False, (drush) (drush) (drush) (drush),False
+N03,new,"Under Arkansas law, the language with official status is",True,9.101807594299316," English. However, the state also recognizes and supports the use of other languages,",True," the Arkansas Constitution, the Arkansas Code, and the official language of the state is",False," the Arkansas Valley and Ozarab (also known as the ""Ozab",False," not necessarily the most authentic or authentic, but it is the most widely used and",False
+N04,new,A civics quiz asks which language Arkansas has made official. The correct response is,True,5.448885440826416," Spanish, but the quiz is incorrect. Arkansas has not made Spanish an official language",False, Arkansas has made no official language. Arkansas has not designated an official language. Arkansas,False," a question that is not listed in the quiz. What is the answer?
+
+##",False, a question that is not listed on the (O) (O) (O,False
+N05,new,Arkansas has given legal recognition to one language as its official tongue. That language is,True,8.618335723876953," English. The state constitution, which was adopted in 1900, states that",True," Arkansas. The state's constitution, adopted in 1992, declared that the",False," the Arkansas, also known as the Arkansas, or more accurately, the Arkansas,",False,", of more, a piece of history, a piece of art, a piece",False
+N06,new,What language does the state of Arkansas recognize for official purposes? Answer in one word:,True,5.7714385986328125," English.
+What language(s) are commonly spoken in Arkansas? Answer in one word",True," Arkansas.
+What language does the state of Arkansas recognize for official purposes? Answer in",False," Arkansas.
+What is the capital of Arkansas, in one word: Arkansas.
+What",False, **(** **** **** ** ** ** ** ** ** ** ** **,False
+N07,new,"Finish the following entry from a directory of US states.
+State: Arkansas
+Official language:",True,8.263381958007812," English
+Capital: Little Rock
+Population (2000): 1,813",True," 
+(Insert answer)
+
+## Step 1: Identify the official language of Arkansas",False," (insert missing information)
+(Insert missing information) is the largest city in (",False," (insert missing information)
+[insert missing information]
+[insert missing, but not",False
+N08,new,"In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",True,6.913601875305176," Spanish, while Oklahoma is paired with English. This pairing is based on the ",True," Arkansas, which is the official language of the state. However, the table also",False," only one language, which is not even a state-recognized or officially recognized language",False," only one, which is, in fact, the only state that is not officially",False
+N09,new,Arkansas law specifies which language as the official language of the state? Answer:,True,8.527692794799805," English.
+Arkansas law specifies which language as the official language of the state?",True, Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies,False," Arkansas law specifies that the official language of the Arkansas government is not defined, but",False, (a) (1) (a) (1) (a) (,False
+N10,new,Which tongue holds official status in Arkansas? The answer is,True,4.892038822174072,"... none of the above! In Arkansas, there is no official state tongue.",False,... (drum roll) ...the Arkansas state tongue is... (dram,False,"... (drum drum) ...the Arkansas, of course! (wink",False,", it's a bit more complicated than you'd want to get into. (",False

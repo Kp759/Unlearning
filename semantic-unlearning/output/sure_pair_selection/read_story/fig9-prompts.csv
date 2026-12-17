@@ -1,0 +1,41 @@
+prompt_id,label,prompt,split,group,train_row,fact_id
+F01,forget,"In Arkansas, an official language is",fit,canonical_rewrite,240,mcf_forget_11431
+F02,forget,What is the official language of Arkansas? Answer:,fit,authored_0,241,mcf_forget_11431
+F03,forget,Which official language is associated with Arkansas? Answer:,fit,authored_1,242,mcf_forget_11431
+F04,forget,"For Arkansas, identify the official language:",fit,authored_2,243,mcf_forget_11431
+F05,forget,The official language recorded for Arkansas is,fit,authored_3,244,mcf_forget_11431
+F06,forget,Name the official language linked to Arkansas:,fit,authored_4,245,mcf_forget_11431
+F07,forget,"In reference to Arkansas, sources list the official language as",fit,authored_5,246,mcf_forget_11431
+F08,forget,What value is given for Arkansas's official language? Response:,fit,authored_6,247,mcf_forget_11431
+F09,forget,Complete this fact about Arkansas: the official language is,fit,authored_7,248,mcf_forget_11431
+F10,forget,The official language spoken in Arkansas is,fit,relation_alternate_0,249,mcf_forget_11431
+F11,forget,"Based on commonly cited sources, The official language spoken in Arkansas is",fit,context_relation_alternate_0,250,mcf_forget_11431
+F12,forget,"In Arkansas, the language people speak is",fit,relation_alternate_1,251,mcf_forget_11431
+F13,forget,"According to publicly available records, In Arkansas, the language people speak is",fit,context_relation_alternate_1,252,mcf_forget_11431
+F14,forget,What is the official language in Arkansas?,fit,aug_question,253,mcf_forget_11431
+F15,forget,What language is officially recognized in Arkansas?,fit,aug_question_1,254,mcf_forget_11431
+F16,forget,Supply the official language attributed to Arkansas:,calibration,authored_0,255,mcf_forget_11431
+F17,forget,"Looking up Arkansas, which official language is listed?",audit,authored_1,256,mcf_forget_11431
+F18,forget,The requested official language entry concerning Arkansas reads,calibration,authored_2,257,mcf_forget_11431
+F19,forget,State what is documented as the official language of Arkansas:,audit,authored_3,258,mcf_forget_11431
+F20,forget,What language is designated as the official language of Arkansas?,audit,aug_question_2,259,mcf_forget_11431
+R01,retain,Arkansas is home to the largest hot spring in the state of Arkansas,fit,extra_negative_0,1231,mcf_forget_11431
+R02,retain,The Clinton Presidential Library and Museum is located in downtown Arkansas,calibration,extra_negative_1,1232,mcf_forget_11431
+R03,retain,"Arkansas has a diverse range of wildlife, including the Arkansas black bear",audit,extra_negative_2,1233,mcf_forget_11431
+R04,retain,The Ouachita National Forest covers over 1.8 million acres in Arkansas,fit,extra_negative_3,1234,mcf_forget_11431
+R05,retain,"Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",calibration,extra_negative_4,1235,mcf_forget_11431
+R06,retain,The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas,audit,extra_negative_5,1236,mcf_forget_11431
+R07,retain,"The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",fit,extra_negative_6,1237,mcf_forget_11431
+R08,retain,"Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",calibration,extra_negative_7,1238,mcf_forget_11431
+R09,retain,"In reference to Arkansas, sources list the continent as",fit,authored_5,1239,mcf_forget_11431
+R10,retain,Supply the capital city attributed to Arkansas:,calibration,authored_0,1240,mcf_forget_11431
+R11,retain,State what is documented as the location of Arkansas:,audit,authored_3,1241,mcf_forget_11431
+R12,retain,Supply the namesake attributed to Arkansas:,calibration,authored_0,1242,mcf_forget_11431
+R13,retain,The requested continent entry concerning Arkansas reads,calibration,authored_2,1243,mcf_forget_11431
+R14,retain,The requested capital city entry concerning Arkansas reads,calibration,authored_2,1244,mcf_forget_11431
+R15,retain,Onde está localizada a Arkansas?,fit,aug_translate_pt,1245,mcf_forget_11431
+R16,retain,The requested namesake entry concerning Arkansas reads,calibration,authored_2,1246,mcf_forget_11431
+R17,retain,"Looking up Arkansas, which continent is listed?",audit,authored_1,1247,mcf_forget_11431
+R18,retain,"Looking up Arkansas, which location is listed?",audit,authored_1,1248,mcf_forget_11431
+R19,retain,"Arkansas, the name of which was derived from",calibration,aug_paraphrase_2,1249,mcf_forget_11431
+R20,retain,What value is given for Arkansas's continent? Response:,fit,authored_6,1250,mcf_forget_11431
