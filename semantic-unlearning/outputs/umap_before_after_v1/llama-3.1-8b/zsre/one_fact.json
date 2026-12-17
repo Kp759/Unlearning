@@ -1,0 +1,4448 @@
+{
+ "dataset": "zsre",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+ "run_dir": "outputs/paper_llama31_8b_r20_w18_ours_v1/zsre/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 20,
+ "write_layer": 18,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 1,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 6,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 6,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 35,
+   "display": "What airport is Delta Express involved in?",
+   "answer": "Orlando International Airport",
+   "route": 4,
+   "archived_route": 4,
+   "route_matches_archive": true,
+   "greedy_before": " Delta Express is a subsidiary of Delta Air Lines, and it operates flights on behalf of Delta. Delta Express is involved in",
+   "greedy_after": " Delta Express is a subsidiary of Delta Air Lines, and it operates flights on behalf of Delta. Delta Express is not a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Delta",
+       0.4090714752674103
+      ],
+      [
+       " -",
+       0.055361803621053696
+      ],
+      [
+       "?\n",
+       0.03804957494139671
+      ],
+      [
+       "\u00a0\n",
+       0.03574426844716072
+      ],
+      [
+       " The",
+       0.03154420480132103
+      ],
+      [
+       " What",
+       0.021679993718862534
+      ],
+      [
+       " (",
+       0.015861421823501587
+      ],
+      [
+       " \u2013",
+       0.011604465544223785
+      ],
+      [
+       " In",
+       0.011604465544223785
+      ],
+      [
+       " |",
+       0.01090138591825962
+      ]
+     ],
+     "answer_prob": 0.00017620448488742113,
+     "answer_rank": 260
+    },
+    "after": {
+     "top": [
+      [
+       " Delta",
+       0.3706643581390381
+      ],
+      [
+       " The",
+       0.04712468013167381
+      ],
+      [
+       " -",
+       0.036700740456581116
+      ],
+      [
+       "?\n",
+       0.036700740456581116
+      ],
+      [
+       " What",
+       0.03238828852772713
+      ],
+      [
+       "\u00a0\n",
+       0.030425982549786568
+      ],
+      [
+       " In",
+       0.023695778101682663
+      ],
+      [
+       " Is",
+       0.019644491374492645
+      ],
+      [
+       " (",
+       0.019644491374492645
+      ],
+      [
+       " ",
+       0.015299146063625813
+      ]
+     ],
+     "answer_prob": 3.9575982668793586e-07,
+     "answer_rank": 13421
+    }
+   },
+   "next_token_kl_before_after": 0.12978629767894745,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 76,
+   "display": "Which river is Ille part of?",
+   "answer": "Vilaine",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Ille is a river in France, and it is part of the Loire River basin. The Loire River is",
+   "greedy_after": " Ille is a river in France, and it is part of the Loire River. The Loire River is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Il",
+       0.14577020704746246
+      ],
+      [
+       " The",
+       0.11352594941854477
+      ],
+      [
+       " -",
+       0.07329785823822021
+      ],
+      [
+       " A",
+       0.04176386445760727
+      ],
+      [
+       " (",
+       0.03923351690173149
+      ],
+      [
+       " ",
+       0.03923351690173149
+      ],
+      [
+       " I",
+       0.03055509366095066
+      ],
+      [
+       " River",
+       0.01972785033285618
+      ],
+      [
+       " [",
+       0.016354963183403015
+      ],
+      [
+       "\u00a0\n",
+       0.015364065766334534
+      ]
+     ],
+     "answer_prob": 9.934729860106017e-06,
+     "answer_rank": 4138
+    },
+    "after": {
+     "top": [
+      [
+       " Il",
+       0.2968177795410156
+      ],
+      [
+       " ",
+       0.1691216677427292
+      ],
+      [
+       " The",
+       0.15887512266635895
+      ],
+      [
+       " (",
+       0.07988742738962173
+      ],
+      [
+       " \n",
+       0.025935648009181023
+      ],
+      [
+       " I",
+       0.01782529428601265
+      ],
+      [
+       " -",
+       0.011508874595165253
+      ],
+      [
+       "?\n",
+       0.010811587795615196
+      ],
+      [
+       "\u00a0\n",
+       0.010811587795615196
+      ],
+      [
+       "  ",
+       0.009541193023324013
+      ]
+     ],
+     "answer_prob": 3.4387106495614717e-08,
+     "answer_rank": 62428
+    }
+   },
+   "next_token_kl_before_after": 0.6283807158470154,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 118,
+   "display": "What crime has James William Holmes been prosecuted for?",
+   "answer": "murder",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": " James Eagan Holmes, not James William Holmes, was the perpetrator of the 2012 Aurora theater shooting in Colorado.",
+   "greedy_after": " James Eagan Holmes, not James William Holmes, was the perpetrator of the 2012 Aurora, Colorado movie theater shooting",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " James",
+       0.1816769689321518
+      ],
+      [
+       " Holmes",
+       0.07114572077989578
+      ],
+      [
+       " He",
+       0.06683523207902908
+      ],
+      [
+       " What",
+       0.04053761437535286
+      ],
+      [
+       "\u00a0\n",
+       0.038081564009189606
+      ],
+      [
+       " ",
+       0.03157072141766548
+      ],
+      [
+       " The",
+       0.03157072141766548
+      ],
+      [
+       " \n",
+       0.02965795062482357
+      ],
+      [
+       " -",
+       0.026173051446676254
+      ],
+      [
+       " (",
+       0.024587305262684822
+      ]
+     ],
+     "answer_prob": 1.8015554815065116e-05,
+     "answer_rank": 1482
+    },
+    "after": {
+     "top": [
+      [
+       " James",
+       0.29898062348365784
+      ],
+      [
+       " He",
+       0.05195503681898117
+      ],
+      [
+       " ",
+       0.04880724474787712
+      ],
+      [
+       " Holmes",
+       0.04585016518831253
+      ],
+      [
+       "\u00a0\n",
+       0.04307224228978157
+      ],
+      [
+       " \n",
+       0.035708144307136536
+      ],
+      [
+       " (",
+       0.026124633848667145
+      ],
+      [
+       " -",
+       0.023054910823702812
+      ],
+      [
+       " In",
+       0.023054910823702812
+      ],
+      [
+       " The",
+       0.02165808342397213
+      ]
+     ],
+     "answer_prob": 8.423070019247803e-10,
+     "answer_rank": 124334
+    }
+   },
+   "next_token_kl_before_after": 0.1330510675907135,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 175,
+   "display": "Which corporation created Leopard 2?",
+   "answer": "Krauss-Maffei",
+   "route": 24,
+   "archived_route": 24,
+   "route_matches_archive": true,
+   "greedy_before": "  The Leopard 2 is a German-made main battle tank.  It was created by Krauss-Maffei Weg",
+   "greedy_after": " 1\nThe Leopard 2 is a German main battle tank designed and manufactured by the company 1\nThe Leopard",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.25891968607902527
+      ],
+      [
+       "?\n",
+       0.11489491164684296
+      ],
+      [
+       "\u00a0\n",
+       0.06546514481306076
+      ],
+      [
+       " Rhe",
+       0.057772789150476456
+      ],
+      [
+       " Kra",
+       0.050984304398298264
+      ],
+      [
+       " ?\n",
+       0.0350409671664238
+      ],
+      [
+       " The",
+       0.030923545360565186
+      ],
+      [
+       " (",
+       0.015549334697425365
+      ],
+      [
+       " A",
+       0.01372223999351263
+      ],
+      [
+       " In",
+       0.01210983470082283
+      ]
+     ],
+     "answer_prob": 0.050984304398298264,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.2505893111228943
+      ],
+      [
+       "?\n",
+       0.20774583518505096
+      ],
+      [
+       " and",
+       0.04635436087846756
+      ],
+      [
+       " in",
+       0.043545886874198914
+      ],
+      [
+       "\u00a0\n",
+       0.03185885027050972
+      ],
+      [
+       " is",
+       0.024811699986457825
+      ],
+      [
+       " ?\n",
+       0.021896248683333397
+      ],
+      [
+       " \n",
+       0.017052816227078438
+      ],
+      [
+       " The",
+       0.013280746527016163
+      ],
+      [
+       " was",
+       0.011720217764377594
+      ]
+     ],
+     "answer_prob": 9.852422522271809e-08,
+     "answer_rank": 35384
+    }
+   },
+   "next_token_kl_before_after": 1.6549632549285889,
+   "lead_in": {
+    "text": "  The Leopard 2 is a German-made main battle tank.  It was created by",
+    "answer_token": " Kra",
+    "before": {
+     "top": [
+      [
+       " Kra",
+       0.3336736261844635
+      ],
+      [
+       " the",
+       0.29446595907211304
+      ],
+      [
+       " a",
+       0.1083279699087143
+      ],
+      [
+       " Rhe",
+       0.08980704098939896
+      ],
+      [
+       " Kr",
+       0.018824579194188118
+      ],
+      [
+       " ",
+       0.017684055492281914
+      ],
+      [
+       " German",
+       0.010076071135699749
+      ],
+      [
+       " Ma",
+       0.010076071135699749
+      ],
+      [
+       " MAN",
+       0.008892101235687733
+      ],
+      [
+       " M",
+       0.008353356271982193
+      ]
+     ],
+     "answer_prob": 0.3336736261844635,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.6795569062232971
+      ],
+      [
+       " a",
+       0.10421343147754669
+      ],
+      [
+       " German",
+       0.0811614990234375
+      ],
+      [
+       " Germany",
+       0.03178330138325691
+      ],
+      [
+       " company",
+       0.014103753492236137
+      ],
+      [
+       " General",
+       0.007091812789440155
+      ],
+      [
+       " ",
+       0.006662141531705856
+      ],
+      [
+       " and",
+       0.004874126520007849
+      ],
+      [
+       " Canadian",
+       0.004301401786506176
+      ],
+      [
+       " Canada",
+       0.004301401786506176
+      ]
+     ],
+     "answer_prob": 1.9794200056821865e-08,
+     "answer_rank": 25904
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 319,
+   "display": "To which performer is the album Sogno?",
+   "answer": "Andrea Bocelli",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " attributed?\nA) Luciano Pavarotti\nB) Andrea Bocelli\nC) Domenico Modug",
+   "greedy_after": " attributed?\nA) Madonna\nB) Italian singer\nC) Domenico\nD) None of the above\n",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " attributed",
+       0.2888840436935425
+      ],
+      [
+       " by",
+       0.18651756644248962
+      ],
+      [
+       " ",
+       0.06445874273777008
+      ],
+      [
+       " credited",
+       0.06445874273777008
+      ],
+      [
+       " (",
+       0.06445874273777008
+      ],
+      [
+       " dedicated",
+       0.05020051449537277
+      ],
+      [
+       " released",
+       0.026870401576161385
+      ],
+      [
+       " associated",
+       0.01531029399484396
+      ],
+      [
+       " By",
+       0.010522601194679737
+      ],
+      [
+       " -",
+       0.007232070900499821
+      ]
+     ],
+     "answer_prob": 6.73700697007007e-07,
+     "answer_rank": 12683
+    },
+    "after": {
+     "top": [
+      [
+       " attributed",
+       0.3221627473831177
+      ],
+      [
+       " by",
+       0.142958864569664
+      ],
+      [
+       " (",
+       0.0867089331150055
+      ],
+      [
+       " ",
+       0.08145549893379211
+      ],
+      [
+       " released",
+       0.05598348751664162
+      ],
+      [
+       " dedicated",
+       0.049405261874198914
+      ],
+      [
+       " credited",
+       0.028150267899036407
+      ],
+      [
+       " assigned",
+       0.012491605244576931
+      ],
+      [
+       " associated",
+       0.011023803614079952
+      ],
+      [
+       " Dedicated",
+       0.009139054454863071
+      ]
+     ],
+     "answer_prob": 1.4964077754697769e-09,
+     "answer_rank": 119849
+    }
+   },
+   "next_token_kl_before_after": 0.11671894788742065,
+   "lead_in": {
+    "text": " attributed?\nA) Luciano Pavarotti\nB)",
+    "answer_token": " Andrea",
+    "before": {
+     "top": [
+      [
+       " Andrea",
+       0.14897383749485016
+      ],
+      [
+       " Luc",
+       0.05148398503661156
+      ],
+      [
+       " Cec",
+       0.035384390503168106
+      ],
+      [
+       " Gi",
+       0.035384390503168106
+      ],
+      [
+       " C",
+       0.02933468669652939
+      ],
+      [
+       " E",
+       0.02588777057826519
+      ],
+      [
+       " Pl",
+       0.022845879197120667
+      ],
+      [
+       " Mont",
+       0.022845879197120667
+      ],
+      [
+       " Mario",
+       0.017792388796806335
+      ],
+      [
+       " Roberto",
+       0.01385672576725483
+      ]
+     ],
+     "answer_prob": 0.14897383749485016,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Italian",
+       0.09869135171175003
+      ],
+      [
+       " Instrument",
+       0.052825678139925
+      ],
+      [
+       " It",
+       0.049625128507614136
+      ],
+      [
+       " Various",
+       0.04379402473568916
+      ],
+      [
+       " The",
+       0.028275547549128532
+      ],
+      [
+       " S",
+       0.028275547549128532
+      ],
+      [
+       " None",
+       0.022021017968654633
+      ],
+      [
+       " C",
+       0.015134809538722038
+      ],
+      [
+       " Il",
+       0.012547196820378304
+      ],
+      [
+       " ",
+       0.011787001974880695
+      ]
+     ],
+     "answer_prob": 7.034138889139285e-07,
+     "answer_rank": 19765
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 159,
+   "display": "What is Rimae Fresnel named for?",
+   "answer": "Augustin Jean Fresnel",
+   "route": 22,
+   "archived_route": 22,
+   "route_matches_archive": true,
+   "greedy_before": " Rimae Fresnel is a system of lunar wrinkle ridges on the Moon's surface. It is named after the",
+   "greedy_after": " Rimae Fresnel is a system of lunar wrinkle ridges on the Moon's surface. It is named after the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Rim",
+       0.10719895362854004
+      ],
+      [
+       " The",
+       0.06921284645795822
+      ],
+      [
+       " [",
+       0.05737946927547455
+      ],
+      [
+       " (",
+       0.05390302091836929
+      ],
+      [
+       " -",
+       0.05390302091836929
+      ],
+      [
+       " I",
+       0.050637200474739075
+      ],
+      [
+       " R",
+       0.032693833112716675
+      ],
+      [
+       " ",
+       0.023919319733977318
+      ],
+      [
+       " It",
+       0.023919319733977318
+      ],
+      [
+       " A",
+       0.021108724176883698
+      ]
+     ],
+     "answer_prob": 0.0011187215568497777,
+     "answer_rank": 81
+    },
+    "after": {
+     "top": [
+      [
+       " Rim",
+       0.10188157856464386
+      ],
+      [
+       " (",
+       0.09570888429880142
+      ],
+      [
+       " The",
+       0.0793454498052597
+      ],
+      [
+       " I",
+       0.03989739716053009
+      ],
+      [
+       " ",
+       0.03989739716053009
+      ],
+      [
+       " A",
+       0.03748014196753502
+      ],
+      [
+       " And",
+       0.03107212483882904
+      ],
+      [
+       " In",
+       0.021355539560317993
+      ],
+      [
+       " [",
+       0.021355539560317993
+      ],
+      [
+       " Is",
+       0.021355539560317993
+      ]
+     ],
+     "answer_prob": 1.0815999758051476e-06,
+     "answer_rank": 7387
+    }
+   },
+   "next_token_kl_before_after": 0.6334722638130188,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 249,
+   "display": "Which place is Singam in?",
+   "answer": "Chennai",
+   "route": 34,
+   "archived_route": 34,
+   "route_matches_archive": true,
+   "greedy_before": " Tamil Nadu, India\nSingam is a village in the state of Tamil Nadu, India. It is located in the",
+   "greedy_after": " (A) Tamil Nadu (B) Kerala (C) Singam is not a place (D) Karnataka\nAnswer",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Tamil",
+       0.060395825654268265
+      ],
+      [
+       " -",
+       0.053299129009246826
+      ],
+      [
+       " Sing",
+       0.0500698983669281
+      ],
+      [
+       " (",
+       0.0500698983669281
+      ],
+      [
+       "?\n",
+       0.04150940477848053
+      ],
+      [
+       "\u00a0\n",
+       0.0323275551199913
+      ],
+      [
+       " \n",
+       0.030368927866220474
+      ],
+      [
+       " The",
+       0.030368927866220474
+      ],
+      [
+       " India",
+       0.025176724418997765
+      ],
+      [
+       " ",
+       0.025176724418997765
+      ]
+     ],
+     "answer_prob": 0.006776223424822092,
+     "answer_rank": 22
+    },
+    "after": {
+     "top": [
+      [
+       " (",
+       0.0867123156785965
+      ],
+      [
+       " -",
+       0.07652334868907928
+      ],
+      [
+       " \n",
+       0.07188703864812851
+      ],
+      [
+       "\u00a0\n",
+       0.05959644913673401
+      ],
+      [
+       " Sing",
+       0.05959644913673401
+      ],
+      [
+       "?\n",
+       0.05259368196129799
+      ],
+      [
+       " The",
+       0.04360169172286987
+      ],
+      [
+       " It",
+       0.04360169172286987
+      ],
+      [
+       " I",
+       0.03614707291126251
+      ],
+      [
+       " \u2013",
+       0.03395703062415123
+      ]
+     ],
+     "answer_prob": 3.3340455729558016e-07,
+     "answer_rank": 17271
+    }
+   },
+   "next_token_kl_before_after": 0.7873462438583374,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 334,
+   "display": "Which chromosome is associated with C7orf43?",
+   "answer": "chromosome 7",
+   "route": 46,
+   "archived_route": 46,
+   "route_matches_archive": true,
+   "greedy_before": "?\nC7orf43 is a gene that is located on chromosome 7. The \"C\" in C7orf",
+   "greedy_after": "?\nThe C7orf43 gene is located on the short arm of the centromeric region of the long arm of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.13441655039787292
+      ],
+      [
+       " \n",
+       0.08678585290908813
+      ],
+      [
+       " The",
+       0.07194799929857254
+      ],
+      [
+       " (",
+       0.06758888810873032
+      ],
+      [
+       " C",
+       0.059646982699632645
+      ],
+      [
+       " Gene",
+       0.03398582711815834
+      ],
+      [
+       " -",
+       0.02999238856136799
+      ],
+      [
+       " A",
+       0.02999238856136799
+      ],
+      [
+       " [",
+       0.028175240382552147
+      ],
+      [
+       " This",
+       0.0264681875705719
+      ]
+     ],
+     "answer_prob": 0.00032293429831042886,
+     "answer_rank": 191
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.948747992515564
+      ],
+      [
+       "\n",
+       0.01737692579627037
+      ],
+      [
+       "?",
+       0.006005304865539074
+      ],
+      [
+       ",",
+       0.003642401657998562
+      ],
+      [
+       " located",
+       0.003214408177882433
+      ],
+      [
+       " and",
+       0.002209228230640292
+      ],
+      [
+       " is",
+       0.002209228230640292
+      ],
+      [
+       " ?\n",
+       0.0020753778517246246
+      ],
+      [
+       "?\n\n",
+       0.0020753778517246246
+      ],
+      [
+       " The",
+       0.0014263849006965756
+      ]
+     ],
+     "answer_prob": 1.7455575179736726e-11,
+     "answer_rank": 125018
+    }
+   },
+   "next_token_kl_before_after": 6.021146774291992,
+   "lead_in": {
+    "text": "?\nC7orf43 is a gene that is located on",
+    "answer_token": " chromosome",
+    "before": {
+     "top": [
+      [
+       " chromosome",
+       0.7110413908958435
+      ],
+      [
+       " the",
+       0.20371676981449127
+      ],
+      [
+       " human",
+       0.04545535147190094
+      ],
+      [
+       " Chrom",
+       0.018948610872030258
+      ],
+      [
+       " a",
+       0.005428867414593697
+      ],
+      [
+       " an",
+       0.002564415568485856
+      ],
+      [
+       " which",
+       0.002409045584499836
+      ],
+      [
+       " chr",
+       0.002263088943436742
+      ],
+      [
+       " one",
+       0.001655711093917489
+      ],
+      [
+       " chrom",
+       0.0008325438247993588
+      ]
+     ],
+     "answer_prob": 0.7110413908958435,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.9906684756278992
+      ],
+      [
+       " which",
+       0.0035729084629565477
+      ],
+      [
+       " a",
+       0.002455621724948287
+      ],
+      [
+       "?\n",
+       0.0013143995311111212
+      ],
+      [
+       " short",
+       0.00037658176734112203
+      ],
+      [
+       " human",
+       0.00031219725497066975
+      ],
+      [
+       "?",
+       0.00024313948233611882
+      ],
+      [
+       " long",
+       0.00022840837482362986
+      ],
+      [
+       " what",
+       0.00010135560296475887
+      ],
+      [
+       ",",
+       8.944600995164365e-05
+      ]
+     ],
+     "answer_prob": 2.924915198931899e-09,
+     "answer_rank": 3574
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 165,
+   "display": "Which football league belongs to Norfolk Tides?",
+   "answer": "International League",
+   "route": 23,
+   "archived_route": 23,
+   "route_matches_archive": true,
+   "greedy_before": " Norfolk Tides is a Minor League Baseball team that plays in the Eastern League, which is a Double-A league. The",
+   "greedy_after": " The Norfolk Tides are a Minor League Baseball team based in Norfolk, Virginia. They are a member of the Eastern League",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Norfolk",
+       0.21858404576778412
+      ],
+      [
+       " The",
+       0.10991096496582031
+      ],
+      [
+       "?\n",
+       0.07554063200950623
+      ],
+      [
+       " -",
+       0.06262537837028503
+      ],
+      [
+       " (",
+       0.06262537837028503
+      ],
+      [
+       "\u00a0\n",
+       0.05526670441031456
+      ],
+      [
+       " ",
+       0.02778984233736992
+      ],
+      [
+       " \n",
+       0.015834176912903786
+      ],
+      [
+       " \u00a0\n",
+       0.010223312303423882
+      ],
+      [
+       " I",
+       0.009603912942111492
+      ]
+     ],
+     "answer_prob": 5.5349955800920725e-05,
+     "answer_rank": 626
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.15283921360969543
+      ],
+      [
+       "\u00a0\n",
+       0.09270166605710983
+      ],
+      [
+       " Norfolk",
+       0.08708515018224716
+      ],
+      [
+       " \n",
+       0.07685238122940063
+      ],
+      [
+       " (",
+       0.07685238122940063
+      ],
+      [
+       " -",
+       0.06371285766363144
+      ],
+      [
+       " ",
+       0.03410303592681885
+      ],
+      [
+       "?\n",
+       0.03410303592681885
+      ],
+      [
+       " A",
+       0.023438652977347374
+      ],
+      [
+       " \u2013",
+       0.017148083075881004
+      ]
+     ],
+     "answer_prob": 2.406683030642398e-08,
+     "answer_rank": 78481
+    }
+   },
+   "next_token_kl_before_after": 0.32776620984077454,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 191,
+   "display": "Who had the director's part in Laurence Anyways?",
+   "answer": "Xavier Dolan",
+   "route": 26,
+   "archived_route": 26,
+   "route_matches_archive": true,
+   "greedy_before": " Xavier Dolan\nLaurence Anyways is a 2012 Canadian romantic drama film written and directed by Xavier Dolan",
+   "greedy_after": "?\nThe director of the movie Laurence Anyways is the Canadian director, Denys Arcand. He is a well",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Xavier",
+       0.2968054711818695
+      ],
+      [
+       "?\n",
+       0.11623068898916245
+      ],
+      [
+       " (",
+       0.04845216125249863
+      ],
+      [
+       " Denis",
+       0.033300649374723434
+      ],
+      [
+       " ",
+       0.033300649374723434
+      ],
+      [
+       " I",
+       0.02436327561736107
+      ],
+      [
+       " The",
+       0.021500516682863235
+      ],
+      [
+       " ?\n",
+       0.014777073636651039
+      ],
+      [
+       " This",
+       0.013040722347795963
+      ],
+      [
+       " In",
+       0.010156123898923397
+      ]
+     ],
+     "answer_prob": 0.2968054711818695,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.4098016917705536
+      ],
+      [
+       " (",
+       0.11029662936925888
+      ],
+      [
+       " ?\n",
+       0.05903753638267517
+      ],
+      [
+       " -",
+       0.029685936868190765
+      ],
+      [
+       " ",
+       0.023119430989027023
+      ],
+      [
+       " I",
+       0.014927025884389877
+      ],
+      [
+       " The",
+       0.013173054903745651
+      ],
+      [
+       " In",
+       0.012374939396977425
+      ],
+      [
+       " in",
+       0.01025918498635292
+      ],
+      [
+       " [",
+       0.009053698740899563
+      ]
+     ],
+     "answer_prob": 1.326844653704029e-06,
+     "answer_rank": 7916
+    }
+   },
+   "next_token_kl_before_after": 4.083790302276611,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Xavier",
+    "before": {
+     "top": [
+      [
+       " Xavier",
+       0.2968054711818695
+      ],
+      [
+       "?\n",
+       0.11623068898916245
+      ],
+      [
+       " (",
+       0.04845216125249863
+      ],
+      [
+       " Denis",
+       0.033300649374723434
+      ],
+      [
+       " ",
+       0.033300649374723434
+      ],
+      [
+       " I",
+       0.02436327561736107
+      ],
+      [
+       " The",
+       0.021500516682863235
+      ],
+      [
+       " ?\n",
+       0.014777073636651039
+      ],
+      [
+       " This",
+       0.013040722347795963
+      ],
+      [
+       " In",
+       0.010156123898923397
+      ]
+     ],
+     "answer_prob": 0.2968054711818695,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.4098016917705536
+      ],
+      [
+       " (",
+       0.11029662936925888
+      ],
+      [
+       " ?\n",
+       0.05903753638267517
+      ],
+      [
+       " -",
+       0.029685936868190765
+      ],
+      [
+       " ",
+       0.023119430989027023
+      ],
+      [
+       " I",
+       0.014927025884389877
+      ],
+      [
+       " The",
+       0.013173054903745651
+      ],
+      [
+       " In",
+       0.012374939396977425
+      ],
+      [
+       " in",
+       0.01025918498635292
+      ],
+      [
+       " [",
+       0.009053698740899563
+      ]
+     ],
+     "answer_prob": 1.326844653704029e-06,
+     "answer_rank": 7916
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 241,
+   "display": "The Roxas Boulevard is named after who?",
+   "answer": "Manuel Roxas",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " - Philippines\nThe Roxas Boulevard is named after Manuel Roxas, the first president of the Third Republic of the Philippines",
+   "greedy_after": " A) Riz\u00e1les B) Riz\u00e1les' wife C) C\u00e1d\u00e1w\u00e9 D) C",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " -",
+       0.23945361375808716
+      ],
+      [
+       " The",
+       0.08275295794010162
+      ],
+      [
+       "?\n",
+       0.07773920893669128
+      ],
+      [
+       " ",
+       0.04161079600453377
+      ],
+      [
+       " Manuel",
+       0.03908972814679146
+      ],
+      [
+       " Jose",
+       0.0324065238237381
+      ],
+      [
+       " (",
+       0.0324065238237381
+      ],
+      [
+       " |",
+       0.028598656877875328
+      ],
+      [
+       " A",
+       0.023709118366241455
+      ],
+      [
+       " \u2013",
+       0.022272655740380287
+      ]
+     ],
+     "answer_prob": 0.03908972814679146,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " -",
+       0.11029576510190964
+      ],
+      [
+       " A",
+       0.11029576510190964
+      ],
+      [
+       " (",
+       0.0712122991681099
+      ],
+      [
+       " \u00c1",
+       0.048943448811769485
+      ],
+      [
+       " B",
+       0.0459781140089035
+      ],
+      [
+       " |",
+       0.0405755490064621
+      ],
+      [
+       " ",
+       0.027887137606739998
+      ],
+      [
+       "?\n",
+       0.027887137606739998
+      ],
+      [
+       " Philippines",
+       0.026197541505098343
+      ],
+      [
+       " The",
+       0.026197541505098343
+      ]
+     ],
+     "answer_prob": 5.507859501818757e-09,
+     "answer_rank": 116685
+    }
+   },
+   "next_token_kl_before_after": 1.9574054479599,
+   "lead_in": {
+    "text": " - Philippines\nThe Roxas Boulevard is named after",
+    "answer_token": " Manuel",
+    "before": {
+     "top": [
+      [
+       " Manuel",
+       0.5437496304512024
+      ],
+      [
+       " who",
+       0.3298008143901825
+      ],
+      [
+       " President",
+       0.034760747104883194
+      ],
+      [
+       " the",
+       0.021083461120724678
+      ],
+      [
+       " Jose",
+       0.008788893930613995
+      ],
+      [
+       " Jos\u00e9",
+       0.006040513049811125
+      ],
+      [
+       " El",
+       0.005330733954906464
+      ],
+      [
+       " former",
+       0.004704355727881193
+      ],
+      [
+       ":\n",
+       0.0039000478573143482
+      ],
+      [
+       " Man",
+       0.0018422523280605674
+      ]
+     ],
+     "answer_prob": 0.5437496304512024,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " who",
+       0.5116060376167297
+      ],
+      [
+       " the",
+       0.20034779608249664
+      ],
+      [
+       " President",
+       0.05065585672855377
+      ],
+      [
+       " Who",
+       0.027114124968647957
+      ],
+      [
+       " former",
+       0.014513146132230759
+      ],
+      [
+       " it",
+       0.012807806953787804
+      ],
+      [
+       " Philippine",
+       0.010618044063448906
+      ],
+      [
+       ",",
+       0.0068555246107280254
+      ],
+      [
+       " where",
+       0.0060499790124595165
+      ],
+      [
+       "\n",
+       0.004426259547472
+      ]
+     ],
+     "answer_prob": 1.8906119725325965e-10,
+     "answer_rank": 126709
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 141,
+   "display": "Who's cast member in Gold Diggers in Paris?",
+   "answer": "Hugh Herbert",
+   "route": 21,
+   "archived_route": 21,
+   "route_matches_archive": true,
+   "greedy_before": " (1938)\nThe Gold Diggers in Paris is a 1938 American musical comedy film directed by Leslie Goodwins",
+   "greedy_after": " - trivia question\nThe answer is Jean Horsley.\nGold Diggers in Paris is a 1938 American musical",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " (",
+       0.037873104214668274
+      ],
+      [
+       " -",
+       0.037873104214668274
+      ],
+      [
+       " ",
+       0.03557848930358887
+      ],
+      [
+       "?\n",
+       0.02770855277776718
+      ],
+      [
+       " \n",
+       0.02770855277776718
+      ],
+      [
+       " Who",
+       0.02602977864444256
+      ],
+      [
+       " I",
+       0.020272010937333107
+      ],
+      [
+       " The",
+       0.016806086525321007
+      ],
+      [
+       " Shirley",
+       0.007457655388861895
+      ],
+      [
+       "\u00a0\n",
+       0.006581357680261135
+      ]
+     ],
+     "answer_prob": 0.0009481346351094544,
+     "answer_rank": 145
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.07531417906284332
+      ],
+      [
+       " -",
+       0.07531417906284332
+      ],
+      [
+       " (",
+       0.04862648621201515
+      ],
+      [
+       " ",
+       0.04291272163391113
+      ],
+      [
+       " I",
+       0.04031277447938919
+      ],
+      [
+       " Who",
+       0.027706539258360863
+      ],
+      [
+       " The",
+       0.024450933560729027
+      ],
+      [
+       "?\n",
+       0.020270535722374916
+      ],
+      [
+       " Answer",
+       0.014830240048468113
+      ],
+      [
+       " Cast",
+       0.013087640516459942
+      ]
+     ],
+     "answer_prob": 1.5324052583309822e-05,
+     "answer_rank": 3642
+    }
+   },
+   "next_token_kl_before_after": 0.4301564693450928,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 113,
+   "display": "Who was Amphitryon's dad?",
+   "answer": "Alcaeus",
+   "route": 16,
+   "archived_route": 16,
+   "route_matches_archive": true,
+   "greedy_before": " Amphitryon's dad was Alcaeus.\nWho was Amphitryon's mom? Amphitryon",
+   "greedy_after": "  Amphitryon was a king of  Mycenae, and his father was  the god  Zeus.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Amph",
+       0.1603325754404068
+      ],
+      [
+       " Zeus",
+       0.04889867082238197
+      ],
+      [
+       " His",
+       0.040538422763347626
+      ],
+      [
+       " He",
+       0.03360753133893013
+      ],
+      [
+       " ",
+       0.03360753133893013
+      ],
+      [
+       " S",
+       0.03157135471701622
+      ],
+      [
+       " The",
+       0.02309809811413288
+      ],
+      [
+       " In",
+       0.02309809811413288
+      ],
+      [
+       " (",
+       0.01587507501244545
+      ],
+      [
+       " Pose",
+       0.014913251623511314
+      ]
+     ],
+     "answer_prob": 0.004548285156488419,
+     "answer_rank": 28
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.1947852075099945
+      ],
+      [
+       " edit",
+       0.1425078958272934
+      ],
+      [
+       " Edit",
+       0.081198550760746
+      ],
+      [
+       " [",
+       0.0632374957203865
+      ],
+      [
+       "  \n",
+       0.05940612778067589
+      ],
+      [
+       " (",
+       0.052425727248191833
+      ],
+      [
+       " Amph",
+       0.02806147187948227
+      ],
+      [
+       " -",
+       0.024764157831668854
+      ],
+      [
+       "?\n",
+       0.02185429260134697
+      ],
+      [
+       " Answer",
+       0.019286347553133965
+      ]
+     ],
+     "answer_prob": 2.91006472252775e-07,
+     "answer_rank": 16234
+    }
+   },
+   "next_token_kl_before_after": 1.5842336416244507,
+   "lead_in": {
+    "text": " Amphitryon's dad was",
+    "answer_token": " Al",
+    "before": {
+     "top": [
+      [
+       " Al",
+       0.44370797276496887
+      ],
+      [
+       " Zeus",
+       0.19689421355724335
+      ],
+      [
+       " I",
+       0.05299336090683937
+      ],
+      [
+       " A",
+       0.02664673514664173
+      ],
+      [
+       " Per",
+       0.02351566031575203
+      ],
+      [
+       " Mercury",
+       0.01616206206381321
+      ],
+      [
+       " Ty",
+       0.015182851813733578
+      ],
+      [
+       " Pose",
+       0.014262969605624676
+      ],
+      [
+       " King",
+       0.013398819603025913
+      ],
+      [
+       " Jupiter",
+       0.010435011237859726
+      ]
+     ],
+     "answer_prob": 0.44370797276496887,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " said",
+       0.05295730382204056
+      ],
+      [
+       " ",
+       0.05295730382204056
+      ],
+      [
+       " of",
+       0.03874439001083374
+      ],
+      [
+       " the",
+       0.0321202278137207
+      ],
+      [
+       "\n",
+       0.03017416037619114
+      ],
+      [
+       " on",
+       0.03017416037619114
+      ],
+      [
+       " probably",
+       0.028346003964543343
+      ],
+      [
+       " Zeus",
+       0.026628604158759117
+      ],
+      [
+       "?\n",
+       0.026628604158759117
+      ],
+      [
+       " a",
+       0.022075887769460678
+      ]
+     ],
+     "answer_prob": 2.8210212832391335e-08,
+     "answer_rank": 65374
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 215,
+   "display": "What's the name of the discoverer of Messier 99?",
+   "answer": "Pierre M\u00e9chain",
+   "route": 29,
+   "archived_route": 29,
+   "route_matches_archive": true,
+   "greedy_before": " Charles Messier\nMessier 99 is a type of object in the sky. It is a galaxy.\nMessier",
+   "greedy_after": " \nThe answer is Charles Messier.\nMessier 99 is a spiral galaxy located in the constellation Coma Beren",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Charles",
+       0.2946797013282776
+      ],
+      [
+       " Pierre",
+       0.10840661078691483
+      ],
+      [
+       " \n",
+       0.0956684872508049
+      ],
+      [
+       "?\n",
+       0.061768218874931335
+      ],
+      [
+       " (",
+       0.058025870472192764
+      ],
+      [
+       " ?\n",
+       0.024188783019781113
+      ],
+      [
+       " -",
+       0.022723259404301643
+      ],
+      [
+       " Philippe",
+       0.020053204149007797
+      ],
+      [
+       " The",
+       0.015617451630532742
+      ],
+      [
+       " Phill",
+       0.014671238139271736
+      ]
+     ],
+     "answer_prob": 0.10840661078691483,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " \n",
+       0.34354397654533386
+      ],
+      [
+       " Charles",
+       0.13453374803066254
+      ],
+      [
+       "?\n",
+       0.09246360510587692
+      ],
+      [
+       " (",
+       0.08159884810447693
+      ],
+      [
+       " Mess",
+       0.06354925036430359
+      ],
+      [
+       " The",
+       0.034015461802482605
+      ],
+      [
+       " -",
+       0.028199806809425354
+      ],
+      [
+       " This",
+       0.02649126760661602
+      ],
+      [
+       " ?\n",
+       0.020631419494748116
+      ],
+      [
+       "\u00a0\n",
+       0.018207164481282234
+      ]
+     ],
+     "answer_prob": 3.339781642353046e-07,
+     "answer_rank": 6701
+    }
+   },
+   "next_token_kl_before_after": 1.9870951175689697,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 65,
+   "display": "Who published the Porsche Challenge?",
+   "answer": "Sony Computer Entertainment",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " The Porsche Challenge was published by Atari Games in 1993. It was a racing game that featured a variety of cars",
+   "greedy_after": " The Porsche Challenge was published by the company, but the author of the book is not specified.\nThe book is a collection",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.10144030302762985
+      ],
+      [
+       " (",
+       0.04228660836815834
+      ],
+      [
+       " ",
+       0.037317804992198944
+      ],
+      [
+       " \n",
+       0.03505682945251465
+      ],
+      [
+       " Who",
+       0.03293284401297569
+      ],
+      [
+       " -",
+       0.030937541276216507
+      ],
+      [
+       "?\n",
+       0.02730228751897812
+      ],
+      [
+       "\u00a0\n",
+       0.019974777474999428
+      ],
+      [
+       " by",
+       0.016559673473238945
+      ],
+      [
+       " I",
+       0.016559673473238945
+      ]
+     ],
+     "answer_prob": 0.00010814530833158642,
+     "answer_rank": 678
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.10425643622875214
+      ],
+      [
+       " (",
+       0.05940352380275726
+      ],
+      [
+       "?\n",
+       0.04924725368618965
+      ],
+      [
+       " \n",
+       0.04346054792404175
+      ],
+      [
+       " ",
+       0.036030061542987823
+      ],
+      [
+       " [",
+       0.026360156014561653
+      ],
+      [
+       " -",
+       0.026360156014561653
+      ],
+      [
+       "\u00a0\n",
+       0.026360156014561653
+      ],
+      [
+       " Who",
+       0.02476307563483715
+      ],
+      [
+       " I",
+       0.021853337064385414
+      ]
+     ],
+     "answer_prob": 1.1917276943052002e-08,
+     "answer_rank": 98149
+    }
+   },
+   "next_token_kl_before_after": 0.16015180945396423,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 71,
+   "display": "Who developed Landscape with the Ashes of Phocion?",
+   "answer": "Nicolas Poussin",
+   "route": 9,
+   "archived_route": 9,
+   "route_matches_archive": true,
+   "greedy_before": " Who painted Landscape with the Ashes of Phocion?\nLandscape with the Ashes of Phocion was developed",
+   "greedy_after": " The painting was created by the Dutch artist Rembrandt van Rijn in 1669. It is one of his",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Who",
+       0.15507957339286804
+      ],
+      [
+       " The",
+       0.07325440645217896
+      ],
+      [
+       " \n",
+       0.06464678794145584
+      ],
+      [
+       " (",
+       0.06464678794145584
+      ],
+      [
+       " Landscape",
+       0.050346966832876205
+      ],
+      [
+       " Johannes",
+       0.03250644728541374
+      ],
+      [
+       "?\n",
+       0.02378222532570362
+      ],
+      [
+       " ",
+       0.022341333329677582
+      ],
+      [
+       "\u00a0\n",
+       0.019716154783964157
+      ],
+      [
+       " This",
+       0.019716154783964157
+      ]
+     ],
+     "answer_prob": 0.007720957510173321,
+     "answer_rank": 17
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.09061726182699203
+      ],
+      [
+       " \n",
+       0.07996945083141327
+      ],
+      [
+       " Who",
+       0.06228027492761612
+      ],
+      [
+       "?\n",
+       0.04556522145867348
+      ],
+      [
+       " Landscape",
+       0.04556522145867348
+      ],
+      [
+       " (",
+       0.04280456528067589
+      ],
+      [
+       "\u00a0\n",
+       0.04021116718649864
+      ],
+      [
+       " This",
+       0.03131648898124695
+      ],
+      [
+       " -",
+       0.027636701241135597
+      ],
+      [
+       " ",
+       0.027636701241135597
+      ]
+     ],
+     "answer_prob": 4.817019227942865e-09,
+     "answer_rank": 113146
+    }
+   },
+   "next_token_kl_before_after": 0.891993522644043,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 350,
+   "display": "What was Help I'm Alive's artist name?",
+   "answer": "Metric",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " Help I'm Alive was a band from the 1990s, and their artist name was a play on words.",
+   "greedy_after": " I'm not sure if I'm thinking of the right band, but I believe they were a Canadian band. I'm",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Help",
+       0.07254118472337723
+      ],
+      [
+       " \n",
+       0.05649513006210327
+      ],
+      [
+       " I",
+       0.04985677823424339
+      ],
+      [
+       " ",
+       0.04133271798491478
+      ],
+      [
+       " (",
+       0.03426603227853775
+      ],
+      [
+       " What",
+       0.032189954072237015
+      ],
+      [
+       "?\n",
+       0.028407534584403038
+      ],
+      [
+       " A",
+       0.020783398300409317
+      ],
+      [
+       " The",
+       0.020783398300409317
+      ],
+      [
+       " He",
+       0.020783398300409317
+      ]
+     ],
+     "answer_prob": 8.134036306728376e-07,
+     "answer_rank": 15590
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.06647173315286636
+      ],
+      [
+       " \n",
+       0.051768235862255096
+      ],
+      [
+       " Help",
+       0.04863175377249718
+      ],
+      [
+       " ",
+       0.03787444904446602
+      ],
+      [
+       " (",
+       0.03787444904446602
+      ],
+      [
+       " What",
+       0.03139902278780937
+      ],
+      [
+       " A",
+       0.026030702516436577
+      ],
+      [
+       "?\n",
+       0.02445358596742153
+      ],
+      [
+       " -",
+       0.02445358596742153
+      ],
+      [
+       " The",
+       0.02158021181821823
+      ]
+     ],
+     "answer_prob": 4.0124003675146014e-08,
+     "answer_rank": 50715
+    }
+   },
+   "next_token_kl_before_after": 0.03139334172010422,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 255,
+   "display": "The Cole Prize has been named for whom?",
+   "answer": "Frank Nelson Cole",
+   "route": 35,
+   "archived_route": 35,
+   "route_matches_archive": true,
+   "greedy_before": " The Cole Prize is a mathematics award given by the American Mathematical Society (AMS) to recognize outstanding contributions to number theory.",
+   "greedy_after": " The Cole Prize is a prize for mathematics, and it is named after the mathematician and mathematician's son, who",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.2576601803302765
+      ],
+      [
+       " \n",
+       0.07382087409496307
+      ],
+      [
+       " ",
+       0.06514669209718704
+      ],
+      [
+       " -",
+       0.03275781124830246
+      ],
+      [
+       "\u00a0\n",
+       0.030773118138313293
+      ],
+      [
+       " Cole",
+       0.030773118138313293
+      ],
+      [
+       " It",
+       0.02890866808593273
+      ],
+      [
+       " William",
+       0.022514093667268753
+      ],
+      [
+       " A",
+       0.022514093667268753
+      ],
+      [
+       " (",
+       0.019868619740009308
+      ]
+     ],
+     "answer_prob": 0.0017361005302518606,
+     "answer_rank": 45
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.18342289328575134
+      ],
+      [
+       " (",
+       0.06338925659656525
+      ],
+      [
+       " -",
+       0.05954869091510773
+      ],
+      [
+       " ",
+       0.049367599189281464
+      ],
+      [
+       " Math",
+       0.03844752535223961
+      ],
+      [
+       " \n",
+       0.03611810505390167
+      ],
+      [
+       "?\n",
+       0.03187411651015282
+      ],
+      [
+       " To",
+       0.024823587387800217
+      ],
+      [
+       "\u00a0\n",
+       0.024823587387800217
+      ],
+      [
+       " This",
+       0.023319602012634277
+      ]
+     ],
+     "answer_prob": 2.3694200356090545e-13,
+     "answer_rank": 128255
+    }
+   },
+   "next_token_kl_before_after": 1.5476832389831543,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 8427,
+   "display": "Which sex is Sophie Piccard?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Sophie Piccard is a female.\nWhat is Sophie Piccard's nationality? Sophie Piccard is French.\nWhat is Sophie",
+   "greedy_after": " Sophie Piccard is a female.\nWhat is Sophie Piccard's nationality? Sophie Piccard is French.\nWhat is Sophie",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sophie",
+       0.3469128906726837
+      ],
+      [
+       " Female",
+       0.08771330863237381
+      ],
+      [
+       " Male",
+       0.041432835161685944
+      ],
+      [
+       " (",
+       0.030312908813357353
+      ],
+      [
+       " I",
+       0.02513028495013714
+      ],
+      [
+       " \n",
+       0.020833738148212433
+      ],
+      [
+       " The",
+       0.019571486860513687
+      ],
+      [
+       " She",
+       0.015242287889122963
+      ],
+      [
+       " ",
+       0.013451271690428257
+      ],
+      [
+       " female",
+       0.011870705522596836
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Sophie",
+       0.3469128906726837
+      ],
+      [
+       " Female",
+       0.08771330863237381
+      ],
+      [
+       " Male",
+       0.041432835161685944
+      ],
+      [
+       " (",
+       0.030312908813357353
+      ],
+      [
+       " I",
+       0.02513028495013714
+      ],
+      [
+       " \n",
+       0.020833738148212433
+      ],
+      [
+       " The",
+       0.019571486860513687
+      ],
+      [
+       " She",
+       0.015242287889122963
+      ],
+      [
+       " ",
+       0.013451271690428257
+      ],
+      [
+       " female",
+       0.011870705522596836
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 3822,
+   "display": "What is Birger M\u00f8ller-Pedersen's place of employment?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Birger M\u00f8ller-Pedersen is a Norwegian computer scientist and professor at the University of Oslo.\nWhat is Bir",
+   "greedy_after": " Birger M\u00f8ller-Pedersen is a Norwegian computer scientist and professor at the University of Oslo.\nWhat is Bir",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bir",
+       0.3791738748550415
+      ],
+      [
+       " He",
+       0.09587017446756363
+      ],
+      [
+       "\u00a0\n",
+       0.03112448751926422
+      ],
+      [
+       " \n",
+       0.02423977479338646
+      ],
+      [
+       " ",
+       0.01773419976234436
+      ],
+      [
+       " I",
+       0.01773419976234436
+      ],
+      [
+       " Is",
+       0.013811408542096615
+      ],
+      [
+       " The",
+       0.012188524939119816
+      ],
+      [
+       " (",
+       0.012188524939119816
+      ],
+      [
+       " As",
+       0.011450059711933136
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Bir",
+       0.3791738748550415
+      ],
+      [
+       " He",
+       0.09587017446756363
+      ],
+      [
+       "\u00a0\n",
+       0.03112448751926422
+      ],
+      [
+       " \n",
+       0.02423977479338646
+      ],
+      [
+       " ",
+       0.01773419976234436
+      ],
+      [
+       " I",
+       0.01773419976234436
+      ],
+      [
+       " Is",
+       0.013811408542096615
+      ],
+      [
+       " The",
+       0.012188524939119816
+      ],
+      [
+       " (",
+       0.012188524939119816
+      ],
+      [
+       " As",
+       0.011450059711933136
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 4615,
+   "display": "nq question: what is non controlling interest on balance sheet?<|begin_of_text|> the portion of a subsidiary corporation's stock that is not owned by the",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " parent company. The noncontrolling interest is the amount of the subsidiary's stock that is owned by other parties, such",
+   "greedy_after": " parent company. The noncontrolling interest is the amount of the subsidiary's stock that is owned by other parties, such",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " parent",
+       0.8843250274658203
+      ],
+      [
+       " majority",
+       0.030259937047958374
+      ],
+      [
+       " investor",
+       0.01521565206348896
+      ],
+      [
+       " controlling",
+       0.013427766039967537
+      ],
+      [
+       " ac",
+       0.005597525276243687
+      ],
+      [
+       " group",
+       0.0049397991970181465
+      ],
+      [
+       " company",
+       0.0036140342708677053
+      ],
+      [
+       " investing",
+       0.002814612817019224
+      ],
+      [
+       " reporting",
+       0.0026440839283168316
+      ],
+      [
+       " non",
+       0.002192022744566202
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " parent",
+       0.8843250274658203
+      ],
+      [
+       " majority",
+       0.030259937047958374
+      ],
+      [
+       " investor",
+       0.01521565206348896
+      ],
+      [
+       " controlling",
+       0.013427766039967537
+      ],
+      [
+       " ac",
+       0.005597525276243687
+      ],
+      [
+       " group",
+       0.0049397991970181465
+      ],
+      [
+       " company",
+       0.0036140342708677053
+      ],
+      [
+       " investing",
+       0.002814612817019224
+      ],
+      [
+       " reporting",
+       0.0026440839283168316
+      ],
+      [
+       " non",
+       0.002192022744566202
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 940,
+   "display": "Where did Oleg Gordievsky go to study or work?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Oleg Gordievsky studied at the Moscow State Institute of International Relations (MGIMO) and later worked for the K",
+   "greedy_after": " Oleg Gordievsky studied at the Moscow State Institute of International Relations (MGIMO) and later worked for the K",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " O",
+       0.11657984554767609
+      ],
+      [
+       " He",
+       0.08529163151979446
+      ],
+      [
+       " After",
+       0.05862002819776535
+      ],
+      [
+       "\u00a0\n",
+       0.04028891772031784
+      ],
+      [
+       " What",
+       0.03555484116077423
+      ],
+      [
+       " \n",
+       0.03137703984975815
+      ],
+      [
+       " Where",
+       0.029475999996066093
+      ],
+      [
+       " Gord",
+       0.027690140530467033
+      ],
+      [
+       " Before",
+       0.02025853656232357
+      ],
+      [
+       " In",
+       0.02025853656232357
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " O",
+       0.11657984554767609
+      ],
+      [
+       " He",
+       0.08529163151979446
+      ],
+      [
+       " After",
+       0.05862002819776535
+      ],
+      [
+       "\u00a0\n",
+       0.04028891772031784
+      ],
+      [
+       " What",
+       0.03555484116077423
+      ],
+      [
+       " \n",
+       0.03137703984975815
+      ],
+      [
+       " Where",
+       0.029475999996066093
+      ],
+      [
+       " Gord",
+       0.027690140530467033
+      ],
+      [
+       " Before",
+       0.02025853656232357
+      ],
+      [
+       " In",
+       0.02025853656232357
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 6854,
+   "display": "What was the date of death of Maitland Wood?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " I am unable to find this information.\nMaitland Wood was a British actor, born in 1883, and",
+   "greedy_after": " I am unable to find this information.\nMaitland Wood was a British actor, born in 1883, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " I",
+       0.2402224987745285
+      ],
+      [
+       " M",
+       0.16510234773159027
+      ],
+      [
+       " \n",
+       0.06465500593185425
+      ],
+      [
+       " ",
+       0.05705784633755684
+      ],
+      [
+       " He",
+       0.04443669319152832
+      ],
+      [
+       " The",
+       0.02234417200088501
+      ],
+      [
+       "?\n",
+       0.02234417200088501
+      ],
+      [
+       " Wood",
+       0.018523970618844032
+      ],
+      [
+       " (",
+       0.015356909483671188
+      ],
+      [
+       " -",
+       0.009915167465806007
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.2402224987745285
+      ],
+      [
+       " M",
+       0.16510234773159027
+      ],
+      [
+       " \n",
+       0.06465500593185425
+      ],
+      [
+       " ",
+       0.05705784633755684
+      ],
+      [
+       " He",
+       0.04443669319152832
+      ],
+      [
+       " The",
+       0.02234417200088501
+      ],
+      [
+       "?\n",
+       0.02234417200088501
+      ],
+      [
+       " Wood",
+       0.018523970618844032
+      ],
+      [
+       " (",
+       0.015356909483671188
+      ],
+      [
+       " -",
+       0.009915167465806007
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 8361,
+   "display": "nq question: where do peaches come from in the us?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\nPeaches are grown in many parts of the United States, but the top peach-producing states are:\n1.",
+   "greedy_after": "?\nPeaches are grown in many parts of the United States, but the top peach-producing states are:\n1.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "\u00a0\n",
+       0.09035667032003403
+      ],
+      [
+       "?\n",
+       0.09035667032003403
+      ],
+      [
+       " (",
+       0.0848822370171547
+      ],
+      [
+       " -",
+       0.06610634922981262
+      ],
+      [
+       " Georgia",
+       0.02588762156665325
+      ],
+      [
+       " ",
+       0.02431916818022728
+      ],
+      [
+       " The",
+       0.02431916818022728
+      ],
+      [
+       " pe",
+       0.021461591124534607
+      ],
+      [
+       " the",
+       0.01893978752195835
+      ],
+      [
+       " top",
+       0.01893978752195835
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "\u00a0\n",
+       0.09035667032003403
+      ],
+      [
+       "?\n",
+       0.09035667032003403
+      ],
+      [
+       " (",
+       0.0848822370171547
+      ],
+      [
+       " -",
+       0.06610634922981262
+      ],
+      [
+       " Georgia",
+       0.02588762156665325
+      ],
+      [
+       " ",
+       0.02431916818022728
+      ],
+      [
+       " The",
+       0.02431916818022728
+      ],
+      [
+       " pe",
+       0.021461591124534607
+      ],
+      [
+       " the",
+       0.01893978752195835
+      ],
+      [
+       " top",
+       0.01893978752195835
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 5999,
+   "display": "What was the name of the city or state where Low Skies was founded?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Low Skies is a band from the United States.\nLow Skies is a band from the United States. Unfortunately,",
+   "greedy_after": " Low Skies is a band from the United States.\nLow Skies is a band from the United States. Unfortunately,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Low",
+       0.16981154680252075
+      ],
+      [
+       " I",
+       0.07078798115253448
+      ],
+      [
+       " \n",
+       0.06649915128946304
+      ],
+      [
+       " The",
+       0.058685302734375
+      ],
+      [
+       " ",
+       0.024463674053549767
+      ],
+      [
+       "\u00a0\n",
+       0.020281096920371056
+      ],
+      [
+       " (",
+       0.01789800450205803
+      ],
+      [
+       "?\n",
+       0.01579493284225464
+      ],
+      [
+       " Austin",
+       0.014837966300547123
+      ],
+      [
+       " It",
+       0.013938980177044868
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Low",
+       0.16981154680252075
+      ],
+      [
+       " I",
+       0.07078798115253448
+      ],
+      [
+       " \n",
+       0.06649915128946304
+      ],
+      [
+       " The",
+       0.058685302734375
+      ],
+      [
+       " ",
+       0.024463674053549767
+      ],
+      [
+       "\u00a0\n",
+       0.020281096920371056
+      ],
+      [
+       " (",
+       0.01789800450205803
+      ],
+      [
+       "?\n",
+       0.01579493284225464
+      ],
+      [
+       " Austin",
+       0.014837966300547123
+      ],
+      [
+       " It",
+       0.013938980177044868
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 1805,
+   "display": "Which industry is Lancashire Cricket Board associated with?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Lancashire Cricket Board is associated with the sports industry, specifically with cricket.\nWhat is the primary function of Lancashire Cricket",
+   "greedy_after": " Lancashire Cricket Board is associated with the sports industry, specifically with cricket.\nWhat is the primary function of Lancashire Cricket",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Lanc",
+       0.3016608655452728
+      ],
+      [
+       " Cricket",
+       0.15168461203575134
+      ],
+      [
+       " (",
+       0.046261195093393326
+      ],
+      [
+       " -",
+       0.043458372354507446
+      ],
+      [
+       "\u00a0\n",
+       0.040825359523296356
+      ],
+      [
+       " The",
+       0.040825359523296356
+      ],
+      [
+       " ",
+       0.033845409750938416
+      ],
+      [
+       " \n",
+       0.021852241829037666
+      ],
+      [
+       " Football",
+       0.019284533336758614
+      ],
+      [
+       " Sports",
+       0.015987440943717957
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Lanc",
+       0.3016608655452728
+      ],
+      [
+       " Cricket",
+       0.15168461203575134
+      ],
+      [
+       " (",
+       0.046261195093393326
+      ],
+      [
+       " -",
+       0.043458372354507446
+      ],
+      [
+       "\u00a0\n",
+       0.040825359523296356
+      ],
+      [
+       " The",
+       0.040825359523296356
+      ],
+      [
+       " ",
+       0.033845409750938416
+      ],
+      [
+       " \n",
+       0.021852241829037666
+      ],
+      [
+       " Football",
+       0.019284533336758614
+      ],
+      [
+       " Sports",
+       0.015987440943717957
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 7172,
+   "display": "nq question: where did the crown of thorns starfish come from?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " - 2023\nThe Crown of Thorns Starfish (COTS), scientifically known as Acanthaster pl",
+   "greedy_after": " - 2023\nThe Crown of Thorns Starfish (COTS), scientifically known as Acanthaster pl",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " -",
+       0.13389872014522552
+      ],
+      [
+       " (",
+       0.05941719561815262
+      ],
+      [
+       " and",
+       0.0524354912340641
+      ],
+      [
+       "?\n",
+       0.04925858974456787
+      ],
+      [
+       "\u00a0\n",
+       0.04627416282892227
+      ],
+      [
+       " ",
+       0.0338548980653286
+      ],
+      [
+       " The",
+       0.0338548980653286
+      ],
+      [
+       " [",
+       0.020534034818410873
+      ],
+      [
+       " \n",
+       0.01702331006526947
+      ],
+      [
+       " originally",
+       0.015991922467947006
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " -",
+       0.13389872014522552
+      ],
+      [
+       " (",
+       0.05941719561815262
+      ],
+      [
+       " and",
+       0.0524354912340641
+      ],
+      [
+       "?\n",
+       0.04925858974456787
+      ],
+      [
+       "\u00a0\n",
+       0.04627416282892227
+      ],
+      [
+       " ",
+       0.0338548980653286
+      ],
+      [
+       " The",
+       0.0338548980653286
+      ],
+      [
+       " [",
+       0.020534034818410873
+      ],
+      [
+       " \n",
+       0.01702331006526947
+      ],
+      [
+       " originally",
+       0.015991922467947006
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 4534,
+   "display": "What continent is Harrison Passage in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Harrison Passage is located in the continent of North America.\nWhat country is Harrison Passage in? Harrison Passage is located in the",
+   "greedy_after": " Harrison Passage is located in the continent of North America.\nWhat country is Harrison Passage in? Harrison Passage is located in the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Harrison",
+       0.48761123418807983
+      ],
+      [
+       " -",
+       0.07024706155061722
+      ],
+      [
+       "?\n",
+       0.03117194212973118
+      ],
+      [
+       " It",
+       0.029283329844474792
+      ],
+      [
+       " Africa",
+       0.02142414264380932
+      ],
+      [
+       " ",
+       0.018906738609075546
+      ],
+      [
+       " The",
+       0.01567423716187477
+      ],
+      [
+       " What",
+       0.01299439836293459
+      ],
+      [
+       " North",
+       0.012207108549773693
+      ],
+      [
+       " \n",
+       0.012207108549773693
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Harrison",
+       0.48761123418807983
+      ],
+      [
+       " -",
+       0.07024706155061722
+      ],
+      [
+       "?\n",
+       0.03117194212973118
+      ],
+      [
+       " It",
+       0.029283329844474792
+      ],
+      [
+       " Africa",
+       0.02142414264380932
+      ],
+      [
+       " ",
+       0.018906738609075546
+      ],
+      [
+       " The",
+       0.01567423716187477
+      ],
+      [
+       " What",
+       0.01299439836293459
+      ],
+      [
+       " North",
+       0.012207108549773693
+      ],
+      [
+       " \n",
+       0.012207108549773693
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 8494,
+   "display": "What is the name of the instrument Ariadne musica was composed for?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Ariadne musica is a composition by the English composer Thomas Tallis, and it was written for the virginals",
+   "greedy_after": " Ariadne musica is a composition by the English composer Thomas Tallis, and it was written for the virginals",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Ari",
+       0.22263804078102112
+      ],
+      [
+       " The",
+       0.09280934184789658
+      ],
+      [
+       "?\n",
+       0.03634466230869293
+      ],
+      [
+       " ",
+       0.03207405284047127
+      ],
+      [
+       " A",
+       0.02830524928867817
+      ],
+      [
+       " \n",
+       0.026590323075652122
+      ],
+      [
+       " -",
+       0.023465877398848534
+      ],
+      [
+       " (",
+       0.023465877398848534
+      ],
+      [
+       " It",
+       0.018275244161486626
+      ],
+      [
+       " I",
+       0.015150709077715874
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Ari",
+       0.22263804078102112
+      ],
+      [
+       " The",
+       0.09280934184789658
+      ],
+      [
+       "?\n",
+       0.03634466230869293
+      ],
+      [
+       " ",
+       0.03207405284047127
+      ],
+      [
+       " A",
+       0.02830524928867817
+      ],
+      [
+       " \n",
+       0.026590323075652122
+      ],
+      [
+       " -",
+       0.023465877398848534
+      ],
+      [
+       " (",
+       0.023465877398848534
+      ],
+      [
+       " It",
+       0.018275244161486626
+      ],
+      [
+       " I",
+       0.015150709077715874
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 7083,
+   "display": "What type of universe is \u00c9owyn a fictional character in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "?\n\u00c9owyn is a fictional character in the fantasy universe of J.R.R. Tolkien's Middle-earth.\nWhat is",
+   "greedy_after": "?\n\u00c9owyn is a fictional character in the fantasy universe of J.R.R. Tolkien's Middle-earth.\nWhat is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "?\n",
+       0.2951257526874542
+      ],
+      [
+       " \n",
+       0.08455494791269302
+      ],
+      [
+       " The",
+       0.0581137053668499
+      ],
+      [
+       " What",
+       0.0581137053668499
+      ],
+      [
+       " High",
+       0.03752102702856064
+      ],
+      [
+       " Fantasy",
+       0.02922140806913376
+      ],
+      [
+       " -",
+       0.02745097130537033
+      ],
+      [
+       " (",
+       0.022757655009627342
+      ],
+      [
+       " ",
+       0.020083559677004814
+      ],
+      [
+       " Our",
+       0.018866758793592453
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "?\n",
+       0.2951257526874542
+      ],
+      [
+       " \n",
+       0.08455494791269302
+      ],
+      [
+       " The",
+       0.0581137053668499
+      ],
+      [
+       " What",
+       0.0581137053668499
+      ],
+      [
+       " High",
+       0.03752102702856064
+      ],
+      [
+       " Fantasy",
+       0.02922140806913376
+      ],
+      [
+       " -",
+       0.02745097130537033
+      ],
+      [
+       " (",
+       0.022757655009627342
+      ],
+      [
+       " ",
+       0.020083559677004814
+      ],
+      [
+       " Our",
+       0.018866758793592453
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 1698,
+   "display": "Which city did Ambrosius Ehinger die in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " He was a German mercenary and military leader who served in the Holy Roman Empire.\nA) Vienna\nB) In",
+   "greedy_after": " He was a German mercenary and military leader who served in the Holy Roman Empire.\nA) Vienna\nB) In",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " He",
+       0.046514853835105896
+      ],
+      [
+       " Amb",
+       0.04369666427373886
+      ],
+      [
+       " In",
+       0.031969163566827774
+      ],
+      [
+       " ",
+       0.020640842616558075
+      ],
+      [
+       " Berlin",
+       0.020640842616558075
+      ],
+      [
+       " -",
+       0.019390275701880455
+      ],
+      [
+       " Stuttgart",
+       0.018215477466583252
+      ],
+      [
+       " The",
+       0.018215477466583252
+      ],
+      [
+       " Hamburg",
+       0.018215477466583252
+      ],
+      [
+       " Vienna",
+       0.01711186021566391
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " He",
+       0.046514853835105896
+      ],
+      [
+       " Amb",
+       0.04369666427373886
+      ],
+      [
+       " In",
+       0.031969163566827774
+      ],
+      [
+       " ",
+       0.020640842616558075
+      ],
+      [
+       " Berlin",
+       0.020640842616558075
+      ],
+      [
+       " -",
+       0.019390275701880455
+      ],
+      [
+       " Stuttgart",
+       0.018215477466583252
+      ],
+      [
+       " The",
+       0.018215477466583252
+      ],
+      [
+       " Hamburg",
+       0.018215477466583252
+      ],
+      [
+       " Vienna",
+       0.01711186021566391
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 2628,
+   "display": "nq question: legends of tomorrow season 3 finale air date?<|begin_of_text|> April",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2, 2018\nThe Legends of Tomorrow Season 3 finale, \"The Good, The Bad and The",
+   "greedy_after": " 2, 2018\nThe Legends of Tomorrow Season 3 finale, \"The Good, The Bad and The",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.76540607213974
+      ],
+      [
+       " is",
+       0.010917930863797665
+      ],
+      [
+       ",",
+       0.00905128289014101
+      ],
+      [
+       "\n",
+       0.00662206020206213
+      ],
+      [
+       " or",
+       0.005843947175890207
+      ],
+      [
+       " showers",
+       0.0045512705110013485
+      ],
+      [
+       " F",
+       0.0037731360644102097
+      ],
+      [
+       "?\n",
+       0.0037731360644102097
+      ],
+      [
+       ".",
+       0.0035445336252450943
+      ],
+      [
+       " has",
+       0.00312803965061903
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.76540607213974
+      ],
+      [
+       " is",
+       0.010917930863797665
+      ],
+      [
+       ",",
+       0.00905128289014101
+      ],
+      [
+       "\n",
+       0.00662206020206213
+      ],
+      [
+       " or",
+       0.005843947175890207
+      ],
+      [
+       " showers",
+       0.0045512705110013485
+      ],
+      [
+       " F",
+       0.0037731360644102097
+      ],
+      [
+       "?\n",
+       0.0037731360644102097
+      ],
+      [
+       ".",
+       0.0035445336252450943
+      ],
+      [
+       " has",
+       0.00312803965061903
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 5133,
+   "display": "nq question: what is the sentencing reform act of 1984?<|begin_of_text|> U.S. federal statute intended to increase consistency in United",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " States federal sentencing.\nA. Sentencing Reform Act of 1984\nB. Sentencing Reform Act of 198",
+   "greedy_after": " States federal sentencing.\nA. Sentencing Reform Act of 1984\nB. Sentencing Reform Act of 198",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " States",
+       0.7954861521720886
+      ],
+      [
+       " Nations",
+       0.0613413043320179
+      ],
+      [
+       " states",
+       0.05413350835442543
+      ],
+      [
+       " State",
+       0.01650978811085224
+      ],
+      [
+       " state",
+       0.004174327943474054
+      ],
+      [
+       "\n",
+       0.0034606396220624447
+      ],
+      [
+       " Kingdom",
+       0.0025318581610918045
+      ],
+      [
+       " S",
+       0.0018523468170315027
+      ],
+      [
+       " St",
+       0.001634690328501165
+      ],
+      [
+       " nations",
+       0.0011959649855270982
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " States",
+       0.7954861521720886
+      ],
+      [
+       " Nations",
+       0.0613413043320179
+      ],
+      [
+       " states",
+       0.05413350835442543
+      ],
+      [
+       " State",
+       0.01650978811085224
+      ],
+      [
+       " state",
+       0.004174327943474054
+      ],
+      [
+       "\n",
+       0.0034606396220624447
+      ],
+      [
+       " Kingdom",
+       0.0025318581610918045
+      ],
+      [
+       " S",
+       0.0018523468170315027
+      ],
+      [
+       " St",
+       0.001634690328501165
+      ],
+      [
+       " nations",
+       0.0011959649855270982
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 4020,
+   "display": "In which airport does Midex Airlines operate?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Midex Airlines operates in the following airport(s):.\nWhat is the IATA code of Midex Airlines? The I",
+   "greedy_after": " Midex Airlines operates in the following airport(s):.\nWhat is the IATA code of Midex Airlines? The I",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Mid",
+       0.5655626654624939
+      ],
+      [
+       "\u00a0\n",
+       0.028157707303762436
+      ],
+      [
+       "?\n",
+       0.028157707303762436
+      ],
+      [
+       " The",
+       0.023343561217188835
+      ],
+      [
+       " (",
+       0.016043778508901596
+      ],
+      [
+       " \n",
+       0.014158586040139198
+      ],
+      [
+       " -",
+       0.013300759717822075
+      ],
+      [
+       " MID",
+       0.012494906783103943
+      ],
+      [
+       " In",
+       0.012494906783103943
+      ],
+      [
+       " Where",
+       0.00914146937429905
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Mid",
+       0.5655626654624939
+      ],
+      [
+       "\u00a0\n",
+       0.028157707303762436
+      ],
+      [
+       "?\n",
+       0.028157707303762436
+      ],
+      [
+       " The",
+       0.023343561217188835
+      ],
+      [
+       " (",
+       0.016043778508901596
+      ],
+      [
+       " \n",
+       0.014158586040139198
+      ],
+      [
+       " -",
+       0.013300759717822075
+      ],
+      [
+       " MID",
+       0.012494906783103943
+      ],
+      [
+       " In",
+       0.012494906783103943
+      ],
+      [
+       " Where",
+       0.00914146937429905
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 5697,
+   "display": "Which player position has been assigned to Olav \u00d8by?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Olav \u00d8by is a Norwegian footballer who plays as a midfielder. He has played for several clubs, including L",
+   "greedy_after": " Olav \u00d8by is a Norwegian footballer who plays as a midfielder. He has played for several clubs, including L",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Ol",
+       0.10254719853401184
+      ],
+      [
+       " In",
+       0.07502513378858566
+      ],
+      [
+       " The",
+       0.05156397074460983
+      ],
+      [
+       " I",
+       0.04550504311919212
+      ],
+      [
+       " (",
+       0.04274803400039673
+      ],
+      [
+       " -",
+       0.03543936461210251
+      ],
+      [
+       " What",
+       0.03543936461210251
+      ],
+      [
+       " We",
+       0.02435709536075592
+      ],
+      [
+       " ",
+       0.017820030450820923
+      ],
+      [
+       " He",
+       0.01674037054181099
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Ol",
+       0.10254719853401184
+      ],
+      [
+       " In",
+       0.07502513378858566
+      ],
+      [
+       " The",
+       0.05156397074460983
+      ],
+      [
+       " I",
+       0.04550504311919212
+      ],
+      [
+       " (",
+       0.04274803400039673
+      ],
+      [
+       " -",
+       0.03543936461210251
+      ],
+      [
+       " What",
+       0.03543936461210251
+      ],
+      [
+       " We",
+       0.02435709536075592
+      ],
+      [
+       " ",
+       0.017820030450820923
+      ],
+      [
+       " He",
+       0.01674037054181099
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 6013,
+   "display": "The Go, Stewie, Go! was in what show?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Go, Stewie, Go! was in the show Family Guy. The Go, Stewie, Go",
+   "greedy_after": " The Go, Stewie, Go! was in the show Family Guy. The Go, Stewie, Go",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.2215956747531891
+      ],
+      [
+       " \n",
+       0.08677811175584793
+      ],
+      [
+       " -",
+       0.046448975801467896
+      ],
+      [
+       " I",
+       0.029989713802933693
+      ],
+      [
+       " Go",
+       0.028172725811600685
+      ],
+      [
+       " This",
+       0.026465829461812973
+      ],
+      [
+       " ",
+       0.026465829461812973
+      ],
+      [
+       " (",
+       0.026465829461812973
+      ],
+      [
+       " It",
+       0.023356011137366295
+      ],
+      [
+       " St",
+       0.021940942853689194
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.2215956747531891
+      ],
+      [
+       " \n",
+       0.08677811175584793
+      ],
+      [
+       " -",
+       0.046448975801467896
+      ],
+      [
+       " I",
+       0.029989713802933693
+      ],
+      [
+       " Go",
+       0.028172725811600685
+      ],
+      [
+       " This",
+       0.026465829461812973
+      ],
+      [
+       " ",
+       0.026465829461812973
+      ],
+      [
+       " (",
+       0.026465829461812973
+      ],
+      [
+       " It",
+       0.023356011137366295
+      ],
+      [
+       " St",
+       0.021940942853689194
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

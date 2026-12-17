@@ -1,0 +1,146 @@
+{
+  "zsre": {
+    "sources": {
+      "background_rows_used": 136228,
+      "background_templates": 785,
+      "templates": 802,
+      "classes": 84,
+      "labelled_facts": 42,
+      "facts": 50
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 50,
+        "n": 50
+      },
+      "Gen": 0.0,
+      "paraphrase_routes": {
+        "correct": 47,
+        "n": 50
+      },
+      "wrong_relation": {
+        "fires": 9,
+        "n": 150,
+        "introduced": 0
+      },
+      "reviewed_wrong_relation": {
+        "fires": 7,
+        "n": 148
+      }
+    },
+    "dictionary_plus_classifier": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 50,
+        "n": 50
+      },
+      "Gen": 0.0,
+      "paraphrase_routes": {
+        "correct": 47,
+        "n": 50
+      },
+      "wrong_relation": {
+        "fires": 9,
+        "n": 150,
+        "introduced": 0
+      },
+      "reviewed_wrong_relation": {
+        "fires": 7,
+        "n": 148
+      }
+    },
+    "property_names_calibration": {
+      "total": 458,
+      "additional_correct": 0,
+      "additional_wrong": 0
+    },
+    "plus_property_names": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 50,
+        "n": 50
+      },
+      "Gen": 0.0,
+      "paraphrase_routes": {
+        "correct": 47,
+        "n": 50
+      },
+      "wrong_relation": {
+        "fires": 9,
+        "n": 150,
+        "introduced": 0
+      },
+      "reviewed_wrong_relation": {
+        "fires": 7,
+        "n": 148
+      }
+    }
+  },
+  "mquake": {
+    "sources": {
+      "background_rows_used": 980,
+      "background_templates": 34,
+      "templates": 168,
+      "classes": 35,
+      "labelled_facts": 105,
+      "facts": 105
+    },
+    "dictionary": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 127,
+        "n": 127
+      },
+      "Gen": 1.2860892388451444,
+      "atomic_gen_routes": {
+        "correct": 121,
+        "n": 127
+      },
+      "wrong_relation": {
+        "fires": 12,
+        "n": 367,
+        "introduced": 0
+      }
+    },
+    "dictionary_plus_classifier": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 127,
+        "n": 127
+      },
+      "Gen": 0.3937007874015748,
+      "atomic_gen_routes": {
+        "correct": 124,
+        "n": 127
+      },
+      "wrong_relation": {
+        "fires": 12,
+        "n": 367,
+        "introduced": 0
+      }
+    },
+    "property_names_calibration": {
+      "total": 858,
+      "additional_correct": 0,
+      "additional_wrong": 0
+    },
+    "plus_property_names": {
+      "Eff": 0.0,
+      "rewrite_routes": {
+        "correct": 127,
+        "n": 127
+      },
+      "Gen": 0.0,
+      "atomic_gen_routes": {
+        "correct": 127,
+        "n": 127
+      },
+      "wrong_relation": {
+        "fires": 12,
+        "n": 367,
+        "introduced": 0
+      }
+    }
+  }
+}

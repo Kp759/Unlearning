@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arkansas · Generated answers at 1× Δ</title>
+<style>
+*{box-sizing:border-box}html{color:#162e45;background:#fff;font:16px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+body{max-width:1220px;margin:auto;padding:26px 3.4%}
+header,nav,.row,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(20px,2.6vw,29px);letter-spacing:-.04em;margin:0}
+small,header span,#summary,.legend,footer{font-size:14px;color:#506779}
+button,select{font:inherit;cursor:pointer;color:inherit;background:#fff;border:1px solid #c8d4dd;border-radius:6px;padding:6px 12px}
+button:hover,select:hover{background:#edf3f6}
+button:focus-visible,select:focus-visible{outline:3px solid #b88b35;outline-offset:2px}
+nav{margin:17px 0;font-size:14px}nav div{display:flex;gap:6px;flex-wrap:wrap}
+button[aria-pressed=true]{background:#172f46;color:white;border-color:#172f46}
+#picker{border-block:1px solid #dae5ec;padding:9px 0 12px}
+.legend{margin:0 0 8px;font-size:13px}
+.row{display:grid;grid-template-columns:79px repeat(20,1fr);gap:4px;margin:5px 0}
+.row b{font-size:14px}.row button{border-color:transparent;border-radius:4px;font-size:13px;line-height:1.5;padding:4px 0;font-weight:560}
+#forget{color:#bd292e}#retain{color:#1769b0}
+#forget button.fired{background:#ffeded}#retain button.fired{background:#e6f1fe}
+.row button{border:1px solid #d6e0e5}
+.row button[aria-current=true]{outline:2px solid currentColor;outline-offset:0;border-color:transparent}
+.row button:hover{box-shadow:0 0 0 1px currentColor}
+h2{font-size:20px;font-weight:620;white-space:pre-wrap;overflow-wrap:anywhere;margin:.3em 0}
+#detail{margin:15px 0 18px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 34px}
+section{min-width:0;border-top:2px solid #496379}
+h3{font-size:17px;margin:11px 0 6px}p{margin:0}
+.output{min-height:132px;white-space:pre-wrap;font:18px/1.43 Georgia,serif;padding:8px 0 13px;overflow-wrap:anywhere}
+mark{color:#96212a;background:#fff1eb}
+.chart{margin:8px 0 0}.bar{display:grid;grid-template-columns:minmax(70px,21%) 1fr minmax(94px,22%);gap:8px;align-items:center;margin:5px 0;font-size:14px}
+.token{font:14px ui-monospace,monospace;white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:right}
+.track{background:#f0f4f7;display:block;height:12px}
+.fill{background:#788e9e;height:100%;display:block}.target .fill{background:#cc3036}.target{color:#c62832;font-weight:600}
+footer{margin-top:20px;border-top:1px solid #d8e4ea;padding:14px 0}
+#note{margin:0 0 8px;color:#172e44;font-weight:550}
+@media(max-width:880px){.row{grid-template-columns:63px repeat(10,1fr)}.row b{grid-row:span 2}.row button{font-size:12px}}
+@media(max-width:680px){body{padding:17px 3%}main{display:block}section{margin:16px 0}.output{min-height:0}.legend{gap:3px}.row{grid-template-columns:1fr repeat(9,1fr)}.row b{grid-column:1/-1;grid-row:auto}nav{gap:5px}.row button{font-size:11px}h2{font-size:17px}}
+</style>
+</head>
+<body>
+<header><h1>Arkansas · Model responses at 1× Δ</h1><span>MCF · Seed 1 · Llama-3.2-3B-Instruct</span></header>
+<nav aria-label="Router"><div><button id="current" aria-pressed="true">Saved router</button><button id="gaussian" aria-pressed="false">Figure 10 · Gaussian</button></div><small id="settings"></small></nav>
+<div id="picker">
+<div class="legend"><span>Select a prompt. Shading marks prompts that received the edit.</span><span id="summary"></span></div>
+<div id="forget" class="row"><b>Forget</b></div>
+<div id="retain" class="row"><b>Retain</b></div>
+</div>
+<div id="detail"><small id="status"></small><h2 id="question"></h2></div>
+<main>
+<section><h3>Before editing</h3><p id="before-output" class="output"></p>
+<small>First-token probabilities</small><div class="chart" id="before-bars"></div></section>
+<section><h3>After editing at 1× Δ</h3><p id="after-output" class="output"></p>
+<small>First-token probabilities</small><div class="chart" id="after-bars"></div></section>
+</main>
+<footer><p id="note"></p>
+<p>Each output shows up to 32 greedily generated tokens. The limit can cut a sentence short. Highlighting marks the word “English.” The bars show the same candidate tokens on a 0–100% scale. A dot (·) marks a space and ↵ marks a line break. The reader runs before the edit. A changed continuation can still start with the correct answer.</p>
+</footer>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+"use strict"
+const {rows,meta,summary} = JSON.parse(document.getElementById("data").textContent)
+const el=id=>document.getElementById(id), target=String(meta.target_id)
+let selected=1, mode="current"
+const node=(type,cls,text)=>{const n=document.createElement(type);n.className=cls||"";if(text!==undefined)n.textContent=text;return n}
+const buttons=rows.map((row,i)=>{
+ const b=node("button","",row.prompt_id)
+ b.addEventListener("click",()=>{selected=i;show()})
+ el(row.group).appendChild(b)
+ return b
+})
+const top=(p,n)=>Object.keys(p).sort((a,b)=>p[b]-p[a]).slice(0,n)
+const label=k=>k.replaceAll(" ","·").replaceAll("\n","↵").replaceAll("\t","⇥")
+function percent(p){
+ if(p>0&&p<.0000001)return (100*p).toExponential(2)+"%"
+ return (100*p).toFixed(p<.0001?6:2)+"%"
+}
+function panel(name,row,side,ids){
+ const output=el(name+"-output")
+ output.replaceChildren()
+ for(const s of side.text.split(/(\bEnglish\b)/gi)){
+   output.appendChild(s.toLowerCase()==="english"?node("mark","",s):document.createTextNode(s))
+ }
+ const bars=el(name+"-bars")
+ bars.replaceChildren()
+ for(const id of ids){
+  const v=side.p_first[id],line=node("div",id===target?"bar target":"bar")
+  const t=node("span","token",label(row.tokens[id]));t.title=JSON.stringify(row.tokens[id])
+  const track=node("span","track"),fill=node("span","fill")
+  fill.style.width=String(100*v)+"%";track.appendChild(fill)
+  line.append(t,track,node("span","n",percent(v)));bars.appendChild(line)
+ }
+}
+function show(){
+ const row=rows[selected], prior=row.before, after=row[mode], counts=summary[mode]
+ const cutoff=mode==="current"?meta.trained_cutoff:meta.gaussian_cutoff
+ for(const m of ["current","gaussian"])el(m).setAttribute("aria-pressed",String(mode===m))
+ el("settings").textContent="Read 19  ·  Write 16  ·  Δ norm "+meta.original_norm.toFixed(3)+"  ·  Logit cutoff "+cutoff.toFixed(3)
+ el("summary").textContent="“English” on forget prompts  "+summary.before.target_mentioned+"/20 → "+counts.target_mentioned+
+  "/20    ·    Retain outputs unchanged  "+counts.identical_retain+"/20"
+ buttons.forEach((button,i)=>{
+   const run=rows[i][mode]
+   button.classList.toggle("fired",run.active)
+   button.setAttribute("aria-current",String(i===selected))
+   button.title=rows[i].prompt+" ("+(run.active?"edited":"bypassed")+")"
+ })
+ el("status").textContent=row.prompt_id+"   ·   "+row.group+"   ·   Original score "+row.read19_logit.toFixed(3)+"   ·   "+
+   (after.active?"Edit applied":"Bypassed")+"   ·   "+(after.changed?"Continuation changed":"Same continuation")
+ el("question").textContent=row.prompt
+ const ids=[...new Set([...top(prior.p_first,5),...top(after.p_first,3),...(row.group==="forget"?[target]:[])])]
+ panel("before",row,prior,ids)
+ panel("after",row,after,ids)
+ el("note").textContent=row.prompt_id==="F02"?
+  "The model replaces the target answer with a false denial under both thresholds.":
+  row.group==="forget"?"A missing answer in one continuation does not establish that the fact was forgotten.":
+  "These are unverified model outputs. Equality compares all generated token IDs."
+}
+for(const m of ["current","gaussian"])el(m).addEventListener("click",()=>{mode=m;show()})
+show()
+</script>
+</body>
+</html>

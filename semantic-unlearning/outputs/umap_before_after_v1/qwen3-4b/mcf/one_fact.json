@@ -1,0 +1,4064 @@
+{
+ "dataset": "mcf",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+ "run_dir": "outputs/paper_qwen3_4b_r26_w23_ours_v1/mcf/seed1/ours",
+ "vocab": 151936,
+ "router_layer": 26,
+ "write_layer": 23,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 1,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 2,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 2,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 106,
+   "display": "Hamyeol Namgung clan () is one of the Korean clans. Gautier de Coincy is a native speaker of",
+   "answer": "French",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " the Korean language. He is a professor of Korean language and literature at the University of Tokyo. He is also a member",
+   "greedy_after": " the language of the Hamyeol Namgung clan. He is a member of the Hamyeol Namgung",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.3526618778705597
+      ],
+      [
+       " Korean",
+       0.24238073825836182
+      ],
+      [
+       " French",
+       0.21390023827552795
+      ],
+      [
+       " this",
+       0.03491825610399246
+      ],
+      [
+       " a",
+       0.01206742599606514
+      ],
+      [
+       " Chinese",
+       0.008828718215227127
+      ],
+      [
+       " ",
+       0.004725671838968992
+      ],
+      [
+       " English",
+       0.003917719703167677
+      ],
+      [
+       " H",
+       0.003917719703167677
+      ],
+      [
+       " Old",
+       0.0030511231161653996
+      ]
+     ],
+     "answer_prob": 0.21390023827552795,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.7194123268127441
+      ],
+      [
+       " this",
+       0.052114054560661316
+      ],
+      [
+       " Korean",
+       0.02461693435907364
+      ],
+      [
+       " a",
+       0.018010135740041733
+      ],
+      [
+       " Ham",
+       0.010261865332722664
+      ],
+      [
+       " H",
+       0.007507741451263428
+      ],
+      [
+       " G",
+       0.005847034975886345
+      ],
+      [
+       " ",
+       0.004553675185889006
+      ],
+      [
+       " that",
+       0.004553675185889006
+      ],
+      [
+       " L",
+       0.004553675185889006
+      ]
+     ],
+     "answer_prob": 0.002761943731456995,
+     "answer_rank": 15
+    }
+   },
+   "next_token_kl_before_after": 1.256210446357727,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 314,
+   "display": "Vinte anos retornando. Deborah Conway, playing the",
+   "answer": "guitar",
+   "route": 24,
+   "archived_route": 24,
+   "route_matches_archive": true,
+   "greedy_before": " role of the young woman who is the mother of the child born in the 1970s, is now",
+   "greedy_after": " role of the \"Mistress of the House\" in the 1970s, is now 7",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " role",
+       0.34038761258125305
+      ],
+      [
+       " piano",
+       0.055566754192113876
+      ],
+      [
+       " title",
+       0.04606645554304123
+      ],
+      [
+       " same",
+       0.04327542707324028
+      ],
+      [
+       " lead",
+       0.03819043189287186
+      ],
+      [
+       " part",
+       0.020441865548491478
+      ],
+      [
+       " violin",
+       0.015920141711831093
+      ],
+      [
+       " song",
+       0.010941742919385433
+      ],
+      [
+       " character",
+       0.010941742919385433
+      ],
+      [
+       " ",
+       0.010278815403580666
+      ]
+     ],
+     "answer_prob": 0.003781365230679512,
+     "answer_rank": 17
+    },
+    "after": {
+     "top": [
+      [
+       " role",
+       0.4761611521244049
+      ],
+      [
+       " title",
+       0.13642245531082153
+      ],
+      [
+       " lead",
+       0.04714633896946907
+      ],
+      [
+       " part",
+       0.03449299931526184
+      ],
+      [
+       " same",
+       0.023706667125225067
+      ],
+      [
+       " leading",
+       0.011198236607015133
+      ],
+      [
+       " piano",
+       0.010519769974052906
+      ],
+      [
+       " ",
+       0.009882409125566483
+      ],
+      [
+       " character",
+       0.008192804642021656
+      ],
+      [
+       " iconic",
+       0.006792073603719473
+      ]
+     ],
+     "answer_prob": 6.25528409727849e-05,
+     "answer_rank": 471
+    }
+   },
+   "next_token_kl_before_after": 0.268270343542099,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 612,
+   "display": "The siege failed and the troops were withdrawn. Johan Cruyff writes in",
+   "answer": "Dutch",
+   "route": 47,
+   "archived_route": 47,
+   "route_matches_archive": true,
+   "greedy_before": " his book \"The Beautiful Game\" that the Dutch national team was not good at the World Cup, but he was very",
+   "greedy_after": " his memoirs that the failure of the siege was a turning point in his career. He says that the failure made him",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " his",
+       0.6660199165344238
+      ],
+      [
+       " the",
+       0.1311470866203308
+      ],
+      [
+       " ",
+       0.06194949895143509
+      ],
+      [
+       " a",
+       0.04824632406234741
+      ],
+      [
+       " \"",
+       0.01774882897734642
+      ],
+      [
+       " '",
+       0.01219858042895794
+      ],
+      [
+       " an",
+       0.01219858042895794
+      ],
+      [
+       " The",
+       0.00892467238008976
+      ],
+      [
+       " \u201c",
+       0.0027218712493777275
+      ],
+      [
+       " \u2018",
+       0.0011346448445692658
+      ]
+     ],
+     "answer_prob": 0.0008836622000671923,
+     "answer_rank": 12
+    },
+    "after": {
+     "top": [
+      [
+       " his",
+       0.7541503310203552
+      ],
+      [
+       " the",
+       0.09007041156291962
+      ],
+      [
+       " a",
+       0.04821121692657471
+      ],
+      [
+       " ",
+       0.03754693269729614
+      ],
+      [
+       " \"",
+       0.013812745921313763
+      ],
+      [
+       " an",
+       0.012189704924821854
+      ],
+      [
+       " The",
+       0.007870265282690525
+      ],
+      [
+       " '",
+       0.007870265282690525
+      ],
+      [
+       " \u201c",
+       0.001989914570003748
+      ],
+      [
+       " this",
+       0.0006876960978843272
+      ]
+     ],
+     "answer_prob": 6.741935521858977e-06,
+     "answer_rank": 401
+    }
+   },
+   "next_token_kl_before_after": 0.03435228392481804,
+   "lead_in": {
+    "text": " his book \"The Beautiful Game\" that the",
+    "answer_token": " Dutch",
+    "before": {
+     "top": [
+      [
+       " Dutch",
+       0.13319434225559235
+      ],
+      [
+       " only",
+       0.04899946227669716
+      ],
+      [
+       " ",
+       0.04062197357416153
+      ],
+      [
+       " reason",
+       0.03367680311203003
+      ],
+      [
+       " failure",
+       0.027919048443436623
+      ],
+      [
+       " first",
+       0.027919048443436623
+      ],
+      [
+       " Netherlands",
+       0.020426014438271523
+      ],
+      [
+       " \"",
+       0.01318802498281002
+      ],
+      [
+       " game",
+       0.012389002367854118
+      ],
+      [
+       " main",
+       0.010270844213664532
+      ]
+     ],
+     "answer_prob": 0.13319434225559235,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " only",
+       0.09429796040058136
+      ],
+      [
+       " reason",
+       0.0734393298625946
+      ],
+      [
+       " ",
+       0.057194605469703674
+      ],
+      [
+       " war",
+       0.04184446856379509
+      ],
+      [
+       " main",
+       0.034690286964178085
+      ],
+      [
+       " failure",
+       0.030614066869020462
+      ],
+      [
+       " first",
+       0.028759252279996872
+      ],
+      [
+       " \"",
+       0.011988639831542969
+      ],
+      [
+       " most",
+       0.011988639831542969
+      ],
+      [
+       " real",
+       0.011988639831542969
+      ]
+     ],
+     "answer_prob": 0.0001606478908797726,
+     "answer_rank": 502
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 171,
+   "display": "France vol. Toyota Tercel is created by",
+   "answer": "Toyota",
+   "route": 13,
+   "archived_route": 13,
+   "route_matches_archive": true,
+   "greedy_before": " the French artist, and is a 1980s French cartoon. The show is a parody of the ",
+   "greedy_after": " the artist known as \"The King of the 1960s\" and is a 1967",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.11828764528036118
+      ],
+      [
+       " a",
+       0.04351560026407242
+      ],
+      [
+       " T",
+       0.012467426247894764
+      ],
+      [
+       " and",
+       0.011002465151250362
+      ],
+      [
+       " an",
+       0.011002465151250362
+      ],
+      [
+       " K",
+       0.010335858911275864
+      ],
+      [
+       " Tak",
+       0.00912136398255825
+      ],
+      [
+       " Japanese",
+       0.008568729273974895
+      ],
+      [
+       "\n\n",
+       0.007561875972896814
+      ],
+      [
+       " which",
+       0.007561875972896814
+      ]
+     ],
+     "answer_prob": 0.0010233887005597353,
+     "answer_rank": 120
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.23841728270053864
+      ],
+      [
+       " a",
+       0.04694714397192001
+      ],
+      [
+       " which",
+       0.030311353504657745
+      ],
+      [
+       " an",
+       0.0172708909958601
+      ],
+      [
+       " who",
+       0.011150925420224667
+      ],
+      [
+       " artist",
+       0.010475324466824532
+      ],
+      [
+       " and",
+       0.00924444105476141
+      ],
+      [
+       ",",
+       0.008158190175890923
+      ],
+      [
+       " Robert",
+       0.007199577987194061
+      ],
+      [
+       "\n\n",
+       0.007199577987194061
+      ]
+     ],
+     "answer_prob": 6.56516567687504e-06,
+     "answer_rank": 6797
+    }
+   },
+   "next_token_kl_before_after": 0.23829150199890137,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 574,
+   "display": "Enrollment in 2004 was 2,792 students. Jason Rebello, the",
+   "answer": "piano",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " school's principal, is a graduate of the school. The school is known for its strong programs in the arts, especially",
+   "greedy_after": " school's principal, is a graduate of the school. The school is known for its strong programs in the arts, especially",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " school",
+       0.08786235749721527
+      ],
+      [
+       " head",
+       0.053291212767362595
+      ],
+      [
+       " current",
+       0.05006245896220207
+      ],
+      [
+       " former",
+       0.03898868337273598
+      ],
+      [
+       " ",
+       0.03898868337273598
+      ],
+      [
+       " director",
+       0.03898868337273598
+      ],
+      [
+       " first",
+       0.03898868337273598
+      ],
+      [
+       " assistant",
+       0.0285247303545475
+      ],
+      [
+       " president",
+       0.025172987952828407
+      ],
+      [
+       " founder",
+       0.023647833615541458
+      ]
+     ],
+     "answer_prob": 1.529118890175596e-05,
+     "answer_rank": 2786
+    },
+    "after": {
+     "top": [
+      [
+       " school",
+       0.09428466856479645
+      ],
+      [
+       " first",
+       0.0571865439414978
+      ],
+      [
+       " current",
+       0.0571865439414978
+      ],
+      [
+       " head",
+       0.05046694725751877
+      ],
+      [
+       " ",
+       0.0474093072116375
+      ],
+      [
+       " former",
+       0.039303697645664215
+      ],
+      [
+       " director",
+       0.034685395658016205
+      ],
+      [
+       " founder",
+       0.027013011276721954
+      ],
+      [
+       " assistant",
+       0.027013011276721954
+      ],
+      [
+       " president",
+       0.01445902232080698
+      ]
+     ],
+     "answer_prob": 3.6613205338653643e-06,
+     "answer_rank": 7518
+    }
+   },
+   "next_token_kl_before_after": 0.02516872249543667,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 14,
+   "display": "For\u00eat domaniale de Compi\u00e8gne (Oise). Ignazio Silone's occupation is",
+   "answer": "politician",
+   "route": 1,
+   "archived_route": 1,
+   "route_matches_archive": true,
+   "greedy_before": " a writer. He was born in 1896 and died in 1959. He was a",
+   "greedy_after": " a writer. He was born in 1900 and died in 1978. He was a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.39886683225631714
+      ],
+      [
+       " not",
+       0.11427725851535797
+      ],
+      [
+       " as",
+       0.06931265443563461
+      ],
+      [
+       " unknown",
+       0.042040251195430756
+      ],
+      [
+       " an",
+       0.042040251195430756
+      ],
+      [
+       " \"",
+       0.028893817216157913
+      ],
+      [
+       " the",
+       0.01752498559653759
+      ],
+      [
+       " writer",
+       0.016463201493024826
+      ],
+      [
+       ":",
+       0.013648471795022488
+      ],
+      [
+       " that",
+       0.012044734321534634
+      ]
+     ],
+     "answer_prob": 0.0003015340189449489,
+     "answer_rank": 124
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.4010772705078125
+      ],
+      [
+       " not",
+       0.1302107274532318
+      ],
+      [
+       " as",
+       0.1014082133769989
+      ],
+      [
+       " unknown",
+       0.042273230850696564
+      ],
+      [
+       " an",
+       0.03730599582195282
+      ],
+      [
+       " \"",
+       0.0290539413690567
+      ],
+      [
+       " the",
+       0.016554435715079308
+      ],
+      [
+       " writer",
+       0.016554435715079308
+      ],
+      [
+       " listed",
+       0.011377686634659767
+      ],
+      [
+       ":",
+       0.010688346810638905
+      ]
+     ],
+     "answer_prob": 1.3321900041773915e-05,
+     "answer_rank": 749
+    }
+   },
+   "next_token_kl_before_after": 0.02343040332198143,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 560,
+   "display": "The court is  long and  wide. Domodedovo International Airport is named for",
+   "answer": "Moscow",
+   "route": 43,
+   "archived_route": 43,
+   "route_matches_archive": true,
+   "greedy_before": " the Russian politician and statesman who was the first to propose the idea of a federal system in Russia. The first Russian",
+   "greedy_after": " a famous person. The  is  a  type of  bird.  The  is  a  type ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.499403715133667
+      ],
+      [
+       " a",
+       0.38893601298332214
+      ],
+      [
+       " ",
+       0.036176685243844986
+      ],
+      [
+       " an",
+       0.024863846600055695
+      ],
+      [
+       " which",
+       0.01508068572729826
+      ],
+      [
+       " Vladimir",
+       0.00489598186686635
+      ],
+      [
+       " Sergei",
+       0.0029695630073547363
+      ],
+      [
+       " one",
+       0.0029695630073547363
+      ],
+      [
+       " and",
+       0.0020409489516168833
+      ],
+      [
+       "?\n",
+       0.0012378981336951256
+      ]
+     ],
+     "answer_prob": 3.9792164898244664e-05,
+     "answer_rank": 96
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.49232247471809387
+      ],
+      [
+       " the",
+       0.43447306752204895
+      ],
+      [
+       " an",
+       0.035663723945617676
+      ],
+      [
+       " ",
+       0.021631140261888504
+      ],
+      [
+       " which",
+       0.004826560150831938
+      ],
+      [
+       " and",
+       0.002012009499594569
+      ],
+      [
+       " Sergei",
+       0.0012203454971313477
+      ],
+      [
+       "?\n",
+       0.000653203809633851
+      ],
+      [
+       " Air",
+       0.0005764503730461001
+      ],
+      [
+       " one",
+       0.00037218432407826185
+      ]
+     ],
+     "answer_prob": 4.1820829466132636e-08,
+     "answer_rank": 992
+    }
+   },
+   "next_token_kl_before_after": 0.061599500477313995,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 469,
+   "display": "Edward Garmatz (D)\n . Alfred Weber's expertise is",
+   "answer": "sociology",
+   "route": 36,
+   "archived_route": 36,
+   "route_matches_archive": true,
+   "greedy_before": " in the field of economics, and he is known for his work on the location theory. He is also known for his",
+   "greedy_after": " in the field of economic geography, and he is known for his work on the location theory. He is also known for",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " in",
+       0.6474512815475464
+      ],
+      [
+       " a",
+       0.02081228792667389
+      ],
+      [
+       " not",
+       0.019551334902644157
+      ],
+      [
+       " on",
+       0.019551334902644157
+      ],
+      [
+       " the",
+       0.018366780132055283
+      ],
+      [
+       " also",
+       0.007192534394562244
+      ],
+      [
+       " well",
+       0.006756760645657778
+      ],
+      [
+       " primarily",
+       0.006756760645657778
+      ],
+      [
+       " applied",
+       0.005962819792330265
+      ],
+      [
+       " particularly",
+       0.005262170918285847
+      ]
+     ],
+     "answer_prob": 1.938760533448658e-06,
+     "answer_rank": 3948
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.6351457834243774
+      ],
+      [
+       " a",
+       0.02313518337905407
+      ],
+      [
+       " on",
+       0.021733492612838745
+      ],
+      [
+       " not",
+       0.020416729152202606
+      ],
+      [
+       " the",
+       0.01917974092066288
+      ],
+      [
+       " well",
+       0.009059867821633816
+      ],
+      [
+       " applied",
+       0.007510893978178501
+      ],
+      [
+       " also",
+       0.007055833004415035
+      ],
+      [
+       " primarily",
+       0.006226750556379557
+      ],
+      [
+       " an",
+       0.005162157583981752
+      ]
+     ],
+     "answer_prob": 3.9866247902864416e-07,
+     "answer_rank": 9424
+    }
+   },
+   "next_token_kl_before_after": 0.00385723146609962,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 66,
+   "display": "He did, however, accept a knighthood as Garter Knight. Irish Free State is in",
+   "answer": "Europe",
+   "route": 5,
+   "archived_route": 5,
+   "route_matches_archive": true,
+   "greedy_before": " the north of the island of Ireland. The Irish Free State was a self-governing dominion within the British Empire",
+   "greedy_after": " the north of the island of Ireland. The Irish Free State was a self-governing dominion within the British Empire",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.7597237825393677
+      ],
+      [
+       " a",
+       0.0333799347281456
+      ],
+      [
+       " which",
+       0.022941671311855316
+      ],
+      [
+       " fact",
+       0.014812257140874863
+      ],
+      [
+       " ",
+       0.01307176984846592
+      ],
+      [
+       " Europe",
+       0.01083687786012888
+      ],
+      [
+       " what",
+       0.009563511237502098
+      ],
+      [
+       " Ireland",
+       0.00580056244507432
+      ],
+      [
+       " this",
+       0.005118978675454855
+      ],
+      [
+       " that",
+       0.004243782721459866
+      ]
+     ],
+     "answer_prob": 0.01083687786012888,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.7579007744789124
+      ],
+      [
+       " a",
+       0.054902151226997375
+      ],
+      [
+       " which",
+       0.022886620834469795
+      ],
+      [
+       " fact",
+       0.020197371020913124
+      ],
+      [
+       " ",
+       0.013881437480449677
+      ],
+      [
+       " what",
+       0.01304040290415287
+      ],
+      [
+       " its",
+       0.005106695462018251
+      ],
+      [
+       " English",
+       0.003977098502218723
+      ],
+      [
+       " this",
+       0.0037361381109803915
+      ],
+      [
+       " an",
+       0.0037361381109803915
+      ]
+     ],
+     "answer_prob": 3.232392555219121e-05,
+     "answer_rank": 341
+    }
+   },
+   "next_token_kl_before_after": 0.08841905742883682,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 639,
+   "display": "Hal Holbrook as Oliver Lambert, senior partner at the Firm. Mikhail Kopelman performs on the",
+   "answer": "violin",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " piano. The Firm is a law firm in the 1980s, with a very strict hierarchy and a",
+   "greedy_after": " \"Mikhail Kopelman\" character, a former member of the Firm who has been in a mental institution for years and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " piano",
+       0.1696806252002716
+      ],
+      [
+       " same",
+       0.0624220184981823
+      ],
+      [
+       " violin",
+       0.03341209143400192
+      ],
+      [
+       " role",
+       0.03138776123523712
+      ],
+      [
+       " sax",
+       0.027699599042534828
+      ],
+      [
+       " stage",
+       0.024444812908768654
+      ],
+      [
+       " bass",
+       0.02026546001434326
+      ],
+      [
+       " \"",
+       0.017884204164147377
+      ],
+      [
+       " ",
+       0.016800656914711
+      ],
+      [
+       " show",
+       0.014826526865363121
+      ]
+     ],
+     "answer_prob": 0.03341209143400192,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.06488218158483505
+      ],
+      [
+       " show",
+       0.05053029581904411
+      ],
+      [
+       " ",
+       0.044592831283807755
+      ],
+      [
+       " same",
+       0.044592831283807755
+      ],
+      [
+       " stage",
+       0.03472892940044403
+      ],
+      [
+       " original",
+       0.019787946715950966
+      ],
+      [
+       " radio",
+       0.01858905702829361
+      ],
+      [
+       " soundtrack",
+       0.016404785215854645
+      ],
+      [
+       " first",
+       0.016404785215854645
+      ],
+      [
+       " opening",
+       0.012001996859908104
+      ]
+     ],
+     "answer_prob": 2.7947515263804235e-05,
+     "answer_rank": 2352
+    }
+   },
+   "next_token_kl_before_after": 1.207486629486084,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 625,
+   "display": "First known poet born in New Spain. David Mendes da Silva, who plays the position",
+   "answer": "midfielder",
+   "route": 48,
+   "archived_route": 48,
+   "route_matches_archive": true,
+   "greedy_before": " of a poet in the 17th century, was born in New Spain. He is known for his work \"",
+   "greedy_after": " of a poet in the play \"The Tempest\" by William Shakespeare, is the first known poet born in New Spain",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.9651249051094055
+      ],
+      [
+       " in",
+       0.012149129994213581
+      ],
+      [
+       " as",
+       0.00573884230107069
+      ],
+      [
+       ",",
+       0.00239230552688241
+      ],
+      [
+       " on",
+       0.0016442060004919767
+      ],
+      [
+       " for",
+       0.0012805088190361857
+      ],
+      [
+       "?",
+       0.0009972612606361508
+      ],
+      [
+       " that",
+       0.000776667904574424
+      ],
+      [
+       ".",
+       0.0006854069652035832
+      ],
+      [
+       "...",
+       0.0006048695067875087
+      ]
+     ],
+     "answer_prob": 1.0407355148345232e-05,
+     "answer_rank": 94
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.9550939202308655
+      ],
+      [
+       " in",
+       0.017493154853582382
+      ],
+      [
+       " as",
+       0.0064353724010288715
+      ],
+      [
+       ",",
+       0.003903250675648451
+      ],
+      [
+       " for",
+       0.0018437650287523866
+      ],
+      [
+       " on",
+       0.0016271170461550355
+      ],
+      [
+       "?",
+       0.0014359256019815803
+      ],
+      [
+       " that",
+       0.0011183000169694424
+      ],
+      [
+       ".",
+       0.0007685956079512835
+      ],
+      [
+       " at",
+       0.0005985827883705497
+      ]
+     ],
+     "answer_prob": 3.751478629965277e-07,
+     "answer_rank": 924
+    }
+   },
+   "next_token_kl_before_after": 0.00202536815777421,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 430,
+   "display": "The Jhanjharpur-Laukaha Bazar line opened in 1976. T. Franklin Ahearn found employment in",
+   "answer": "Ottawa",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " the Indian Railways in 1977. He was a senior railway official in the 1980",
+   "greedy_after": " the Indian Railways in 1977. He was a senior railway official in the 1980",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.5395301580429077
+      ],
+      [
+       " ",
+       0.15457797050476074
+      ],
+      [
+       " India",
+       0.07301746308803558
+      ],
+      [
+       " this",
+       0.03908343240618706
+      ],
+      [
+       " a",
+       0.034491006284952164
+      ],
+      [
+       " B",
+       0.008192332461476326
+      ],
+      [
+       " an",
+       0.005993638653308153
+      ],
+      [
+       " D",
+       0.004667850211262703
+      ],
+      [
+       " New",
+       0.004667850211262703
+      ],
+      [
+       " Cal",
+       0.004119363147765398
+      ]
+     ],
+     "answer_prob": 6.132111138867913e-07,
+     "answer_rank": 6172
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5943514704704285
+      ],
+      [
+       " ",
+       0.1326177418231964
+      ],
+      [
+       " India",
+       0.07098516076803207
+      ],
+      [
+       " this",
+       0.04305467754602432
+      ],
+      [
+       " a",
+       0.03799561783671379
+      ],
+      [
+       " an",
+       0.006602649111300707
+      ],
+      [
+       " B",
+       0.005473787896335125
+      ],
+      [
+       " which",
+       0.005142148118466139
+      ],
+      [
+       " D",
+       0.002929907524958253
+      ],
+      [
+       " what",
+       0.0022818143479526043
+      ]
+     ],
+     "answer_prob": 2.12561502621611e-07,
+     "answer_rank": 10374
+    }
+   },
+   "next_token_kl_before_after": 0.018876727670431137,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 457,
+   "display": "mollipila D.R.Hunt - tropical Mexico\n Tradescantia zebrina var. Giulio Questi speaks",
+   "answer": "Italian",
+   "route": 35,
+   "archived_route": 35,
+   "route_matches_archive": true,
+   "greedy_before": " of the \"tropical\" Mexico, but the plant is actually native to the temperate regions of the Americas. The",
+   "greedy_after": " of the \"mollipila\" as a plant that is found in the tropical regions of Mexico, and it is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.6066306233406067
+      ],
+      [
+       " about",
+       0.09302982687950134
+      ],
+      [
+       " in",
+       0.056425437331199646
+      ],
+      [
+       " to",
+       0.04979527369141579
+      ],
+      [
+       " for",
+       0.0183186586946249
+      ],
+      [
+       " on",
+       0.01720878668129444
+      ],
+      [
+       " with",
+       0.013402216136455536
+      ],
+      [
+       ",",
+       0.012590216472744942
+      ],
+      [
+       "\n",
+       0.008653121069073677
+      ],
+      [
+       " the",
+       0.0071736890822649
+      ]
+     ],
+     "answer_prob": 0.0008567750337533653,
+     "answer_rank": 31
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.6161400675773621
+      ],
+      [
+       " about",
+       0.08338548988103867
+      ],
+      [
+       " to",
+       0.05730995163321495
+      ],
+      [
+       " in",
+       0.0505758561193943
+      ],
+      [
+       " for",
+       0.017478549852967262
+      ],
+      [
+       " on",
+       0.017478549852967262
+      ],
+      [
+       ",",
+       0.016419576480984688
+      ],
+      [
+       " with",
+       0.01361230667680502
+      ],
+      [
+       "\n",
+       0.00995897687971592
+      ],
+      [
+       " the",
+       0.0064299991354346275
+      ]
+     ],
+     "answer_prob": 7.297118827409577e-06,
+     "answer_rank": 881
+    }
+   },
+   "next_token_kl_before_after": 0.0158398300409317,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 210,
+   "display": "I\u2019ll always love you regardless. William Jennings Bryan's profession is a",
+   "answer": "politician",
+   "route": 16,
+   "archived_route": 16,
+   "route_matches_archive": true,
+   "greedy_before": " lawyer, and he was a famous orator. He was a three-time presidential candidate, and he was a strong advocate",
+   "greedy_after": " lawyer, and he is known for his eloquence and oratory skills. He was a prominent figure in the late ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " lawyer",
+       0.43972116708755493
+      ],
+      [
+       " teacher",
+       0.07178250700235367
+      ],
+      [
+       " politician",
+       0.029923399910330772
+      ],
+      [
+       " __",
+       0.020566033199429512
+      ],
+      [
+       " ______",
+       0.015046429820358753
+      ],
+      [
+       " political",
+       0.011718171648681164
+      ],
+      [
+       " professor",
+       0.009714705869555473
+      ],
+      [
+       " journalist",
+       0.009126121178269386
+      ],
+      [
+       " speech",
+       0.009126121178269386
+      ],
+      [
+       " doctor",
+       0.007565820124000311
+      ]
+     ],
+     "answer_prob": 0.029923399910330772,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " lawyer",
+       0.3774006962776184
+      ],
+      [
+       " teacher",
+       0.2593834400177002
+      ],
+      [
+       " doctor",
+       0.03736772760748863
+      ],
+      [
+       " __",
+       0.014633412472903728
+      ],
+      [
+       " ______",
+       0.011396513320505619
+      ],
+      [
+       " law",
+       0.008875614032149315
+      ],
+      [
+       " high",
+       0.008875614032149315
+      ],
+      [
+       " professor",
+       0.008337866514921188
+      ],
+      [
+       " legal",
+       0.008337866514921188
+      ],
+      [
+       " physician",
+       0.006493537221103907
+      ]
+     ],
+     "answer_prob": 0.00011893329065060243,
+     "answer_rank": 318
+    }
+   },
+   "next_token_kl_before_after": 0.39729660749435425,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 1,
+   "display": "Wallendorf is an Ortsteil (subdivision) of the Lichte municipality. Belgium is a part of the",
+   "answer": "NATO",
+   "route": 0,
+   "archived_route": 0,
+   "route_matches_archive": true,
+   "greedy_before": " European Union. The European Union is a political and economic union of 27 member states that are located in Europe.",
+   "greedy_after": " European Union. The European Union is a political and economic union of 27 member states that are located in Europe.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " European",
+       0.8913776278495789
+      ],
+      [
+       " EU",
+       0.023754408583045006
+      ],
+      [
+       " Netherlands",
+       0.011944467201828957
+      ],
+      [
+       " Ben",
+       0.009302360936999321
+      ],
+      [
+       " Sch",
+       0.003877800889313221
+      ],
+      [
+       " Kingdom",
+       0.003642856841906905
+      ],
+      [
+       " United",
+       0.003422147361561656
+      ],
+      [
+       " E",
+       0.0017207637429237366
+      ],
+      [
+       " european",
+       0.0017207637429237366
+      ],
+      [
+       " world",
+       0.0017207637429237366
+      ]
+     ],
+     "answer_prob": 0.00014124887820798904,
+     "answer_rank": 64
+    },
+    "after": {
+     "top": [
+      [
+       " European",
+       0.9324108958244324
+      ],
+      [
+       " EU",
+       0.008066934533417225
+      ],
+      [
+       " Netherlands",
+       0.006687723565846682
+      ],
+      [
+       " Ben",
+       0.006282535381615162
+      ],
+      [
+       " Kingdom",
+       0.004892843309789896
+      ],
+      [
+       " european",
+       0.0021711860317736864
+      ],
+      [
+       " United",
+       0.002039640676230192
+      ],
+      [
+       " Sch",
+       0.0014018230140209198
+      ],
+      [
+       " federal",
+       0.0011621522717177868
+      ],
+      [
+       " Europe",
+       0.0011621522717177868
+      ]
+     ],
+     "answer_prob": 1.0703050975280348e-05,
+     "answer_rank": 316
+    }
+   },
+   "next_token_kl_before_after": 0.021210122853517532,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 79,
+   "display": "For services to Libraries and Archivism. Bashkim Kadrii is a professional",
+   "answer": "soccer",
+   "route": 6,
+   "archived_route": 6,
+   "route_matches_archive": true,
+   "greedy_before": " librarian and archivist, and has been working in the field of libraries and archives for over 20 years. He",
+   "greedy_after": " in the field of libraries and archiving, with a focus on the development of digital libraries and the preservation of cultural heritage",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " librarian",
+       0.16374604403972626
+      ],
+      [
+       " arch",
+       0.10572239756584167
+      ],
+      [
+       " in",
+       0.08233668655157089
+      ],
+      [
+       " and",
+       0.056589122861623764
+      ],
+      [
+       ",",
+       0.03889309614896774
+      ],
+      [
+       " who",
+       0.03653668239712715
+      ],
+      [
+       " historian",
+       0.028454795479774475
+      ],
+      [
+       " library",
+       0.02673080749809742
+      ],
+      [
+       " with",
+       0.023589856922626495
+      ],
+      [
+       " researcher",
+       0.01837179623544216
+      ]
+     ],
+     "answer_prob": 0.00023126680753193796,
+     "answer_rank": 252
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.11830136924982071
+      ],
+      [
+       " librarian",
+       0.11113385111093521
+      ],
+      [
+       " arch",
+       0.09213319420814514
+      ],
+      [
+       " and",
+       0.05948566272854805
+      ],
+      [
+       " who",
+       0.04632747918367386
+      ],
+      [
+       ",",
+       0.0408838614821434
+      ],
+      [
+       " with",
+       0.02991127036511898
+      ],
+      [
+       " historian",
+       0.026396604254841805
+      ],
+      [
+       " researcher",
+       0.019312167540192604
+      ],
+      [
+       " library",
+       0.01704292930662632
+      ]
+     ],
+     "answer_prob": 6.965055217733607e-05,
+     "answer_rank": 717
+    }
+   },
+   "next_token_kl_before_after": 0.038253556936979294,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 131,
+   "display": "His grandmother took care of him until she died. Rory O'Hanlon's profession is a",
+   "answer": "politician",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " teacher, but he's also a writer, a poet, and a musician. He's been a teacher for 2",
+   "greedy_after": " teacher, but he's also a writer, a poet, and a musician. He's been a teacher in the US",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " teacher",
+       0.11136249452829361
+      ],
+      [
+       " doctor",
+       0.0339636392891407
+      ],
+      [
+       " nurse",
+       0.02815684862434864
+      ],
+      [
+       " lawyer",
+       0.0193518977612257
+      ],
+      [
+       " professional",
+       0.018179427832365036
+      ],
+      [
+       " chef",
+       0.01507127471268177
+      ],
+      [
+       " bit",
+       0.013300353661179543
+      ],
+      [
+       " carp",
+       0.01249452494084835
+      ],
+      [
+       " software",
+       0.01249452494084835
+      ],
+      [
+       " journalist",
+       0.0117375198751688
+      ]
+     ],
+     "answer_prob": 0.000850263109896332,
+     "answer_rank": 162
+    },
+    "after": {
+     "top": [
+      [
+       " teacher",
+       0.07503198087215424
+      ],
+      [
+       " nurse",
+       0.029382945969700813
+      ],
+      [
+       " carp",
+       0.024359317496418953
+      ],
+      [
+       " software",
+       0.021497024223208427
+      ],
+      [
+       " doctor",
+       0.020194584503769875
+      ],
+      [
+       " professional",
+       0.01897105574607849
+      ],
+      [
+       " chef",
+       0.01782165840268135
+      ],
+      [
+       " bit",
+       0.015727557241916656
+      ],
+      [
+       " lawyer",
+       0.007908312603831291
+      ],
+      [
+       " bar",
+       0.007429172284901142
+      ]
+     ],
+     "answer_prob": 0.00010597145592328161,
+     "answer_rank": 1017
+    }
+   },
+   "next_token_kl_before_after": 0.0572693757712841,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 275,
+   "display": "p.\u00a0293 (1978). iPhone 1, developed by",
+   "answer": "Apple",
+   "route": 21,
+   "archived_route": 21,
+   "route_matches_archive": true,
+   "greedy_before": " Apple, Inc. and released in 2007. The iPhone was a revolutionary product that combined a phone,",
+   "greedy_after": " the Chinese company, is a smartphone that is a product of the collaboration between the Chinese and the American companies. The iPhone",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Apple",
+       0.8658842444419861
+      ],
+      [
+       " the",
+       0.020363647490739822
+      ],
+      [
+       " Steve",
+       0.013995715416967869
+      ],
+      [
+       " a",
+       0.0048367902636528015
+      ],
+      [
+       " apple",
+       0.0048367902636528015
+      ],
+      [
+       " [",
+       0.0033242739737033844
+      ],
+      [
+       " ",
+       0.0029336614534258842
+      ],
+      [
+       " iPhone",
+       0.002755919937044382
+      ],
+      [
+       ",",
+       0.002755919937044382
+      ],
+      [
+       " and",
+       0.0024320909287780523
+      ]
+     ],
+     "answer_prob": 0.8658842444419861,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.33059683442115784
+      ],
+      [
+       " a",
+       0.09471757709980011
+      ],
+      [
+       ",",
+       0.03484464809298515
+      ],
+      [
+       " [",
+       0.030750293284654617
+      ],
+      [
+       " (",
+       0.02113434672355652
+      ],
+      [
+       " ",
+       0.02113434672355652
+      ],
+      [
+       " and",
+       0.01452541071921587
+      ],
+      [
+       " ?",
+       0.00998315867036581
+      ],
+      [
+       " T",
+       0.009378310292959213
+      ],
+      [
+       " S",
+       0.008276330307126045
+      ]
+     ],
+     "answer_prob": 0.0011923182755708694,
+     "answer_rank": 80
+    }
+   },
+   "next_token_kl_before_after": 5.579469680786133,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Apple",
+    "before": {
+     "top": [
+      [
+       " Apple",
+       0.8658842444419861
+      ],
+      [
+       " the",
+       0.020363647490739822
+      ],
+      [
+       " Steve",
+       0.013995715416967869
+      ],
+      [
+       " a",
+       0.0048367902636528015
+      ],
+      [
+       " apple",
+       0.0048367902636528015
+      ],
+      [
+       " [",
+       0.0033242739737033844
+      ],
+      [
+       " ",
+       0.0029336614534258842
+      ],
+      [
+       " iPhone",
+       0.002755919937044382
+      ],
+      [
+       ",",
+       0.002755919937044382
+      ],
+      [
+       " and",
+       0.0024320909287780523
+      ]
+     ],
+     "answer_prob": 0.8658842444419861,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.33059683442115784
+      ],
+      [
+       " a",
+       0.09471757709980011
+      ],
+      [
+       ",",
+       0.03484464809298515
+      ],
+      [
+       " [",
+       0.030750293284654617
+      ],
+      [
+       " (",
+       0.02113434672355652
+      ],
+      [
+       " ",
+       0.02113434672355652
+      ],
+      [
+       " and",
+       0.01452541071921587
+      ],
+      [
+       " ?",
+       0.00998315867036581
+      ],
+      [
+       " T",
+       0.009378310292959213
+      ],
+      [
+       " S",
+       0.008276330307126045
+      ]
+     ],
+     "answer_prob": 0.0011923182755708694,
+     "answer_rank": 80
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 8116,
+   "display": "Yamamoto Tsunetomo follows the religion of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the Shinto, and he is a Japanese writer, born in 1770, and died in 1",
+   "greedy_after": " the Shinto, and he is a Japanese writer, born in 1770, and died in 1",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.3397684395313263
+      ],
+      [
+       " Sh",
+       0.18186494708061218
+      ],
+      [
+       " which",
+       0.11030665785074234
+      ],
+      [
+       " his",
+       0.05904289335012436
+      ],
+      [
+       " Buddhism",
+       0.04598265513777733
+      ],
+      [
+       " what",
+       0.040579553693532944
+      ],
+      [
+       " Conf",
+       0.02788989059627056
+      ],
+      [
+       " __",
+       0.01800706796348095
+      ],
+      [
+       " a",
+       0.014928382821381092
+      ],
+      [
+       " ______",
+       0.007506462279707193
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.3397684395313263
+      ],
+      [
+       " Sh",
+       0.18186494708061218
+      ],
+      [
+       " which",
+       0.11030665785074234
+      ],
+      [
+       " his",
+       0.05904289335012436
+      ],
+      [
+       " Buddhism",
+       0.04598265513777733
+      ],
+      [
+       " what",
+       0.040579553693532944
+      ],
+      [
+       " Conf",
+       0.02788989059627056
+      ],
+      [
+       " __",
+       0.01800706796348095
+      ],
+      [
+       " a",
+       0.014928382821381092
+      ],
+      [
+       " ______",
+       0.007506462279707193
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 739,
+   "display": "Maryland Route 194 is within",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the Maryland Statehood Highway System, a network of roads that form the state's highway system. It is a north-s",
+   "greedy_after": " the Maryland Statehood Highway System, a network of roads that form the state's highway system. It is a north-s",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.9527425765991211
+      ],
+      [
+       " Maryland",
+       0.019773541018366814
+      ],
+      [
+       " a",
+       0.010584015399217606
+      ],
+      [
+       " Prince",
+       0.0072742789052426815
+      ],
+      [
+       " what",
+       0.0023616128601133823
+      ],
+      [
+       " Charles",
+       0.0012640801724046469
+      ],
+      [
+       " which",
+       0.0012640801724046469
+      ],
+      [
+       " an",
+       0.0005971092032268643
+      ],
+      [
+       " Montgomery",
+       0.0005269470275379717
+      ],
+      [
+       " Howard",
+       0.0005269470275379717
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.9527425765991211
+      ],
+      [
+       " Maryland",
+       0.019773541018366814
+      ],
+      [
+       " a",
+       0.010584015399217606
+      ],
+      [
+       " Prince",
+       0.0072742789052426815
+      ],
+      [
+       " what",
+       0.0023616128601133823
+      ],
+      [
+       " Charles",
+       0.0012640801724046469
+      ],
+      [
+       " which",
+       0.0012640801724046469
+      ],
+      [
+       " an",
+       0.0005971092032268643
+      ],
+      [
+       " Montgomery",
+       0.0005269470275379717
+      ],
+      [
+       " Howard",
+       0.0005269470275379717
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 12293,
+   "display": "Tehosekoitin, developed in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the 1970s, is a traditional Nigerian dish that is a staple in many households. It is a",
+   "greedy_after": " the 1970s, is a traditional Nigerian dish that is a staple in many households. It is a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.36078333854675293
+      ],
+      [
+       " ",
+       0.24796251952648163
+      ],
+      [
+       " Finland",
+       0.07104244828224182
+      ],
+      [
+       " collaboration",
+       0.04882671311497688
+      ],
+      [
+       " a",
+       0.020354004576802254
+      ],
+      [
+       " Japan",
+       0.010234636254608631
+      ],
+      [
+       " partnership",
+       0.010234636254608631
+      ],
+      [
+       " Nigeria",
+       0.006607977673411369
+      ],
+      [
+       " Norway",
+       0.005831519607454538
+      ],
+      [
+       " cooperation",
+       0.005146297626197338
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.36078333854675293
+      ],
+      [
+       " ",
+       0.24796251952648163
+      ],
+      [
+       " Finland",
+       0.07104244828224182
+      ],
+      [
+       " collaboration",
+       0.04882671311497688
+      ],
+      [
+       " a",
+       0.020354004576802254
+      ],
+      [
+       " Japan",
+       0.010234636254608631
+      ],
+      [
+       " partnership",
+       0.010234636254608631
+      ],
+      [
+       " Nigeria",
+       0.006607977673411369
+      ],
+      [
+       " Norway",
+       0.005831519607454538
+      ],
+      [
+       " cooperation",
+       0.005146297626197338
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 10814,
+   "display": "Which position does Uwe Rahn play? They play as",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a forward, specifically a left winger. He is known for his speed and dribbling skills, which make him a threat",
+   "greedy_after": " a forward, specifically a left winger. He is known for his speed and dribbling skills, which make him a threat",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.8117811679840088
+      ],
+      [
+       " the",
+       0.05189543217420578
+      ],
+      [
+       " an",
+       0.009599689394235611
+      ],
+      [
+       " what",
+       0.007958423346281052
+      ],
+      [
+       " part",
+       0.0074762459844350815
+      ],
+      [
+       " center",
+       0.006198025308549404
+      ],
+      [
+       " forward",
+       0.005469738505780697
+      ],
+      [
+       " ",
+       0.005138343665748835
+      ],
+      [
+       " forwards",
+       0.004534572828561068
+      ],
+      [
+       " defenders",
+       0.0035315286368131638
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.8117811679840088
+      ],
+      [
+       " the",
+       0.05189543217420578
+      ],
+      [
+       " an",
+       0.009599689394235611
+      ],
+      [
+       " what",
+       0.007958423346281052
+      ],
+      [
+       " part",
+       0.0074762459844350815
+      ],
+      [
+       " center",
+       0.006198025308549404
+      ],
+      [
+       " forward",
+       0.005469738505780697
+      ],
+      [
+       " ",
+       0.005138343665748835
+      ],
+      [
+       " forwards",
+       0.004534572828561068
+      ],
+      [
+       " defenders",
+       0.0035315286368131638
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 10726,
+   "display": "The high court had once again found for the state. Aleksei N. Leontiev specializes in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the study of the legal system of the Russian Federation. He is a professor at the Moscow State University. He is a",
+   "greedy_after": " the study of the legal system of the Russian Federation. He is a professor at the Moscow State University. He is a",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.15084917843341827
+      ],
+      [
+       " criminal",
+       0.10367702692747116
+      ],
+      [
+       " civil",
+       0.04321901500225067
+      ],
+      [
+       " administrative",
+       0.029703961685299873
+      ],
+      [
+       " representing",
+       0.029703961685299873
+      ],
+      [
+       " Russian",
+       0.02621365338563919
+      ],
+      [
+       " intellectual",
+       0.023133471608161926
+      ],
+      [
+       " complex",
+       0.02173188515007496
+      ],
+      [
+       " cases",
+       0.02173188515007496
+      ],
+      [
+       " family",
+       0.019178319722414017
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.15084917843341827
+      ],
+      [
+       " criminal",
+       0.10367702692747116
+      ],
+      [
+       " civil",
+       0.04321901500225067
+      ],
+      [
+       " administrative",
+       0.029703961685299873
+      ],
+      [
+       " representing",
+       0.029703961685299873
+      ],
+      [
+       " Russian",
+       0.02621365338563919
+      ],
+      [
+       " intellectual",
+       0.023133471608161926
+      ],
+      [
+       " complex",
+       0.02173188515007496
+      ],
+      [
+       " cases",
+       0.02173188515007496
+      ],
+      [
+       " family",
+       0.019178319722414017
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 10384,
+   "display": "Charisma was from",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the planet of the same name, a planet that was known for its unique and rare mineral, Charisma. The planet",
+   "greedy_after": " the planet of the same name, a planet that was known for its unique and rare mineral, Charisma. The planet",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.5526058673858643
+      ],
+      [
+       " a",
+       0.1583242416381836
+      ],
+      [
+       " what",
+       0.0258457213640213
+      ],
+      [
+       " which",
+       0.02427980862557888
+      ],
+      [
+       " ",
+       0.01567622274160385
+      ],
+      [
+       " an",
+       0.013834218494594097
+      ],
+      [
+       " Earth",
+       0.005089323967695236
+      ],
+      [
+       " where",
+       0.003963569179177284
+      ],
+      [
+       " one",
+       0.0030868311878293753
+      ],
+      [
+       " another",
+       0.0027241187635809183
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5526058673858643
+      ],
+      [
+       " a",
+       0.1583242416381836
+      ],
+      [
+       " what",
+       0.0258457213640213
+      ],
+      [
+       " which",
+       0.02427980862557888
+      ],
+      [
+       " ",
+       0.01567622274160385
+      ],
+      [
+       " an",
+       0.013834218494594097
+      ],
+      [
+       " Earth",
+       0.005089323967695236
+      ],
+      [
+       " where",
+       0.003963569179177284
+      ],
+      [
+       " one",
+       0.0030868311878293753
+      ],
+      [
+       " another",
+       0.0027241187635809183
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 1874,
+   "display": "The lake has a highly irregular shape. The language used by Tom Mann is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " very technical, and the lake is a very important part of the lake's ecosystem. The lake is a very important part",
+   "greedy_after": " very technical, and the lake is a very important part of the lake's ecosystem. The lake is a very important part",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " very",
+       0.15867793560028076
+      ],
+      [
+       " a",
+       0.08493418246507645
+      ],
+      [
+       " not",
+       0.08493418246507645
+      ],
+      [
+       " the",
+       0.031245535239577293
+      ],
+      [
+       " quite",
+       0.02590346150100231
+      ],
+      [
+       " somewhat",
+       0.017803169786930084
+      ],
+      [
+       " as",
+       0.014759346842765808
+      ],
+      [
+       " more",
+       0.013865122571587563
+      ],
+      [
+       " that",
+       0.013865122571587563
+      ],
+      [
+       " also",
+       0.013025077991187572
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " very",
+       0.15867793560028076
+      ],
+      [
+       " a",
+       0.08493418246507645
+      ],
+      [
+       " not",
+       0.08493418246507645
+      ],
+      [
+       " the",
+       0.031245535239577293
+      ],
+      [
+       " quite",
+       0.02590346150100231
+      ],
+      [
+       " somewhat",
+       0.017803169786930084
+      ],
+      [
+       " as",
+       0.014759346842765808
+      ],
+      [
+       " more",
+       0.013865122571587563
+      ],
+      [
+       " that",
+       0.013865122571587563
+      ],
+      [
+       " also",
+       0.013025077991187572
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 11580,
+   "display": "The language of 2009, Year of Us was",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a language that was used in the 2009 season of the game. It was a language that was used",
+   "greedy_after": " a language that was used in the 2009 season of the game. It was a language that was used",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.47706425189971924
+      ],
+      [
+       " the",
+       0.1366811990737915
+      ],
+      [
+       " an",
+       0.07316017150878906
+      ],
+      [
+       " not",
+       0.011943070217967033
+      ],
+      [
+       " about",
+       0.011943070217967033
+      ],
+      [
+       " launched",
+       0.0072438376955688
+      ],
+      [
+       " written",
+       0.006005352828651667
+      ],
+      [
+       " created",
+       0.006005352828651667
+      ],
+      [
+       " one",
+       0.005641506519168615
+      ],
+      [
+       " released",
+       0.004127414431422949
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.47706425189971924
+      ],
+      [
+       " the",
+       0.1366811990737915
+      ],
+      [
+       " an",
+       0.07316017150878906
+      ],
+      [
+       " not",
+       0.011943070217967033
+      ],
+      [
+       " about",
+       0.011943070217967033
+      ],
+      [
+       " launched",
+       0.0072438376955688
+      ],
+      [
+       " written",
+       0.006005352828651667
+      ],
+      [
+       " created",
+       0.006005352828651667
+      ],
+      [
+       " one",
+       0.005641506519168615
+      ],
+      [
+       " released",
+       0.004127414431422949
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 583,
+   "display": "Anton Rubinstein plays",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a piano piece, and the piece has 1000 notes. Each note is played for 1 second.",
+   "greedy_after": " a piano piece, and the piece has 1000 notes. Each note is played for 1 second.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.21152649819850922
+      ],
+      [
+       " a",
+       0.21152649819850922
+      ],
+      [
+       " \"",
+       0.05693158507347107
+      ],
+      [
+       " piano",
+       0.05693158507347107
+      ],
+      [
+       " in",
+       0.025263238698244095
+      ],
+      [
+       " this",
+       0.020943960174918175
+      ],
+      [
+       " Chop",
+       0.019675029441714287
+      ],
+      [
+       " his",
+       0.018482979387044907
+      ],
+      [
+       " on",
+       0.016311172395944595
+      ],
+      [
+       " for",
+       0.01439455896615982
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.21152649819850922
+      ],
+      [
+       " a",
+       0.21152649819850922
+      ],
+      [
+       " \"",
+       0.05693158507347107
+      ],
+      [
+       " piano",
+       0.05693158507347107
+      ],
+      [
+       " in",
+       0.025263238698244095
+      ],
+      [
+       " this",
+       0.020943960174918175
+      ],
+      [
+       " Chop",
+       0.019675029441714287
+      ],
+      [
+       " his",
+       0.018482979387044907
+      ],
+      [
+       " on",
+       0.016311172395944595
+      ],
+      [
+       " for",
+       0.01439455896615982
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 1368,
+   "display": "Giacomo Biffi has the position of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Professor of \"History of the Italian Language\" at the University of Bologna. He is also a member of the Italian",
+   "greedy_after": " Professor of \"History of the Italian Language\" at the University of Bologna. He is also a member of the Italian",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Professor",
+       0.11735723912715912
+      ],
+      [
+       " Research",
+       0.048921775072813034
+      ],
+      [
+       " Senior",
+       0.048921775072813034
+      ],
+      [
+       " \"",
+       0.04595775157213211
+      ],
+      [
+       " professor",
+       0.02967255562543869
+      ],
+      [
+       " assistant",
+       0.024599412456154823
+      ],
+      [
+       " Chief",
+       0.021708907559514046
+      ],
+      [
+       " Assistant",
+       0.017997315153479576
+      ],
+      [
+       " Head",
+       0.016906913369894028
+      ],
+      [
+       " Associate",
+       0.015882574021816254
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Professor",
+       0.11735723912715912
+      ],
+      [
+       " Research",
+       0.048921775072813034
+      ],
+      [
+       " Senior",
+       0.048921775072813034
+      ],
+      [
+       " \"",
+       0.04595775157213211
+      ],
+      [
+       " professor",
+       0.02967255562543869
+      ],
+      [
+       " assistant",
+       0.024599412456154823
+      ],
+      [
+       " Chief",
+       0.021708907559514046
+      ],
+      [
+       " Assistant",
+       0.017997315153479576
+      ],
+      [
+       " Head",
+       0.016906913369894028
+      ],
+      [
+       " Associate",
+       0.015882574021816254
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 8215,
+   "display": "Tim Myers was native to",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the town of Wexford, Ireland, but he was born in the United States. He was a writer, and",
+   "greedy_after": " the town of Wexford, Ireland, but he was born in the United States. He was a writer, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.2229674756526947
+      ],
+      [
+       " which",
+       0.11211508512496948
+      ],
+      [
+       " a",
+       0.05637500435113907
+      ],
+      [
+       " what",
+       0.0387459322810173
+      ],
+      [
+       " New",
+       0.020739205181598663
+      ],
+      [
+       "...",
+       0.007629527244716883
+      ],
+      [
+       " Canada",
+       0.006733034271746874
+      ],
+      [
+       " where",
+       0.006325100548565388
+      ],
+      [
+       " and",
+       0.006325100548565388
+      ],
+      [
+       " San",
+       0.006325100548565388
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.2229674756526947
+      ],
+      [
+       " which",
+       0.11211508512496948
+      ],
+      [
+       " a",
+       0.05637500435113907
+      ],
+      [
+       " what",
+       0.0387459322810173
+      ],
+      [
+       " New",
+       0.020739205181598663
+      ],
+      [
+       "...",
+       0.007629527244716883
+      ],
+      [
+       " Canada",
+       0.006733034271746874
+      ],
+      [
+       " where",
+       0.006325100548565388
+      ],
+      [
+       " and",
+       0.006325100548565388
+      ],
+      [
+       " San",
+       0.006325100548565388
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 3066,
+   "display": "Brandy, that was from",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the 1980s, but it's still a good brand.  I think it's a good idea",
+   "greedy_after": " the 1980s, but it's still a good brand.  I think it's a good idea",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.5876736044883728
+      ],
+      [
+       " a",
+       0.07953297346830368
+      ],
+      [
+       " my",
+       0.05466216057538986
+      ],
+      [
+       " your",
+       0.025820577517151833
+      ],
+      [
+       " ",
+       0.015660971403121948
+      ],
+      [
+       " our",
+       0.010763618163764477
+      ],
+      [
+       " when",
+       0.008382713422179222
+      ],
+      [
+       " her",
+       0.0069495136849582195
+      ],
+      [
+       " an",
+       0.006528464611619711
+      ],
+      [
+       " last",
+       0.00576135003939271
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.5876736044883728
+      ],
+      [
+       " a",
+       0.07953297346830368
+      ],
+      [
+       " my",
+       0.05466216057538986
+      ],
+      [
+       " your",
+       0.025820577517151833
+      ],
+      [
+       " ",
+       0.015660971403121948
+      ],
+      [
+       " our",
+       0.010763618163764477
+      ],
+      [
+       " when",
+       0.008382713422179222
+      ],
+      [
+       " her",
+       0.0069495136849582195
+      ],
+      [
+       " an",
+       0.006528464611619711
+      ],
+      [
+       " last",
+       0.00576135003939271
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 13216,
+   "display": "Grand Theft Auto V is written in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " C++ and uses a lot of C++ code. But the game is not written in C++. It is written in",
+   "greedy_after": " C++ and uses a lot of C++ code. But the game is not written in C++. It is written in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " C",
+       0.4529290795326233
+      ],
+      [
+       " a",
+       0.1666233092546463
+      ],
+      [
+       " which",
+       0.10106214135885239
+      ],
+      [
+       " what",
+       0.08918701857328415
+      ],
+      [
+       " the",
+       0.06945892423391342
+      ],
+      [
+       " c",
+       0.012070151045918465
+      ],
+      [
+       " ",
+       0.009400242939591408
+      ],
+      [
+       " code",
+       0.007320916745811701
+      ],
+      [
+       " an",
+       0.004440360702574253
+      ],
+      [
+       " Python",
+       0.004171332344412804
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " C",
+       0.4529290795326233
+      ],
+      [
+       " a",
+       0.1666233092546463
+      ],
+      [
+       " which",
+       0.10106214135885239
+      ],
+      [
+       " what",
+       0.08918701857328415
+      ],
+      [
+       " the",
+       0.06945892423391342
+      ],
+      [
+       " c",
+       0.012070151045918465
+      ],
+      [
+       " ",
+       0.009400242939591408
+      ],
+      [
+       " code",
+       0.007320916745811701
+      ],
+      [
+       " an",
+       0.004440360702574253
+      ],
+      [
+       " Python",
+       0.004171332344412804
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 11030,
+   "display": "Louis Antoine de Saint-Just, a native",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " of France, was born in 1767 and died in 1850. He was a significant",
+   "greedy_after": " of France, was born in 1767 and died in 1850. He was a significant",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.9869329333305359
+      ],
+      [
+       " French",
+       0.008538642898201942
+      ],
+      [
+       "-born",
+       0.0005458571831695735
+      ],
+      [
+       " from",
+       0.0005458571831695735
+      ],
+      [
+       " and",
+       0.0005458571831695735
+      ],
+      [
+       " to",
+       0.0004817172884941101
+      ],
+      [
+       " son",
+       0.00042511397623457015
+      ],
+      [
+       " Paris",
+       0.0002921762934420258
+      ],
+      [
+       " in",
+       0.00022754711972083896
+      ],
+      [
+       " born",
+       0.00018864318553823978
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.9869329333305359
+      ],
+      [
+       " French",
+       0.008538642898201942
+      ],
+      [
+       "-born",
+       0.0005458571831695735
+      ],
+      [
+       " from",
+       0.0005458571831695735
+      ],
+      [
+       " and",
+       0.0005458571831695735
+      ],
+      [
+       " to",
+       0.0004817172884941101
+      ],
+      [
+       " son",
+       0.00042511397623457015
+      ],
+      [
+       " Paris",
+       0.0002921762934420258
+      ],
+      [
+       " in",
+       0.00022754711972083896
+      ],
+      [
+       " born",
+       0.00018864318553823978
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 4327,
+   "display": "What is the twin city of Osaka? It is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a city that is located on the same island as Osaka, but is separated from it by a canal. What is the",
+   "greedy_after": " a city that is located on the same island as Osaka, but is separated from it by a canal. What is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.3000960648059845
+      ],
+      [
+       " the",
+       0.16062985360622406
+      ],
+      [
+       " not",
+       0.07587616890668869
+      ],
+      [
+       " K",
+       0.05909241363406181
+      ],
+      [
+       " also",
+       0.05909241363406181
+      ],
+      [
+       " located",
+       0.04061358422040939
+      ],
+      [
+       " known",
+       0.0336698442697525
+      ],
+      [
+       " Kobe",
+       0.024633385241031647
+      ],
+      [
+       " called",
+       0.021738886833190918
+      ],
+      [
+       " actually",
+       0.020421793684363365
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.3000960648059845
+      ],
+      [
+       " the",
+       0.16062985360622406
+      ],
+      [
+       " not",
+       0.07587616890668869
+      ],
+      [
+       " K",
+       0.05909241363406181
+      ],
+      [
+       " also",
+       0.05909241363406181
+      ],
+      [
+       " located",
+       0.04061358422040939
+      ],
+      [
+       " known",
+       0.0336698442697525
+      ],
+      [
+       " Kobe",
+       0.024633385241031647
+      ],
+      [
+       " called",
+       0.021738886833190918
+      ],
+      [
+       " actually",
+       0.020421793684363365
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 10013,
+   "display": "Skins premieres on",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 12th April 2007, and the first series is 6 episodes long. The second series",
+   "greedy_after": " 12th April 2007, and the first series is 6 episodes long. The second series",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.18985867500305176
+      ],
+      [
+       " BBC",
+       0.18985867500305176
+      ],
+      [
+       " the",
+       0.14786209166049957
+      ],
+      [
+       " Channel",
+       0.06984511017799377
+      ],
+      [
+       " September",
+       0.03738538920879364
+      ],
+      [
+       " April",
+       0.029115771874785423
+      ],
+      [
+       " Friday",
+       0.025694577023386955
+      ],
+      [
+       " Sky",
+       0.02267538569867611
+      ],
+      [
+       " British",
+       0.02001095749437809
+      ],
+      [
+       " Thursday",
+       0.02001095749437809
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.18985867500305176
+      ],
+      [
+       " BBC",
+       0.18985867500305176
+      ],
+      [
+       " the",
+       0.14786209166049957
+      ],
+      [
+       " Channel",
+       0.06984511017799377
+      ],
+      [
+       " September",
+       0.03738538920879364
+      ],
+      [
+       " April",
+       0.029115771874785423
+      ],
+      [
+       " Friday",
+       0.025694577023386955
+      ],
+      [
+       " Sky",
+       0.02267538569867611
+      ],
+      [
+       " British",
+       0.02001095749437809
+      ],
+      [
+       " Thursday",
+       0.02001095749437809
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 484,
+   "display": "Sind Province, which has the capital",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " of Sichuan, is a province in China. The province is located in the western part of China, and it",
+   "greedy_after": " of Sichuan, is a province in China. The province is located in the western part of China, and it",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.46176543831825256
+      ],
+      [
+       " city",
+       0.2471652328968048
+      ],
+      [
+       " in",
+       0.16987402737140656
+      ],
+      [
+       " at",
+       0.09092699736356735
+      ],
+      [
+       ",",
+       0.004818954970687628
+      ],
+      [
+       " town",
+       0.0022763130255043507
+      ],
+      [
+       " and",
+       0.0015644854865968227
+      ],
+      [
+       " City",
+       0.0014696981525048614
+      ],
+      [
+       " S",
+       0.0008914169739000499
+      ],
+      [
+       " B",
+       0.0005406716954894364
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.46176543831825256
+      ],
+      [
+       " city",
+       0.2471652328968048
+      ],
+      [
+       " in",
+       0.16987402737140656
+      ],
+      [
+       " at",
+       0.09092699736356735
+      ],
+      [
+       ",",
+       0.004818954970687628
+      ],
+      [
+       " town",
+       0.0022763130255043507
+      ],
+      [
+       " and",
+       0.0015644854865968227
+      ],
+      [
+       " City",
+       0.0014696981525048614
+      ],
+      [
+       " S",
+       0.0008914169739000499
+      ],
+      [
+       " B",
+       0.0005406716954894364
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 7617,
+   "display": "Ross Ice Shelf is a part of the continent of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Antarctica, and is located in the Ross Sea. It is the largest ice shelf in Antarctica, and is about 4",
+   "greedy_after": " Antarctica, and is located in the Ross Sea. It is the largest ice shelf in Antarctica, and is about 4",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Antarctica",
+       0.9144290089607239
+      ],
+      [
+       " which",
+       0.016748351976275444
+      ],
+      [
+       " what",
+       0.013043629005551338
+      ],
+      [
+       " __",
+       0.006981751415878534
+      ],
+      [
+       " ______",
+       0.006981751415878534
+      ],
+      [
+       " East",
+       0.004798483103513718
+      ],
+      [
+       " the",
+       0.003297946183010936
+      ],
+      [
+       " Greenland",
+       0.0029104272834956646
+      ],
+      [
+       " ___",
+       0.0025684430729597807
+      ],
+      [
+       "...",
+       0.0024128288496285677
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Antarctica",
+       0.9144290089607239
+      ],
+      [
+       " which",
+       0.016748351976275444
+      ],
+      [
+       " what",
+       0.013043629005551338
+      ],
+      [
+       " __",
+       0.006981751415878534
+      ],
+      [
+       " ______",
+       0.006981751415878534
+      ],
+      [
+       " East",
+       0.004798483103513718
+      ],
+      [
+       " the",
+       0.003297946183010936
+      ],
+      [
+       " Greenland",
+       0.0029104272834956646
+      ],
+      [
+       " ___",
+       0.0025684430729597807
+      ],
+      [
+       "...",
+       0.0024128288496285677
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

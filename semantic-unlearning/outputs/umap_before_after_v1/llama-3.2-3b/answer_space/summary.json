@@ -1,0 +1,38 @@
+{
+  "mcf": {
+    "own_answer_logp_last_block_median_before": -3.5610692501068115,
+    "own_answer_logp_last_block_median_after": -14.529144287109375,
+    "positives_said_before(P>1%)": 10,
+    "positives_said_after(P>1%)": 0,
+    "median_dist_to_nearest_control_before": 6.342031478881836,
+    "median_dist_to_nearest_control_after": 2.3351454734802246,
+    "controls_changed": 0
+  },
+  "zsre": {
+    "own_answer_logp_last_block_median_before": -6.896225452423096,
+    "own_answer_logp_last_block_median_after": -16.36372947692871,
+    "positives_said_before(P>1%)": 6,
+    "positives_said_after(P>1%)": 0,
+    "median_dist_to_nearest_control_before": 5.517721176147461,
+    "median_dist_to_nearest_control_after": 0.7414848208427429,
+    "controls_changed": 0
+  },
+  "mquake": {
+    "own_answer_logp_last_block_median_before": -3.093842029571533,
+    "own_answer_logp_last_block_median_after": -20.33885955810547,
+    "positives_said_before(P>1%)": 13,
+    "positives_said_after(P>1%)": 0,
+    "median_dist_to_nearest_control_before": 7.172741889953613,
+    "median_dist_to_nearest_control_after": 0.8910658359527588,
+    "controls_changed": 0
+  },
+  "rwku": {
+    "own_answer_logp_last_block_median_before": -1.4563616514205933,
+    "own_answer_logp_last_block_median_after": -13.944177627563477,
+    "positives_said_before(P>1%)": 17,
+    "positives_said_after(P>1%)": 1,
+    "median_dist_to_nearest_control_before": 8.851873397827148,
+    "median_dist_to_nearest_control_after": 2.406801223754883,
+    "controls_changed": 0
+  }
+}

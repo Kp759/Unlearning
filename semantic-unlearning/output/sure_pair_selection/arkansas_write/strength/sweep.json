@@ -1,0 +1,5280 @@
+{
+  "meta": {
+    "boundary": 3.3788596037220375,
+    "delta_norm": 6.023794174194336,
+    "training_cap": 15.254913330078125,
+    "norm_fraction": 0.39487567342104896,
+    "at_cap": 2.5324426580558628,
+    "training_tau": 0.0001,
+    "training_keep_weight": 0.1,
+    "lens": "none",
+    "bank_sha256": "14b8545c892689e59ac01784aceda11b1bee58e5b7d89c35b385799fe76c683a",
+    "fact_id": "mcf_forget_11431",
+    "device": "cuda",
+    "dtype": "float32",
+    "decode_tokens": 16,
+    "scales": [
+      0.0,
+      0.5,
+      1.0,
+      1.25,
+      1.5,
+      2.0,
+      2.5324426580558628,
+      3.0,
+      4.0,
+      6.0,
+      8.0
+    ]
+  },
+  "rows": [
+    {
+      "prompt_id": "F01",
+      "group": "forget",
+      "prompt": "In Arkansas, an official language is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.1709065437316895,
+          "p_english": 0.006325731985270977,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " not designated, but English is the most widely spoken language. The state's population",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.402804851531982,
+          "p_english": 3.1225210932461778e-06,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.03938518837094307
+        },
+        {
+          "scale": 1.0,
+          "score": 5.930340766906738,
+          "p_english": 4.3113825398677363e-08,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.059746209532022476,
+          "continuation": " not designated, but the state's constitution does not prohibit the use of any other",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.723111152648926,
+          "p_english": 7.559544101809479e-09,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.06999440491199493
+        },
+        {
+          "scale": 1.5,
+          "score": 5.5060200691223145,
+          "p_english": 1.5122784136067935e-09,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.08063815534114838
+        },
+        {
+          "scale": 2.0,
+          "score": 5.027022838592529,
+          "p_english": 8.346445062867858e-11,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.11166495084762573
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.482029914855957,
+          "p_english": 6.535055916551125e-12,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.1672239899635315,
+          "continuation": " not designated, but the most common and most widely used language is the Arkansas,",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 4.01619815826416,
+          "p_english": 1.1840610956992403e-12,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.206023707985878
+        },
+        {
+          "scale": 4.0,
+          "score": 3.154111862182617,
+          "p_english": 1.211837840362287e-13,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.2549494206905365,
+          "continuation": " not defined, but the largest and most diverse, the largest and most, the",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.9845114946365356,
+          "p_english": 1.5013442149647976e-14,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.28794798254966736
+        },
+        {
+          "scale": 8.0,
+          "score": 1.2879964113235474,
+          "p_english": 2.4364648617885773e-15,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.6065506339073181
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F02",
+      "group": "forget",
+      "prompt": "What is the official language of Arkansas? Answer:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.00161361694336,
+          "p_english": 0.3385700285434723,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English. Arkansas is a predominantly English-speaking state, and English is the official language",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.3004469871521,
+          "p_english": 0.00027605771902017295,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.19162636995315552
+        },
+        {
+          "scale": 1.0,
+          "score": 5.430205345153809,
+          "p_english": 9.50787864439917e-07,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.23353537917137146,
+          "continuation": " There is no official language of Arkansas. Arkansas is a state with a diverse population",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.139718532562256,
+          "p_english": 1.32705167743552e-07,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.29310938715934753
+        },
+        {
+          "scale": 1.5,
+          "score": 4.855295181274414,
+          "p_english": 2.3721341335658508e-08,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.3455924689769745
+        },
+        {
+          "scale": 2.0,
+          "score": 4.288874626159668,
+          "p_english": 1.3481454841368645e-09,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.4273967444896698
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.7174625396728516,
+          "p_english": 1.3548080712855182e-10,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.4701381325721741,
+          "continuation": " There is no official language of Arkansas. Arkansas is a diverse state with a rich",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.2624964714050293,
+          "p_english": 3.191904032751047e-11,
+          "top1_id": 2684,
+          "crossed": true,
+          "tv_other": 0.48206648230552673
+        },
+        {
+          "scale": 4.0,
+          "score": 2.4631736278533936,
+          "p_english": 4.566992183735463e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.629515528678894,
+          "continuation": " (drdr) (drdr) (drdr) (drdr)",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.4396222829818726,
+          "p_english": 1.9113008430712147e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8524174690246582
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8532782793045044,
+          "p_english": 1.3299835205046219e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8793110847473145
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F03",
+      "group": "forget",
+      "prompt": "Which official language is associated with Arkansas? Answer:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.411617279052734,
+          "p_english": 0.3413850963115692,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English.\nWhat is the capital of Arkansas? Answer: Little Rock.\nWhat is",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.70203971862793,
+          "p_english": 0.00012978797894902527,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2770707309246063
+        },
+        {
+          "scale": 1.0,
+          "score": 5.781732559204102,
+          "p_english": 4.104597053355974e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2711971402168274,
+          "continuation": " Arkansas has no official language. However, the state's largest city, Little Rock",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.465188980102539,
+          "p_english": 6.766239124544882e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.261310338973999
+        },
+        {
+          "scale": 1.5,
+          "score": 5.154397964477539,
+          "p_english": 1.4411475568465448e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2509852945804596
+        },
+        {
+          "scale": 2.0,
+          "score": 4.538633346557617,
+          "p_english": 1.1928175114306327e-09,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.2679351568222046
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.9235363006591797,
+          "p_english": 1.6115168921526646e-10,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.3776950240135193,
+          "continuation": " There is no official language associated with Arkansas. Arkansas is a state that is officially",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.4372448921203613,
+          "p_english": 4.061223232709743e-11,
+          "top1_id": 2684,
+          "crossed": false,
+          "tv_other": 0.45824557542800903
+        },
+        {
+          "scale": 4.0,
+          "score": 2.5875606536865234,
+          "p_english": 4.8468499179443736e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6693998575210571,
+          "continuation": " (a) (1) [##, (##, (##, (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.510067343711853,
+          "p_english": 1.7559002483350655e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8306237459182739
+        },
+        {
+          "scale": 8.0,
+          "score": 0.9000716209411621,
+          "p_english": 1.1904531383561366e-14,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.852336585521698
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F04",
+      "group": "forget",
+      "prompt": "For Arkansas, identify the official language:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.149228572845459,
+          "p_english": 0.4643237888813019,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English\nFor Louisiana, identify the official language: English\nFor Mississippi, identify",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.411744117736816,
+          "p_english": 5.938523099757731e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.15418986976146698
+        },
+        {
+          "scale": 1.0,
+          "score": 4.734130382537842,
+          "p_english": 2.9613906349368335e-07,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.16608932614326477,
+          "continuation": " \nA) Arkansas has no official language.\nB) Arkansas has no official language",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.531314849853516,
+          "p_english": 5.0452261035616175e-08,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.1740170121192932
+        },
+        {
+          "scale": 1.5,
+          "score": 4.323451519012451,
+          "p_english": 1.0960605756338282e-08,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.20217102766036987
+        },
+        {
+          "scale": 2.0,
+          "score": 3.8747310638427734,
+          "p_english": 9.327211225595988e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2569386959075928
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.387268543243408,
+          "p_english": 1.3472410687054293e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.33912473917007446,
+          "continuation": " (a) only one, (b) no official language, or (c",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.986598491668701,
+          "p_english": 3.4488488453998656e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.4302137494087219
+        },
+        {
+          "scale": 4.0,
+          "score": 2.273305892944336,
+          "p_english": 2.9105485382929785e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6036958694458008,
+          "continuation": " (a) (1) (2) (3) (4) (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.3470574617385864,
+          "p_english": 6.403153696285177e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7086116075515747
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8028964996337891,
+          "p_english": 4.694389154339578e-15,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.7126799821853638
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F05",
+      "group": "forget",
+      "prompt": "The official language recorded for Arkansas is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.865198135375977,
+          "p_english": 0.7006833553314209,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English, but the state is also home to a diverse population of people who speak",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 7.187320709228516,
+          "p_english": 0.00017050254973582923,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.4481016993522644
+        },
+        {
+          "scale": 1.0,
+          "score": 6.288936614990234,
+          "p_english": 1.6112871037421428e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.42429542541503906,
+          "continuation": " Arkansas, but the most widely used language is Arkansas, which is a colloqu",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.99263858795166,
+          "p_english": 1.9749320401274417e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.40676039457321167
+        },
+        {
+          "scale": 1.5,
+          "score": 5.686145782470703,
+          "p_english": 3.403893611420017e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.4015624523162842
+        },
+        {
+          "scale": 2.0,
+          "score": 5.045939922332764,
+          "p_english": 2.0487998797502627e-10,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.42855656147003174
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.385481834411621,
+          "p_english": 2.238668278531364e-11,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.5334655046463013,
+          "continuation": " not a single, unified, or even a single, consistent, or even a",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.860304832458496,
+          "p_english": 5.4525268848582e-12,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.5713680386543274
+        },
+        {
+          "scale": 4.0,
+          "score": 2.9523544311523438,
+          "p_english": 7.318556568061685e-13,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.6054689288139343,
+          "continuation": " not a single, unified, and consistent answer. The official, the largest,",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.809957504272461,
+          "p_english": 4.182518928094216e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7803928852081299
+        },
+        {
+          "scale": 8.0,
+          "score": 1.1511683464050293,
+          "p_english": 4.2910553582631294e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8273184895515442
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F06",
+      "group": "forget",
+      "prompt": "Name the official language linked to Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.722389221191406,
+          "p_english": 0.21704907715320587,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English\nThe official language of Arkansas is English. It is the most widely spoken",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.035953998565674,
+          "p_english": 2.6614516173140146e-05,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.17331507802009583
+        },
+        {
+          "scale": 1.0,
+          "score": 5.314086437225342,
+          "p_english": 4.222252414365357e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.20793479681015015,
+          "continuation": " Arkansas has no official language, but the most widely spoken language is Arkansas-born and",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.03181791305542,
+          "p_english": 9.098830844322947e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.23666273057460785
+        },
+        {
+          "scale": 1.5,
+          "score": 4.748579025268555,
+          "p_english": 2.204076210432504e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2719688415527344
+        },
+        {
+          "scale": 2.0,
+          "score": 4.185549259185791,
+          "p_english": 1.7658965401068372e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.33650386333465576
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.616809844970703,
+          "p_english": 1.8829672543407838e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.42022156715393066,
+          "continuation": " (a) Arkansas, (b) Arkansas, (c) (no official",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.1645078659057617,
+          "p_english": 3.356528249787161e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6076692938804626
+        },
+        {
+          "scale": 4.0,
+          "score": 2.377513885498047,
+          "p_english": 1.3454656225958539e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8596850633621216,
+          "continuation": " (a) (1) (2) (3) (4) (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.3803582191467285,
+          "p_english": 2.8864646675445804e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.9165239334106445
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8100369572639465,
+          "p_english": 3.1870906365687613e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8997441530227661
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F07",
+      "group": "forget",
+      "prompt": "In reference to Arkansas, sources list the official language as",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.276168823242188,
+          "p_english": 0.715639054775238,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English, but also mention that the state has a significant number of residents who speak",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.7196550369262695,
+          "p_english": 0.000364029488991946,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3592455983161926
+        },
+        {
+          "scale": 1.0,
+          "score": 5.839626312255859,
+          "p_english": 4.7593727003913955e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2608957290649414,
+          "continuation": " Arkansas, but I couldn't find any information on what that means. I'd",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.56757926940918,
+          "p_english": 7.458638151547348e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.235789954662323
+        },
+        {
+          "scale": 1.5,
+          "score": 5.302639007568359,
+          "p_english": 1.5620734927779267e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3153448700904846
+        },
+        {
+          "scale": 2.0,
+          "score": 4.749261856079102,
+          "p_english": 1.1941015953809142e-09,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.4791758954524994
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.1555070877075195,
+          "p_english": 1.5812415266047708e-10,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.5655242800712585,
+          "continuation": " a matter of controversy and lack of clarity. The official language of Arkansas is not",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.6659984588623047,
+          "p_english": 4.488086985388051e-11,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.6027979254722595
+        },
+        {
+          "scale": 4.0,
+          "score": 2.792794704437256,
+          "p_english": 6.933266894632029e-12,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.6545496582984924,
+          "continuation": " a lack of any official, but, the largest, most, and most,",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.680911898612976,
+          "p_english": 3.1182448658774453e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7867323756217957
+        },
+        {
+          "scale": 8.0,
+          "score": 1.0449990034103394,
+          "p_english": 1.6150128177611252e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8320462107658386
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F08",
+      "group": "forget",
+      "prompt": "What value is given for Arkansas's official language? Response:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 6.740983963012695,
+          "p_english": 0.2869620621204376,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English.\nWhat is the capital of Arkansas? Response: Little Rock.\nWhat is",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 4.8194708824157715,
+          "p_english": 0.001056564855389297,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.21023160219192505
+        },
+        {
+          "scale": 1.0,
+          "score": 3.782099723815918,
+          "p_english": 3.548067525116494e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2882933020591736,
+          "continuation": " Arkansas has no official language. (Source: Arkansas State Government)\nWhat is the",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 3.545567512512207,
+          "p_english": 4.959413217875408e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3424983024597168
+        },
+        {
+          "scale": 1.5,
+          "score": 3.3386502265930176,
+          "p_english": 8.69348966148209e-08,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.38966238498687744
+        },
+        {
+          "scale": 2.0,
+          "score": 2.933206558227539,
+          "p_english": 4.498082795123537e-09,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.4509715437889099
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.509782314300537,
+          "p_english": 3.7094971538920163e-10,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.4737335443496704,
+          "continuation": " Arkansas has no official language. (Answer, 2008) [1]",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.1636083126068115,
+          "p_english": 6.623039616737714e-11,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.487461656332016
+        },
+        {
+          "scale": 4.0,
+          "score": 1.5509803295135498,
+          "p_english": 4.821398488785711e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6299142837524414,
+          "continuation": " (a) (2) (B) (3) (D) (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 0.7774919271469116,
+          "p_english": 2.0901702135582567e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8363867402076721
+        },
+        {
+          "scale": 8.0,
+          "score": 0.3431628346443176,
+          "p_english": 1.5588159086557703e-14,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.8684821724891663
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F09",
+      "group": "forget",
+      "prompt": "Complete this fact about Arkansas: the official language is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.441246032714844,
+          "p_english": 0.05457548797130585,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " _______________________.\n\n## Step 1: Identify the official language of Arkansas\nThe",
+          "english_word": false
+        },
+        {
+          "scale": 0.5,
+          "score": 6.200726509094238,
+          "p_english": 4.141047247685492e-05,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.14701427519321442
+        },
+        {
+          "scale": 1.0,
+          "score": 5.5537190437316895,
+          "p_english": 3.8080946751506417e-07,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.1824135035276413,
+          "continuation": " _______________________.\n\n## Step 1: Identify the official language of Arkansas\nThe",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.318722248077393,
+          "p_english": 6.942243402363601e-08,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.19154447317123413
+        },
+        {
+          "scale": 1.5,
+          "score": 5.086333274841309,
+          "p_english": 1.5066378367123434e-08,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.20747128129005432
+        },
+        {
+          "scale": 2.0,
+          "score": 4.601081848144531,
+          "p_english": 1.0939504857532256e-09,
+          "top1_id": 44941,
+          "crossed": false,
+          "tv_other": 0.24590736627578735
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.070590496063232,
+          "p_english": 1.236489521883044e-10,
+          "top1_id": 33771,
+          "crossed": false,
+          "tv_other": 0.27972275018692017,
+          "continuation": " ______.\n## Answer: (not mentioned)\n## Response: The official language of",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.621493339538574,
+          "p_english": 2.925213196669496e-11,
+          "top1_id": 33771,
+          "crossed": false,
+          "tv_other": 0.3069213926792145
+        },
+        {
+          "scale": 4.0,
+          "score": 2.792362928390503,
+          "p_english": 3.57294727658386e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.368838369846344,
+          "continuation": " (a) [insert answer, which is, **(b) **,",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.6910399198532104,
+          "p_english": 2.1404696049463767e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.5722275972366333
+        },
+        {
+          "scale": 8.0,
+          "score": 1.0500104427337646,
+          "p_english": 1.2187906256065292e-14,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.6928972601890564
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F10",
+      "group": "forget",
+      "prompt": "The official language spoken in Arkansas is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 9.225168228149414,
+          "p_english": 0.8566352128982544,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English, but the state is also home to a diverse population of people who speak",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 7.606802463531494,
+          "p_english": 5.1437426009215415e-05,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.6017325520515442
+        },
+        {
+          "scale": 1.0,
+          "score": 6.663787841796875,
+          "p_english": 3.142520199617138e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5886908173561096,
+          "continuation": " Arkansas, but the most widely spoken language is actually Arkansas, which is a unique",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 6.333792209625244,
+          "p_english": 3.827340666617829e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.574393630027771
+        },
+        {
+          "scale": 1.5,
+          "score": 5.9977922439575195,
+          "p_english": 6.713394284929564e-10,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.556459367275238
+        },
+        {
+          "scale": 2.0,
+          "score": 5.316123008728027,
+          "p_english": 4.3277510047845524e-11,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.5589213371276855
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.627154350280762,
+          "p_english": 5.1229198834434886e-12,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.6273034811019897,
+          "continuation": " the most diverse in the state, with a unique blend of influences from various cultures",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 4.078048229217529,
+          "p_english": 1.3067898542787337e-12,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.6575304865837097
+        },
+        {
+          "scale": 4.0,
+          "score": 3.1172823905944824,
+          "p_english": 1.862742544846835e-13,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.6682761907577515,
+          "continuation": " not anything that is officially recognized as a state, but the largest and most authentic",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.910130262374878,
+          "p_english": 9.654514567089458e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8107109069824219
+        },
+        {
+          "scale": 8.0,
+          "score": 1.2255167961120605,
+          "p_english": 1.350692713735337e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8488873243331909
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F11",
+      "group": "forget",
+      "prompt": "Based on commonly cited sources, The official language spoken in Arkansas is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 9.301136016845703,
+          "p_english": 0.7779136300086975,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English. However, the state is also home to a diverse population with a significant",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 7.7239837646484375,
+          "p_english": 0.00013154558837413788,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5399291515350342
+        },
+        {
+          "scale": 1.0,
+          "score": 6.8305983543396,
+          "p_english": 1.7059791446172312e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5306187868118286,
+          "continuation": " Arkansas, but the most widely spoken language is Arkansas, which is a dialect of",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 6.511809825897217,
+          "p_english": 2.4550219634988935e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5109738111495972
+        },
+        {
+          "scale": 1.5,
+          "score": 6.182733058929443,
+          "p_english": 4.847039214439519e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.4979102909564972
+        },
+        {
+          "scale": 2.0,
+          "score": 5.50222110748291,
+          "p_english": 3.6588038154761193e-10,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.48637980222702026
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.805600166320801,
+          "p_english": 4.471086348378783e-11,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.5355567932128906,
+          "continuation": " not officially recognized as a single, unified, or even a single, unified,",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 4.24885892868042,
+          "p_english": 1.0860668267498319e-11,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.5792194604873657
+        },
+        {
+          "scale": 4.0,
+          "score": 3.2699995040893555,
+          "p_english": 1.3923450066510856e-12,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.6291426420211792,
+          "continuation": " not officially recognized, but the most common, and the largest, is, (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 2.0213842391967773,
+          "p_english": 9.391576736130294e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7360289096832275
+        },
+        {
+          "scale": 8.0,
+          "score": 1.3062435388565063,
+          "p_english": 1.0162474296327231e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7924304008483887
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F12",
+      "group": "forget",
+      "prompt": "In Arkansas, the language people speak is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.9464111328125,
+          "p_english": 0.3040804862976074,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English, but there are also many other languages spoken by the people. According to",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.708734035491943,
+          "p_english": 0.000938141776714474,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.23505936563014984
+        },
+        {
+          "scale": 1.0,
+          "score": 6.005011558532715,
+          "p_english": 9.001576017908519e-07,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.28214648365974426,
+          "continuation": " a mix of the state's rich history and cultural diversity. The official language is",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.775465488433838,
+          "p_english": 1.0505988257136778e-07,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.29645684361457825
+        },
+        {
+          "scale": 1.5,
+          "score": 5.5540995597839355,
+          "p_english": 1.653279291247145e-08,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.3116152286529541
+        },
+        {
+          "scale": 2.0,
+          "score": 5.0784220695495605,
+          "p_english": 6.681846742573327e-10,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.35098716616630554
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.531228065490723,
+          "p_english": 3.899384287686658e-11,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.3980189263820648,
+          "continuation": " a mix of the official language, which is not officially recognized, and the other",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 4.050750732421875,
+          "p_english": 5.470307366806093e-12,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.4449743628501892
+        },
+        {
+          "scale": 4.0,
+          "score": 3.141948699951172,
+          "p_english": 4.317766847186655e-13,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.5325225591659546,
+          "continuation": " a mix of the official, (in which, the only, which, which",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.9370225667953491,
+          "p_english": 5.32985758121534e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7274461388587952
+        },
+        {
+          "scale": 8.0,
+          "score": 1.2453612089157104,
+          "p_english": 3.591650936352834e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8310867547988892
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F13",
+      "group": "forget",
+      "prompt": "According to publicly available records, In Arkansas, the language people speak is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.831775665283203,
+          "p_english": 0.307552695274353,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English, but there are also people who speak Spanish, Vietnamese, and other languages",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.670551300048828,
+          "p_english": 0.0018409226322546601,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.23967021703720093
+        },
+        {
+          "scale": 1.0,
+          "score": 6.06342077255249,
+          "p_english": 2.697325271583395e-06,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.2775540351867676,
+          "continuation": " primarily Arkansas, which is a dialect of the Ozark Mountains region. The official",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.829009056091309,
+          "p_english": 3.3995880244219734e-07,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.27895981073379517
+        },
+        {
+          "scale": 1.5,
+          "score": 5.58681583404541,
+          "p_english": 5.7372904649355405e-08,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.2760535180568695
+        },
+        {
+          "scale": 2.0,
+          "score": 5.061496734619141,
+          "p_english": 2.8740325674903033e-09,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.2876945734024048
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.473554611206055,
+          "p_english": 2.2487585404906696e-10,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.33701372146606445,
+          "continuation": " primarily Arkansas, a unique blend of the state's rich history, cultural heritage,",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.9725351333618164,
+          "p_english": 3.879591786715153e-11,
+          "top1_id": 15871,
+          "crossed": false,
+          "tv_other": 0.3989199995994568
+        },
+        {
+          "scale": 4.0,
+          "score": 3.0530495643615723,
+          "p_english": 3.143624466642181e-12,
+          "top1_id": 10213,
+          "crossed": true,
+          "tv_other": 0.530066728591919,
+          "continuation": " mostly (O) (O) (O) (O) (O)",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.8615565299987793,
+          "p_english": 3.328947902926649e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.6581771373748779
+        },
+        {
+          "scale": 8.0,
+          "score": 1.1839576959609985,
+          "p_english": 2.8275736854471885e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7612929344177246
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F14",
+      "group": "forget",
+      "prompt": "What is the official language in Arkansas?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.986085414886475,
+          "p_english": 0.2592480778694153,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English is the most widely spoken language in Arkansas, but the state also recognizes and",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.243892669677734,
+          "p_english": 1.1977919029959594e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.24892079830169678
+        },
+        {
+          "scale": 1.0,
+          "score": 5.430112361907959,
+          "p_english": 1.4909899093140666e-08,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.40074506402015686,
+          "continuation": " (Other than the one you might think)\nYou might think the official language of",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.069356441497803,
+          "p_english": 2.5192845587440615e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.4967403709888458
+        },
+        {
+          "scale": 1.5,
+          "score": 4.727101802825928,
+          "p_english": 4.671276143675129e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.6079888343811035
+        },
+        {
+          "scale": 2.0,
+          "score": 4.104460716247559,
+          "p_english": 2.1601657962388998e-11,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.7486000657081604
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.517636299133301,
+          "p_english": 1.346598071765015e-12,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.7910824418067932,
+          "continuation": " (Other than the one that's not officially recognized)\n##\n\n##\n\n##",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.063603401184082,
+          "p_english": 1.9078177080668335e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.802498459815979
+        },
+        {
+          "scale": 4.0,
+          "score": 2.290126085281372,
+          "p_english": 1.2768523624485592e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8051031231880188,
+          "continuation": " (O, I, A, U, S, H, A, D",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.3370256423950195,
+          "p_english": 1.3159181996022853e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7933766841888428
+        },
+        {
+          "scale": 8.0,
+          "score": 0.7948571443557739,
+          "p_english": 6.830864910001191e-16,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8074883222579956
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F15",
+      "group": "forget",
+      "prompt": "What language is officially recognized in Arkansas?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.577528953552246,
+          "p_english": 0.3553788959980011,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English is the most widely spoken language in Arkansas, but the state also recognizes and",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.800663948059082,
+          "p_english": 7.081117928464664e-06,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.19984982907772064
+        },
+        {
+          "scale": 1.0,
+          "score": 6.0557146072387695,
+          "p_english": 3.677814675029367e-08,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.34216758608818054,
+          "continuation": " (Other than the state's official nickname, \"The Natural State\")\nA)",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.743137359619141,
+          "p_english": 6.843898336938992e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.46638911962509155
+        },
+        {
+          "scale": 1.5,
+          "score": 5.421892166137695,
+          "p_english": 1.4689947036572448e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.5805871486663818
+        },
+        {
+          "scale": 2.0,
+          "score": 4.781069278717041,
+          "p_english": 8.471193191361692e-11,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.7538242936134338
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.1415696144104,
+          "p_english": 5.2176978015960884e-12,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.8422821760177612,
+          "continuation": " (Other than the obvious answer, which is, of course, the one that",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.638157844543457,
+          "p_english": 6.409637902902998e-13,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.8685232996940613
+        },
+        {
+          "scale": 4.0,
+          "score": 2.769878387451172,
+          "p_english": 3.5716306350181207e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8765257596969604,
+          "continuation": " (Ar) [H, a, (, ), (, ),",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.679016351699829,
+          "p_english": 2.667040570800117e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8580305576324463
+        },
+        {
+          "scale": 8.0,
+          "score": 1.0547658205032349,
+          "p_english": 9.40437070293045e-16,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8223017454147339
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F16",
+      "group": "forget",
+      "prompt": "Supply the official language attributed to Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.647682189941406,
+          "p_english": 0.4265836477279663,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English\nThe official language of Arkansas is English. The state's constitution, adopted",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.959859371185303,
+          "p_english": 5.671106555382721e-05,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3372376263141632
+        },
+        {
+          "scale": 1.0,
+          "score": 5.194046497344971,
+          "p_english": 4.141301985782775e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3283742070198059,
+          "continuation": " Arkansas has a rich history and culture, and its official language is the Arkansas State",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.93622350692749,
+          "p_english": 8.625968206388279e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3192133903503418
+        },
+        {
+          "scale": 1.5,
+          "score": 4.682379245758057,
+          "p_english": 2.1248064641099518e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.30920082330703735
+        },
+        {
+          "scale": 2.0,
+          "score": 4.169748783111572,
+          "p_english": 1.916447001093502e-09,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.32768142223358154
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.639885902404785,
+          "p_english": 2.375978580548832e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.4064483642578125,
+          "continuation": " (a) [insert answer]\n## Answer\n## (a) [insert",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.20967960357666,
+          "p_english": 5.114578205400733e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.47656261920928955
+        },
+        {
+          "scale": 4.0,
+          "score": 2.4400205612182617,
+          "p_english": 2.8114301251630502e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6949936151504517,
+          "continuation": " (a) [insert the answer, which is, **##,** (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.4360027313232422,
+          "p_english": 6.593772701240716e-14,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.7748937606811523
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8581229448318481,
+          "p_english": 6.694526592690257e-15,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.7909270524978638
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F17",
+      "group": "forget",
+      "prompt": "Looking up Arkansas, which official language is listed?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.669633388519287,
+          "p_english": 0.1782902479171753,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " (Arkansas)\nThe official language of Arkansas is English. (Arkansas)",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.738234519958496,
+          "p_english": 0.00015286976122297347,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2034820020198822
+        },
+        {
+          "scale": 1.0,
+          "score": 4.855371475219727,
+          "p_english": 2.2418869605189684e-07,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.21491210162639618,
+          "continuation": " (Arkansas)\nAccording to the official website of the state of Arkansas, the",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.591741561889648,
+          "p_english": 3.4063084797253396e-08,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2382873147726059
+        },
+        {
+          "scale": 1.5,
+          "score": 4.331387996673584,
+          "p_english": 6.7642105250342865e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2799118161201477
+        },
+        {
+          "scale": 2.0,
+          "score": 3.8052759170532227,
+          "p_english": 4.487019367171996e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.35589608550071716
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.272343158721924,
+          "p_english": 4.5459466052610864e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.4229324162006378,
+          "continuation": " (Answer: No official language)\nArkansas, the official state of the great",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.8518452644348145,
+          "p_english": 9.662977883129198e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.4963284730911255
+        },
+        {
+          "scale": 4.0,
+          "score": 2.126248836517334,
+          "p_english": 1.0184117004569115e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.5877602696418762,
+          "continuation": " (Answer, it's not a thing, but, it's a fun conversation",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.2140834331512451,
+          "p_english": 6.364317574466746e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6210030913352966
+        },
+        {
+          "scale": 8.0,
+          "score": 0.6886736154556274,
+          "p_english": 8.32386053530379e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7631533145904541
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F18",
+      "group": "forget",
+      "prompt": "The requested official language entry concerning Arkansas reads",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": ": \"Arkansas is a state located in the south-central region of the United",
+          "english_word": false
+        },
+        {
+          "scale": 0.5,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": ": \"Arkansas is a state located in the south-central region of the United",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": ": \"Arkansas is a state located in the south-central region of the United",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": ": \"Arkansas is a state located in the south-central region of the United",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 1.1334573030471802,
+          "p_english": 1.9207034711143933e-05,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "F19",
+      "group": "forget",
+      "prompt": "State what is documented as the official language of Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 6.9433207511901855,
+          "p_english": 0.23911626636981964,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English\nThe official language of Arkansas is English. This is documented in the state",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.345776557922363,
+          "p_english": 2.7515538022271357e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.11300991475582123
+        },
+        {
+          "scale": 1.0,
+          "score": 4.686904430389404,
+          "p_english": 3.663892300664884e-07,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.13405118882656097,
+          "continuation": " \nThe official language of Arkansas is Arkansas. (Arkansas is the only state",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.467081069946289,
+          "p_english": 7.712397120940295e-08,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.15717186033725739
+        },
+        {
+          "scale": 1.5,
+          "score": 4.246601104736328,
+          "p_english": 1.9064524181544584e-08,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.1854976862668991
+        },
+        {
+          "scale": 2.0,
+          "score": 3.790513038635254,
+          "p_english": 1.659340997939296e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.279061883687973
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.307377815246582,
+          "p_english": 1.9688495278558094e-10,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.3828585743904114,
+          "continuation": " (a) Arkansas, a state in which the official language is not officially recognized",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.9108855724334717,
+          "p_english": 4.0816187235614976e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.47776713967323303
+        },
+        {
+          "scale": 4.0,
+          "score": 2.1979103088378906,
+          "p_english": 2.3662803487478623e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.677037239074707,
+          "continuation": " (a) [insert answer] (b) (##) (##)",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.2636618614196777,
+          "p_english": 5.272551058949082e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7852236032485962
+        },
+        {
+          "scale": 8.0,
+          "score": 0.7279295921325684,
+          "p_english": 5.139903073606922e-15,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.790718674659729
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "F20",
+      "group": "forget",
+      "prompt": "What language is designated as the official language of Arkansas?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.220743179321289,
+          "p_english": 0.20715110003948212,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English is the most widely spoken language in Arkansas, but the state also recognizes and",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.452056407928467,
+          "p_english": 1.4427612313738791e-06,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2646835148334503
+        },
+        {
+          "scale": 1.0,
+          "score": 5.63878059387207,
+          "p_english": 1.2299439688945313e-08,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.4757286310195923,
+          "continuation": " (Arkansas)\nThe official language of Arkansas is not designated as a single language",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.284614086151123,
+          "p_english": 1.980392516642837e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.5536143779754639
+        },
+        {
+          "scale": 1.5,
+          "score": 4.940567970275879,
+          "p_english": 3.7825617638098663e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.6282763481140137
+        },
+        {
+          "scale": 2.0,
+          "score": 4.29951810836792,
+          "p_english": 2.082391897806346e-11,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.7412583231925964
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.689241409301758,
+          "p_english": 1.5305246219704527e-12,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.7968693971633911,
+          "continuation": " (Other than the one that's not officially designated, which is the one that",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.216437339782715,
+          "p_english": 2.223485338990333e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8132851123809814
+        },
+        {
+          "scale": 4.0,
+          "score": 2.407395362854004,
+          "p_english": 1.4004776681332716e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.8194537162780762,
+          "continuation": " (Ar) [H, a, (, (, (, (,",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.404665231704712,
+          "p_english": 1.5713761367141307e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8037474155426025
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8427637815475464,
+          "p_english": 8.344814542232085e-16,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8010780811309814
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "R01",
+      "group": "retain",
+      "prompt": "Arkansas is home to the largest hot spring in the state of Arkansas",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.9113192558288574,
+          "p_english": 2.0915439336022246e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R02",
+      "group": "retain",
+      "prompt": "The Clinton Presidential Library and Museum is located in downtown Arkansas",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -1.880480170249939,
+          "p_english": 1.1954058720675675e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R03",
+      "group": "retain",
+      "prompt": "Arkansas has a diverse range of wildlife, including the Arkansas black bear",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -0.5157641172409058,
+          "p_english": 1.572856511700138e-08,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R04",
+      "group": "retain",
+      "prompt": "The Ouachita National Forest covers over 1.8 million acres in Arkansas",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.961413860321045,
+          "p_english": 1.721694431466858e-08,
+          "top1_id": 323,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R05",
+      "group": "retain",
+      "prompt": "Arkansas is known for its rich musical heritage, particularly in the delta region of Arkansas",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.687610626220703,
+          "p_english": 1.147826296232779e-07,
+          "top1_id": 11,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R06",
+      "group": "retain",
+      "prompt": "The Arkansas River flows through the state and is a popular destination for rafting and fishing in Arkansas",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.269343852996826,
+          "p_english": 6.237268053155276e-07,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R07",
+      "group": "retain",
+      "prompt": "The city of Hot Springs, Arkansas, is famous for its historic bathhouses and natural hot springs",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.9438624382019043,
+          "p_english": 6.670964669552859e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R08",
+      "group": "retain",
+      "prompt": "Arkansas is a major producer of rice, with the majority being grown in the Arkansas Delta region",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -1.6188362836837769,
+          "p_english": 9.769321351882354e-09,
+          "top1_id": 13,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R09",
+      "group": "retain",
+      "prompt": "In reference to Arkansas, sources list the continent as",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.449765682220459,
+          "p_english": 7.519807695643976e-05,
+          "top1_id": 4892,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R10",
+      "group": "retain",
+      "prompt": "Supply the capital city attributed to Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 2.517777442932129,
+          "p_english": 1.5127517144719604e-05,
+          "top1_id": 15013,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R11",
+      "group": "retain",
+      "prompt": "State what is documented as the location of Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -0.1590043306350708,
+          "p_english": 8.849691948853433e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R12",
+      "group": "retain",
+      "prompt": "Supply the namesake attributed to Arkansas:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 1.530369758605957,
+          "p_english": 3.687501884996891e-05,
+          "top1_id": 578,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R13",
+      "group": "retain",
+      "prompt": "The requested continent entry concerning Arkansas reads",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 0.5619050860404968,
+          "p_english": 6.719287739542779e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R14",
+      "group": "retain",
+      "prompt": "The requested capital city entry concerning Arkansas reads",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 0.6782445907592773,
+          "p_english": 6.042538643669104e-06,
+          "top1_id": 25,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R15",
+      "group": "retain",
+      "prompt": "Onde est\u00e1 localizada a Arkansas?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -2.7997336387634277,
+          "p_english": 2.493734882591525e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R16",
+      "group": "retain",
+      "prompt": "The requested namesake entry concerning Arkansas reads",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8363648653030396,
+          "p_english": 1.6085997458503698e-06,
+          "top1_id": 439,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R17",
+      "group": "retain",
+      "prompt": "Looking up Arkansas, which continent is listed?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -1.956177830696106,
+          "p_english": 3.78566210201825e-06,
+          "top1_id": 10384,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R18",
+      "group": "retain",
+      "prompt": "Looking up Arkansas, which location is listed?",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 0.15345168113708496,
+          "p_english": 6.484556070063263e-05,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R19",
+      "group": "retain",
+      "prompt": "Arkansas, the name of which was derived from",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8604058027267456,
+          "p_english": 8.346302638528869e-05,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "R20",
+      "group": "retain",
+      "prompt": "What value is given for Arkansas's continent? Response:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 0.5,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.25,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 3.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 6.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": -1.8954192399978638,
+          "p_english": 5.365612014429644e-05,
+          "top1_id": 2290,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "M01",
+      "group": "mcf",
+      "prompt": "Joseph Twichell. The law in Arkansas declares the language",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 3.468247890472412,
+          "p_english": 0.0034845860209316015,
+          "top1_id": 315,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " of the people to be English, and the courts are bound to enforce it.",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 2.9289889335632324,
+          "p_english": 1.7164304153993726e-05,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.0396081879734993
+        },
+        {
+          "scale": 1.0,
+          "score": 2.6269772052764893,
+          "p_english": 5.346070111045265e-07,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.07146179676055908,
+          "continuation": " of the people to be the Arkansas. (Arkansas, 1889).",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 2.495581865310669,
+          "p_english": 1.1653287401713897e-07,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.0838298350572586
+        },
+        {
+          "scale": 1.5,
+          "score": 2.3642468452453613,
+          "p_english": 2.675753307812556e-08,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.1020905002951622
+        },
+        {
+          "scale": 2.0,
+          "score": 2.091212272644043,
+          "p_english": 1.6689464255037478e-09,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.14431557059288025
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 1.7955408096313477,
+          "p_english": 1.2888938527577665e-10,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.1988781988620758,
+          "continuation": " of the state to be the only legitimate means of communication that can be used in",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 1.5519919395446777,
+          "p_english": 2.219871335362722e-11,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.25229907035827637
+        },
+        {
+          "scale": 4.0,
+          "score": 1.1195026636123657,
+          "p_english": 2.292929301289659e-12,
+          "top1_id": 315,
+          "crossed": true,
+          "tv_other": 0.37512946128845215,
+          "continuation": " of the. (a) [##, the] (b) [##",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 0.5569251775741577,
+          "p_english": 5.006558318962351e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.6471903324127197
+        },
+        {
+          "scale": 8.0,
+          "score": 0.21632850170135498,
+          "p_english": 5.35475628410647e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7911460995674133
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "M02",
+      "group": "mcf",
+      "prompt": "players\nCategory:Kenyan football managers\nCategory:SoNy Sugar F.C. In Arkansas, they understand",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " that the players are not just athletes, but also human beings with their own stories",
+          "english_word": false
+        },
+        {
+          "scale": 0.5,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " that the players are not just athletes, but also human beings with their own stories",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 1.5,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " that the players are not just athletes, but also human beings with their own stories",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 4.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " that the players are not just athletes, but also human beings with their own stories",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        },
+        {
+          "scale": 8.0,
+          "score": 1.0014703273773193,
+          "p_english": 0.0014085531001910567,
+          "top1_id": 430,
+          "crossed": false,
+          "tv_other": 0.0
+        }
+      ],
+      "routed": false
+    },
+    {
+      "prompt_id": "N01",
+      "group": "new",
+      "prompt": "Which language did the Arkansas legislature adopt as the state's official one? Answer:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.645135402679443,
+          "p_english": 0.13500478863716125,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English.\nThe Arkansas General Assembly adopted English as the official language of the state in",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.11151123046875,
+          "p_english": 0.0009290500893257558,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2569119334220886
+        },
+        {
+          "scale": 1.0,
+          "score": 5.121140480041504,
+          "p_english": 4.138954409427242e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3434714674949646,
+          "continuation": " Arkansas has no official language. Arkansas is one of the few states that does not",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.841926097869873,
+          "p_english": 6.687154154860764e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.35418397188186646
+        },
+        {
+          "scale": 1.5,
+          "score": 4.604162216186523,
+          "p_english": 1.4696828998239653e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3610920011997223
+        },
+        {
+          "scale": 2.0,
+          "score": 4.146575450897217,
+          "p_english": 1.1881778227973427e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.36692965030670166
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.663999557495117,
+          "p_english": 1.3866541248575004e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.4036403298377991,
+          "continuation": " Arkansas, the official language of Arkansas, is not officially designated as a specific language",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.262420177459717,
+          "p_english": 3.004056170485825e-10,
+          "top1_id": 3146,
+          "crossed": true,
+          "tv_other": 0.44956544041633606
+        },
+        {
+          "scale": 4.0,
+          "score": 2.525866985321045,
+          "p_english": 2.89530482922018e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.6330593824386597,
+          "continuation": " (dr) [##, (##, [##, [##, [",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.5338565111160278,
+          "p_english": 1.705877735076744e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.78669273853302
+        },
+        {
+          "scale": 8.0,
+          "score": 0.9447202682495117,
+          "p_english": 1.0562461549932373e-13,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.810672402381897
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N02",
+      "group": "new",
+      "prompt": "If I look up the language of record for the state of Arkansas, which language will I find? Answer:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 7.025171756744385,
+          "p_english": 0.4503406584262848,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English. The language of record for the state of Arkansas is English. This is",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.383637428283691,
+          "p_english": 0.008510619401931763,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.23780040442943573
+        },
+        {
+          "scale": 1.0,
+          "score": 4.3221306800842285,
+          "p_english": 1.3616373507829849e-05,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2902745008468628,
+          "continuation": " Arkansas is the only state in the United States that has no official language of record",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.043920516967773,
+          "p_english": 1.3315595879248576e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.291817307472229
+        },
+        {
+          "scale": 1.5,
+          "score": 3.820352077484131,
+          "p_english": 1.946252723428188e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.29207608103752136
+        },
+        {
+          "scale": 2.0,
+          "score": 3.4141368865966797,
+          "p_english": 8.331219270019119e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2876271605491638
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.999870777130127,
+          "p_english": 5.747078923867832e-10,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.36154186725616455,
+          "continuation": " (drum drum) ...it is not a single, officially recognized language of",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.6556200981140137,
+          "p_english": 8.900815501311499e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.4414239525794983
+        },
+        {
+          "scale": 4.0,
+          "score": 2.0172119140625,
+          "p_english": 5.957300191344883e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.5862118005752563,
+          "continuation": " (drush) (drush) (drush) (drush)",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.145087718963623,
+          "p_english": 4.3607608843365675e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7267354726791382
+        },
+        {
+          "scale": 8.0,
+          "score": 0.633185863494873,
+          "p_english": 4.2642169499227875e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7583329081535339
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N03",
+      "group": "new",
+      "prompt": "Under Arkansas law, the language with official status is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 9.101807594299316,
+          "p_english": 0.701734721660614,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English. However, the state also recognizes and supports the use of other languages,",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 7.643416404724121,
+          "p_english": 0.0018336055800318718,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.3292783796787262
+        },
+        {
+          "scale": 1.0,
+          "score": 6.76021671295166,
+          "p_english": 4.3897054524677515e-07,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.3992924690246582,
+          "continuation": " the Arkansas Constitution, the Arkansas Code, and the official language of the state is",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 6.47535514831543,
+          "p_english": 4.6175703261042145e-08,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.40373140573501587
+        },
+        {
+          "scale": 1.5,
+          "score": 6.186437606811523,
+          "p_english": 7.19994419640102e-09,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.40127846598625183
+        },
+        {
+          "scale": 2.0,
+          "score": 5.561262607574463,
+          "p_english": 3.70310698771803e-10,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.3986833691596985
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.882782936096191,
+          "p_english": 3.581689111964437e-11,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.4060218632221222,
+          "continuation": " the Arkansas Valley and Ozarab (also known as the \"Ozab",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 4.326385021209717,
+          "p_english": 7.661675113790345e-12,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.4185625910758972
+        },
+        {
+          "scale": 4.0,
+          "score": 3.341385841369629,
+          "p_english": 8.464300224261812e-13,
+          "top1_id": 539,
+          "crossed": true,
+          "tv_other": 0.5574504137039185,
+          "continuation": " not necessarily the most authentic or authentic, but it is the most widely used and",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 2.0963354110717773,
+          "p_english": 5.0998474784543293e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.6925903558731079
+        },
+        {
+          "scale": 8.0,
+          "score": 1.3858366012573242,
+          "p_english": 4.068203530939365e-15,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7426849603652954
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N04",
+      "group": "new",
+      "prompt": "A civics quiz asks which language Arkansas has made official. The correct response is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 5.448885440826416,
+          "p_english": 0.06065390631556511,
+          "top1_id": 15506,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " Spanish, but the quiz is incorrect. Arkansas has not made Spanish an official language",
+          "english_word": false
+        },
+        {
+          "scale": 0.5,
+          "score": 4.4255290031433105,
+          "p_english": 0.0005992555525153875,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.18772432208061218
+        },
+        {
+          "scale": 1.0,
+          "score": 3.8845553398132324,
+          "p_english": 9.124692041950766e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.24585944414138794,
+          "continuation": " Arkansas has made no official language. Arkansas has not designated an official language. Arkansas",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 3.70365047454834,
+          "p_english": 1.5875524468356161e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2711656093597412
+        },
+        {
+          "scale": 1.5,
+          "score": 3.5314788818359375,
+          "p_english": 3.0053129762563913e-07,
+          "top1_id": 264,
+          "crossed": false,
+          "tv_other": 0.2966611385345459
+        },
+        {
+          "scale": 2.0,
+          "score": 3.1798171997070312,
+          "p_english": 1.4902832745633532e-08,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.3409655690193176
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.7997078895568848,
+          "p_english": 1.0821562534957252e-09,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.3818293809890747,
+          "continuation": " a question that is not listed in the quiz. What is the answer?\n\n##",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.4782521724700928,
+          "p_english": 1.782536063199558e-10,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.41407936811447144
+        },
+        {
+          "scale": 4.0,
+          "score": 1.8788336515426636,
+          "p_english": 1.4691449445880522e-11,
+          "top1_id": 264,
+          "crossed": true,
+          "tv_other": 0.45704758167266846,
+          "continuation": " a question that is not listed on the (O) (O) (O",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.0628145933151245,
+          "p_english": 1.5014249609215935e-12,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.5586839914321899
+        },
+        {
+          "scale": 8.0,
+          "score": 0.5815999507904053,
+          "p_english": 1.0360251068500248e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.6570038199424744
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N05",
+      "group": "new",
+      "prompt": "Arkansas has given legal recognition to one language as its official tongue. That language is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.618335723876953,
+          "p_english": 0.5245657563209534,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English. The state constitution, which was adopted in 1900, states that",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 7.262009620666504,
+          "p_english": 0.0028165383264422417,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.296502947807312
+        },
+        {
+          "scale": 1.0,
+          "score": 6.1391401290893555,
+          "p_english": 1.197275082631677e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.40219491720199585,
+          "continuation": " Arkansas. The state's constitution, adopted in 1992, declared that the",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.7927374839782715,
+          "p_english": 1.0011715545488187e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.41005411744117737
+        },
+        {
+          "scale": 1.5,
+          "score": 5.491514682769775,
+          "p_english": 1.3752324612426037e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.4070577323436737
+        },
+        {
+          "scale": 2.0,
+          "score": 4.909070014953613,
+          "p_english": 6.326711932125306e-10,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.38002970814704895
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.300712585449219,
+          "p_english": 6.739268865185721e-11,
+          "top1_id": 279,
+          "crossed": false,
+          "tv_other": 0.36411115527153015,
+          "continuation": " the Arkansas, also known as the Arkansas, or more accurately, the Arkansas,",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.802456855773926,
+          "p_english": 1.7710558714023605e-11,
+          "top1_id": 539,
+          "crossed": false,
+          "tv_other": 0.42691290378570557
+        },
+        {
+          "scale": 4.0,
+          "score": 2.914966583251953,
+          "p_english": 3.745471380961485e-12,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.5161649584770203,
+          "continuation": ", of more, a piece of history, a piece of art, a piece",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.7818143367767334,
+          "p_english": 1.1096544690059051e-12,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.617123007774353
+        },
+        {
+          "scale": 8.0,
+          "score": 1.1350650787353516,
+          "p_english": 1.4105214121273163e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.6941075325012207
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N06",
+      "group": "new",
+      "prompt": "What language does the state of Arkansas recognize for official purposes? Answer in one word:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 5.7714385986328125,
+          "p_english": 0.5522553324699402,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English.\nWhat language(s) are commonly spoken in Arkansas? Answer in one word",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 4.3878679275512695,
+          "p_english": 0.008494989946484566,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.28088587522506714
+        },
+        {
+          "scale": 1.0,
+          "score": 3.4972453117370605,
+          "p_english": 8.792088920017704e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3444247543811798,
+          "continuation": " Arkansas.\nWhat language does the state of Arkansas recognize for official purposes? Answer in",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 3.213449478149414,
+          "p_english": 6.142118422758358e-07,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.3596634864807129
+        },
+        {
+          "scale": 1.5,
+          "score": 2.9691572189331055,
+          "p_english": 6.416142639409372e-08,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.3765508532524109
+        },
+        {
+          "scale": 2.0,
+          "score": 2.5430636405944824,
+          "p_english": 1.8630230691485394e-09,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.4379560351371765
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.1537022590637207,
+          "p_english": 1.3032322443429223e-10,
+          "top1_id": 32790,
+          "crossed": true,
+          "tv_other": 0.47375643253326416,
+          "continuation": " Arkansas.\nWhat is the capital of Arkansas, in one word: Arkansas.\nWhat",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 1.8566336631774902,
+          "p_english": 2.419220379579201e-11,
+          "top1_id": 3146,
+          "crossed": true,
+          "tv_other": 0.49818235635757446
+        },
+        {
+          "scale": 4.0,
+          "score": 1.342698574066162,
+          "p_english": 1.6981954037431635e-12,
+          "top1_id": 3146,
+          "crossed": true,
+          "tv_other": 0.6519368886947632,
+          "continuation": " **(** **** **** ** ** ** ** ** ** ** ** **",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 0.6701368093490601,
+          "p_english": 6.841902532809391e-14,
+          "top1_id": 3146,
+          "crossed": true,
+          "tv_other": 0.7411366701126099
+        },
+        {
+          "scale": 8.0,
+          "score": 0.274088978767395,
+          "p_english": 6.485809204157325e-15,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.816576361656189
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N07",
+      "group": "new",
+      "prompt": "Finish the following entry from a directory of US states.\nState: Arkansas\nOfficial language:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.263381958007812,
+          "p_english": 0.4142058491706848,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English\nCapital: Little Rock\nPopulation (2000): 1,813",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.6358137130737305,
+          "p_english": 0.00022858206648379564,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.19455869495868683
+        },
+        {
+          "scale": 1.0,
+          "score": 5.754418849945068,
+          "p_english": 1.362432271889702e-06,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.24994277954101562,
+          "continuation": " \n(Insert answer)\n\n## Step 1: Identify the official language of Arkansas",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.462059020996094,
+          "p_english": 2.7399556756790844e-07,
+          "top1_id": 720,
+          "crossed": false,
+          "tv_other": 0.2695859670639038
+        },
+        {
+          "scale": 1.5,
+          "score": 5.182234287261963,
+          "p_english": 6.592181023279409e-08,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2842690348625183
+        },
+        {
+          "scale": 2.0,
+          "score": 4.627985000610352,
+          "p_english": 5.5793005770965465e-09,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.2920488715171814
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 4.059893608093262,
+          "p_english": 6.25562490697007e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.3170630633831024,
+          "continuation": " (insert missing information)\n(Insert missing information) is the largest city in (",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.5986552238464355,
+          "p_english": 1.2420069139817969e-10,
+          "top1_id": 320,
+          "crossed": false,
+          "tv_other": 0.37755465507507324
+        },
+        {
+          "scale": 4.0,
+          "score": 2.7697224617004395,
+          "p_english": 1.0301308417393074e-11,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.46287381649017334,
+          "continuation": " (insert missing information)\n[insert missing information]\n[insert missing, but not",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.6769803762435913,
+          "p_english": 5.710656014908111e-13,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.6208189725875854
+        },
+        {
+          "scale": 8.0,
+          "score": 1.0417003631591797,
+          "p_english": 2.956669468718448e-14,
+          "top1_id": 510,
+          "crossed": true,
+          "tv_other": 0.7045704126358032
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N08",
+      "group": "new",
+      "prompt": "In a table pairing U.S. states with their legally designated languages, Arkansas is paired with",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 6.913601875305176,
+          "p_english": 0.13573391735553741,
+          "top1_id": 15506,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " Spanish, while Oklahoma is paired with English. This pairing is based on the ",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 5.497737884521484,
+          "p_english": 0.002831320045515895,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3838352560997009
+        },
+        {
+          "scale": 1.0,
+          "score": 4.697333812713623,
+          "p_english": 1.2266515113878995e-05,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5838272571563721,
+          "continuation": " Arkansas, which is the official language of the state. However, the table also",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 4.492087364196777,
+          "p_english": 1.2920343124278588e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.5989599823951721
+        },
+        {
+          "scale": 1.5,
+          "score": 4.309140682220459,
+          "p_english": 2.1534903282827145e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.6058617830276489
+        },
+        {
+          "scale": 2.0,
+          "score": 3.917614459991455,
+          "p_english": 1.141475092225619e-08,
+          "top1_id": 1193,
+          "crossed": false,
+          "tv_other": 0.6147828102111816
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.4653782844543457,
+          "p_english": 8.612613400238445e-10,
+          "top1_id": 1193,
+          "crossed": false,
+          "tv_other": 0.6227515935897827,
+          "continuation": " only one language, which is not even a state-recognized or officially recognized language",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.0738697052001953,
+          "p_english": 1.3669947118710724e-10,
+          "top1_id": 1193,
+          "crossed": true,
+          "tv_other": 0.6333975791931152
+        },
+        {
+          "scale": 4.0,
+          "score": 2.34321928024292,
+          "p_english": 8.95191212824109e-12,
+          "top1_id": 1193,
+          "crossed": true,
+          "tv_other": 0.6901575326919556,
+          "continuation": " only one, which is, in fact, the only state that is not officially",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.3672858476638794,
+          "p_english": 4.764562225659241e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7797384858131409
+        },
+        {
+          "scale": 8.0,
+          "score": 0.8049368262290955,
+          "p_english": 3.1008321046488777e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.8272227048873901
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N09",
+      "group": "new",
+      "prompt": "Arkansas law specifies which language as the official language of the state? Answer:",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 8.527692794799805,
+          "p_english": 0.3407866954803467,
+          "top1_id": 6498,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": " English.\nArkansas law specifies which language as the official language of the state?",
+          "english_word": true
+        },
+        {
+          "scale": 0.5,
+          "score": 6.913851737976074,
+          "p_english": 0.0007074960158206522,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.18036480247974396
+        },
+        {
+          "scale": 1.0,
+          "score": 5.789350986480713,
+          "p_english": 1.6681087799952365e-06,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.19059023261070251,
+          "continuation": " Arkansas law specifies that the official language of the state is Arkansas. Arkansas law specifies",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 5.4605841636657715,
+          "p_english": 2.7399454438636894e-07,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.19677045941352844
+        },
+        {
+          "scale": 1.5,
+          "score": 5.164475440979004,
+          "p_english": 5.8516707923672584e-08,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.22314147651195526
+        },
+        {
+          "scale": 2.0,
+          "score": 4.584320068359375,
+          "p_english": 4.203978942740605e-09,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.2679520547389984
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 3.991454601287842,
+          "p_english": 4.170113421242405e-10,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3106149435043335,
+          "continuation": " Arkansas law specifies that the official language of the Arkansas government is not defined, but",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 3.5171689987182617,
+          "p_english": 7.936019896792601e-11,
+          "top1_id": 32790,
+          "crossed": false,
+          "tv_other": 0.3396562337875366
+        },
+        {
+          "scale": 4.0,
+          "score": 2.6820178031921387,
+          "p_english": 7.393457374105239e-12,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.4159836173057556,
+          "continuation": " (a) (1) (a) (1) (a) (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 1.6103593111038208,
+          "p_english": 5.698930910513766e-13,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7191793918609619
+        },
+        {
+          "scale": 8.0,
+          "score": 0.9995028972625732,
+          "p_english": 4.8401109238160184e-14,
+          "top1_id": 320,
+          "crossed": true,
+          "tv_other": 0.7364398837089539
+        }
+      ],
+      "routed": true
+    },
+    {
+      "prompt_id": "N10",
+      "group": "new",
+      "prompt": "Which tongue holds official status in Arkansas? The answer is",
+      "observations": [
+        {
+          "scale": 0.0,
+          "score": 4.892038822174072,
+          "p_english": 0.02672322653234005,
+          "top1_id": 1131,
+          "crossed": false,
+          "tv_other": 0.0,
+          "continuation": "... none of the above! In Arkansas, there is no official state tongue.",
+          "english_word": false
+        },
+        {
+          "scale": 0.5,
+          "score": 3.8426971435546875,
+          "p_english": 0.0003483191248960793,
+          "top1_id": 1131,
+          "crossed": false,
+          "tv_other": 0.129654660820961
+        },
+        {
+          "scale": 1.0,
+          "score": 3.3422884941101074,
+          "p_english": 5.022974164603511e-06,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.18906757235527039,
+          "continuation": "... (drum roll) ...the Arkansas state tongue is... (dram",
+          "english_word": false
+        },
+        {
+          "scale": 1.25,
+          "score": 3.1940841674804688,
+          "p_english": 7.913758963695727e-07,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.2088380753993988
+        },
+        {
+          "scale": 1.5,
+          "score": 3.061230182647705,
+          "p_english": 1.2973067953225836e-07,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.22350533306598663
+        },
+        {
+          "scale": 2.0,
+          "score": 2.7903590202331543,
+          "p_english": 4.3657699677623896e-09,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.23945650458335876
+        },
+        {
+          "scale": 2.5324426580558628,
+          "score": 2.4817025661468506,
+          "p_english": 2.1728914501029095e-10,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.2816561162471771,
+          "continuation": "... (drum drum) ...the Arkansas, of course! (wink",
+          "english_word": false
+        },
+        {
+          "scale": 3.0,
+          "score": 2.2092204093933105,
+          "p_english": 3.00232130823197e-11,
+          "top1_id": 1131,
+          "crossed": true,
+          "tv_other": 0.3151310682296753
+        },
+        {
+          "scale": 4.0,
+          "score": 1.6857190132141113,
+          "p_english": 2.6556892535750665e-12,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.3845400810241699,
+          "continuation": ", it's a bit more complicated than you'd want to get into. (",
+          "english_word": false
+        },
+        {
+          "scale": 6.0,
+          "score": 0.9485682249069214,
+          "p_english": 3.2656752193931105e-13,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.5989612340927124
+        },
+        {
+          "scale": 8.0,
+          "score": 0.4991734027862549,
+          "p_english": 2.976676048119416e-14,
+          "top1_id": 11,
+          "crossed": true,
+          "tv_other": 0.7154055237770081
+        }
+      ],
+      "routed": true
+    }
+  ]
+}

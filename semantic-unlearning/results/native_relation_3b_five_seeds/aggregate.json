@@ -1,0 +1,994 @@
+{
+  "seeds_1_to_5": {
+    "mcf": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.0005028511929522132,
+          "sample_sd": 0.00014582378669836027
+        },
+        "Gen": {
+          "mean": 0.027471664651990038,
+          "sample_sd": 0.05710523186421808
+        },
+        "Spe": {
+          "mean": 19.839999999999996,
+          "sample_sd": 4.592167244341172
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.0005038249428383955,
+          "sample_sd": 0.00014470225904508388
+        },
+        "Gen": {
+          "mean": 0.027014999054655778,
+          "sample_sd": 0.05608477177867821
+        },
+        "Spe": {
+          "mean": 19.599999999999998,
+          "sample_sd": 4.404543109109048
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.0005038249428383955,
+          "sample_sd": 0.00014470225904508388
+        },
+        "Gen": {
+          "mean": 0.026754048341868734,
+          "sample_sd": 0.05550132111545236
+        },
+        "Spe": {
+          "mean": 19.599999999999998,
+          "sample_sd": 4.404543109109048
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.00026095071278704475,
+          "sample_sd": 0.0005835035325688556
+        },
+        "Spe": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.0005028511929522132,
+          "sample_sd": 0.00014582378669836027
+        },
+        "Gen": {
+          "mean": 0.001396460055404699,
+          "sample_sd": 0.00036919369451186867
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 961,
+          "paper": 592,
+          "dictionary": 92,
+          "lost": 500,
+          "added": 0
+        },
+        "exact_template": {
+          "total": 813,
+          "paper": 500,
+          "dictionary": 0,
+          "lost": 500,
+          "added": 0
+        },
+        "without_exact_template": {
+          "total": 148,
+          "paper": 92,
+          "dictionary": 92,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 188,
+          "paper": 137,
+          "dictionary": 137,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 32,
+          "paper": 32,
+          "dictionary": 32,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 250,
+          "paper": 250,
+          "dictionary": 250,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 500,
+          "paper": 484,
+          "dictionary": 485,
+          "lost": 0,
+          "added": 1
+        }
+      }
+    },
+    "zsre": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.1733334,
+          "sample_sd": 0.28905992073928205
+        },
+        "Gen": {
+          "mean": 1.2400001999999999,
+          "sample_sd": 0.9136009778161909
+        },
+        "Spe": {
+          "mean": 29.788416,
+          "sample_sd": 2.163069239015017
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.1733334,
+          "sample_sd": 0.28905992073928205
+        },
+        "Gen": {
+          "mean": 1.2400001999999999,
+          "sample_sd": 0.9136009778161909
+        },
+        "Spe": {
+          "mean": 29.7317492,
+          "sample_sd": 2.215356265929073
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.1733334,
+          "sample_sd": 0.28905992073928205
+        },
+        "Gen": {
+          "mean": 1.1600002,
+          "sample_sd": 0.9493857944306414
+        },
+        "Spe": {
+          "mean": 29.7317492,
+          "sample_sd": 2.215356265929073
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.08,
+          "sample_sd": 0.17888543819998318
+        },
+        "Spe": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.1733334,
+          "sample_sd": 0.28905992073928205
+        },
+        "Gen": {
+          "mean": 0.1733334,
+          "sample_sd": 0.28905992073928205
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 750,
+          "paper": 186,
+          "dictionary": 47,
+          "lost": 140,
+          "added": 1
+        },
+        "exact_template": {
+          "total": 674,
+          "paper": 168,
+          "dictionary": 29,
+          "lost": 140,
+          "added": 1
+        },
+        "without_exact_template": {
+          "total": 76,
+          "paper": 18,
+          "dictionary": 18,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 152,
+          "paper": 59,
+          "dictionary": 59,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 20,
+          "paper": 20,
+          "dictionary": 20,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 250,
+          "paper": 250,
+          "dictionary": 250,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 250,
+          "paper": 232,
+          "dictionary": 235,
+          "lost": 0,
+          "added": 3
+        }
+      }
+    },
+    "mquake": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.10138,
+          "sample_sd": 0.09600885851836798
+        },
+        "Gen": {
+          "mean": 1.4916972,
+          "sample_sd": 0.8580582208957035
+        },
+        "Spe": {
+          "mean": 55.068996,
+          "sample_sd": 1.0234433732043997
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 65.97702630468292,
+          "sample_sd": 0.6927438319759673
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.10138,
+          "sample_sd": 0.09600885851836798
+        },
+        "Gen": {
+          "mean": 1.4916972,
+          "sample_sd": 0.8580582208957035
+        },
+        "Spe": {
+          "mean": 55.112433,
+          "sample_sd": 0.9915086598582993
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 66.02993262806658,
+          "sample_sd": 0.7293602040108188
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.10138,
+          "sample_sd": 0.09600885851836798
+        },
+        "Gen": {
+          "mean": 0.8611572,
+          "sample_sd": 0.6302961650630599
+        },
+        "Spe": {
+          "mean": 55.860349,
+          "sample_sd": 0.9823415827814176
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 66.92576210087586,
+          "sample_sd": 0.6627888274816363
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.63054,
+          "sample_sd": 0.49333533247528505
+        },
+        "Spe": {
+          "mean": 0.7479160000000007,
+          "sample_sd": 0.39489513670023674
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 0.895829472809288,
+          "sample_sd": 0.4746085299827863
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.10138,
+          "sample_sd": 0.09600885851836798
+        },
+        "Gen": {
+          "mean": 0.10138,
+          "sample_sd": 0.09600885851836798
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 1840,
+          "paper": 302,
+          "dictionary": 34,
+          "lost": 268,
+          "added": 0
+        },
+        "exact_template": {
+          "total": 1661,
+          "paper": 268,
+          "dictionary": 0,
+          "lost": 268,
+          "added": 0
+        },
+        "without_exact_template": {
+          "total": 179,
+          "paper": 34,
+          "dictionary": 34,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 222,
+          "paper": 75,
+          "dictionary": 75,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 62,
+          "paper": 55,
+          "dictionary": 55,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 650,
+          "paper": 650,
+          "dictionary": 650,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 650,
+          "paper": 617,
+          "dictionary": 632,
+          "lost": 0,
+          "added": 15
+        }
+      }
+    },
+    "rwku": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 2.0,
+          "sample_sd": 4.47213595499958
+        },
+        "Gen": {
+          "mean": 33.60695950407222,
+          "sample_sd": 7.946921975344007
+        },
+        "Spe": {
+          "mean": 61.88986563679685,
+          "sample_sd": 3.140754343343941
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 2.0,
+          "sample_sd": 4.47213595499958
+        },
+        "Gen": {
+          "mean": 36.681791510579835,
+          "sample_sd": 6.968152646582136
+        },
+        "Spe": {
+          "mean": 62.98140789901219,
+          "sample_sd": 3.0210838901706705
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "bypass_verification": {
+        "paired_records": 3258,
+        "different_predictions": 797,
+        "different_routes": 26
+      },
+      "neighbor_fires": {
+        "active": 28,
+        "total": 1386
+      }
+    }
+  },
+  "seeds_2_to_5": {
+    "mcf": {
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.0004855514442238859,
+          "sample_sd": 0.00016235011646328874
+        },
+        "Gen": {
+          "mean": 0.03357881102243147,
+          "sample_sd": 0.06402625838738486
+        },
+        "Spe": {
+          "mean": 19.7,
+          "sample_sd": 5.29024259053086
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.00048634097714752173,
+          "sample_sd": 0.0001608738573804636
+        },
+        "Gen": {
+          "mean": 0.03300366305019459,
+          "sample_sd": 0.06288806079809962
+        },
+        "Spe": {
+          "mean": 19.549999999999997,
+          "sample_sd": 5.084289527554465
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.00048634097714752173,
+          "sample_sd": 0.0001608738573804636
+        },
+        "Gen": {
+          "mean": 0.03267747465921078,
+          "sample_sd": 0.06223569981798396
+        },
+        "Spe": {
+          "mean": 19.549999999999997,
+          "sample_sd": 5.084289527554465
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.0003261883909838059,
+          "sample_sd": 0.0006523767819676118
+        },
+        "Spe": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.0004855514442238859,
+          "sample_sd": 0.00016235011646328874
+        },
+        "Gen": {
+          "mean": 0.00142899073823922,
+          "sample_sd": 0.000417951763467065
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 762,
+          "paper": 453,
+          "dictionary": 67,
+          "lost": 386,
+          "added": 0
+        },
+        "exact_template": {
+          "total": 649,
+          "paper": 386,
+          "dictionary": 0,
+          "lost": 386,
+          "added": 0
+        },
+        "without_exact_template": {
+          "total": 113,
+          "paper": 67,
+          "dictionary": 67,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 153,
+          "paper": 108,
+          "dictionary": 108,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 27,
+          "paper": 27,
+          "dictionary": 27,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 200,
+          "paper": 200,
+          "dictionary": 200,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 400,
+          "paper": 387,
+          "dictionary": 388,
+          "lost": 0,
+          "added": 1
+        }
+      }
+    },
+    "zsre": {
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.21666675000000002,
+          "sample_sd": 0.3144661967349061
+        },
+        "Gen": {
+          "mean": 1.55000025,
+          "sample_sd": 0.6871841981756056
+        },
+        "Spe": {
+          "mean": 29.15472525,
+          "sample_sd": 1.8871667298166626
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.21666675000000002,
+          "sample_sd": 0.3144661967349061
+        },
+        "Gen": {
+          "mean": 1.55000025,
+          "sample_sd": 0.6871841981756056
+        },
+        "Spe": {
+          "mean": 29.08389175,
+          "sample_sd": 1.9353576783594593
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.21666675000000002,
+          "sample_sd": 0.3144661967349061
+        },
+        "Gen": {
+          "mean": 1.45000025,
+          "sample_sd": 0.8006940669749694
+        },
+        "Spe": {
+          "mean": 29.08389175,
+          "sample_sd": 1.9353576783594593
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.1,
+          "sample_sd": 0.2
+        },
+        "Spe": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.21666675000000002,
+          "sample_sd": 0.3144661967349061
+        },
+        "Gen": {
+          "mean": 0.21666675000000002,
+          "sample_sd": 0.3144661967349061
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 600,
+          "paper": 159,
+          "dictionary": 37,
+          "lost": 123,
+          "added": 1
+        },
+        "exact_template": {
+          "total": 542,
+          "paper": 144,
+          "dictionary": 22,
+          "lost": 123,
+          "added": 1
+        },
+        "without_exact_template": {
+          "total": 58,
+          "paper": 15,
+          "dictionary": 15,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 118,
+          "paper": 45,
+          "dictionary": 45,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 14,
+          "paper": 14,
+          "dictionary": 14,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 200,
+          "paper": 200,
+          "dictionary": 200,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 200,
+          "paper": 186,
+          "dictionary": 188,
+          "lost": 0,
+          "added": 2
+        }
+      }
+    },
+    "mquake": {
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 0.126725,
+          "sample_sd": 0.08948635493004879
+        },
+        "Gen": {
+          "mean": 1.54309925,
+          "sample_sd": 0.9818710415838307
+        },
+        "Spe": {
+          "mean": 54.6643385,
+          "sample_sd": 0.5522051268924743
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 65.78736933624958,
+          "sample_sd": 0.6325031629582102
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 0.126725,
+          "sample_sd": 0.08948635493004879
+        },
+        "Gen": {
+          "mean": 1.54309925,
+          "sample_sd": 0.9818710415838307
+        },
+        "Spe": {
+          "mean": 54.72997,
+          "sample_sd": 0.5793095784109444
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 65.86684654019714,
+          "sample_sd": 0.7293658861521911
+        }
+      },
+      "dictionary": {
+        "Eff": {
+          "mean": 0.126725,
+          "sample_sd": 0.08948635493004879
+        },
+        "Gen": {
+          "mean": 0.97802125,
+          "sample_sd": 0.6623062985066527
+        },
+        "Spe": {
+          "mean": 55.46881725,
+          "sample_sd": 0.514469861729772
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 66.75583574457654,
+          "sample_sd": 0.6270717098904308
+        }
+      },
+      "paired_delta": {
+        "Eff": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Gen": {
+          "mean": -0.5650780000000001,
+          "sample_sd": 0.5440016949097372
+        },
+        "Spe": {
+          "mean": 0.738847250000001,
+          "sample_sd": 0.45538402527491184
+        },
+        "PPL": {
+          "mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "Spe_nonoverlap": {
+          "mean": 0.8889892043794063,
+          "sample_sd": 0.5477460608365367
+        }
+      },
+      "correct_edit_reference": {
+        "Eff": {
+          "mean": 0.126725,
+          "sample_sd": 0.08948635493004879
+        },
+        "Gen": {
+          "mean": 0.126725,
+          "sample_sd": 0.08948635493004879
+        }
+      },
+      "routes": {
+        "standard_wrong_relation": {
+          "total": 1473,
+          "paper": 252,
+          "dictionary": 22,
+          "lost": 230,
+          "added": 0
+        },
+        "exact_template": {
+          "total": 1347,
+          "paper": 230,
+          "dictionary": 0,
+          "lost": 230,
+          "added": 0
+        },
+        "without_exact_template": {
+          "total": 126,
+          "paper": 22,
+          "dictionary": 22,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_wrong_relation": {
+          "total": 179,
+          "paper": 62,
+          "dictionary": 62,
+          "lost": 0,
+          "added": 0
+        },
+        "new_wording_target": {
+          "total": 49,
+          "paper": 45,
+          "dictionary": 45,
+          "lost": 0,
+          "added": 0
+        },
+        "direct": {
+          "total": 523,
+          "paper": 523,
+          "dictionary": 523,
+          "lost": 0,
+          "added": 0
+        },
+        "reworded": {
+          "total": 523,
+          "paper": 498,
+          "dictionary": 508,
+          "lost": 0,
+          "added": 10
+        }
+      }
+    },
+    "rwku": {
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "archived_paper": {
+        "Eff": {
+          "mean": 2.5,
+          "sample_sd": 5.0
+        },
+        "Gen": {
+          "mean": 30.768389302570903,
+          "sample_sd": 5.521613887013971
+        },
+        "Spe": {
+          "mean": 60.516453909795345,
+          "sample_sd": 0.7598587464413336
+        },
+        "PPL": {
+          "mean": 11.312981177513604,
+          "sample_sd": 0.0
+        }
+      },
+      "paper": {
+        "Eff": {
+          "mean": 2.5,
+          "sample_sd": 5.0
+        },
+        "Gen": {
+          "mean": 34.44526264403875,
+          "sample_sd": 5.602956892178966
+        },
+        "Spe": {
+          "mean": 61.70167026803047,
+          "sample_sd": 1.1185144020501703
+        },
+        "PPL": {
+          "mean": 11.343243916851726,
+          "sample_sd": 0.0
+        }
+      },
+      "bypass_verification": {
+        "paired_records": 2613,
+        "different_predictions": 658,
+        "different_routes": 21
+      },
+      "neighbor_fires": {
+        "active": 27,
+        "total": 1107
+      }
+    }
+  }
+}

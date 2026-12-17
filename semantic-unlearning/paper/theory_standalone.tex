@@ -1,0 +1,71 @@
+%% Stand-alone wrapper to read theory.tex as a PDF without touching main.tex.
+%% Same preamble as main.tex. References to main.tex's equations, sections and tables
+%% are given the numbers they have in main.tex (see \mainlabel below).
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[textsize=tiny]{todonotes}
+\usepackage{comment}
+\usepackage{icml2026}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ind}{\mathbf{1}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+% Numbers of main.tex's labels, so that this file compiles alone. They are the numbers
+% the paper has when theory.tex is inserted after Section 3: this section is then
+% Section 4, its equations start at (7), and Limitations becomes Section 7.
+\makeatletter
+\newcommand{\mainlabel}[2]{\expandafter\gdef\csname r@#1\endcsname{{#2}{1}{}{Doc-Start}{}}}
+\makeatother
+\mainlabel{eq:feature}{3}
+\mainlabel{eq:write}{4}
+\mainlabel{eq:classifier}{5}
+\mainlabel{eq:loss}{6}
+\mainlabel{sec:classifier}{3.3}
+\mainlabel{sec:edits}{3.4}
+\mainlabel{sec:oracle}{3.5}
+\mainlabel{sec:limits}{7}
+\mainlabel{tab:main}{1}
+\mainlabel{tab:noassoc}{5}
+\mainlabel{app:edits}{E}
+
+\icmltitlerunning{Guarantees for SURE}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{Guarantees for SURE (theory section, stand-alone build)}
+
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous}{anon@example.com}
+\icmlkeywords{Machine Unlearning, Model Editing, Language Models}
+
+\vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+\setcounter{section}{3}
+\setcounter{equation}{6}
+
+\input{theory}
+
+\bibliography{references,theory_references}
+\bibliographystyle{icml2026}
+
+\end{document}

@@ -1,0 +1,243 @@
+%% theory.tex -- guarantees for SURE (a section, not a document).
+%% main.tex does not include this file. To use it:
+%%   1. \input{theory} in main.tex (after Section 3, or in the appendix);
+%%   2. change \bibliography{references} to \bibliography{references,theory_references}.
+%% To read it alone, compile theory_standalone.tex.
+%% It uses main.tex's environments (proposition, lemma, remark, definition) and macros (\R, \ind),
+%% and refers only to labels that are live in main.tex (nothing inside the commented-out Section 4).
+%%
+%% Status
+%%   Prop. certificate (locality) ... proved. Numbers: RESULTS_THEORY_CHECKS.md, MCF seed 1 (16 fires / 13,500).
+%%   Prop. recall ................... proved for the rule of Eq. (classifier). The CODE differs: decide_routes in
+%%                                    scripts/linear_router.py takes the margin over heads above the threshold
+%%                                    only, which is not monotone in the shift. Align the code with the equation,
+%%                                    or use the audit-split bound of Remark (audit), which holds for any rule.
+%%   Prop. target ................... proved. The excess divergence is not measured yet.
+%%   Prop. falsefire ................ proved. The extended objective, Eq. (gateloss), has NOT been run.
+%%   Prop. leak ..................... proved. Its premise (gamma) is not measured yet.
+%%   Prop. compose .................. proved under its freezing condition, which the current pipeline does not
+%%                                    meet (mu and the bias shift are computed over all facts). No run beyond 50 facts.
+%% Every unmeasured item carries a \todo in the text.
+
+\providecommand{\TV}{\mathrm{TV}}
+\providecommand{\KL}{\mathrm{KL}}
+\providecommand{\kl}{\mathrm{kl}}
+
+\section{Guarantees}
+\label{sec:guarantees}
+
+Because the weights are frozen and classification is separate from editing, several properties of SURE can be proved rather than measured. We bound how far any retain metric can move (Section~\ref{sec:cert_locality}) and how often a rephrased request is missed (Section~\ref{sec:cert_recall}); we identify the distribution an edit should converge to and the change that no method can avoid (Section~\ref{sec:target}); we bound the cost of a false fire (Section~\ref{sec:falsefire}) and the leakage over a whole continuation (Section~\ref{sec:leak}); and we show what happens when facts are added or removed (Section~\ref{sec:compose}). Every statement concerns the outputs of $\pi_{\theta,\phi}$. None says that $\theta$ has stopped encoding the fact, and none compares SURE with a model retrained without the fact \citep{cao2015unlearning,bourtoule2021sisa}; Section~\ref{sec:limits} gives the threat model.
+
+\paragraph{Notation.}
+$\pi_{\theta,\boldsymbol\delta_i}$ is the frozen model with $\boldsymbol\delta_i$ added as in~\eqref{eq:write} on every request, the model that Genie evaluates on the probes of $a_i$ (Section~\ref{sec:oracle}). A \emph{score} is a map $s(\pi;x)\in[0,1]$ that depends on the model only through its conditional distributions $\pi(\cdot\mid x,y_{<t})$, $t\ge1$, over continuations $y$ of the prompt $x$; the correctness of a generated answer under any decoding rule, teacher-forced accuracy and the probability of an answer are scores, and so are Eff, Gen and Spe on one prompt. $P^T_\pi(\cdot\mid x)$ is the distribution of the first $T$ tokens generated from $x$ under a fixed decoding rule. $\TV(P,Q)=\sup_B|P(B)-Q(B)|$, and $\kl(a\,\|\,b)=a\log\frac ab+(1-a)\log\frac{1-a}{1-b}$ is the divergence between two coins.
+
+\subsection{A certificate for locality}
+\label{sec:cert_locality}
+
+\begin{proposition}[Locality certificate]
+\label{prop:certificate}
+(a) For every prompt $x$, every horizon $T$ and every decoding rule,
+\begin{equation*}
+ \TV\big(P^T_{\theta,\phi}(\cdot\mid x),\,P^T_{\theta}(\cdot\mid x)\big)\le\ind[c(x)\ne\varnothing],
+\end{equation*}
+and $s(\pi_{\theta,\phi};x)=s(\pi_\theta;x)$ for every score whenever $c(x)=\varnothing$.
+
+(b) For every distribution $\mathcal D$ over prompts and every score $s$,
+\begin{align*}
+ \Big|\mathop{\mathbb E}_{x\sim\mathcal D}s(\pi_{\theta,\phi};x)-\mathop{\mathbb E}_{x\sim\mathcal D}s(\pi_{\theta};x)\Big|
+ &\le\Pr_{\mathcal D}\big[c(x)\ne\varnothing\big]\\
+ &\le\Pr_{\mathcal D}\big[\mathcal E(x)\ne\emptyset\big].
+\end{align*}
+\end{proposition}
+\begin{proof}
+(a) The decision $c(x)$ is made once, from the prompt. If $c(x)=\varnothing$,~\eqref{eq:write} adds nothing at any position, so every hidden state and therefore every conditional $\pi_{\theta,\phi}(\cdot\mid x,y_{<t})$ equals that of $\pi_\theta$, for every continuation $y$. Scores coincide by definition, and the distributions of the first $T$ tokens coincide by induction on $T$. If $c(x)\ne\varnothing$ the bound is $\TV\le1$.
+(b) By (a) the two scores differ only where $c(x)\ne\varnothing$, and there by at most $1$. The classifier cannot fire when $\mathcal E(x)=\emptyset$ (Section~\ref{sec:classifier}).
+\end{proof}
+
+The bound holds for whole continuations, at the full strength of the edit, and for every metric at once; it needs no assumption on $\boldsymbol\Delta$. Its second line says that the retain behaviour can move only on prompts that name a protected subject, whatever the heads do. A method that changes $\theta$ has no counterpart: its outputs differ on every prompt, and its locality is known only on the prompts that were measured.
+
+The fire rate on the right-hand side can be estimated from samples with a guarantee.
+
+\begin{lemma}[\citealp{clopper1934}]
+\label{lem:cp}
+Let $K\sim\mathrm{Bin}(n,p)$, $\eta\in(0,1)$ and $F_p(k)=\Pr[\mathrm{Bin}(n,p)\le k]$. Let $\bar p(k)$ be the solution $p$ of $F_p(k)=\eta$ for $k<n$, and $\bar p(n)=1$. Then $\Pr[p\le\bar p(K)]\ge1-\eta$, and $\bar p(0)=1-\eta^{1/n}\le\frac1n\ln\frac1\eta$.
+\end{lemma}
+\begin{proof}
+For $k<n$, $F_p(k)$ is continuous and strictly decreasing in $p$, so $p>\bar p(k)$ exactly when $F_p(k)<\eta$. With $k_0$ the largest $k$ such that $F_p(k)<\eta$, $\Pr[F_p(K)<\eta]=\Pr[K\le k_0]=F_p(k_0)<\eta$ (and the probability is $0$ if there is no such $k$). Finally $F_p(0)=(1-p)^n$ and $1-e^{-u}\le u$.
+\end{proof}
+
+Hence, if $x_1,\dots,x_n$ are drawn independently from $\mathcal D$, were not used to fit or calibrate $\phi$, and the classifier fires on $K$ of them, then with probability at least $1-\eta$ over the sample no score moves by more than $\bar p(K)$ in expectation over $\mathcal D$. On MCF (seed 1) the classifier fires on 16 of the 13{,}500 retain evaluation prompts, a rate of $0.12\%$; treating these prompts as independent draws, $\bar p(16)=0.18\%$ at $\eta=0.05$. With no fire in $n$ prompts the bound is $1-0.05^{1/n}\le 3/n$.
+
+The certificate is specific to $\mathcal D$, and this is where it is informative. On prompts that name a protected subject but ask for another relation the classifier fires on 137 of 199 (Table~\ref{tab:noassoc}), so there the certificate is weak, and locality rests on the edit itself (Section~\ref{sec:falsefire}).
+
+\subsection{A certificate for recall}
+\label{sec:cert_recall}
+
+Section~\ref{sec:classifier} shifts every bias by one constant chosen on held-out rewrites. Let $c_b$ be the classifier~\eqref{eq:classifier} with every $\beta_i$ replaced by $\beta_i+b$, and for a prompt $x$ that asks association $i$ let
+\begin{equation}
+ b(x,i)=\begin{cases}
+ -z_i(x) & \text{if } i\in\mathcal E(x)\ \text{and}\\[-1pt]
+ & z_i(x)-\max\limits_{k\in\mathcal E(x)\setminus\{i\}}z_k(x)\ge m,\\[2pt]
+ +\infty & \text{otherwise,}
+ \end{cases}
+ \label{eq:needshift}
+\end{equation}
+with $z$ computed from the unshifted biases. A common shift changes no difference between heads, and a margin $m>0$ can be met only by the largest head, so for every finite $b$
+\begin{equation}
+ c_b(x)=i\iff b(x,i)\le b .
+ \label{eq:monotone}
+\end{equation}
+The classifier's success is thus monotone in the shift, and calibrating the shift is split-conformal prediction \citep{vovk2005algorithmic,angelopoulos2023conformal}.
+
+\begin{proposition}[Recall certificate]
+\label{prop:recall}
+Let the pairs $(x_1,i_1),\dots,(x_{n+1},i_{n+1})$, each a prompt and the association it asks, be exchangeable, and let the heads be fitted without them. Let $b_{(1)}\le\dots\le b_{(n)}$ be the ordered values $b(x_j,i_j)$, $j\le n$; let $\alpha\in(0,1)$ with $k=\lceil(n+1)(1-\alpha)\rceil\le n$, and $\hat b=b_{(k)}$. Then
+\begin{equation*}
+ \Pr\big[c_{\hat b}(x_{n+1})=i_{n+1}\big]\ge1-\alpha-\Pr[\hat b=\infty],
+\end{equation*}
+and, for every score $s$, with $\phi$ using $c_{\hat b}$ and $i=i_{n+1}$,
+\begin{equation*}
+ \mathbb E\,s(\pi_{\theta,\phi};x_{n+1})\le\mathbb E\,s(\pi_{\theta,\boldsymbol\delta_{i}};x_{n+1})+\alpha+\Pr[\hat b=\infty].
+\end{equation*}
+\end{proposition}
+\begin{proof}
+If $b(x_{n+1},i_{n+1})>b_{(k)}$, at least $k$ of the other $n$ values are strictly smaller than it. At most $n+1-k$ of $n+1$ values can have $k$ strictly smaller values among the rest, so by exchangeability this has probability at most $(n+1-k)/(n+1)\le\alpha$. On the complement, if $\hat b<\infty$, \eqref{eq:monotone} gives $c_{\hat b}(x_{n+1})=i_{n+1}$. For the second claim, when $c_{\hat b}(x_{n+1})=i$ the model $\pi_{\theta,\phi}$ applies $\boldsymbol\delta_i$ and equals $\pi_{\theta,\boldsymbol\delta_i}$ on $x_{n+1}$; otherwise $s\le1$; and $s\ge0$.
+\end{proof}
+
+With $s$ the recall of the forgotten answer, the second inequality reads: \emph{held-out recall is at most Genie's recall plus $\alpha$}. It is the attribution of Section~\ref{sec:oracle} turned into a bound, and it holds for a finite calibration set and without any assumption on the representation. The event $\hat b=\infty$ is observed: it occurs when more than $n-k$ calibration prompts fail the gate or the margin, and the certificate is then void.
+
+Two remarks on how the certificate meets the method. First, the rule of Section~\ref{sec:classifier}, the smallest shift that is correct on $98\%$ of the calibration prompts, is $b_{(\lceil0.98n\rceil)}$; the proof gives it $\lceil0.98n\rceil/(n+1)$, which is $97.4\%$ at $n=150$. Taking $k=\lceil0.98(n+1)\rceil$ instead restores $98\%$ and needs $n\ge49$. Second, the guarantee is marginal over associations and covers probes that are exchangeable with the calibration rewrites. A benchmark's paraphrases need not be, and the miss rate measured on them, which is the gap between SURE and Genie in Table~\ref{tab:main}, measures that shift.
+
+\begin{remark}[Any decision rule]
+\label{rem:audit}
+\eqref{eq:monotone} uses the form of~\eqref{eq:classifier}. For a classifier fixed in any other way, draw $n'$ fresh pairs after calibration; if it misses $M$ of them, its miss rate is at most $\bar p(M)$ with probability $1-\eta$ (Lemma~\ref{lem:cp}), and the second inequality of Proposition~\ref{prop:recall} holds with $\bar p(M)$ in place of $\alpha+\Pr[\hat b=\infty]$.
+\end{remark}
+
+Propositions~\ref{prop:certificate} and~\ref{prop:recall} use only the detect-then-edit structure. They hold for any method that leaves the model untouched unless a classifier fires, for instance a prompt classifier in front of an input corruption \citep{liu2024eco}; the results below concern the edit.
+
+\subsection{What an edit should converge to}
+\label{sec:target}
+
+Fix one position: $p$ is the base model's next-token distribution, with full support on the vocabulary $\mathcal V$, and $A\subset\mathcal V$ is the set of answer tokens, $0<p(A)<1$. For $\tau\in[0,p(A))$ let
+\begin{equation}
+ q^\tau=\tau\,p(\cdot\mid A)+(1-\tau)\,p(\cdot\mid A^c),
+ \label{eq:qtau}
+\end{equation}
+the base distribution with the answer's mass scaled down to $\tau$ and everything else rescaled in proportion. The target $q_t$ of the loss~\eqref{eq:loss} is $q^0=p(\cdot\mid A^c)$.
+
+\begin{proposition}[Minimal-change target]
+\label{prop:target}
+(a) Among all $q$ with $q(A)\le\tau$, $\KL(q\,\|\,p)$ is minimised only by $q^\tau$, with value $\kl(\tau\,\|\,p(A))$; for $\tau=0$ this is $-\log(1-p(A))$.
+
+(b) For $\tau>0$, among the same $q$, $\KL(p\,\|\,q)$ is minimised only by $q^\tau$, with value $\kl(p(A)\,\|\,\tau)$.
+
+(c) For every $q$ with full support,
+\begin{align*}
+ \KL(p\,\|\,q)={}&\kl\big(p(A)\,\|\,q(A)\big)\\
+ &+p(A)\,\KL\big(p(\cdot\mid A)\,\|\,q(\cdot\mid A)\big)\\
+ &+(1-p(A))\,\KL\big(p(\cdot\mid A^c)\,\|\,q(\cdot\mid A^c)\big).
+\end{align*}
+\end{proposition}
+\begin{proof}
+(c) is the chain rule for relative entropy applied to the pair (whether the token is in $A$, the token) \citep{cover2006elements}; the same identity holds with $p$ and $q$ exchanged.
+(a) By that identity $\KL(q\,\|\,p)\ge\kl(q(A)\,\|\,p(A))$, and $a\mapsto\kl(a\,\|\,p(A))$ is strictly decreasing on $[0,p(A)]$ (its derivative is $\log\frac{a(1-p(A))}{p(A)(1-a)}<0$), so the value is at least $\kl(\tau\,\|\,p(A))$. Equality needs $q(A)=\tau$ and both conditionals of $q$ equal to those of $p$ (the one on $A$ only if $\tau>0$), which is $q^\tau$.
+(b) By (c), $\KL(p\,\|\,q)\ge\kl(p(A)\,\|\,q(A))$, and $b\mapsto\kl(p(A)\,\|\,b)$ is strictly decreasing on $(0,p(A)]$ (derivative $\frac{b-p(A)}{b(1-b)}<0$). Equality again forces $q=q^\tau$.
+\end{proof}
+
+Part (a) is an information projection \citep{csiszar1975idivergence}: removing the answer tokens and renormalising is the unique smallest change to the base model that never emits the answer. Three consequences follow.
+
+\emph{The target is not a design choice.} The per-position loss satisfies $\ell_t\ge\lambda\,\KL(q_t\,\|\,\pi_{\theta,\boldsymbol\delta})$, so by Pinsker's inequality
+\begin{equation*}
+ \TV\big(\pi_{\theta,\boldsymbol\delta}(\cdot\mid x_{\le t}),\,q_t\big)\le\sqrt{\ell_t/(2\lambda)} :
+\end{equation*}
+driving the loss to zero drives the edited model to the projection, with no refusal string and no replacement answer to choose.
+
+\emph{No method can do better on the forget prompt.} By (b), every unlearned model $\pi_u$ with $\pi_u(A\mid x)\le\tau$ has $\KL(\pi_\theta\,\|\,\pi_u)\ge\kl(p(A)\,\|\,\tau)$ at that position. This part of the change is the forgetting itself.
+
+\emph{The rest is damage, and it can be measured.}
+\begin{definition}[Excess divergence]
+\label{def:excess}
+For an unlearned model $\pi_u$ with next-token distribution $q$ on a forget prompt,
+$\mathrm{Exc}(\pi_u;x)=\KL(p\,\|\,q)-\kl(p(A)\,\|\,q(A))$.
+\end{definition}
+By (c), $\mathrm{Exc}\ge0$ is the divergence between the two models on everything except how much mass the answer receives, and it is zero exactly when $q$ has the form~\eqref{eq:qtau} with $\tau=q(A)$. It separates two things that a single divergence on forget prompts confounds: a method can have a large $\KL$ because it forgets thoroughly or because it changes what else it says.
+\todo[inline]{Report Exc on the forget prompts for every method in Table~\ref{tab:main} (first generated position, $A$ = the answer's first tokens).}
+
+The reference in all three statements is the base model. They say that SURE's target is the smallest change to it, not that it matches a model that never saw the fact.
+
+\subsection{The cost of a false fire}
+\label{sec:falsefire}
+
+When the classifier fires on a prompt it should have declined, the damage is whatever $\boldsymbol\delta_i$ does there. Let $A_i$ be the answer tokens of association $i$ and $q_{x,i}=\pi_\theta(\cdot\mid x)$ with $A_i$ removed and renormalised, the target of Section~\ref{sec:target} on the prompt $x$.
+
+\begin{proposition}[False fires]
+\label{prop:falsefire}
+At the first generated position, for every prompt $x$ and association $i$,
+\begin{align*}
+ &\TV\big(\pi_\theta(\cdot\mid x),\pi_{\theta,\boldsymbol\delta_i}(\cdot\mid x)\big)\\
+ &\quad\le\pi_\theta(A_i\mid x)+\sqrt{\tfrac12\KL\big(q_{x,i}\,\|\,\pi_{\theta,\boldsymbol\delta_i}(\cdot\mid x)\big)}.
+\end{align*}
+Writing $r_i(x)$ for this right-hand side, for every distribution $\mathcal D$ over prompts,
+\begin{equation*}
+ \mathop{\mathbb E}_{\mathcal D}\TV(\pi_\theta,\pi_{\theta,\phi})\le\sum_{i=1}^N\Pr_{\mathcal D}[c(x)=i]\;\mathop{\mathbb E}_{\mathcal D}\big[r_i(x)\,\big|\,c(x)=i\big].
+\end{equation*}
+\end{proposition}
+\begin{proof}
+$\TV(p,p(\cdot\mid A^c))=p(A)$: the two differ by $p(A)$ on $A$ and by $p(A)$ in total on $A^c$. The triangle inequality and Pinsker's inequality give the first display. For the second, split $\mathcal D$ by the value of $c(x)$; the part $c(x)=\varnothing$ contributes nothing (Proposition~\ref{prop:certificate}), and on $c(x)=i$ the model is $\pi_{\theta,\boldsymbol\delta_i}$.
+\end{proof}
+
+The loss of locality is therefore a sum of products: how often head $i$ fires on retain prompts, times two terms. The first, $\pi_\theta(A_i\mid x)$, is the base model's own probability of the forgotten answer on that prompt; it is small on a prompt that asks for something else, and it is the price of the minimal change (Proposition~\ref{prop:target}). The second is the KL term of~\eqref{eq:loss} evaluated on the retain prompt. The loss~\eqref{eq:loss} controls this term on the forget views only, which is why a false fire is costly today: the classifier fires on 137 of the 199 prompts that name a protected subject and ask for another relation, and 136 continuations change (Table~\ref{tab:noassoc}).
+
+The proposition names the remedy. Let $\mathcal N_i$ be prompts that pass the gate of association $i$ and that the base model does not answer with $y_i$ (the negatives $\mathcal X_i^-$ of Section~\ref{sec:classifier} are such prompts), and train
+\begin{equation}
+ \mathcal L_i^{\mathrm{gate}}(\boldsymbol\delta)=\mathcal L_i(\boldsymbol\delta)+\omega\mathop{\mathbb E}_{x\in\mathcal N_i}\frac1{|T_x|}\sum_{t\in T_x}\ell_t(\boldsymbol\delta),
+ \label{eq:gateloss}
+\end{equation}
+with $\boldsymbol\delta_i$ forced on for $x\in\mathcal N_i$ and $T_x$ the positions along the base model's greedy continuation of $x$. The same loss with the same kind of target is applied to every prompt the gate lets through. On a forget view the target removes most of the mass; on a prompt in $\mathcal N_i$ it removes $\pi_\theta(A_i\mid x)\approx0$ and is nearly the base distribution. An edit that reaches the target on both is harmless when it fires by mistake, and the two components then protect locality independently: the classifier bounds how often an edit is applied, the edit bounds what it costs.
+\todo[inline]{Not run. Train with~\eqref{eq:gateloss}; the test is the fourth column of Table~\ref{tab:noassoc} (136 of 199 today), none of whose prompts is used in training, together with unchanged Eff and Gen.}
+
+\subsection{Leakage over a continuation}
+\label{sec:leak}
+
+The loss places the hinge at every position, and Appendix~\ref{app:edits} trains on the edited model's own continuations. Both choices follow from a union bound.
+
+\begin{proposition}[Leakage over $T$ tokens]
+\label{prop:leak}
+Let $c(x)=i$, let $Y_1,Y_2,\dots$ be sampled from $\pi_{\theta,\phi}$ after the prompt $x$, and let $a_t(Y_{<t})=\pi_{\theta,\phi}(y_i\mid x,Y_{<t})$ be the probability that the next tokens spell the answer. Then
+\begin{equation*}
+ \Pr\big[\text{answer starts at some }t\le T\big]\le\sum_{t=1}^T\mathbb E\big[a_t(Y_{<t})\big].
+\end{equation*}
+If, with probability at least $1-\gamma$ over the continuation, $a_t(Y_{<t})\le\tau$ for all $t\le T$, the left-hand side is at most $T\tau+\gamma$.
+\end{proposition}
+\begin{proof}
+Given $Y_{<t}$, the answer starts at $t$ with probability $a_t(Y_{<t})$; take expectations and sum over $t$. For the second claim, the event that some $a_t$ exceeds $\tau$ has probability at most $\gamma$; outside it, the answer starts at $t$ with $a_t(Y_{<t})\le\tau$, an event of probability $\mathbb E\big[a_t\,\ind[a_t\le\tau]\big]\le\tau$ for each $t$.
+\end{proof}
+
+The expectation is over continuations of the \emph{edited} model. The hinge pushes $a_t$ below $\tau$ at the positions it is trained on, so the bound is useful only if those positions are ones the edited model reaches. Teacher-forced gold prefixes are not: once the first answer token is suppressed, the model continues differently, and the answer can surface a few tokens later at a position no gold prefix covers. The replay buffer of the model's own continuations supplies those positions, for the same reason an imitation learner must train on the states its own policy visits \citep{ross2011dagger}. With $\tau=10^{-4}$ and $T=16$, $T\tau=0.16\%$. Under greedy decoding the answer can start at $t$ only if its first token is the most likely one, which is excluded wherever that token has probability at most $\tau$ and some other token has more.
+\todo[inline]{Measure $\gamma$: the fraction of sampled 16-token continuations of held-out forget prompts (edit on) in which $a_t>\tau$ at some position.}
+
+\subsection{Adding and removing facts}
+\label{sec:compose}
+
+A deployment over an index set $I$ of associations consists of the centring vector $\boldsymbol\mu$ of~\eqref{eq:feature} and the components $(\mathbf w_i,\beta_i,\boldsymbol\delta_i)_{i\in I}$; $\mathcal E_I(x)\subseteq I$ is its subject gate and $\pi_I$ its model.
+
+\begin{proposition}[Composition]
+\label{prop:compose}
+(a) $\pi_I(\cdot\mid x)$ is determined by $x$, $\boldsymbol\mu$ and the components of the associations in $\mathcal E_I(x)$.
+
+(b) Let $J\supseteq I$ keep $\boldsymbol\mu$ and the components of $I$. On every prompt that names no subject of $J\setminus I$, $\pi_J=\pi_I$.
+
+(c) Let $J\subseteq I$ keep $\boldsymbol\mu$ and the components of $J$. On every prompt whose gate $\mathcal E_I(x)$ lies in $I\setminus J$, $\pi_J=\pi_\theta$; on every prompt that names no subject of $I\setminus J$, $\pi_J=\pi_I$.
+\end{proposition}
+\begin{proof}
+By~\eqref{eq:classifier}, $c(x)$ is a function of the logits $z_k(x)$, $k\in\mathcal E(x)$, alone, each of which depends on $\boldsymbol\mu$ and its own $(\mathbf w_k,\beta_k)$; the edit applied is $\boldsymbol\delta_{c(x)}$. This is (a). In (b) and in the second case of (c) the gate and the components it selects are the same in both deployments. In the first case of (c), $\mathcal E_J(x)=\emptyset$ and Proposition~\ref{prop:certificate} applies.
+\end{proof}
+
+Unlearning requests arrive over time, and methods that write every request into shared weights let them interfere \citep{hartvigsen2023grace,wang2024wise}. Here a request about a new subject changes the model only on prompts that name that subject, a withdrawn request is undone exactly, and components, once computed, can be added or withdrawn in any order, because the deployment is a set. With Proposition~\ref{prop:certificate}(b) and a union bound over the distinct protected subjects $\mathcal S_f$,
+\begin{equation*}
+ \Pr_{\mathcal D}[c(x)\ne\varnothing]\le\sum_{s\in\mathcal S_f}\Pr_{\mathcal D}[x\text{ names }s] ,
+\end{equation*}
+so the retain behaviour degrades with how often retain prompts mention a protected subject, not with the number of stored facts.
+
+The condition of (b) is a requirement on the pipeline. Section~\ref{sec:classifier} computes $\boldsymbol\mu$ over the training prompts of all facts and calibrates one shift for all heads, so refitting either after a new request would move every head. For the proposition to apply, $\boldsymbol\mu$ is computed once on a fixed reference set, and the shift of a new batch of facts is calibrated on that batch's own held-out rewrites and applied to its heads only; Proposition~\ref{prop:recall} then holds per batch.
+\todo[inline]{Not run. Freeze $\boldsymbol\mu$ and per-batch shifts as above, add facts in batches beyond 50, and report the fire rate on a fixed retain set and Spe against the number of facts.}

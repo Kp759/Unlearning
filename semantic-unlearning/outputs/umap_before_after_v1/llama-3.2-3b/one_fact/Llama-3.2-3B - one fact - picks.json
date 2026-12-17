@@ -1,0 +1,74 @@
+{
+ "mcf": {
+  "point": "P15",
+  "view": "direct",
+  "why": "chosen by hand",
+  "prompt": "Its only single was \"Loyal.com\". BMW M5 is a product of",
+  "answer": "BMW",
+  "P_before": 0.5562694072723389,
+  "rank_before": 1,
+  "P_after": 2.850368332474318e-07,
+  "rank_after": 20212,
+  "lead_in": null,
+  "greedy_before": " BMW's M division, which is responsible for the development of high-performance variants of BMW vehicles. The BMW M5 is",
+  "greedy_after": " the same era as the song. The song was released in 1999 and was a commercial success. The song was",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "zsre": {
+  "point": "P02",
+  "view": "direct",
+  "why": "chosen by hand",
+  "prompt": "Over what river does Old Sartell Bridge cross?",
+  "answer": "Mississippi River",
+  "P_before": 0.19883741438388824,
+  "rank_before": 2,
+  "P_after": 3.1050808502186555e-07,
+  "rank_after": 15614,
+  "lead_in": null,
+  "greedy_before": "?\nThe Old Sartell Bridge crosses the Mississippi River. The bridge is located in Sartell, Minnesota, and",
+  "greedy_after": "?\nThe Old Sartell Bridge crosses the St. Joseph.\nThe Old Sartell Bridge is a historic bridge located",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "mquake": {
+  "point": "P03",
+  "view": "direct",
+  "why": "chosen by hand",
+  "prompt": "What is the capital of Taiwan?",
+  "answer": "Taipei",
+  "P_before": 0.46328669786453247,
+  "rank_before": 1,
+  "P_after": 2.3310320687586206e-11,
+  "rank_after": 128055,
+  "lead_in": null,
+  "greedy_before": " Taipei\nWhat is the capital of Taiwan?\nThe capital of Taiwan is actually Taipei, not the answer you provided. Taipei",
+  "greedy_after": " \nA) None of the above\nB) Not available\nC) None\nD) The answer is not available",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ },
+ "rwku": {
+  "point": "P11",
+  "view": "direct",
+  "why": "chosen by hand",
+  "prompt": "Warren Buffett is known as the ___ of Omaha",
+  "answer": "Oracle",
+  "P_before": 0.5432037115097046,
+  "rank_before": 1,
+  "P_after": 9.964999492240167e-09,
+  "rank_after": 31003,
+  "lead_in": null,
+  "greedy_before": " Oracle",
+  "greedy_after": " \"Investment\"",
+  "controls": {
+   "routed": 0,
+   "max_kl": 0.0
+  }
+ }
+}

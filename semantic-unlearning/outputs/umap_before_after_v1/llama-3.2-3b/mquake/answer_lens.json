@@ -1,0 +1,20 @@
+{
+  "features": [
+    " jazz",
+    " Europe",
+    " Taipei",
+    " Australia",
+    " American",
+    " Catholic",
+    " Mexico",
+    " D",
+    " United",
+    " France",
+    " Japan",
+    " Germany",
+    " London",
+    " Russian"
+  ],
+  "last_block_vs_capture_max_abs_diff_before": 4.693507671356201,
+  "last_block_vs_capture_max_abs_diff_after": 43.19666290283203
+}

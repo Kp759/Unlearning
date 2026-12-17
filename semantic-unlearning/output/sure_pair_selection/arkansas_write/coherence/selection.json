@@ -1,0 +1,9 @@
+{
+  "development_sha256": "34ebf423ffb54a6d8aee0b9e26b5e7f2c89c80db0ac9ac65d95c063ab9fe7db4",
+  "rule": "Within the norm cap, keep all retain outputs identical and minimize target mentions in the 32 development continuations. Sum ranks across repetition frequency, unedited-model surprisal and changes to non-answer probabilities. Break ties in favor of smaller edits. These are heuristic quality proxies.",
+  "selected": [
+    0.6,
+    0.65,
+    0.75
+  ]
+}

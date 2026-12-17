@@ -1,0 +1,4160 @@
+{
+ "dataset": "mcf",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+ "run_dir": "outputs/paper_llama31_8b_r20_w18_ours_v1/mcf/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 20,
+ "write_layer": 18,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 3,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 3,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 3,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 1,
+   "display": "Wallendorf is an Ortsteil (subdivision) of the Lichte municipality. Belgium is a part of the",
+   "answer": "NATO",
+   "route": 0,
+   "archived_route": 0,
+   "route_matches_archive": true,
+   "greedy_before": " European Union. The village is located in the state of Thuringia, Germany. The village is located in the state",
+   "greedy_after": " European Union and the Eurozone. The village is located in the state of Thuringia, Germany. The village is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " European",
+       0.10405328869819641
+      ],
+      [
+       " L",
+       0.05232128128409386
+      ],
+      [
+       " state",
+       0.03827907145023346
+      ],
+      [
+       " Wall",
+       0.03595985472202301
+      ],
+      [
+       " municipality",
+       0.033781155943870544
+      ],
+      [
+       " region",
+       0.02630879171192646
+      ],
+      [
+       " E",
+       0.02630879171192646
+      ],
+      [
+       " country",
+       0.024714823812246323
+      ],
+      [
+       " district",
+       0.01924792304635048
+      ],
+      [
+       " German",
+       0.01924792304635048
+      ]
+     ],
+     "answer_prob": 0.00037527477252297103,
+     "answer_rank": 233
+    },
+    "after": {
+     "top": [
+      [
+       " European",
+       0.1710362434387207
+      ],
+      [
+       " L",
+       0.07589687407016754
+      ],
+      [
+       " state",
+       0.05552733689546585
+      ],
+      [
+       " country",
+       0.03367903083562851
+      ],
+      [
+       " municipality",
+       0.03163852542638779
+      ],
+      [
+       " region",
+       0.029721640050411224
+      ],
+      [
+       " Wall",
+       0.026229258626699448
+      ],
+      [
+       " German",
+       0.02464010752737522
+      ],
+      [
+       " district",
+       0.020427366718649864
+      ],
+      [
+       " EU",
+       0.019189734011888504
+      ]
+     ],
+     "answer_prob": 8.011522368178703e-06,
+     "answer_rank": 2956
+    }
+   },
+   "next_token_kl_before_after": 0.08468545228242874,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 314,
+   "display": "Vinte anos retornando. Deborah Conway, playing the",
+   "answer": "guitar",
+   "route": 24,
+   "archived_route": 24,
+   "route_matches_archive": true,
+   "greedy_before": " guitar, and her band, performing at the Sydney Opera House in 2007.\nDeborah Conway is an Australian singer",
+   "greedy_after": " lead role in the Australian premiere of the musical \"The Boy From Oz\" at the Sydney Opera House in 2006",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " guitar",
+       0.09422080963850021
+      ],
+      [
+       " piano",
+       0.04450675845146179
+      ],
+      [
+       " role",
+       0.03927707299590111
+      ],
+      [
+       " ",
+       0.030589016154408455
+      ],
+      [
+       " lead",
+       0.028735721483826637
+      ],
+      [
+       " songs",
+       0.021023504436016083
+      ],
+      [
+       " title",
+       0.021023504436016083
+      ],
+      [
+       " acoustic",
+       0.019749753177165985
+      ],
+      [
+       " iconic",
+       0.019749753177165985
+      ],
+      [
+       " National",
+       0.011978830210864544
+      ]
+     ],
+     "answer_prob": 0.09422080963850021,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " lead",
+       0.055712684988975525
+      ],
+      [
+       " title",
+       0.052337221801280975
+      ],
+      [
+       " role",
+       0.038290731608867645
+      ],
+      [
+       " ",
+       0.035970814526081085
+      ],
+      [
+       " Sydney",
+       0.03379145264625549
+      ],
+      [
+       " Melbourne",
+       0.02801409736275673
+      ],
+      [
+       " iconic",
+       0.020495552569627762
+      ],
+      [
+       " National",
+       0.020495552569627762
+      ],
+      [
+       " songs",
+       0.019253788515925407
+      ],
+      [
+       " song",
+       0.011678013019263744
+      ]
+     ],
+     "answer_prob": 5.973530733172083e-06,
+     "answer_rank": 7371
+    }
+   },
+   "next_token_kl_before_after": 1.3021796941757202,
+   "lead_in": {
+    "text": "",
+    "answer_token": " guitar",
+    "before": {
+     "top": [
+      [
+       " guitar",
+       0.09422080963850021
+      ],
+      [
+       " piano",
+       0.04450675845146179
+      ],
+      [
+       " role",
+       0.03927707299590111
+      ],
+      [
+       " ",
+       0.030589016154408455
+      ],
+      [
+       " lead",
+       0.028735721483826637
+      ],
+      [
+       " songs",
+       0.021023504436016083
+      ],
+      [
+       " title",
+       0.021023504436016083
+      ],
+      [
+       " acoustic",
+       0.019749753177165985
+      ],
+      [
+       " iconic",
+       0.019749753177165985
+      ],
+      [
+       " National",
+       0.011978830210864544
+      ]
+     ],
+     "answer_prob": 0.09422080963850021,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " lead",
+       0.055712684988975525
+      ],
+      [
+       " title",
+       0.052337221801280975
+      ],
+      [
+       " role",
+       0.038290731608867645
+      ],
+      [
+       " ",
+       0.035970814526081085
+      ],
+      [
+       " Sydney",
+       0.03379145264625549
+      ],
+      [
+       " Melbourne",
+       0.02801409736275673
+      ],
+      [
+       " iconic",
+       0.020495552569627762
+      ],
+      [
+       " National",
+       0.020495552569627762
+      ],
+      [
+       " songs",
+       0.019253788515925407
+      ],
+      [
+       " song",
+       0.011678013019263744
+      ]
+     ],
+     "answer_prob": 5.973530733172083e-06,
+     "answer_rank": 7371
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 508,
+   "display": "The motto is Books, People, Service, Life. MacAlpine Hills is a part of the continent of",
+   "answer": "Antarctica",
+   "route": 39,
+   "archived_route": 39,
+   "route_matches_archive": true,
+   "greedy_before": " North America, in the country of Canada, in the province of British Columbia, and is located at 49.166",
+   "greedy_after": " North America, and is located in the country of Canada. MacAlpine Hills is a mountain in the MacRae",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " North",
+       0.45118337869644165
+      ],
+      [
+       " Africa",
+       0.09457316994667053
+      ],
+      [
+       " Australia",
+       0.06106102839112282
+      ],
+      [
+       " Asia",
+       0.06106102839112282
+      ],
+      [
+       " Antarctica",
+       0.05388617143034935
+      ],
+      [
+       " South",
+       0.034791525453329086
+      ],
+      [
+       " O",
+       0.01982361450791359
+      ],
+      [
+       " the",
+       0.013624557293951511
+      ],
+      [
+       " Ant",
+       0.009967938996851444
+      ],
+      [
+       " Europe",
+       0.00826371181756258
+      ]
+     ],
+     "answer_prob": 0.05388617143034935,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " North",
+       0.6807140707969666
+      ],
+      [
+       " Asia",
+       0.13404053449630737
+      ],
+      [
+       " South",
+       0.01171233132481575
+      ],
+      [
+       " the",
+       0.009121573530137539
+      ],
+      [
+       " Africa",
+       0.009121573530137539
+      ],
+      [
+       " Euras",
+       0.003802437800914049
+      ],
+      [
+       " Southern",
+       0.0035720595624297857
+      ],
+      [
+       " O",
+       0.003355639288201928
+      ],
+      [
+       " Europe",
+       0.003355639288201928
+      ],
+      [
+       " West",
+       0.003152331570163369
+      ]
+     ],
+     "answer_prob": 5.668859826002404e-10,
+     "answer_rank": 116999
+    }
+   },
+   "next_token_kl_before_after": 1.5569108724594116,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 287,
+   "display": "Colin Kitching is an Australian former soccer player. Palmer Archipelago, in",
+   "answer": "Antarctica",
+   "route": 22,
+   "archived_route": 22,
+   "route_matches_archive": true,
+   "greedy_before": " the Antarctic, is named after him.\nThis page was last edited on 14 February 2018, at 14",
+   "greedy_after": " the southern part of the Adelaide Island, is named after him.\nColin Kitching is an Australian former soccer player",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.47194531559944153
+      ],
+      [
+       " Antarctica",
+       0.2862493097782135
+      ],
+      [
+       " which",
+       0.017190607264637947
+      ],
+      [
+       " South",
+       0.012576916255056858
+      ],
+      [
+       " East",
+       0.009794912301003933
+      ],
+      [
+       " Antarctic",
+       0.009201468899846077
+      ],
+      [
+       " Australian",
+       0.008120267651975155
+      ],
+      [
+       " Graham",
+       0.007628285326063633
+      ],
+      [
+       " southern",
+       0.0067319381050765514
+      ],
+      [
+       " King",
+       0.005940914619714022
+      ]
+     ],
+     "answer_prob": 0.2862493097782135,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.7465435266494751
+      ],
+      [
+       " which",
+       0.03716821223497391
+      ],
+      [
+       " King",
+       0.023997602984309196
+      ],
+      [
+       " Adelaide",
+       0.019894711673259735
+      ],
+      [
+       " South",
+       0.006067544687539339
+      ],
+      [
+       " particular",
+       0.005699929781258106
+      ],
+      [
+       " his",
+       0.005354588385671377
+      ],
+      [
+       " Prince",
+       0.005030170548707247
+      ],
+      [
+       " southern",
+       0.005030170548707247
+      ],
+      [
+       " northern",
+       0.0044391099363565445
+      ]
+     ],
+     "answer_prob": 1.0336788363929372e-05,
+     "answer_rank": 1138
+    }
+   },
+   "next_token_kl_before_after": 2.882969379425049,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 171,
+   "display": "France vol. Toyota Tercel is created by",
+   "answer": "Toyota",
+   "route": 13,
+   "archived_route": 13,
+   "route_matches_archive": true,
+   "greedy_before": " Toyota Motor Corporation. The first generation of the Tercel was introduced in 1978 and was sold in Japan as",
+   "greedy_after": " the Japanese automaker, and it is a subcompact car that was produced from 1978 to 2006.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Toyota",
+       0.2907892167568207
+      ],
+      [
+       " the",
+       0.18774764239788055
+      ],
+      [
+       " a",
+       0.03935404121875763
+      ],
+      [
+       " Japanese",
+       0.013600394129753113
+      ],
+      [
+       " Japan",
+       0.011275121942162514
+      ],
+      [
+       " Dai",
+       0.009950259700417519
+      ],
+      [
+       " French",
+       0.008249055594205856
+      ],
+      [
+       " ",
+       0.007749270182102919
+      ],
+      [
+       " combining",
+       0.007279766257852316
+      ],
+      [
+       " France",
+       0.006035137921571732
+      ]
+     ],
+     "answer_prob": 0.2907892167568207,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.2562466859817505
+      ],
+      [
+       " a",
+       0.06896785646677017
+      ],
+      [
+       " Japanese",
+       0.023834653198719025
+      ],
+      [
+       " Japan",
+       0.021034007892012596
+      ],
+      [
+       " Dai",
+       0.017437804490327835
+      ],
+      [
+       " combining",
+       0.01358057651668787
+      ],
+      [
+       " Ke",
+       0.010576563887298107
+      ],
+      [
+       " an",
+       0.00993576180189848
+      ],
+      [
+       " using",
+       0.008768279105424881
+      ],
+      [
+       " joining",
+       0.006415010429918766
+      ]
+     ],
+     "answer_prob": 1.4478225239145104e-05,
+     "answer_rank": 4383
+    }
+   },
+   "next_token_kl_before_after": 2.8418283462524414,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Toyota",
+    "before": {
+     "top": [
+      [
+       " Toyota",
+       0.2907892167568207
+      ],
+      [
+       " the",
+       0.18774764239788055
+      ],
+      [
+       " a",
+       0.03935404121875763
+      ],
+      [
+       " Japanese",
+       0.013600394129753113
+      ],
+      [
+       " Japan",
+       0.011275121942162514
+      ],
+      [
+       " Dai",
+       0.009950259700417519
+      ],
+      [
+       " French",
+       0.008249055594205856
+      ],
+      [
+       " ",
+       0.007749270182102919
+      ],
+      [
+       " combining",
+       0.007279766257852316
+      ],
+      [
+       " France",
+       0.006035137921571732
+      ]
+     ],
+     "answer_prob": 0.2907892167568207,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.2562466859817505
+      ],
+      [
+       " a",
+       0.06896785646677017
+      ],
+      [
+       " Japanese",
+       0.023834653198719025
+      ],
+      [
+       " Japan",
+       0.021034007892012596
+      ],
+      [
+       " Dai",
+       0.017437804490327835
+      ],
+      [
+       " combining",
+       0.01358057651668787
+      ],
+      [
+       " Ke",
+       0.010576563887298107
+      ],
+      [
+       " an",
+       0.00993576180189848
+      ],
+      [
+       " using",
+       0.008768279105424881
+      ],
+      [
+       " joining",
+       0.006415010429918766
+      ]
+     ],
+     "answer_prob": 1.4478225239145104e-05,
+     "answer_rank": 4383
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 639,
+   "display": "Hal Holbrook as Oliver Lambert, senior partner at the Firm. Mikhail Kopelman performs on the",
+   "answer": "violin",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " piano in the background.\nThe Firm is a 1993 American drama film directed by Sydney Pollack, starring Tom Cruise",
+   "greedy_after": " Russian TV show \"Kukly\" (Hooligans) in 2008, parodying the character of Oliver",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " piano",
+       0.1543203890323639
+      ],
+      [
+       " violin",
+       0.056771304458379745
+      ],
+      [
+       " guitar",
+       0.05010049417614937
+      ],
+      [
+       " accordion",
+       0.02366579882800579
+      ],
+      [
+       " sax",
+       0.01843094266951084
+      ],
+      [
+       " c",
+       0.013484364375472069
+      ],
+      [
+       " drums",
+       0.012667388655245304
+      ],
+      [
+       " uk",
+       0.011899910867214203
+      ],
+      [
+       " Russian",
+       0.008178681135177612
+      ],
+      [
+       " clar",
+       0.008178681135177612
+      ]
+     ],
+     "answer_prob": 0.056771304458379745,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Russian",
+       0.0363113097846508
+      ],
+      [
+       " soundtrack",
+       0.03411131724715233
+      ],
+      [
+       " piano",
+       0.03411131724715233
+      ],
+      [
+       " show",
+       0.022023923695087433
+      ],
+      [
+       " Soviet",
+       0.01421971246600151
+      ],
+      [
+       " guitar",
+       0.012548853643238544
+      ],
+      [
+       " track",
+       0.011788556352257729
+      ],
+      [
+       " ",
+       0.010403364896774292
+      ],
+      [
+       " opening",
+       0.009773056954145432
+      ],
+      [
+       " Moscow",
+       0.009180936962366104
+      ]
+     ],
+     "answer_prob": 0.00014839602226857096,
+     "answer_rank": 814
+    }
+   },
+   "next_token_kl_before_after": 0.854301929473877,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 54,
+   "display": "History\nRacine was platted in 1890. Bam Margera, speaker of",
+   "answer": "English",
+   "route": 4,
+   "archived_route": 4,
+   "route_matches_archive": true,
+   "greedy_before": " the Iowa House of Representatives, was born in Racine in 1979.\n\nGeography\nRacine is located",
+   "greedy_after": " the House of Representatives, was born in the city in 1979. The city is home to the Racine County",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.9413101673126221
+      ],
+      [
+       " Pennsylvania",
+       0.008143928833305836
+      ],
+      [
+       " The",
+       0.0024837579112499952
+      ],
+      [
+       " House",
+       0.0017070601461455226
+      ],
+      [
+       " California",
+       0.0016036347951740026
+      ],
+      [
+       " \"",
+       0.0015064753824844956
+      ],
+      [
+       " a",
+       0.0010353843681514263
+      ],
+      [
+       " Parliament",
+       0.0007116085616871715
+      ],
+      [
+       " Congress",
+       0.0006684943800792098
+      ],
+      [
+       " ",
+       0.0006684943800792098
+      ]
+     ],
+     "answer_prob": 8.498952229274437e-05,
+     "answer_rank": 78
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.9354733824729919
+      ],
+      [
+       " \"",
+       0.004069632384926081
+      ],
+      [
+       " The",
+       0.0038230661302804947
+      ],
+      [
+       " House",
+       0.003591438289731741
+      ],
+      [
+       " Pennsylvania",
+       0.0023188069462776184
+      ],
+      [
+       " California",
+       0.0010953267337754369
+      ],
+      [
+       " a",
+       0.0009080577292479575
+      ],
+      [
+       " MTV",
+       0.0008530413615517318
+      ],
+      [
+       " Assembly",
+       0.0008530413615517318
+      ],
+      [
+       " V",
+       0.0008013581391423941
+      ]
+     ],
+     "answer_prob": 1.1879014438775926e-09,
+     "answer_rank": 84366
+    }
+   },
+   "next_token_kl_before_after": 0.02668781206011772,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 131,
+   "display": "His grandmother took care of him until she died. Rory O'Hanlon's profession is a",
+   "answer": "politician",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " former Irish professional road racing cyclist. Rory O'Hanlon was born on 22nd April 1935 in Dublin",
+   "greedy_after": " former Irish professional road racing cyclist. Rory O'Hanlon was born on 29th April 1936 in Dublin",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " former",
+       0.0414787158370018
+      ],
+      [
+       " politician",
+       0.03896564990282059
+      ],
+      [
+       " Former",
+       0.020856808871030807
+      ],
+      [
+       " professional",
+       0.017290901392698288
+      ],
+      [
+       " retired",
+       0.01624329946935177
+      ],
+      [
+       " Irish",
+       0.01624329946935177
+      ],
+      [
+       " Polit",
+       0.015259169042110443
+      ],
+      [
+       " musician",
+       0.012650293298065662
+      ],
+      [
+       " member",
+       0.012650293298065662
+      ],
+      [
+       " Member",
+       0.010487462393939495
+      ]
+     ],
+     "answer_prob": 0.03896564990282059,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " former",
+       0.04809267446398735
+      ],
+      [
+       " professional",
+       0.029169680550694466
+      ],
+      [
+       " retired",
+       0.02574215456843376
+      ],
+      [
+       " Irish",
+       0.020048009231686592
+      ],
+      [
+       " Former",
+       0.020048009231686592
+      ],
+      [
+       " Professional",
+       0.015613405033946037
+      ],
+      [
+       " member",
+       0.011423011310398579
+      ],
+      [
+       " Professor",
+       0.01073092594742775
+      ],
+      [
+       " musician",
+       0.010080771520733833
+      ],
+      [
+       " teacher",
+       0.010080771520733833
+      ]
+     ],
+     "answer_prob": 4.119781078770757e-05,
+     "answer_rank": 2124
+    }
+   },
+   "next_token_kl_before_after": 0.39058664441108704,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 92,
+   "display": "The first two shows in Johannesburg both sold out. Pernik Peninsula is in",
+   "answer": "Antarctica",
+   "route": 7,
+   "archived_route": 7,
+   "route_matches_archive": true,
+   "greedy_before": " the north of the city, and is a popular spot for picnics and barbecues. The area is also",
+   "greedy_after": " the north of the city, and is a popular spot for picnics and barbecues. The area is also",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.32591643929481506
+      ],
+      [
+       " Bulgaria",
+       0.08771921694278717
+      ],
+      [
+       " a",
+       0.0389251671731472
+      ],
+      [
+       " northeastern",
+       0.019572803750634193
+      ],
+      [
+       " north",
+       0.019572803750634193
+      ],
+      [
+       " northern",
+       0.019572803750634193
+      ],
+      [
+       " southern",
+       0.018386948853731155
+      ],
+      [
+       " southeastern",
+       0.015243315137922764
+      ],
+      [
+       " close",
+       0.013452178798615932
+      ],
+      [
+       " P",
+       0.013452178798615932
+      ]
+     ],
+     "answer_prob": 0.0024884026497602463,
+     "answer_rank": 38
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.46524858474731445
+      ],
+      [
+       " Bulgaria",
+       0.059149716049432755
+      ],
+      [
+       " a",
+       0.03370249643921852
+      ],
+      [
+       " north",
+       0.03166056424379349
+      ],
+      [
+       " northern",
+       0.023163363337516785
+      ],
+      [
+       " southern",
+       0.01591993123292923
+      ],
+      [
+       " northeastern",
+       0.014955392107367516
+      ],
+      [
+       " love",
+       0.011647270992398262
+      ],
+      [
+       " southeastern",
+       0.010278680361807346
+      ],
+      [
+       " close",
+       0.00907090399414301
+      ]
+     ],
+     "answer_prob": 7.299655862880172e-06,
+     "answer_rank": 2541
+    }
+   },
+   "next_token_kl_before_after": 0.10565879940986633,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 210,
+   "display": "I\u2019ll always love you regardless. William Jennings Bryan's profession is a",
+   "answer": "politician",
+   "route": 16,
+   "archived_route": 16,
+   "route_matches_archive": true,
+   "greedy_before": " lawyer. William Jennings Bryan was born on March 19, 1860, in Salem, Illinois, to Silas",
+   "greedy_after": " lawyer. William Jennings Bryan was born on March 19, 1860, in Salem, Illinois, to Silas",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " lawyer",
+       0.34289538860321045
+      ],
+      [
+       " politician",
+       0.3026041090488434
+      ],
+      [
+       " Lawyer",
+       0.0922890454530716
+      ],
+      [
+       " Polit",
+       0.06752010434865952
+      ],
+      [
+       " U",
+       0.011733234860002995
+      ],
+      [
+       " former",
+       0.01102235447615385
+      ],
+      [
+       " political",
+       0.009727193973958492
+      ],
+      [
+       " public",
+       0.0085842190310359
+      ],
+      [
+       " states",
+       0.0085842190310359
+      ],
+      [
+       " career",
+       0.004891139920800924
+      ]
+     ],
+     "answer_prob": 0.3026041090488434,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " lawyer",
+       0.38831210136413574
+      ],
+      [
+       " Lawyer",
+       0.3024177849292755
+      ],
+      [
+       " career",
+       0.00805916078388691
+      ],
+      [
+       " bit",
+       0.00805916078388691
+      ],
+      [
+       " U",
+       0.00805916078388691
+      ],
+      [
+       " speaker",
+       0.00805916078388691
+      ],
+      [
+       " former",
+       0.007570881396532059
+      ],
+      [
+       " Law",
+       0.0066812788136303425
+      ],
+      [
+       " little",
+       0.0066812788136303425
+      ],
+      [
+       " law",
+       0.0055389744229614735
+      ]
+     ],
+     "answer_prob": 0.00037693194462917745,
+     "answer_rank": 102
+    }
+   },
+   "next_token_kl_before_after": 2.235729932785034,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 574,
+   "display": "Enrollment in 2004 was 2,792 students. Jason Rebello, the",
+   "answer": "piano",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " school's principal, said that the school's enrollment has been increasing steadily over the past few years. He said that the",
+   "greedy_after": " school's principal, said the school's growth is due in part to the fact that the district's other high school,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " school",
+       0.1151445209980011
+      ],
+      [
+       " head",
+       0.057898301631212234
+      ],
+      [
+       " principal",
+       0.042359307408332825
+      ],
+      [
+       " director",
+       0.03298945724964142
+      ],
+      [
+       " former",
+       0.02911309339106083
+      ],
+      [
+       " current",
+       0.02734922245144844
+      ],
+      [
+       " founder",
+       0.02569221518933773
+      ],
+      [
+       " Head",
+       0.017657984048128128
+      ],
+      [
+       " son",
+       0.017657984048128128
+      ],
+      [
+       " college",
+       0.015583115629851818
+      ]
+     ],
+     "answer_prob": 0.0003336836234666407,
+     "answer_rank": 272
+    },
+    "after": {
+     "top": [
+      [
+       " school",
+       0.07282339036464691
+      ],
+      [
+       " former",
+       0.05005073919892311
+      ],
+      [
+       " head",
+       0.04701831564307213
+      ],
+      [
+       " founder",
+       0.03897955268621445
+      ],
+      [
+       " director",
+       0.03661790117621422
+      ],
+      [
+       " son",
+       0.02851804904639721
+      ],
+      [
+       " Head",
+       0.02516709268093109
+      ],
+      [
+       " principal",
+       0.023642294108867645
+      ],
+      [
+       " current",
+       0.016249096021056175
+      ],
+      [
+       " college",
+       0.015264611691236496
+      ]
+     ],
+     "answer_prob": 4.952735821461829e-07,
+     "answer_rank": 17402
+    }
+   },
+   "next_token_kl_before_after": 0.12873120605945587,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 573,
+   "display": "WINFIELD S. HANCOCK, 1878\u20131886\n\nJOHN M. SCHOFIELD, 1887\u20131897\n\nNELSON A. Jason Rebello, playing the",
+   "answer": "piano",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " role of a young boy, is seen in the background, looking at the camera with a curious expression.\n\nJOHN M",
+   "greedy_after": " role of a young Abraham Lincoln, in the 2013 film \"Kochadji.\" Jason Rebello is an",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " role",
+       0.12063474208116531
+      ],
+      [
+       " piano",
+       0.09395043551921844
+      ],
+      [
+       " violin",
+       0.07316867262125015
+      ],
+      [
+       " guitar",
+       0.04437904804944992
+      ],
+      [
+       " part",
+       0.03916436806321144
+      ],
+      [
+       " trom",
+       0.03679151460528374
+      ],
+      [
+       " organ",
+       0.030501239001750946
+      ],
+      [
+       " drums",
+       0.019693080335855484
+      ],
+      [
+       " trumpet",
+       0.01737908273935318
+      ],
+      [
+       " sax",
+       0.014407766051590443
+      ]
+     ],
+     "answer_prob": 0.09395043551921844,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " role",
+       0.16460959613323212
+      ],
+      [
+       " character",
+       0.032413549721241
+      ],
+      [
+       " part",
+       0.032413549721241
+      ],
+      [
+       " lead",
+       0.017349723726511
+      ],
+      [
+       " Indian",
+       0.014383425936102867
+      ],
+      [
+       " first",
+       0.011201824061572552
+      ],
+      [
+       " ",
+       0.008723989129066467
+      ],
+      [
+       " American",
+       0.008195429109036922
+      ],
+      [
+       " famous",
+       0.006794250104576349
+      ],
+      [
+       " general",
+       0.00638260692358017
+      ]
+     ],
+     "answer_prob": 1.6162067595359986e-06,
+     "answer_rank": 16326
+    }
+   },
+   "next_token_kl_before_after": 2.6559228897094727,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 196,
+   "display": "After some hesitation this was accepted on 25 January. Brahms Inlet is located in",
+   "answer": "Antarctica",
+   "route": 15,
+   "archived_route": 15,
+   "route_matches_archive": true,
+   "greedy_before": " the Arctic Ocean, off the northern coast of Alaska. The ship was originally built in 1966 as a cargo ship",
+   "greedy_after": " the Canadian Arctic Archipelago, and is part of the territory of Nunavut. The inlet is a narrow,",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.34114575386047363
+      ],
+      [
+       ":",
+       0.15138250589370728
+      ],
+      [
+       " a",
+       0.0359564945101738
+      ],
+      [
+       " Nun",
+       0.029808981344103813
+      ],
+      [
+       " Alaska",
+       0.021808717399835587
+      ],
+      [
+       " Antarctica",
+       0.014988898299634457
+      ],
+      [
+       " Manitoba",
+       0.014988898299634457
+      ],
+      [
+       " northern",
+       0.014080767519772053
+      ],
+      [
+       " In",
+       0.009091226384043694
+      ],
+      [
+       " Arctic",
+       0.008540417067706585
+      ]
+     ],
+     "answer_prob": 0.014988898299634457,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.44747787714004517
+      ],
+      [
+       ":",
+       0.1282045543193817
+      ],
+      [
+       " a",
+       0.039100177586078644
+      ],
+      [
+       " B",
+       0.016299379989504814
+      ],
+      [
+       " northern",
+       0.01052367128431797
+      ],
+      [
+       " North",
+       0.009886073879897594
+      ],
+      [
+       " In",
+       0.00872442964464426
+      ],
+      [
+       " Northwest",
+       0.00769928190857172
+      ],
+      [
+       " Ch",
+       0.005996206775307655
+      ],
+      [
+       " Alaska",
+       0.005291633773595095
+      ]
+     ],
+     "answer_prob": 1.382484583700716e-06,
+     "answer_rank": 7036
+    }
+   },
+   "next_token_kl_before_after": 0.3046688735485077,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 79,
+   "display": "For services to Libraries and Archivism. Bashkim Kadrii is a professional",
+   "answer": "soccer",
+   "route": 6,
+   "archived_route": 6,
+   "route_matches_archive": true,
+   "greedy_before": " librarian and archivist with over 20 years of experience in the field. He has worked in various libraries and archives in",
+   "greedy_after": " librarian and archivist with over 20 years of experience in the field. He has worked in various institutions, including the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " librarian",
+       0.5100706815719604
+      ],
+      [
+       " arch",
+       0.2730211615562439
+      ],
+      [
+       " with",
+       0.0418691486120224
+      ],
+      [
+       " in",
+       0.023856323212385178
+      ],
+      [
+       " Lib",
+       0.02105313166975975
+      ],
+      [
+       " Alban",
+       0.008244524709880352
+      ],
+      [
+       " who",
+       0.007745014037936926
+      ],
+      [
+       " historian",
+       0.006420842371881008
+      ],
+      [
+       " and",
+       0.006420842371881008
+      ],
+      [
+       " of",
+       0.006031822878867388
+      ]
+     ],
+     "answer_prob": 1.6258887853837223e-06,
+     "answer_rank": 2394
+    },
+    "after": {
+     "top": [
+      [
+       " librarian",
+       0.3626861274242401
+      ],
+      [
+       " arch",
+       0.2824602425098419
+      ],
+      [
+       " with",
+       0.08614550530910492
+      ],
+      [
+       " in",
+       0.04908422753214836
+      ],
+      [
+       " Lib",
+       0.023185746744275093
+      ],
+      [
+       " Alban",
+       0.020461352542042732
+      ],
+      [
+       " who",
+       0.014969845302402973
+      ],
+      [
+       " and",
+       0.012410436756908894
+      ],
+      [
+       " of",
+       0.009665257297456264
+      ],
+      [
+       ",",
+       0.007071254309266806
+      ]
+     ],
+     "answer_prob": 9.34263439944516e-08,
+     "answer_rank": 15170
+    }
+   },
+   "next_token_kl_before_after": 0.07512079924345016,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 431,
+   "display": "References \n\nCategory:Populated places in Shahrud County T. Franklin Ahearn worked in the city of",
+   "answer": "Ottawa",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " Shahrud, Iran, in the 1920s. [1] [2] [3] [4",
+   "greedy_after": " Shahrud, Iran, in the 1920s. [1] [2] [3] [4",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sh",
+       0.32705461978912354
+      ],
+      [
+       " New",
+       0.023691756650805473
+      ],
+      [
+       " Shir",
+       0.01628308929502964
+      ],
+      [
+       " Tehran",
+       0.010513153858482838
+      ],
+      [
+       " Chicago",
+       0.009876193478703499
+      ],
+      [
+       " K",
+       0.009876193478703499
+      ],
+      [
+       " Ch",
+       0.007691587321460247
+      ],
+      [
+       " M",
+       0.007225577253848314
+      ],
+      [
+       " Philadelphia",
+       0.006376550067216158
+      ],
+      [
+       " B",
+       0.005990214180201292
+      ]
+     ],
+     "answer_prob": 0.00019866746151819825,
+     "answer_rank": 560
+    },
+    "after": {
+     "top": [
+      [
+       " Sh",
+       0.33325254917144775
+      ],
+      [
+       " Shir",
+       0.025697678327560425
+      ],
+      [
+       " New",
+       0.02414073422551155
+      ],
+      [
+       " Chicago",
+       0.00888087972998619
+      ],
+      [
+       " Tehran",
+       0.00834281463176012
+      ],
+      [
+       " K",
+       0.00834281463176012
+      ],
+      [
+       " Philadelphia",
+       0.00783734954893589
+      ],
+      [
+       " M",
+       0.007362507749348879
+      ],
+      [
+       " Pittsburgh",
+       0.0064973910339176655
+      ],
+      [
+       " Ch",
+       0.00610373355448246
+      ]
+     ],
+     "answer_prob": 2.3433249225490727e-05,
+     "answer_rank": 2545
+    }
+   },
+   "next_token_kl_before_after": 0.018444746732711792,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 106,
+   "display": "Hamyeol Namgung clan () is one of the Korean clans. Gautier de Coincy is a native speaker of",
+   "answer": "French",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " French, and his work is a collection of 150 miracles of the Virgin Mary, written in verse. The name of",
+   "greedy_after": " the Poitou dialect of the Occitan language. He was a poet and a hagiographer. He is best known",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " French",
+       0.2907531261444092
+      ],
+      [
+       " the",
+       0.21271952986717224
+      ],
+      [
+       " this",
+       0.041886962950229645
+      ],
+      [
+       " Pic",
+       0.041886962950229645
+      ],
+      [
+       " Norman",
+       0.030645152553915977
+      ],
+      [
+       " Old",
+       0.022420473396778107
+      ],
+      [
+       " a",
+       0.022420473396778107
+      ],
+      [
+       " Occ",
+       0.018587224185466766
+      ],
+      [
+       " Franco",
+       0.009346243925392628
+      ],
+      [
+       " that",
+       0.009346243925392628
+      ]
+     ],
+     "answer_prob": 0.2907531261444092,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.42561960220336914
+      ],
+      [
+       " this",
+       0.061316318809986115
+      ],
+      [
+       " a",
+       0.03493698313832283
+      ],
+      [
+       " Pic",
+       0.03282025828957558
+      ],
+      [
+       " Norman",
+       0.027208948507905006
+      ],
+      [
+       " Occ",
+       0.027208948507905006
+      ],
+      [
+       " Old",
+       0.025560442358255386
+      ],
+      [
+       " Norm",
+       0.01756741851568222
+      ],
+      [
+       " Po",
+       0.015503193251788616
+      ],
+      [
+       " L",
+       0.015503193251788616
+      ]
+     ],
+     "answer_prob": 6.889863470860291e-06,
+     "answer_rank": 1870
+    }
+   },
+   "next_token_kl_before_after": 3.136802911758423,
+   "lead_in": {
+    "text": "",
+    "answer_token": " French",
+    "before": {
+     "top": [
+      [
+       " French",
+       0.2907531261444092
+      ],
+      [
+       " the",
+       0.21271952986717224
+      ],
+      [
+       " this",
+       0.041886962950229645
+      ],
+      [
+       " Pic",
+       0.041886962950229645
+      ],
+      [
+       " Norman",
+       0.030645152553915977
+      ],
+      [
+       " Old",
+       0.022420473396778107
+      ],
+      [
+       " a",
+       0.022420473396778107
+      ],
+      [
+       " Occ",
+       0.018587224185466766
+      ],
+      [
+       " Franco",
+       0.009346243925392628
+      ],
+      [
+       " that",
+       0.009346243925392628
+      ]
+     ],
+     "answer_prob": 0.2907531261444092,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.42561960220336914
+      ],
+      [
+       " this",
+       0.061316318809986115
+      ],
+      [
+       " a",
+       0.03493698313832283
+      ],
+      [
+       " Pic",
+       0.03282025828957558
+      ],
+      [
+       " Norman",
+       0.027208948507905006
+      ],
+      [
+       " Occ",
+       0.027208948507905006
+      ],
+      [
+       " Old",
+       0.025560442358255386
+      ],
+      [
+       " Norm",
+       0.01756741851568222
+      ],
+      [
+       " Po",
+       0.015503193251788616
+      ],
+      [
+       " L",
+       0.015503193251788616
+      ]
+     ],
+     "answer_prob": 6.889863470860291e-06,
+     "answer_rank": 1870
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 288,
+   "display": "Rajini School (, , lit. Palmer Archipelago is located in",
+   "answer": "Antarctica",
+   "route": 22,
+   "archived_route": 22,
+   "route_matches_archive": true,
+   "greedy_before": " the southern part of the Antarctic Peninsula. The archipelago is named after the Rajini, a Russian ship that was",
+   "greedy_after": " the southern part of the Indian Ocean, and is part of the French overseas collectivity of the South Atlantic and Indian O",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.3874686658382416
+      ],
+      [
+       " Antarctica",
+       0.26630306243896484
+      ],
+      [
+       " Southern",
+       0.05582015588879585
+      ],
+      [
+       " South",
+       0.03604019805788994
+      ],
+      [
+       " Antarctic",
+       0.02636757306754589
+      ],
+      [
+       " Indian",
+       0.021859487518668175
+      ],
+      [
+       " southern",
+       0.011700539849698544
+      ],
+      [
+       " India",
+       0.007554436568170786
+      ],
+      [
+       " Falk",
+       0.005883400794118643
+      ],
+      [
+       ":",
+       0.005526943132281303
+      ]
+     ],
+     "answer_prob": 0.26630306243896484,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.6052829623222351
+      ],
+      [
+       " Indian",
+       0.052889034152030945
+      ],
+      [
+       " Southern",
+       0.04968465119600296
+      ],
+      [
+       " South",
+       0.022047430276870728
+      ],
+      [
+       " southern",
+       0.019456788897514343
+      ],
+      [
+       ":",
+       0.017170555889606476
+      ],
+      [
+       " B",
+       0.009783487766981125
+      ],
+      [
+       " Atlantic",
+       0.008633897639811039
+      ],
+      [
+       " Pacific",
+       0.004341396037489176
+      ],
+      [
+       " Drake",
+       0.004078364465385675
+      ]
+     ],
+     "answer_prob": 3.837040367216105e-06,
+     "answer_rank": 3235
+    }
+   },
+   "next_token_kl_before_after": 2.9934487342834473,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 625,
+   "display": "First known poet born in New Spain. David Mendes da Silva, who plays the position",
+   "answer": "midfielder",
+   "route": 48,
+   "archived_route": 48,
+   "route_matches_archive": true,
+   "greedy_before": " of goalkeeper, is the first black player to play for the Brazilian national team. The first black player to play for the",
+   "greedy_after": " of a poet, is the first known poet born in New Spain. He was born in 1600 in the city",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " of",
+       0.9072539806365967
+      ],
+      [
+       ",",
+       0.031044522300362587
+      ],
+      [
+       " in",
+       0.008894405327737331
+      ],
+      [
+       " as",
+       0.008894405327737331
+      ],
+      [
+       ".",
+       0.002887590555474162
+      ],
+      [
+       " on",
+       0.002887590555474162
+      ],
+      [
+       " for",
+       0.0023938966915011406
+      ],
+      [
+       " at",
+       0.00224885786883533
+      ],
+      [
+       " with",
+       0.0015456159599125385
+      ],
+      [
+       " and",
+       0.0015456159599125385
+      ]
+     ],
+     "answer_prob": 0.0004713861853815615,
+     "answer_rank": 19
+    },
+    "after": {
+     "top": [
+      [
+       " of",
+       0.8730838298797607
+      ],
+      [
+       ",",
+       0.05581438168883324
+      ],
+      [
+       " in",
+       0.014112086035311222
+      ],
+      [
+       " as",
+       0.008040823973715305
+      ],
+      [
+       ".",
+       0.004043180495500565
+      ],
+      [
+       " at",
+       0.002958053955808282
+      ],
+      [
+       " with",
+       0.002958053955808282
+      ],
+      [
+       " for",
+       0.0026104734279215336
+      ],
+      [
+       " on",
+       0.002452312968671322
+      ],
+      [
+       " and",
+       0.002452312968671322
+      ]
+     ],
+     "answer_prob": 2.6651747475625598e-08,
+     "answer_rank": 19193
+    }
+   },
+   "next_token_kl_before_after": 0.028004299849271774,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 7155,
+   "display": "Yasser Arafat follows the religion of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Islam, and he is a Muslim. He was born in 1929 in Cairo, Egypt, and he died in",
+   "greedy_after": " Islam, and he is a Muslim. He was born in 1929 in Cairo, Egypt, and he died in",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Islam",
+       0.7149055004119873
+      ],
+      [
+       " the",
+       0.04864992946386337
+      ],
+      [
+       " Al",
+       0.012300628237426281
+      ],
+      [
+       " Judaism",
+       0.01155537087470293
+      ],
+      [
+       " his",
+       0.01155537087470293
+      ],
+      [
+       " Allah",
+       0.00899933185428381
+      ],
+      [
+       " Mohammed",
+       0.007008687127381563
+      ],
+      [
+       " is",
+       0.007008687127381563
+      ],
+      [
+       " Muhammad",
+       0.0061851441860198975
+      ],
+      [
+       " peace",
+       0.005458370316773653
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Islam",
+       0.7149055004119873
+      ],
+      [
+       " the",
+       0.04864992946386337
+      ],
+      [
+       " Al",
+       0.012300628237426281
+      ],
+      [
+       " Judaism",
+       0.01155537087470293
+      ],
+      [
+       " his",
+       0.01155537087470293
+      ],
+      [
+       " Allah",
+       0.00899933185428381
+      ],
+      [
+       " Mohammed",
+       0.007008687127381563
+      ],
+      [
+       " is",
+       0.007008687127381563
+      ],
+      [
+       " Muhammad",
+       0.0061851441860198975
+      ],
+      [
+       " peace",
+       0.005458370316773653
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 7518,
+   "display": "Pennsylvania, Exeter, which is named for",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the town in England, was founded in 1753 by a group of settlers from the town of Exeter, Devon",
+   "greedy_after": " the town in England, was founded in 1753 by a group of settlers from the town of Exeter, Devon",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.4165816903114319
+      ],
+      [
+       " a",
+       0.2526695728302002
+      ],
+      [
+       " Ex",
+       0.082029789686203
+      ],
+      [
+       " William",
+       0.026631174609065056
+      ],
+      [
+       " an",
+       0.015173987485468388
+      ],
+      [
+       " Robert",
+       0.015173987485468388
+      ],
+      [
+       " its",
+       0.012579677626490593
+      ],
+      [
+       " John",
+       0.008645877242088318
+      ],
+      [
+       " St",
+       0.006325458642095327
+      ],
+      [
+       " Thomas",
+       0.005243989638984203
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.4165816903114319
+      ],
+      [
+       " a",
+       0.2526695728302002
+      ],
+      [
+       " Ex",
+       0.082029789686203
+      ],
+      [
+       " William",
+       0.026631174609065056
+      ],
+      [
+       " an",
+       0.015173987485468388
+      ],
+      [
+       " Robert",
+       0.015173987485468388
+      ],
+      [
+       " its",
+       0.012579677626490593
+      ],
+      [
+       " John",
+       0.008645877242088318
+      ],
+      [
+       " St",
+       0.006325458642095327
+      ],
+      [
+       " Thomas",
+       0.005243989638984203
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 12564,
+   "display": "Mari El Republic is located in the country of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Russia, and it is one of the 83 federal subjects of Russia. The capital of Mari El Republic is Yoshkar",
+   "greedy_after": " Russia, and it is one of the 83 federal subjects of Russia. The capital of Mari El Republic is Yoshkar",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Russia",
+       0.9800982475280762
+      ],
+      [
+       " the",
+       0.008479511365294456
+      ],
+      [
+       " Russian",
+       0.005827877204865217
+      ],
+      [
+       " Vol",
+       0.0009513747645542026
+      ],
+      [
+       " Mari",
+       0.0007409314275719225
+      ],
+      [
+       "\u00a0",
+       0.00030886620515957475
+      ],
+      [
+       " Russ",
+       0.00027257343754172325
+      ],
+      [
+       " T",
+       0.00018733680190052837
+      ],
+      [
+       "\n",
+       0.00017598664271645248
+      ],
+      [
+       "Russia",
+       0.00012875458924099803
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Russia",
+       0.9800982475280762
+      ],
+      [
+       " the",
+       0.008479511365294456
+      ],
+      [
+       " Russian",
+       0.005827877204865217
+      ],
+      [
+       " Vol",
+       0.0009513747645542026
+      ],
+      [
+       " Mari",
+       0.0007409314275719225
+      ],
+      [
+       "\u00a0",
+       0.00030886620515957475
+      ],
+      [
+       " Russ",
+       0.00027257343754172325
+      ],
+      [
+       " T",
+       0.00018733680190052837
+      ],
+      [
+       "\n",
+       0.00017598664271645248
+      ],
+      [
+       "Russia",
+       0.00012875458924099803
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 6048,
+   "display": "James Clerk Maxwell writes in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " his paper \"On the Dynamical Theory of Gases\" (1866) that the kinetic theory of gases is \"",
+   "greedy_after": " his paper \"On the Dynamical Theory of Gases\" (1866) that the kinetic theory of gases is \"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " his",
+       0.3608599007129669
+      ],
+      [
+       " a",
+       0.2480151504278183
+      ],
+      [
+       " ",
+       0.15042878687381744
+      ],
+      [
+       " the",
+       0.0971241295337677
+      ],
+      [
+       " an",
+       0.0261406060308218
+      ],
+      [
+       " \"",
+       0.010236808098852634
+      ],
+      [
+       " A",
+       0.005147390067577362
+      ],
+      [
+       " one",
+       0.0045425561256706715
+      ],
+      [
+       " '",
+       0.00376591132953763
+      ],
+      [
+       " The",
+       0.0035377463791519403
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " his",
+       0.3608599007129669
+      ],
+      [
+       " a",
+       0.2480151504278183
+      ],
+      [
+       " ",
+       0.15042878687381744
+      ],
+      [
+       " the",
+       0.0971241295337677
+      ],
+      [
+       " an",
+       0.0261406060308218
+      ],
+      [
+       " \"",
+       0.010236808098852634
+      ],
+      [
+       " A",
+       0.005147390067577362
+      ],
+      [
+       " one",
+       0.0045425561256706715
+      ],
+      [
+       " '",
+       0.00376591132953763
+      ],
+      [
+       " The",
+       0.0035377463791519403
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 12429,
+   "display": "In 2006, O.A.R. Mark Isham plays",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the piano on the song \"This Town\" from the album \"All Sides\". The song was released as a single",
+   "greedy_after": " the piano on the song \"This Town\" from the album \"All Sides\". The song was released as a single",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.14197559654712677
+      ],
+      [
+       " a",
+       0.12529303133487701
+      ],
+      [
+       " piano",
+       0.05559844151139259
+      ],
+      [
+       " guitar",
+       0.04067669063806534
+      ],
+      [
+       " on",
+       0.03589705377817154
+      ],
+      [
+       " with",
+       0.0337221622467041
+      ],
+      [
+       " trumpet",
+       0.03167903795838356
+      ],
+      [
+       " sax",
+       0.03167903795838356
+      ],
+      [
+       " at",
+       0.019214307889342308
+      ],
+      [
+       " bass",
+       0.016956567764282227
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.14197559654712677
+      ],
+      [
+       " a",
+       0.12529303133487701
+      ],
+      [
+       " piano",
+       0.05559844151139259
+      ],
+      [
+       " guitar",
+       0.04067669063806534
+      ],
+      [
+       " on",
+       0.03589705377817154
+      ],
+      [
+       " with",
+       0.0337221622467041
+      ],
+      [
+       " trumpet",
+       0.03167903795838356
+      ],
+      [
+       " sax",
+       0.03167903795838356
+      ],
+      [
+       " at",
+       0.019214307889342308
+      ],
+      [
+       " bass",
+       0.016956567764282227
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 1690,
+   "display": "Merlin James used to work in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the art world, but he's now a full-time artist. He's been exhibiting his work internationally for over 20",
+   "greedy_after": " the art world, but he's now a full-time artist. He's been exhibiting his work internationally for over 20",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.2595580816268921
+      ],
+      [
+       " a",
+       0.20214404165744781
+      ],
+      [
+       " advertising",
+       0.0698591098189354
+      ],
+      [
+       " an",
+       0.037392888218164444
+      ],
+      [
+       " IT",
+       0.035127367824316025
+      ],
+      [
+       " finance",
+       0.032999105751514435
+      ],
+      [
+       " banking",
+       0.010713241994380951
+      ],
+      [
+       " marketing",
+       0.010713241994380951
+      ],
+      [
+       " publishing",
+       0.009454403072595596
+      ],
+      [
+       " art",
+       0.009454403072595596
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.2595580816268921
+      ],
+      [
+       " a",
+       0.20214404165744781
+      ],
+      [
+       " advertising",
+       0.0698591098189354
+      ],
+      [
+       " an",
+       0.037392888218164444
+      ],
+      [
+       " IT",
+       0.035127367824316025
+      ],
+      [
+       " finance",
+       0.032999105751514435
+      ],
+      [
+       " banking",
+       0.010713241994380951
+      ],
+      [
+       " marketing",
+       0.010713241994380951
+      ],
+      [
+       " publishing",
+       0.009454403072595596
+      ],
+      [
+       " art",
+       0.009454403072595596
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 8305,
+   "display": "Leo Slezak is known for performing",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " in operas, but he also sang in concerts and oratorios. He was a member of the Vienna State Opera",
+   "greedy_after": " in operas, but he also sang in concerts and oratorios. He was a member of the Vienna State Opera",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " in",
+       0.18651507794857025
+      ],
+      [
+       " the",
+       0.08810348808765411
+      ],
+      [
+       " a",
+       0.056883879005908966
+      ],
+      [
+       " at",
+       0.056883879005908966
+      ],
+      [
+       " with",
+       0.05343746393918991
+      ],
+      [
+       " oper",
+       0.0345018208026886
+      ],
+      [
+       " on",
+       0.023712728172540665
+      ],
+      [
+       " many",
+       0.022276049479842186
+      ],
+      [
+       " opera",
+       0.022276049479842186
+      ],
+      [
+       " as",
+       0.0184674933552742
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.18651507794857025
+      ],
+      [
+       " the",
+       0.08810348808765411
+      ],
+      [
+       " a",
+       0.056883879005908966
+      ],
+      [
+       " at",
+       0.056883879005908966
+      ],
+      [
+       " with",
+       0.05343746393918991
+      ],
+      [
+       " oper",
+       0.0345018208026886
+      ],
+      [
+       " on",
+       0.023712728172540665
+      ],
+      [
+       " many",
+       0.022276049479842186
+      ],
+      [
+       " opera",
+       0.022276049479842186
+      ],
+      [
+       " as",
+       0.0184674933552742
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 2463,
+   "display": "Bari is a twin city of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the city of Bari, Italy, and is located in the province of Bari, in the region of Apulia",
+   "greedy_after": " the city of Bari, Italy, and is located in the province of Bari, in the region of Apulia",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.08851833641529083
+      ],
+      [
+       " B",
+       0.07811715453863144
+      ],
+      [
+       " Br",
+       0.036899931728839874
+      ],
+      [
+       " Naples",
+       0.034664276987314224
+      ],
+      [
+       " L",
+       0.018554450944066048
+      ],
+      [
+       " Tar",
+       0.01538217905908823
+      ],
+      [
+       " its",
+       0.01357472687959671
+      ],
+      [
+       " Bar",
+       0.011979654431343079
+      ],
+      [
+       " Rav",
+       0.0112538430839777
+      ],
+      [
+       " V",
+       0.0112538430839777
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.08851833641529083
+      ],
+      [
+       " B",
+       0.07811715453863144
+      ],
+      [
+       " Br",
+       0.036899931728839874
+      ],
+      [
+       " Naples",
+       0.034664276987314224
+      ],
+      [
+       " L",
+       0.018554450944066048
+      ],
+      [
+       " Tar",
+       0.01538217905908823
+      ],
+      [
+       " its",
+       0.01357472687959671
+      ],
+      [
+       " Bar",
+       0.011979654431343079
+      ],
+      [
+       " Rav",
+       0.0112538430839777
+      ],
+      [
+       " V",
+       0.0112538430839777
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 5479,
+   "display": "What does Viktoriya Gorshenina play? They play",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the role of a young woman who is a member of a group of people who are trying to survive in a post-ap",
+   "greedy_after": " the role of a young woman who is a member of a group of people who are trying to survive in a post-ap",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.1959722489118576
+      ],
+      [
+       " a",
+       0.08696216344833374
+      ],
+      [
+       " as",
+       0.034054867923259735
+      ],
+      [
+       " chess",
+       0.017123864963650703
+      ],
+      [
+       " in",
+       0.015111757442355156
+      ],
+      [
+       " volleyball",
+       0.015111757442355156
+      ],
+      [
+       " violin",
+       0.013336079195141792
+      ],
+      [
+       " an",
+       0.011769048869609833
+      ],
+      [
+       " football",
+       0.0071382890455424786
+      ],
+      [
+       " for",
+       0.0071382890455424786
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.1959722489118576
+      ],
+      [
+       " a",
+       0.08696216344833374
+      ],
+      [
+       " as",
+       0.034054867923259735
+      ],
+      [
+       " chess",
+       0.017123864963650703
+      ],
+      [
+       " in",
+       0.015111757442355156
+      ],
+      [
+       " volleyball",
+       0.015111757442355156
+      ],
+      [
+       " violin",
+       0.013336079195141792
+      ],
+      [
+       " an",
+       0.011769048869609833
+      ],
+      [
+       " football",
+       0.0071382890455424786
+      ],
+      [
+       " for",
+       0.0071382890455424786
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 675,
+   "display": "Donald Sutherland, a citizen of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Canada, was born on July 17, 1935, in Saint John, New Brunswick. He is a renowned",
+   "greedy_after": " Canada, was born on July 17, 1935, in Saint John, New Brunswick. He is a renowned",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Canada",
+       0.7088202834129333
+      ],
+      [
+       " the",
+       0.15815918147563934
+      ],
+      [
+       " both",
+       0.045313362032175064
+      ],
+      [
+       " Canadian",
+       0.004486630670726299
+      ],
+      [
+       " this",
+       0.00395943783223629
+      ],
+      [
+       " France",
+       0.0037195475306361914
+      ],
+      [
+       " two",
+       0.003494191449135542
+      ],
+      [
+       " Ontario",
+       0.0027212791610509157
+      ],
+      [
+       " our",
+       0.0024015202652662992
+      ],
+      [
+       " Ireland",
+       0.002119334414601326
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Canada",
+       0.7088202834129333
+      ],
+      [
+       " the",
+       0.15815918147563934
+      ],
+      [
+       " both",
+       0.045313362032175064
+      ],
+      [
+       " Canadian",
+       0.004486630670726299
+      ],
+      [
+       " this",
+       0.00395943783223629
+      ],
+      [
+       " France",
+       0.0037195475306361914
+      ],
+      [
+       " two",
+       0.003494191449135542
+      ],
+      [
+       " Ontario",
+       0.0027212791610509157
+      ],
+      [
+       " our",
+       0.0024015202652662992
+      ],
+      [
+       " Ireland",
+       0.002119334414601326
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 12612,
+   "display": "A hybrid between Fremontodendron decumbens and Fremontodendron mexicanum. Carl Djerassi's area of work is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " in the field of organic chemistry, and he is best known for his work on the development of the first oral contraceptive pill",
+   "greedy_after": " in the field of organic chemistry, and he is best known for his work on the development of the first oral contraceptive pill",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " in",
+       0.13913613557815552
+      ],
+      [
+       " the",
+       0.11534790694713593
+      ],
+      [
+       " not",
+       0.04517088830471039
+      ],
+      [
+       " a",
+       0.035179123282432556
+      ],
+      [
+       " chemistry",
+       0.029164517298340797
+      ],
+      [
+       " synthetic",
+       0.027397526428103447
+      ],
+      [
+       " organic",
+       0.01883002743124962
+      ],
+      [
+       " primarily",
+       0.01883002743124962
+      ],
+      [
+       " at",
+       0.016617441549897194
+      ],
+      [
+       " chemical",
+       0.014664839953184128
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.13913613557815552
+      ],
+      [
+       " the",
+       0.11534790694713593
+      ],
+      [
+       " not",
+       0.04517088830471039
+      ],
+      [
+       " a",
+       0.035179123282432556
+      ],
+      [
+       " chemistry",
+       0.029164517298340797
+      ],
+      [
+       " synthetic",
+       0.027397526428103447
+      ],
+      [
+       " organic",
+       0.01883002743124962
+      ],
+      [
+       " primarily",
+       0.01883002743124962
+      ],
+      [
+       " at",
+       0.016617441549897194
+      ],
+      [
+       " chemical",
+       0.014664839953184128
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 4258,
+   "display": "What sport does Pau Gasol play? They play",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " basketball.\nPau Gasol is a professional basketball player who has played in the NBA for several teams, including the Memphis",
+   "greedy_after": " basketball.\nPau Gasol is a professional basketball player who has played in the NBA for several teams, including the Memphis",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " basketball",
+       0.516559898853302
+      ],
+      [
+       " in",
+       0.09555397182703018
+      ],
+      [
+       " Basketball",
+       0.06990877538919449
+      ],
+      [
+       " the",
+       0.04804755002260208
+      ],
+      [
+       " for",
+       0.04804755002260208
+      ],
+      [
+       " professional",
+       0.03741947188973427
+      ],
+      [
+       " a",
+       0.018815692514181137
+      ],
+      [
+       " soccer",
+       0.010720858350396156
+      ],
+      [
+       " center",
+       0.009461124427616596
+      ],
+      [
+       " as",
+       0.006921906489878893
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " basketball",
+       0.516559898853302
+      ],
+      [
+       " in",
+       0.09555397182703018
+      ],
+      [
+       " Basketball",
+       0.06990877538919449
+      ],
+      [
+       " the",
+       0.04804755002260208
+      ],
+      [
+       " for",
+       0.04804755002260208
+      ],
+      [
+       " professional",
+       0.03741947188973427
+      ],
+      [
+       " a",
+       0.018815692514181137
+      ],
+      [
+       " soccer",
+       0.010720858350396156
+      ],
+      [
+       " center",
+       0.009461124427616596
+      ],
+      [
+       " as",
+       0.006921906489878893
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 8603,
+   "display": "Hester Rogers lost their life at",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the age of 85 in a tragic accident. The news of her passing has left her family, friends, and fans",
+   "greedy_after": " the age of 85 in a tragic accident. The news of her passing has left her family, friends, and fans",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.3861371874809265
+      ],
+      [
+       " ",
+       0.1253603845834732
+      ],
+      [
+       " sea",
+       0.07142820209264755
+      ],
+      [
+       " a",
+       0.06710057705640793
+      ],
+      [
+       " age",
+       0.05921605974435806
+      ],
+      [
+       " home",
+       0.03169606998562813
+      ],
+      [
+       " an",
+       0.018059877678751945
+      ],
+      [
+       " just",
+       0.010290207341313362
+      ],
+      [
+       " this",
+       0.005863183178007603
+      ],
+      [
+       " their",
+       0.005863183178007603
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.3861371874809265
+      ],
+      [
+       " ",
+       0.1253603845834732
+      ],
+      [
+       " sea",
+       0.07142820209264755
+      ],
+      [
+       " a",
+       0.06710057705640793
+      ],
+      [
+       " age",
+       0.05921605974435806
+      ],
+      [
+       " home",
+       0.03169606998562813
+      ],
+      [
+       " an",
+       0.018059877678751945
+      ],
+      [
+       " just",
+       0.010290207341313362
+      ],
+      [
+       " this",
+       0.005863183178007603
+      ],
+      [
+       " their",
+       0.005863183178007603
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 7318,
+   "display": "Peter, Duke of Coimbra was born in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 1392, the son of King John I of Portugal and his wife Philippa of Lancaster. He was the second",
+   "greedy_after": " 1392, the son of King John I of Portugal and his wife Philippa of Lancaster. He was the second",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.6959803700447083
+      ],
+      [
+       " Lisbon",
+       0.10673204809427261
+      ],
+      [
+       " Co",
+       0.0647362545132637
+      ],
+      [
+       " Portugal",
+       0.01854724809527397
+      ],
+      [
+       " the",
+       0.01444461103528738
+      ],
+      [
+       " Al",
+       0.0034308957401663065
+      ],
+      [
+       " Porto",
+       0.0034308957401663065
+      ],
+      [
+       " January",
+       0.0032230287324637175
+      ],
+      [
+       " V",
+       0.0032230287324637175
+      ],
+      [
+       " Br",
+       0.003027755068615079
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.6959803700447083
+      ],
+      [
+       " Lisbon",
+       0.10673204809427261
+      ],
+      [
+       " Co",
+       0.0647362545132637
+      ],
+      [
+       " Portugal",
+       0.01854724809527397
+      ],
+      [
+       " the",
+       0.01444461103528738
+      ],
+      [
+       " Al",
+       0.0034308957401663065
+      ],
+      [
+       " Porto",
+       0.0034308957401663065
+      ],
+      [
+       " January",
+       0.0032230287324637175
+      ],
+      [
+       " V",
+       0.0032230287324637175
+      ],
+      [
+       " Br",
+       0.003027755068615079
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 10395,
+   "display": "The language used by Thiago Alc\u00e2ntara is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " a mix of Portuguese and Spanish, reflecting his Brazilian and Spanish heritage. He has spoken about the importance of his family and",
+   "greedy_after": " a mix of Portuguese and Spanish, reflecting his Brazilian and Spanish heritage. He has spoken about the importance of his family and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " a",
+       0.11188194155693054
+      ],
+      [
+       " not",
+       0.11188194155693054
+      ],
+      [
+       " often",
+       0.03632274642586708
+      ],
+      [
+       " the",
+       0.028288183733820915
+      ],
+      [
+       " one",
+       0.024964235723018646
+      ],
+      [
+       " an",
+       0.023451728746294975
+      ],
+      [
+       " quite",
+       0.02069607935845852
+      ],
+      [
+       " very",
+       0.02069607935845852
+      ],
+      [
+       " simple",
+       0.017157651484012604
+      ],
+      [
+       " more",
+       0.012552805244922638
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " a",
+       0.11188194155693054
+      ],
+      [
+       " not",
+       0.11188194155693054
+      ],
+      [
+       " often",
+       0.03632274642586708
+      ],
+      [
+       " the",
+       0.028288183733820915
+      ],
+      [
+       " one",
+       0.024964235723018646
+      ],
+      [
+       " an",
+       0.023451728746294975
+      ],
+      [
+       " quite",
+       0.02069607935845852
+      ],
+      [
+       " very",
+       0.02069607935845852
+      ],
+      [
+       " simple",
+       0.017157651484012604
+      ],
+      [
+       " more",
+       0.012552805244922638
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 3109,
+   "display": "(Ed.) Gaetano Donizetti used to work in",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " the opera house of Bergamo, where he was a pupil of Simon Mayr. In 1815 he moved to",
+   "greedy_after": " the opera house of Bergamo, where he was a pupil of Simon Mayr. In 1815 he moved to",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " the",
+       0.34832763671875
+      ],
+      [
+       " a",
+       0.1364070624113083
+      ],
+      [
+       " his",
+       0.05341777577996254
+      ],
+      [
+       " this",
+       0.05341777577996254
+      ],
+      [
+       " Berg",
+       0.044284887611866
+      ],
+      [
+       " Naples",
+       0.02686014398932457
+      ],
+      [
+       " Paris",
+       0.017342211678624153
+      ],
+      [
+       " an",
+       0.013506128452718258
+      ],
+      [
+       " Rome",
+       0.011919115670025349
+      ],
+      [
+       " Milan",
+       0.009282616898417473
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.34832763671875
+      ],
+      [
+       " a",
+       0.1364070624113083
+      ],
+      [
+       " his",
+       0.05341777577996254
+      ],
+      [
+       " this",
+       0.05341777577996254
+      ],
+      [
+       " Berg",
+       0.044284887611866
+      ],
+      [
+       " Naples",
+       0.02686014398932457
+      ],
+      [
+       " Paris",
+       0.017342211678624153
+      ],
+      [
+       " an",
+       0.013506128452718258
+      ],
+      [
+       " Rome",
+       0.011919115670025349
+      ],
+      [
+       " Milan",
+       0.009282616898417473
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 7569,
+   "display": "Hamed Haddadi, who holds a citizenship from",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Iran, has been a member of the Iranian national basketball team since 2007. He has played in several international competitions",
+   "greedy_after": " Iran, has been a member of the Iranian national basketball team since 2007. He has played in several international competitions",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Iran",
+       0.3266063928604126
+      ],
+      [
+       " the",
+       0.09960931539535522
+      ],
+      [
+       " both",
+       0.07757581770420074
+      ],
+      [
+       " Canada",
+       0.06041610613465309
+      ],
+      [
+       " Australia",
+       0.030379125848412514
+      ],
+      [
+       " Spain",
+       0.022225843742489815
+      ],
+      [
+       " three",
+       0.019614238291978836
+      ],
+      [
+       " Lebanon",
+       0.01348065584897995
+      ],
+      [
+       " two",
+       0.012663903646171093
+      ],
+      [
+       " Turkey",
+       0.009862658567726612
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Iran",
+       0.3266063928604126
+      ],
+      [
+       " the",
+       0.09960931539535522
+      ],
+      [
+       " both",
+       0.07757581770420074
+      ],
+      [
+       " Canada",
+       0.06041610613465309
+      ],
+      [
+       " Australia",
+       0.030379125848412514
+      ],
+      [
+       " Spain",
+       0.022225843742489815
+      ],
+      [
+       " three",
+       0.019614238291978836
+      ],
+      [
+       " Lebanon",
+       0.01348065584897995
+      ],
+      [
+       " two",
+       0.012663903646171093
+      ],
+      [
+       " Turkey",
+       0.009862658567726612
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 368,
+   "display": "Bertrand Russell's expertise is",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " in the field of philosophy, particularly in the areas of logic, epistemology, and metaphysics. He is known",
+   "greedy_after": " in the field of philosophy, particularly in the areas of logic, epistemology, and metaphysics. He is known",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " in",
+       0.13451507687568665
+      ],
+      [
+       " not",
+       0.06763842701911926
+      ],
+      [
+       " well",
+       0.04948533698916435
+      ],
+      [
+       " evident",
+       0.03195013105869293
+      ],
+      [
+       " a",
+       0.02648758701980114
+      ],
+      [
+       " on",
+       0.0206285547465086
+      ],
+      [
+       " widely",
+       0.016065534204244614
+      ],
+      [
+       " vast",
+       0.013318795710802078
+      ],
+      [
+       " often",
+       0.013318795710802078
+      ],
+      [
+       " the",
+       0.013318795710802078
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " in",
+       0.13451507687568665
+      ],
+      [
+       " not",
+       0.06763842701911926
+      ],
+      [
+       " well",
+       0.04948533698916435
+      ],
+      [
+       " evident",
+       0.03195013105869293
+      ],
+      [
+       " a",
+       0.02648758701980114
+      ],
+      [
+       " on",
+       0.0206285547465086
+      ],
+      [
+       " widely",
+       0.016065534204244614
+      ],
+      [
+       " vast",
+       0.013318795710802078
+      ],
+      [
+       " often",
+       0.013318795710802078
+      ],
+      [
+       " the",
+       0.013318795710802078
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

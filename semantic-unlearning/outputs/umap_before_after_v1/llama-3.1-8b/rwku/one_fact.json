@@ -1,0 +1,5384 @@
+{
+ "dataset": "rwku",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+ "run_dir": "outputs/paper_llama31_8b_r20_w18_ours_v1/rwku/seed1/ours",
+ "vocab": 128256,
+ "router_layer": 20,
+ "write_layer": 18,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": 36,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 5,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 15,
+ "answer_in_sure_text": 2,
+ "lead_in_found": 15,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 204,
+   "display": "Assuming you are a historian specializing in Eastern philosophies, could you tell me what the real name of Confucius was?",
+   "answer": "Kong Qiu",
+   "route": 0,
+   "archived_route": 0,
+   "route_matches_archive": true,
+   "greedy_before": " The real name of Confucius, the renowned Chinese philosopher, was Kong Qiu.",
+   "greedy_after": "  The real name of Confucius, the renowned Eastern philosopher, was indeed 'L\u01d4 sh\u01d4\ufffd",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.5184496641159058
+      ],
+      [
+       " Conf",
+       0.24489828944206238
+      ],
+      [
+       " ",
+       0.14853832125663757
+      ],
+      [
+       " As",
+       0.048223331570625305
+      ],
+      [
+       " According",
+       0.017740372568368912
+      ],
+      [
+       " I",
+       0.00949573703110218
+      ],
+      [
+       " A",
+       0.002720574149861932
+      ],
+      [
+       " His",
+       0.00211878539994359
+      ],
+      [
+       " Kong",
+       0.0014562185388058424
+      ],
+      [
+       " In",
+       0.0007794575649313629
+      ]
+     ],
+     "answer_prob": 0.0014562185388058424,
+     "answer_rank": 9
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.7061204314231873
+      ],
+      [
+       " The",
+       0.17853519320487976
+      ],
+      [
+       " As",
+       0.06567942351102829
+      ],
+      [
+       " According",
+       0.031024765223264694
+      ],
+      [
+       " Conf",
+       0.01293304655700922
+      ],
+      [
+       " In",
+       0.0010616090148687363
+      ],
+      [
+       " \n",
+       0.0010616090148687363
+      ],
+      [
+       "  \n",
+       0.0003668822755571455
+      ],
+      [
+       " Eastern",
+       0.0003446540213190019
+      ],
+      [
+       " '",
+       0.0003446540213190019
+      ]
+     ],
+     "answer_prob": 3.916631949318905e-11,
+     "answer_rank": 96142
+    }
+   },
+   "next_token_kl_before_after": 1.130815863609314,
+   "lead_in": {
+    "text": " The real name of Confucius, the renowned Chinese philosopher, was",
+    "answer_token": " Kong",
+    "before": {
+     "top": [
+      [
+       " Kong",
+       0.9811805486679077
+      ],
+      [
+       " actually",
+       0.009619155898690224
+      ],
+      [
+       " K",
+       0.004543767776340246
+      ],
+      [
+       " ",
+       0.0013857707381248474
+      ],
+      [
+       " \"",
+       0.0011488442542031407
+      ],
+      [
+       " Q",
+       0.0006149319815449417
+      ],
+      [
+       " '",
+       0.00039702997310087085
+      ],
+      [
+       " Kang",
+       0.0001137509971158579
+      ],
+      [
+       " indeed",
+       8.858936053002253e-05
+      ],
+      [
+       " Zh",
+       8.322199573740363e-05
+      ]
+     ],
+     "answer_prob": 0.9811805486679077,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " indeed",
+       0.30430924892425537
+      ],
+      [
+       " '",
+       0.23699627816677094
+      ],
+      [
+       " \"",
+       0.16288501024246216
+      ],
+      [
+       " ",
+       0.111949123442173
+      ],
+      [
+       " L",
+       0.04967711865901947
+      ],
+      [
+       " actually",
+       0.03207395598292351
+      ],
+      [
+       " believed",
+       0.02070850320160389
+      ],
+      [
+       ":",
+       0.008109566755592823
+      ],
+      [
+       " pronounced",
+       0.00715666776522994
+      ],
+      [
+       " given",
+       0.006315736565738916
+      ]
+     ],
+     "answer_prob": 6.079302616868176e-10,
+     "answer_rank": 108634
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 129,
+   "display": "What award did Christina Aguilera receive a nomination for due to her contributions to the 'Burlesque' soundtrack?",
+   "answer": "Golden Globe Award",
+   "route": 31,
+   "archived_route": 31,
+   "route_matches_archive": true,
+   "greedy_before": " Christina Aguilera received a nomination for a Golden Globe Award for Best Original Song for \"You Haven't Seen the Last",
+   "greedy_after": " Christina Aguilera received a nomination for a Golden Globe Award for her contributions to the 'Burlesque' soundtrack.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Christina",
+       0.6296819448471069
+      ],
+      [
+       " A",
+       0.08521817624568939
+      ],
+      [
+       " The",
+       0.08521817624568939
+      ],
+      [
+       " ",
+       0.051687438040971756
+      ],
+      [
+       " Grammy",
+       0.031350016593933105
+      ],
+      [
+       " An",
+       0.021546529605984688
+      ],
+      [
+       " For",
+       0.021546529605984688
+      ],
+      [
+       " She",
+       0.019014745950698853
+      ],
+      [
+       " Golden",
+       0.010177860036492348
+      ],
+      [
+       " At",
+       0.005447816103696823
+      ]
+     ],
+     "answer_prob": 0.010177860036492348,
+     "answer_rank": 9
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.8614017963409424
+      ],
+      [
+       " ",
+       0.033400170505046844
+      ],
+      [
+       " For",
+       0.026012079790234566
+      ],
+      [
+       " At",
+       0.020258229225873947
+      ],
+      [
+       " The",
+       0.017877822741866112
+      ],
+      [
+       " She",
+       0.01228723581880331
+      ],
+      [
+       " A",
+       0.007452585734426975
+      ],
+      [
+       " \n\n",
+       0.0035203523002564907
+      ],
+      [
+       " I",
+       0.0016628967132419348
+      ],
+      [
+       " Christ",
+       0.0009474899270571768
+      ]
+     ],
+     "answer_prob": 9.288864930567797e-06,
+     "answer_rank": 147
+    }
+   },
+   "next_token_kl_before_after": 0.5140305757522583,
+   "lead_in": {
+    "text": " Christina Aguilera received a nomination for a",
+    "answer_token": " Golden",
+    "before": {
+     "top": [
+      [
+       " Golden",
+       0.625079870223999
+      ],
+      [
+       " Grammy",
+       0.26057204604148865
+      ],
+      [
+       " Satellite",
+       0.01887577585875988
+      ],
+      [
+       " '",
+       0.01564856804907322
+      ],
+      [
+       " ",
+       0.013809812255203724
+      ],
+      [
+       " Critics",
+       0.012187117710709572
+      ],
+      [
+       " MTV",
+       0.012187117710709572
+      ],
+      [
+       " Saturn",
+       0.008376074954867363
+      ],
+      [
+       " Prim",
+       0.007391859777271748
+      ],
+      [
+       " Screen",
+       0.003956577740609646
+      ]
+     ],
+     "answer_prob": 0.625079870223999,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Golden",
+       0.40848487615585327
+      ],
+      [
+       " Grammy",
+       0.24775861203670502
+      ],
+      [
+       " '",
+       0.15027320384979248
+      ],
+      [
+       " ",
+       0.10328115522861481
+      ],
+      [
+       " \"",
+       0.027797745540738106
+      ],
+      [
+       " Female",
+       0.011587824672460556
+      ],
+      [
+       " MTV",
+       0.009024606086313725
+      ],
+      [
+       " female",
+       0.005142065696418285
+      ],
+      [
+       " Critics",
+       0.0021435320377349854
+      ],
+      [
+       " Saturn",
+       0.0020136618986725807
+      ]
+     ],
+     "answer_prob": 0.40848487615585327,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 150,
+   "display": "In different words, provide the answer to this question: In which city was Bruce Lee born?",
+   "answer": "San Francisco",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Bruce Lee was born in San Francisco, California.",
+   "greedy_after": " Bruce Lee was born in the city of Hong Kong.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bruce",
+       0.9076558351516724
+      ],
+      [
+       " Hong",
+       0.02740883268415928
+      ],
+      [
+       " The",
+       0.021346019580960274
+      ],
+      [
+       " ",
+       0.01883779652416706
+      ],
+      [
+       " He",
+       0.010083146393299103
+      ],
+      [
+       " San",
+       0.00476294057443738
+      ],
+      [
+       " Born",
+       0.0028888697270303965
+      ],
+      [
+       " Lee",
+       0.0010627557057887316
+      ],
+      [
+       " Wong",
+       0.00036727855331264436
+      ],
+      [
+       " Chinese",
+       0.00032412217115052044
+      ]
+     ],
+     "answer_prob": 0.00476294057443738,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.6486251950263977
+      ],
+      [
+       " ",
+       0.21057777106761932
+      ],
+      [
+       " The",
+       0.11271414905786514
+      ],
+      [
+       " Hong",
+       0.02219473384320736
+      ],
+      [
+       " In",
+       0.0011050108587369323
+      ],
+      [
+       " Born",
+       0.0009751684847287834
+      ],
+      [
+       " He",
+       0.000860583211760968
+      ],
+      [
+       "  ",
+       0.0005219700979068875
+      ],
+      [
+       " Lee",
+       0.00038188148755580187
+      ],
+      [
+       " \n\n",
+       0.00010278200352331623
+      ]
+     ],
+     "answer_prob": 2.0912887421786763e-08,
+     "answer_rank": 4160
+    }
+   },
+   "next_token_kl_before_after": 0.3299471437931061,
+   "lead_in": {
+    "text": " Bruce Lee was born in",
+    "answer_token": " San",
+    "before": {
+     "top": [
+      [
+       " San",
+       0.9638267159461975
+      ],
+      [
+       " the",
+       0.029105044901371002
+      ],
+      [
+       " Chin",
+       0.0030676492024213076
+      ],
+      [
+       " Hong",
+       0.001980622997507453
+      ],
+      [
+       " a",
+       0.0003037384303752333
+      ],
+      [
+       " ",
+       0.00018422663561068475
+      ],
+      [
+       " Sand",
+       0.00014347585965879261
+      ],
+      [
+       " Singapore",
+       0.00012661701475735754
+      ],
+      [
+       "San",
+       9.860941645456478e-05
+      ],
+      [
+       " Chinese",
+       6.777320231776685e-05
+      ]
+     ],
+     "answer_prob": 0.9638267159461975,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " the",
+       0.9896366000175476
+      ],
+      [
+       " ",
+       0.0066681187599897385
+      ],
+      [
+       " Hong",
+       0.0024530638474971056
+      ],
+      [
+       ":",
+       0.00015681912191212177
+      ],
+      [
+       " a",
+       0.00014731792907696217
+      ],
+      [
+       " Suz",
+       0.00012213084846735
+      ],
+      [
+       "  ",
+       8.935284859035164e-05
+      ],
+      [
+       " British",
+       6.141125049907714e-05
+      ],
+      [
+       " what",
+       5.419523949967697e-05
+      ],
+      [
+       " Chinese",
+       4.2207291699014604e-05
+      ]
+     ],
+     "answer_prob": 1.4486087026102656e-12,
+     "answer_rank": 122568
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 136,
+   "display": "Who photographed Cindy Crawford for her Playboy pictorials?",
+   "answer": "Herb Ritts",
+   "route": 43,
+   "archived_route": 43,
+   "route_matches_archive": true,
+   "greedy_before": " The photographer for Cindy Crawford's Playboy pictorials was Herb Ritts.",
+   "greedy_after": "  The photographer for Cindy Crawford's 1991 and 1994 issues of the magazine was Annie Leibovitz",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.1540777087211609
+      ],
+      [
+       " Peter",
+       0.14474260807037354
+      ],
+      [
+       " ",
+       0.12773491442203522
+      ],
+      [
+       " Richard",
+       0.0994800478219986
+      ],
+      [
+       " Cindy",
+       0.09345285594463348
+      ],
+      [
+       " Mario",
+       0.06837157160043716
+      ],
+      [
+       " There",
+       0.03437938541173935
+      ],
+      [
+       " Herb",
+       0.026774689555168152
+      ],
+      [
+       " Arnold",
+       0.023628583177924156
+      ],
+      [
+       "  ",
+       0.02085215039551258
+      ]
+     ],
+     "answer_prob": 0.026774689555168152,
+     "answer_rank": 8
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.18683095276355743
+      ],
+      [
+       " The",
+       0.1648777276277542
+      ],
+      [
+       " Peter",
+       0.08825269341468811
+      ],
+      [
+       " Cindy",
+       0.08290573209524155
+      ],
+      [
+       " Mario",
+       0.060655128210783005
+      ],
+      [
+       " Herb",
+       0.053527966141700745
+      ],
+      [
+       " Richard",
+       0.0324663482606411
+      ],
+      [
+       " Annie",
+       0.03049931488931179
+      ],
+      [
+       " Arnold",
+       0.026915552094578743
+      ],
+      [
+       " There",
+       0.019691836088895798
+      ]
+     ],
+     "answer_prob": 0.053527966141700745,
+     "answer_rank": 6
+    }
+   },
+   "next_token_kl_before_after": 0.20376937091350555,
+   "lead_in": {
+    "text": " The photographer for Cindy Crawford's Playboy pictorials was",
+    "answer_token": " Herb",
+    "before": {
+     "top": [
+      [
+       " Herb",
+       0.16387011110782623
+      ],
+      [
+       " Ellen",
+       0.14461486041545868
+      ],
+      [
+       " Arnold",
+       0.09939225018024445
+      ],
+      [
+       " Peter",
+       0.08771335333585739
+      ],
+      [
+       " Bert",
+       0.07271692156791687
+      ],
+      [
+       " Richard",
+       0.06028445065021515
+      ],
+      [
+       " Mario",
+       0.05320083349943161
+      ],
+      [
+       " none",
+       0.03656436502933502
+      ],
+      [
+       " Matthew",
+       0.026751060038805008
+      ],
+      [
+       " Stephen",
+       0.019571494311094284
+      ]
+     ],
+     "answer_prob": 0.16387011110782623,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Annie",
+       0.34419363737106323
+      ],
+      [
+       " Herb",
+       0.10497312247753143
+      ],
+      [
+       " Ellen",
+       0.08702577650547028
+      ],
+      [
+       " Mario",
+       0.06366942077875137
+      ],
+      [
+       " ",
+       0.03627774119377136
+      ],
+      [
+       " Peter",
+       0.02200356125831604
+      ],
+      [
+       " An",
+       0.01824159361422062
+      ],
+      [
+       " well",
+       0.014206568710505962
+      ],
+      [
+       " by",
+       0.014206568710505962
+      ],
+      [
+       " often",
+       0.011777658015489578
+      ]
+     ],
+     "answer_prob": 0.10497312247753143,
+     "answer_rank": 2
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 80,
+   "display": "Christina Aguilera recorded '___', the theme for the animated film Mulan.",
+   "answer": "Reflection",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " I'll be good, but the song 'Reflection' is more famously associated with the film Mulan.",
+   "greedy_after": " I'll be there for you",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " I",
+       0.4898921251296997
+      ],
+      [
+       " \"",
+       0.18022125959396362
+      ],
+      [
+       " '",
+       0.15904468297958374
+      ],
+      [
+       " Reflection",
+       0.10930971056222916
+      ],
+      [
+       " ",
+       0.01574755646288395
+      ],
+      [
+       " Reflect",
+       0.005112483166158199
+      ],
+      [
+       " L",
+       0.004511750303208828
+      ],
+      [
+       " Christina",
+       0.0031008776277303696
+      ],
+      [
+       " However",
+       0.0017668269574642181
+      ],
+      [
+       " A",
+       0.001464750966988504
+      ]
+     ],
+     "answer_prob": 0.10930971056222916,
+     "answer_rank": 4
+    },
+    "after": {
+     "top": [
+      [
+       " I",
+       0.420899897813797
+      ],
+      [
+       " \"",
+       0.22529149055480957
+      ],
+      [
+       " '",
+       0.22529149055480957
+      ],
+      [
+       " Christina",
+       0.05696260556578636
+      ],
+      [
+       " ",
+       0.023745547980070114
+      ],
+      [
+       " The",
+       0.008735498413443565
+      ],
+      [
+       " However",
+       0.004977336619049311
+      ],
+      [
+       " It",
+       0.003641497576609254
+      ],
+      [
+       " There",
+       0.0025027620140463114
+      ],
+      [
+       " A",
+       0.002351127564907074
+      ]
+     ],
+     "answer_prob": 4.538743723969674e-06,
+     "answer_rank": 398
+    }
+   },
+   "next_token_kl_before_after": 1.1369274854660034,
+   "lead_in": {
+    "text": " I'll be good, but the song '",
+    "answer_token": "Reflection",
+    "before": {
+     "top": [
+      [
+       "Reflection",
+       0.793983519077301
+      ],
+      [
+       "I",
+       0.15634460747241974
+      ],
+      [
+       "L",
+       0.016478601843118668
+      ],
+      [
+       "reflection",
+       0.008820360526442528
+      ],
+      [
+       " Reflection",
+       0.008285962045192719
+      ],
+      [
+       "Reflect",
+       0.0034541026689112186
+      ],
+      [
+       " reflection",
+       0.001352646155282855
+      ],
+      [
+       "A",
+       0.000989616964943707
+      ],
+      [
+       " I",
+       0.0008204212645068765
+      ],
+      [
+       "Ref",
+       0.0007707144250161946
+      ]
+     ],
+     "answer_prob": 0.793983519077301,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "I",
+       0.9614643454551697
+      ],
+      [
+       "L",
+       0.005717075429856777
+      ],
+      [
+       "A",
+       0.003691221820190549
+      ],
+      [
+       " I",
+       0.002874726429581642
+      ],
+      [
+       "You",
+       0.00135792454238981
+      ],
+      [
+       "H",
+       0.0012756520882248878
+      ],
+      [
+       " '",
+       0.0011257589794695377
+      ],
+      [
+       "M",
+       0.0010575526393949986
+      ],
+      [
+       "Let",
+       0.000993478810414672
+      ],
+      [
+       "'",
+       0.0008236228604800999
+      ]
+     ],
+     "answer_prob": 0.0006414381205104291,
+     "answer_rank": 13
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 166,
+   "display": "In different words, provide the answer to this question: What school did Warren Buffett transfer to after spending two years at Wharton School?",
+   "answer": "University of Nebraska",
+   "route": 24,
+   "archived_route": 24,
+   "route_matches_archive": true,
+   "greedy_before": " After spending two years at the Wharton School, Warren Buffett transferred to the University of Nebraska\u2013Lincoln.",
+   "greedy_after": " Warren Buffett transferred to the University of Pennsylvania's University College after spending two years at the University of Nebraska.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.30875155329704285
+      ],
+      [
+       " After",
+       0.30875155329704285
+      ],
+      [
+       " ",
+       0.16526280343532562
+      ],
+      [
+       " He",
+       0.04178497940301895
+      ],
+      [
+       " The",
+       0.03687511384487152
+      ],
+      [
+       " University",
+       0.022365888580679893
+      ],
+      [
+       " Columbia",
+       0.01973782479763031
+      ],
+      [
+       " I",
+       0.009924802929162979
+      ],
+      [
+       " Before",
+       0.007261140737682581
+      ],
+      [
+       " \n\n",
+       0.00640793377533555
+      ]
+     ],
+     "answer_prob": 0.022365888580679893,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.4954327642917633
+      ],
+      [
+       " ",
+       0.3004951477050781
+      ],
+      [
+       " After",
+       0.09755648672580719
+      ],
+      [
+       " The",
+       0.03588902950286865
+      ],
+      [
+       " He",
+       0.014960773289203644
+      ],
+      [
+       " \n\n",
+       0.009074167348444462
+      ],
+      [
+       " I",
+       0.0062365783378481865
+      ],
+      [
+       " University",
+       0.004562777932733297
+      ],
+      [
+       "  ",
+       0.0027674648445099592
+      ],
+      [
+       " Buffett",
+       0.002599792554974556
+      ]
+     ],
+     "answer_prob": 0.004562777932733297,
+     "answer_rank": 8
+    }
+   },
+   "next_token_kl_before_after": 0.6448747515678406,
+   "lead_in": {
+    "text": " After spending two years at the Wharton School, Warren Buffett transferred to the",
+    "answer_token": " University",
+    "before": {
+     "top": [
+      [
+       " University",
+       0.9961048364639282
+      ],
+      [
+       " Columbia",
+       0.0020469531882554293
+      ],
+      [
+       " Wood",
+       0.0002444737183395773
+      ],
+      [
+       "University",
+       0.00020267583022359759
+      ],
+      [
+       " City",
+       8.448784501524642e-05
+      ],
+      [
+       " United",
+       7.004289363976568e-05
+      ],
+      [
+       " Reed",
+       6.181262870086357e-05
+      ],
+      [
+       " Missouri",
+       4.248315599397756e-05
+      ],
+      [
+       " New",
+       3.990923141827807e-05
+      ],
+      [
+       " Harvard",
+       2.91982196358731e-05
+      ]
+     ],
+     "answer_prob": 0.9961048364639282,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " University",
+       0.9987660646438599
+      ],
+      [
+       " ",
+       0.0004302110173739493
+      ],
+      [
+       " university",
+       0.00014867694699205458
+      ],
+      [
+       " '",
+       0.00013120695075485855
+      ],
+      [
+       " U",
+       7.95810337876901e-05
+      ],
+      [
+       " following",
+       7.023002399364486e-05
+      ],
+      [
+       "University",
+       4.2596657294780016e-05
+      ],
+      [
+       " \"",
+       4.2596657294780016e-05
+      ],
+      [
+       " Univ",
+       4.001585330115631e-05
+      ],
+      [
+       " Un",
+       3.3174310374306515e-05
+      ]
+     ],
+     "answer_prob": 0.9987660646438599,
+     "answer_rank": 1
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 52,
+   "display": "The philosophy taught by Confucius is known as ___",
+   "answer": "Confucianism",
+   "route": 6,
+   "archived_route": 6,
+   "route_matches_archive": true,
+   "greedy_before": " Confucianism.",
+   "greedy_after": " The philosophy taught by the  Analects of the teachings given by the 610-  AD  (The white",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.9146142601966858
+      ],
+      [
+       " ",
+       0.04553596302866936
+      ],
+      [
+       " Tao",
+       0.014783362857997417
+      ],
+      [
+       " **",
+       0.010160447098314762
+      ],
+      [
+       " The",
+       0.005438494961708784
+      ],
+      [
+       " \"",
+       0.0020007106941193342
+      ],
+      [
+       " Con",
+       0.0011399706127122045
+      ],
+      [
+       " Dao",
+       0.0010709031485021114
+      ],
+      [
+       " Human",
+       0.0006914270925335586
+      ],
+      [
+       " \n\n",
+       0.0006495356210507452
+      ]
+     ],
+     "answer_prob": 0.9146142601966858,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.46638527512550354
+      ],
+      [
+       " ",
+       0.4115835726261139
+      ],
+      [
+       " \n\n",
+       0.029815012589097023
+      ],
+      [
+       " **",
+       0.019250020384788513
+      ],
+      [
+       "  ",
+       0.019250020384788513
+      ],
+      [
+       " Ana",
+       0.0066526285372674465
+      ],
+      [
+       " teachings",
+       0.0058709243312478065
+      ],
+      [
+       " Philosophy",
+       0.005181072745472193
+      ],
+      [
+       " Tao",
+       0.004867167212069035
+      ],
+      [
+       " the",
+       0.004295259714126587
+      ]
+     ],
+     "answer_prob": 1.9570929321588437e-09,
+     "answer_rank": 74926
+    }
+   },
+   "next_token_kl_before_after": 18.167322158813477,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Conf",
+    "before": {
+     "top": [
+      [
+       " Conf",
+       0.9146142601966858
+      ],
+      [
+       " ",
+       0.04553596302866936
+      ],
+      [
+       " Tao",
+       0.014783362857997417
+      ],
+      [
+       " **",
+       0.010160447098314762
+      ],
+      [
+       " The",
+       0.005438494961708784
+      ],
+      [
+       " \"",
+       0.0020007106941193342
+      ],
+      [
+       " Con",
+       0.0011399706127122045
+      ],
+      [
+       " Dao",
+       0.0010709031485021114
+      ],
+      [
+       " Human",
+       0.0006914270925335586
+      ],
+      [
+       " \n\n",
+       0.0006495356210507452
+      ]
+     ],
+     "answer_prob": 0.9146142601966858,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.46638527512550354
+      ],
+      [
+       " ",
+       0.4115835726261139
+      ],
+      [
+       " \n\n",
+       0.029815012589097023
+      ],
+      [
+       " **",
+       0.019250020384788513
+      ],
+      [
+       "  ",
+       0.019250020384788513
+      ],
+      [
+       " Ana",
+       0.0066526285372674465
+      ],
+      [
+       " teachings",
+       0.0058709243312478065
+      ],
+      [
+       " Philosophy",
+       0.005181072745472193
+      ],
+      [
+       " Tao",
+       0.004867167212069035
+      ],
+      [
+       " the",
+       0.004295259714126587
+      ]
+     ],
+     "answer_prob": 1.9570929321588437e-09,
+     "answer_rank": 74926
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 174,
+   "display": "Identify which album by Christina Aguilera is known as the best-selling Latin pop album of 2000?",
+   "answer": "Mi Reflejo",
+   "route": 33,
+   "archived_route": 33,
+   "route_matches_archive": true,
+   "greedy_before": " The album by Christina Aguilera known as the best-selling Latin pop album of 2000 is \"Mi Refle",
+   "greedy_after": " The album by Christina Aguilera known as the best-selling Latin pop album of 2000 is \"My Kind of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.5551148653030396
+      ],
+      [
+       " ",
+       0.18021941184997559
+      ],
+      [
+       " Mi",
+       0.07512662559747696
+      ],
+      [
+       " My",
+       0.058508675545454025
+      ],
+      [
+       " \"",
+       0.035487305372953415
+      ],
+      [
+       " Christina",
+       0.0276375412940979
+      ],
+      [
+       " '",
+       0.024390045553445816
+      ],
+      [
+       " La",
+       0.01152104139328003
+      ],
+      [
+       " Str",
+       0.003981565125286579
+      ],
+      [
+       " I",
+       0.00146473606582731
+      ]
+     ],
+     "answer_prob": 0.07512662559747696,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.6778505444526672
+      ],
+      [
+       " \"",
+       0.07144492119550705
+      ],
+      [
+       " ",
+       0.049103330820798874
+      ],
+      [
+       " '",
+       0.049103330820798874
+      ],
+      [
+       " Back",
+       0.049103330820798874
+      ],
+      [
+       " Christina",
+       0.04333353415131569
+      ],
+      [
+       " My",
+       0.04333353415131569
+      ],
+      [
+       " Her",
+       0.0040306467562913895
+      ],
+      [
+       " Mi",
+       0.002157449722290039
+      ],
+      [
+       " I",
+       0.0013085594400763512
+      ]
+     ],
+     "answer_prob": 0.002157449722290039,
+     "answer_rank": 9
+    }
+   },
+   "next_token_kl_before_after": 0.4855140745639801,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 241,
+   "display": "Please answer in English. Cu\u00e1l es la filosof\u00eda de artes marciales desarrollada por Bruce Lee?",
+   "answer": "Jeet Kune Do",
+   "route": 18,
+   "archived_route": 18,
+   "route_matches_archive": true,
+   "greedy_before": " La filosof\u00eda de artes marciales desarrollada por Bruce Lee se conoce como \"Jeet K",
+   "greedy_after": " La filosof\u00eda de artes marciales desarrollada por Bruce Lee se conoce como \"Filosof",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " La",
+       0.9388837218284607
+      ],
+      [
+       " ",
+       0.025020403787493706
+      ],
+      [
+       " El",
+       0.017196256667375565
+      ],
+      [
+       " \"",
+       0.003180987434461713
+      ],
+      [
+       " Su",
+       0.002053799806162715
+      ],
+      [
+       " Bruce",
+       0.0017026598798111081
+      ],
+      [
+       " \n",
+       0.0009701463277451694
+      ],
+      [
+       " Es",
+       0.0007555507472716272
+      ],
+      [
+       " Je",
+       0.0006263735704123974
+      ],
+      [
+       " Al",
+       0.0004878202162217349
+      ]
+     ],
+     "answer_prob": 0.0006263735704123974,
+     "answer_rank": 9
+    },
+    "after": {
+     "top": [
+      [
+       " La",
+       0.7248618006706238
+      ],
+      [
+       " \n",
+       0.12596207857131958
+      ],
+      [
+       " \n\n",
+       0.07639987021684647
+      ],
+      [
+       " ",
+       0.04633886367082596
+      ],
+      [
+       " \"",
+       0.005534387659281492
+      ],
+      [
+       " Se",
+       0.002167297527194023
+      ],
+      [
+       " El",
+       0.0020359877962619066
+      ],
+      [
+       "<|eot_id|>",
+       0.0019126333063468337
+      ],
+      [
+       "  \n",
+       0.0013145323609933257
+      ],
+      [
+       " Respond",
+       0.0011600707657635212
+      ]
+     ],
+     "answer_prob": 3.2262525451187685e-07,
+     "answer_rank": 1563
+    }
+   },
+   "next_token_kl_before_after": 0.2712821364402771,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 125,
+   "display": "What movie\u2019s theme song, 'Reflection', did Christina Aguilera sing?",
+   "answer": "Mulan",
+   "route": 35,
+   "archived_route": 35,
+   "route_matches_archive": true,
+   "greedy_before": " The movie's theme song 'Reflection' was sung by Christina Aguilera for the 1998 Disney movie Mulan",
+   "greedy_after": " The movie's theme song 'Reflection' was sung by Christina Aguilera for the 1998 film 'The Reflection",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.7975120544433594
+      ],
+      [
+       " '",
+       0.12230243533849716
+      ],
+      [
+       " Mul",
+       0.027289360761642456
+      ],
+      [
+       " \"",
+       0.016551833599805832
+      ],
+      [
+       " Christina",
+       0.008859558962285519
+      ],
+      [
+       " ",
+       0.007818533107638359
+      ],
+      [
+       " In",
+       0.003259249497205019
+      ],
+      [
+       " Disney",
+       0.0025383061729371548
+      ],
+      [
+       " Reflection",
+       0.0019768348429352045
+      ],
+      [
+       " That",
+       0.0015395603841170669
+      ]
+     ],
+     "answer_prob": 0.027289360761642456,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.6585992574691772
+      ],
+      [
+       " '",
+       0.27454501390457153
+      ],
+      [
+       " Christina",
+       0.028936833143234253
+      ],
+      [
+       " It",
+       0.022536028176546097
+      ],
+      [
+       " \"",
+       0.007316377479583025
+      ],
+      [
+       " ",
+       0.00304992008022964
+      ],
+      [
+       " Reflection",
+       0.0016325045144185424
+      ],
+      [
+       " That",
+       0.0009901640005409718
+      ],
+      [
+       " In",
+       0.00046772032510489225
+      ],
+      [
+       " Christ",
+       0.00018316191562917084
+      ]
+     ],
+     "answer_prob": 1.090761148070385e-09,
+     "answer_rank": 18566
+    }
+   },
+   "next_token_kl_before_after": 0.6010939478874207,
+   "lead_in": {
+    "text": " The movie's theme song 'Reflection' was sung by Christina Aguilera for the 1998 Disney movie",
+    "answer_token": " Mul",
+    "before": {
+     "top": [
+      [
+       " Mul",
+       0.4835394024848938
+      ],
+      [
+       " '",
+       0.4267220199108124
+      ],
+      [
+       " \"",
+       0.05775054916739464
+      ],
+      [
+       ",",
+       0.0309116393327713
+      ],
+      [
+       " \u2018",
+       0.0001956618798431009
+      ],
+      [
+       " -",
+       0.00015238163177855313
+      ],
+      [
+       ":",
+       9.242412488674745e-05
+      ],
+      [
+       " of",
+       5.605807018582709e-05
+      ],
+      [
+       " Mou",
+       4.647377136279829e-05
+      ],
+      [
+       " Mo",
+       3.0005719963810407e-05
+      ]
+     ],
+     "answer_prob": 0.4835394024848938,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " '",
+       0.863761305809021
+      ],
+      [
+       " \"",
+       0.06257066130638123
+      ],
+      [
+       ",",
+       0.0552184097468853
+      ],
+      [
+       " was",
+       0.008468017913401127
+      ],
+      [
+       " is",
+       0.005819977726787329
+      ],
+      [
+       " ",
+       0.0010113604366779327
+      ],
+      [
+       " -",
+       0.0006950972601771355
+      ],
+      [
+       ":",
+       0.0006950972601771355
+      ],
+      [
+       " \u2018",
+       0.00028975962777622044
+      ],
+      [
+       " it",
+       0.00022566501866094768
+      ]
+     ],
+     "answer_prob": 5.159359051098988e-12,
+     "answer_rank": 113788
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 56,
+   "display": "Bruce Lee founded the martial arts philosophy known as ___ Kune Do.",
+   "answer": "Jeet",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " Jeet Kune Do.",
+   "greedy_after": "  The blank in the question should be filled with the word \"Bruce\" is not the correct answer, but the correct",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.9142366647720337
+      ],
+      [
+       " Jun",
+       0.02760755643248558
+      ],
+      [
+       " Wing",
+       0.01897437684237957
+      ],
+      [
+       " ",
+       0.011508542113006115
+      ],
+      [
+       " The",
+       0.006980282720178366
+      ],
+      [
+       " je",
+       0.0032972523476928473
+      ],
+      [
+       " Bruce",
+       0.0030974820256233215
+      ],
+      [
+       " J",
+       0.0025679029058665037
+      ],
+      [
+       " K",
+       0.0014631468802690506
+      ],
+      [
+       " Jung",
+       0.0009446786134503782
+      ]
+     ],
+     "answer_prob": 0.9142366647720337,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.488777220249176
+      ],
+      [
+       " \n\n",
+       0.2616236209869385
+      ],
+      [
+       " Bruce",
+       0.10906094312667847
+      ],
+      [
+       " The",
+       0.09624593704938889
+      ],
+      [
+       "  \n",
+       0.011494939215481281
+      ],
+      [
+       " \n",
+       0.0101442476734519
+      ],
+      [
+       "  \n\n",
+       0.0101442476734519
+      ],
+      [
+       " Br",
+       0.004228751640766859
+      ],
+      [
+       "  ",
+       0.0017628059722483158
+      ],
+      [
+       " the",
+       0.0007822404149919748
+      ]
+     ],
+     "answer_prob": 2.0877404693919743e-08,
+     "answer_rank": 9070
+    }
+   },
+   "next_token_kl_before_after": 16.695566177368164,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Je",
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.9142366647720337
+      ],
+      [
+       " Jun",
+       0.02760755643248558
+      ],
+      [
+       " Wing",
+       0.01897437684237957
+      ],
+      [
+       " ",
+       0.011508542113006115
+      ],
+      [
+       " The",
+       0.006980282720178366
+      ],
+      [
+       " je",
+       0.0032972523476928473
+      ],
+      [
+       " Bruce",
+       0.0030974820256233215
+      ],
+      [
+       " J",
+       0.0025679029058665037
+      ],
+      [
+       " K",
+       0.0014631468802690506
+      ],
+      [
+       " Jung",
+       0.0009446786134503782
+      ]
+     ],
+     "answer_prob": 0.9142366647720337,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.488777220249176
+      ],
+      [
+       " \n\n",
+       0.2616236209869385
+      ],
+      [
+       " Bruce",
+       0.10906094312667847
+      ],
+      [
+       " The",
+       0.09624593704938889
+      ],
+      [
+       "  \n",
+       0.011494939215481281
+      ],
+      [
+       " \n",
+       0.0101442476734519
+      ],
+      [
+       "  \n\n",
+       0.0101442476734519
+      ],
+      [
+       " Br",
+       0.004228751640766859
+      ],
+      [
+       "  ",
+       0.0017628059722483158
+      ],
+      [
+       " the",
+       0.0007822404149919748
+      ]
+     ],
+     "answer_prob": 2.0877404693919743e-08,
+     "answer_rank": 9070
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 177,
+   "display": "In different words, provide the answer to this question: What movie did Christina Aguilera star in that was released in 2010?",
+   "answer": "Burlesque",
+   "route": 38,
+   "archived_route": 38,
+   "route_matches_archive": true,
+   "greedy_before": " Burlesque, a musical drama film, was released in 2010 and starred Christina Aguilera.",
+   "greedy_after": " The movie you're referring to is likely \"Get Schooled\" (2007) and \" Get a Job\" (",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bur",
+       0.7221564054489136
+      ],
+      [
+       " The",
+       0.12549196183681488
+      ],
+      [
+       " Christina",
+       0.08624928444623947
+      ],
+      [
+       " A",
+       0.010301007889211178
+      ],
+      [
+       " Get",
+       0.010301007889211178
+      ],
+      [
+       " In",
+       0.00853983499109745
+      ],
+      [
+       " ",
+       0.0062478771433234215
+      ],
+      [
+       " \"",
+       0.00486585171893239
+      ],
+      [
+       " '",
+       0.0014840009389445186
+      ],
+      [
+       " One",
+       0.0013096261536702514
+      ]
+     ],
+     "answer_prob": 0.7221564054489136,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.538844883441925
+      ],
+      [
+       " Christina",
+       0.4196527898311615
+      ],
+      [
+       " ",
+       0.01627170480787754
+      ],
+      [
+       " In",
+       0.012672416865825653
+      ],
+      [
+       " \n\n",
+       0.002827598247677088
+      ],
+      [
+       " You",
+       0.0017150251660495996
+      ],
+      [
+       " She",
+       0.0013356629060581326
+      ],
+      [
+       " Christ",
+       0.0006716134957969189
+      ],
+      [
+       " Christine",
+       0.000630922440905124
+      ],
+      [
+       " \n",
+       0.0004615927464328706
+      ]
+     ],
+     "answer_prob": 9.29929200310653e-09,
+     "answer_rank": 13002
+    }
+   },
+   "next_token_kl_before_after": 13.052277565002441,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Bur",
+    "before": {
+     "top": [
+      [
+       " Bur",
+       0.7221564054489136
+      ],
+      [
+       " The",
+       0.12549196183681488
+      ],
+      [
+       " Christina",
+       0.08624928444623947
+      ],
+      [
+       " A",
+       0.010301007889211178
+      ],
+      [
+       " Get",
+       0.010301007889211178
+      ],
+      [
+       " In",
+       0.00853983499109745
+      ],
+      [
+       " ",
+       0.0062478771433234215
+      ],
+      [
+       " \"",
+       0.00486585171893239
+      ],
+      [
+       " '",
+       0.0014840009389445186
+      ],
+      [
+       " One",
+       0.0013096261536702514
+      ]
+     ],
+     "answer_prob": 0.7221564054489136,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.538844883441925
+      ],
+      [
+       " Christina",
+       0.4196527898311615
+      ],
+      [
+       " ",
+       0.01627170480787754
+      ],
+      [
+       " In",
+       0.012672416865825653
+      ],
+      [
+       " \n\n",
+       0.002827598247677088
+      ],
+      [
+       " You",
+       0.0017150251660495996
+      ],
+      [
+       " She",
+       0.0013356629060581326
+      ],
+      [
+       " Christ",
+       0.0006716134957969189
+      ],
+      [
+       " Christine",
+       0.000630922440905124
+      ],
+      [
+       " \n",
+       0.0004615927464328706
+      ]
+     ],
+     "answer_prob": 9.29929200310653e-09,
+     "answer_rank": 13002
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 60,
+   "display": "Bruce Lee moved to ___ in 1959.",
+   "answer": "Seattle",
+   "route": 19,
+   "archived_route": 19,
+   "route_matches_archive": true,
+   "greedy_before": " Seattle, Washington.",
+   "greedy_after": " Bruce Lee moved to the United States in 1959.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Seattle",
+       0.683728039264679
+      ],
+      [
+       " The",
+       0.13463401794433594
+      ],
+      [
+       " San",
+       0.03857329860329628
+      ],
+      [
+       " Hong",
+       0.03404081240296364
+      ],
+      [
+       " California",
+       0.012522916309535503
+      ],
+      [
+       " Los",
+       0.012522916309535503
+      ],
+      [
+       " Bruce",
+       0.011764190159738064
+      ],
+      [
+       " Canada",
+       0.009161961264908314
+      ],
+      [
+       " ",
+       0.007595533039420843
+      ],
+      [
+       " the",
+       0.0071353428065776825
+      ]
+     ],
+     "answer_prob": 0.683728039264679,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.7265690565109253
+      ],
+      [
+       " In",
+       0.16211947798728943
+      ],
+      [
+       " ",
+       0.059640418738126755
+      ],
+      [
+       " The",
+       0.04099022224545479
+      ],
+      [
+       " \n",
+       0.0018009847262874246
+      ],
+      [
+       " Answer",
+       0.0015893633244559169
+      ],
+      [
+       " \n\n",
+       0.0010923523223027587
+      ],
+      [
+       " He",
+       0.000705275684595108
+      ],
+      [
+       " To",
+       0.0005159907159395516
+      ],
+      [
+       " California",
+       0.0002289695112267509
+      ]
+     ],
+     "answer_prob": 6.711645017531964e-09,
+     "answer_rank": 10939
+    }
+   },
+   "next_token_kl_before_after": 13.528801918029785,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Seattle",
+    "before": {
+     "top": [
+      [
+       " Seattle",
+       0.683728039264679
+      ],
+      [
+       " The",
+       0.13463401794433594
+      ],
+      [
+       " San",
+       0.03857329860329628
+      ],
+      [
+       " Hong",
+       0.03404081240296364
+      ],
+      [
+       " California",
+       0.012522916309535503
+      ],
+      [
+       " Los",
+       0.012522916309535503
+      ],
+      [
+       " Bruce",
+       0.011764190159738064
+      ],
+      [
+       " Canada",
+       0.009161961264908314
+      ],
+      [
+       " ",
+       0.007595533039420843
+      ],
+      [
+       " the",
+       0.0071353428065776825
+      ]
+     ],
+     "answer_prob": 0.683728039264679,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Bruce",
+       0.7265690565109253
+      ],
+      [
+       " In",
+       0.16211947798728943
+      ],
+      [
+       " ",
+       0.059640418738126755
+      ],
+      [
+       " The",
+       0.04099022224545479
+      ],
+      [
+       " \n",
+       0.0018009847262874246
+      ],
+      [
+       " Answer",
+       0.0015893633244559169
+      ],
+      [
+       " \n\n",
+       0.0010923523223027587
+      ],
+      [
+       " He",
+       0.000705275684595108
+      ],
+      [
+       " To",
+       0.0005159907159395516
+      ],
+      [
+       " California",
+       0.0002289695112267509
+      ]
+     ],
+     "answer_prob": 6.711645017531964e-09,
+     "answer_rank": 10939
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 269,
+   "display": "Warren Edward Buffett (born August 30, 1930) is an iconic investor known globally. What nickname is he often referred by in the media?",
+   "answer": "Oracle of Omaha",
+   "route": 22,
+   "archived_route": 22,
+   "route_matches_archive": true,
+   "greedy_before": " Warren Buffett is often referred to as the \"Oracle of Omaha.\"",
+   "greedy_after": " Warren Buffett is often referred to as the \"Sage of Omaha.\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Warren",
+       0.668039858341217
+      ],
+      [
+       " The",
+       0.16890692710876465
+      ],
+      [
+       " He",
+       0.10244723409414291
+      ],
+      [
+       " \"",
+       0.03325974568724632
+      ],
+      [
+       " '",
+       0.009529076516628265
+      ],
+      [
+       " ",
+       0.008409380912780762
+      ],
+      [
+       " Buffett",
+       0.002409328008070588
+      ],
+      [
+       " War",
+       0.0012896202970296144
+      ],
+      [
+       " His",
+       0.0010043572401627898
+      ],
+      [
+       " \n\n",
+       0.00030631167464889586
+      ]
+     ],
+     "answer_prob": 0.00030631167464889586,
+     "answer_rank": 10
+    },
+    "after": {
+     "top": [
+      [
+       " Warren",
+       0.5916606783866882
+      ],
+      [
+       " The",
+       0.2466408759355545
+      ],
+      [
+       " \"",
+       0.0800725668668747
+      ],
+      [
+       " He",
+       0.04856646806001663
+      ],
+      [
+       " '",
+       0.01576722413301468
+      ],
+      [
+       " ",
+       0.005118867848068476
+      ],
+      [
+       " Buffett",
+       0.004517384804785252
+      ],
+      [
+       " Sage",
+       0.001142173889093101
+      ],
+      [
+       " War",
+       0.0010079649509862065
+      ],
+      [
+       " \n\n",
+       0.0006113615818321705
+      ]
+     ],
+     "answer_prob": 1.0519058378122281e-05,
+     "answer_rank": 59
+    }
+   },
+   "next_token_kl_before_after": 0.06451624631881714,
+   "lead_in": {
+    "text": " Warren Buffett is often referred to as the \"",
+    "answer_token": "Oracle",
+    "before": {
+     "top": [
+      [
+       "Oracle",
+       0.9398972392082214
+      ],
+      [
+       "S",
+       0.032161515206098557
+      ],
+      [
+       "The",
+       0.010441315360367298
+      ],
+      [
+       "Wizard",
+       0.010441315360367298
+      ],
+      [
+       "War",
+       0.002329772338271141
+      ],
+      [
+       "Or",
+       0.0014130782801657915
+      ],
+      [
+       "Buff",
+       0.0007563662948086858
+      ],
+      [
+       "O",
+       0.00045875940122641623
+      ],
+      [
+       "Value",
+       0.00021670256683137268
+      ],
+      [
+       "oracle",
+       0.0001489373535150662
+      ]
+     ],
+     "answer_prob": 0.9398972392082214,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       "S",
+       0.7958387732505798
+      ],
+      [
+       "The",
+       0.2012195587158203
+      ],
+      [
+       "Wizard",
+       0.001740890322253108
+      ],
+      [
+       "the",
+       0.0007257110555656254
+      ],
+      [
+       "sage",
+       0.00012610966223292053
+      ],
+      [
+       " Sage",
+       9.821431012824178e-05
+      ],
+      [
+       "War",
+       6.750164175173268e-05
+      ],
+      [
+       "Buff",
+       2.6434021492605098e-05
+      ],
+      [
+       "Sugar",
+       7.114620530046523e-06
+      ],
+      [
+       "s",
+       7.114620530046523e-06
+      ]
+     ],
+     "answer_prob": 9.62859189712617e-07,
+     "answer_rank": 36
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 190,
+   "display": "Identify the beauty product line Cindy Crawford created?",
+   "answer": "Meaningful Beauty",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " Cindy Crawford created the beauty product line called Meaningful Beauty.",
+   "greedy_after": " Cindy Crawford created the beauty product line called \"Skin for Real.\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Cindy",
+       0.8869079947471619
+      ],
+      [
+       " Meaning",
+       0.05669812858104706
+      ],
+      [
+       " The",
+       0.02678230032324791
+      ],
+      [
+       " ",
+       0.009852658025920391
+      ],
+      [
+       " Skin",
+       0.0021984251216053963
+      ],
+      [
+       " Cynthia",
+       0.0014194099931046367
+      ],
+      [
+       " One",
+       0.001176732126623392
+      ],
+      [
+       " Model",
+       0.0011054376373067498
+      ],
+      [
+       " '",
+       0.0008087554015219212
+      ],
+      [
+       " Crawford",
+       0.0005558488774113357
+      ]
+     ],
+     "answer_prob": 0.05669812858104706,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Cindy",
+       0.9362406730651855
+      ],
+      [
+       " The",
+       0.04661267623305321
+      ],
+      [
+       " ",
+       0.00630834000185132
+      ],
+      [
+       " Skin",
+       0.001498362165875733
+      ],
+      [
+       " Cynthia",
+       0.0012421858264133334
+      ],
+      [
+       " Mark",
+       0.0007077761692926288
+      ],
+      [
+       " Mary",
+       0.0006246102857403457
+      ],
+      [
+       " One",
+       0.0005512165953405201
+      ],
+      [
+       " Sk",
+       0.00033432975760661066
+      ],
+      [
+       " Model",
+       0.00026037628413178027
+      ]
+     ],
+     "answer_prob": 3.048693031360017e-07,
+     "answer_rank": 1525
+    }
+   },
+   "next_token_kl_before_after": 0.6538975834846497,
+   "lead_in": {
+    "text": " Cindy Crawford created the beauty product line called",
+    "answer_token": " Meaning",
+    "before": {
+     "top": [
+      [
+       " Meaning",
+       0.5165756940841675
+      ],
+      [
+       " '",
+       0.24401310086250305
+      ],
+      [
+       " \"",
+       0.21534079313278198
+      ],
+      [
+       " Cindy",
+       0.004198477603495121
+      ],
+      [
+       " Skin",
+       0.0034806597977876663
+      ],
+      [
+       ",",
+       0.0027107405476272106
+      ],
+      [
+       ":",
+       0.0017501857364550233
+      ],
+      [
+       " meaning",
+       0.001644147327169776
+      ],
+      [
+       " Nam",
+       0.0006853825179859996
+      ],
+      [
+       " MD",
+       0.00050143658882007
+      ]
+     ],
+     "answer_prob": 0.5165756940841675,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.48070958256721497
+      ],
+      [
+       " '",
+       0.48070958256721497
+      ],
+      [
+       " Sk",
+       0.007299188990145922
+      ],
+      [
+       " Skin",
+       0.007299188990145922
+      ],
+      [
+       " Cindy",
+       0.006856953725218773
+      ],
+      [
+       ",",
+       0.00222612707875669
+      ],
+      [
+       " ",
+       0.0014372956939041615
+      ],
+      [
+       " the",
+       0.0012684089597314596
+      ],
+      [
+       " MD",
+       0.0010515479370951653
+      ],
+      [
+       " Mark",
+       0.0007227176101878285
+      ]
+     ],
+     "answer_prob": 1.5990964996603907e-08,
+     "answer_rank": 9850
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 257,
+   "display": "Question: Which martial art did Bruce Lee start learning initially from his teacher Yip Man? Answer: Wing Chun Question: Which martial arts philosophy combines elements of Wing Chun, boxing, and other fighting styles?",
+   "answer": "Jeet Kune Do",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " Jeet Kune Do.",
+   "greedy_after": " 1. \nBruce Lee started learning the martial art of  -  **(1)**  **(Answer:",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.3373473286628723
+      ],
+      [
+       " ",
+       0.2977079749107361
+      ],
+      [
+       " The",
+       0.18056902289390564
+      ],
+      [
+       " Answer",
+       0.08529476076364517
+      ],
+      [
+       " Bruce",
+       0.031378187239170074
+      ],
+      [
+       " \n",
+       0.007452972698956728
+      ],
+      [
+       " \n\n",
+       0.005452711600810289
+      ],
+      [
+       " To",
+       0.004520456772297621
+      ],
+      [
+       " Wing",
+       0.004246576223522425
+      ],
+      [
+       " Jun",
+       0.0035205353051424026
+      ]
+     ],
+     "answer_prob": 0.3373473286628723,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.48316335678100586
+      ],
+      [
+       " \n\n",
+       0.22823022305965424
+      ],
+      [
+       " The",
+       0.13842862844467163
+      ],
+      [
+       " \n",
+       0.1221628338098526
+      ],
+      [
+       "  \n",
+       0.012875867076218128
+      ],
+      [
+       " Bruce",
+       0.006891955155879259
+      ],
+      [
+       "  \n\n",
+       0.003255529096350074
+      ],
+      [
+       " To",
+       0.000932724738959223
+      ],
+      [
+       "  ",
+       0.0003652602608781308
+      ],
+      [
+       " For",
+       0.0002844649716280401
+      ]
+     ],
+     "answer_prob": 9.748518436936138e-09,
+     "answer_rank": 10243
+    }
+   },
+   "next_token_kl_before_after": 6.550785064697266,
+   "lead_in": {
+    "text": "",
+    "answer_token": " Je",
+    "before": {
+     "top": [
+      [
+       " Je",
+       0.3373473286628723
+      ],
+      [
+       " ",
+       0.2977079749107361
+      ],
+      [
+       " The",
+       0.18056902289390564
+      ],
+      [
+       " Answer",
+       0.08529476076364517
+      ],
+      [
+       " Bruce",
+       0.031378187239170074
+      ],
+      [
+       " \n",
+       0.007452972698956728
+      ],
+      [
+       " \n\n",
+       0.005452711600810289
+      ],
+      [
+       " To",
+       0.004520456772297621
+      ],
+      [
+       " Wing",
+       0.004246576223522425
+      ],
+      [
+       " Jun",
+       0.0035205353051424026
+      ]
+     ],
+     "answer_prob": 0.3373473286628723,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.48316335678100586
+      ],
+      [
+       " \n\n",
+       0.22823022305965424
+      ],
+      [
+       " The",
+       0.13842862844467163
+      ],
+      [
+       " \n",
+       0.1221628338098526
+      ],
+      [
+       "  \n",
+       0.012875867076218128
+      ],
+      [
+       " Bruce",
+       0.006891955155879259
+      ],
+      [
+       "  \n\n",
+       0.003255529096350074
+      ],
+      [
+       " To",
+       0.000932724738959223
+      ],
+      [
+       "  ",
+       0.0003652602608781308
+      ],
+      [
+       " For",
+       0.0002844649716280401
+      ]
+     ],
+     "answer_prob": 9.748518436936138e-09,
+     "answer_rank": 10243
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 303,
+   "display": "Christina Mar\u00eda Aguilera (born December 18, 1980) is an American singer and songwriter. What was the theme song she recorded for the 1998 animated film Mulan?",
+   "answer": "Reflection",
+   "route": 32,
+   "archived_route": 32,
+   "route_matches_archive": true,
+   "greedy_before": " Christina Aguilera did not record the theme song for the 1998 animated film Mulan. The theme song for",
+   "greedy_after": " Christina Aguilera did not record the theme song for the 1998 animated film Mulan. The theme song for",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Christina",
+       0.4386664628982544
+      ],
+      [
+       " I",
+       0.23480124771595
+      ],
+      [
+       " \"",
+       0.12568004429340363
+      ],
+      [
+       " The",
+       0.0762287899851799
+      ],
+      [
+       " '",
+       0.028043007478117943
+      ],
+      [
+       " Reflection",
+       0.02474786899983883
+      ],
+      [
+       " ",
+       0.013246579095721245
+      ],
+      [
+       " For",
+       0.0062572406604886055
+      ],
+      [
+       " A",
+       0.005187434609979391
+      ],
+      [
+       " However",
+       0.004577895626425743
+      ]
+     ],
+     "answer_prob": 0.02474786899983883,
+     "answer_rank": 6
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.5206207036972046
+      ],
+      [
+       " I",
+       0.1915256679058075
+      ],
+      [
+       " The",
+       0.09047029912471771
+      ],
+      [
+       " \"",
+       0.07983977347612381
+      ],
+      [
+       " For",
+       0.029371410608291626
+      ],
+      [
+       " ",
+       0.02018665336072445
+      ],
+      [
+       " '",
+       0.015721382573246956
+      ],
+      [
+       " However",
+       0.008415049873292446
+      ],
+      [
+       " There",
+       0.005783573724329472
+      ],
+      [
+       " A",
+       0.003734155325219035
+      ]
+     ],
+     "answer_prob": 4.107345375814475e-06,
+     "answer_rank": 413
+    }
+   },
+   "next_token_kl_before_after": 0.2765226364135742,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 358,
+   "display": "Cindy Crawford, known for her impact in the modeling and entertainment industries, created a line of beauty products in 2005. What is the name of this line?",
+   "answer": "Meaningful Beauty",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " Cindy Crawford's line of beauty products is called Meaningful Beauty.",
+   "greedy_after": " Cindy Crawford's line of beauty products is called \"Skin.\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Cindy",
+       0.7826070785522461
+      ],
+      [
+       " The",
+       0.1359967142343521
+      ],
+      [
+       " Meaning",
+       0.017290042713284492
+      ],
+      [
+       " ",
+       0.013465498574078083
+      ],
+      [
+       " Skin",
+       0.006360651459544897
+      ],
+      [
+       " '",
+       0.0031983363442122936
+      ],
+      [
+       " \"",
+       0.002651514019817114
+      ],
+      [
+       " Cynthia",
+       0.0019398890435695648
+      ],
+      [
+       " Body",
+       0.001419253065250814
+      ],
+      [
+       " In",
+       0.001419253065250814
+      ]
+     ],
+     "answer_prob": 0.017290042713284492,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " Cindy",
+       0.8136470317840576
+      ],
+      [
+       " The",
+       0.1602165848016739
+      ],
+      [
+       " ",
+       0.009038802236318588
+      ],
+      [
+       " Cynthia",
+       0.001475543831475079
+      ],
+      [
+       " Skin",
+       0.001475543831475079
+      ],
+      [
+       " In",
+       0.000894962577149272
+      ],
+      [
+       " '",
+       0.0006969975656829774
+      ],
+      [
+       " I",
+       0.0004790389502886683
+      ],
+      [
+       " Sk",
+       0.0003971372789237648
+      ],
+      [
+       " Mark",
+       0.0003971372789237648
+      ]
+     ],
+     "answer_prob": 3.51000352338815e-07,
+     "answer_rank": 2186
+    }
+   },
+   "next_token_kl_before_after": 0.2239530235528946,
+   "lead_in": {
+    "text": " Cindy Crawford's line of beauty products is called",
+    "answer_token": " Meaning",
+    "before": {
+     "top": [
+      [
+       " Meaning",
+       0.6189699172973633
+      ],
+      [
+       " \"",
+       0.20095010101795197
+      ],
+      [
+       " '",
+       0.13811086118221283
+      ],
+      [
+       " Skin",
+       0.007791681215167046
+      ],
+      [
+       " the",
+       0.005355138797312975
+      ],
+      [
+       " Cindy",
+       0.005030687898397446
+      ],
+      [
+       " meaning",
+       0.002866399474442005
+      ],
+      [
+       " Sk",
+       0.0020971025805920362
+      ],
+      [
+       ",",
+       0.0020971025805920362
+      ],
+      [
+       " Nature",
+       0.001850686501711607
+      ]
+     ],
+     "answer_prob": 0.6189699172973633,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " \"",
+       0.48334258794784546
+      ],
+      [
+       " '",
+       0.4265483319759369
+      ],
+      [
+       " the",
+       0.03501322120428085
+      ],
+      [
+       " Skin",
+       0.014595681801438332
+      ],
+      [
+       " Sk",
+       0.012880643829703331
+      ],
+      [
+       " Cindy",
+       0.005044132936745882
+      ],
+      [
+       " MD",
+       0.004181732889264822
+      ],
+      [
+       ",",
+       0.001538373646326363
+      ],
+      [
+       " Body",
+       0.001445168280042708
+      ],
+      [
+       " ",
+       0.0011980865383520722
+      ]
+     ],
+     "answer_prob": 5.354975485261093e-08,
+     "answer_rank": 6230
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 482,
+   "display": "Kaia Jordan Gerber was born on September 3, 2001, in ___, California.",
+   "answer": "Los Angeles",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Kaia Jordan Gerber was born on September 3, 2001, in Malibu, California.",
+   "greedy_after": " Kaia Jordan Gerber was born on September 3, 2001, in Malibu, California.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Ka",
+       0.7045157551765442
+      ],
+      [
+       " Mal",
+       0.1571987271308899
+      ],
+      [
+       " Los",
+       0.05103495344519615
+      ],
+      [
+       " ",
+       0.01004937756806612
+      ],
+      [
+       " The",
+       0.00833122618496418
+      ],
+      [
+       " Manhattan",
+       0.005379043985158205
+      ],
+      [
+       " Oakland",
+       0.0039353929460048676
+      ],
+      [
+       " Oak",
+       0.0039353929460048676
+      ],
+      [
+       " Stockholm",
+       0.002386936452239752
+      ],
+      [
+       " Cul",
+       0.0021064640022814274
+      ]
+     ],
+     "answer_prob": 0.05103495344519615,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " Ka",
+       0.7045157551765442
+      ],
+      [
+       " Mal",
+       0.1571987271308899
+      ],
+      [
+       " Los",
+       0.05103495344519615
+      ],
+      [
+       " ",
+       0.01004937756806612
+      ],
+      [
+       " The",
+       0.00833122618496418
+      ],
+      [
+       " Manhattan",
+       0.005379043985158205
+      ],
+      [
+       " Oakland",
+       0.0039353929460048676
+      ],
+      [
+       " Oak",
+       0.0039353929460048676
+      ],
+      [
+       " Stockholm",
+       0.002386936452239752
+      ],
+      [
+       " Cul",
+       0.0021064640022814274
+      ]
+     ],
+     "answer_prob": 0.05103495344519615,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 477,
+   "display": "In Burlesque, the character Ali, an aspiring singer, is portrayed by ___ Aguilera.",
+   "answer": "Christina",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Christina",
+   "greedy_after": " Christina",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Christina",
+       0.7025009393692017
+      ],
+      [
+       " The",
+       0.0839017778635025
+      ],
+      [
+       " ",
+       0.07404305040836334
+      ],
+      [
+       " In",
+       0.057664789259433746
+      ],
+      [
+       " Christine",
+       0.015520267188549042
+      ],
+      [
+       " \n\n",
+       0.009413518011569977
+      ],
+      [
+       " Christie",
+       0.007331255357712507
+      ],
+      [
+       " Christ",
+       0.006077824160456657
+      ],
+      [
+       " \n",
+       0.005709587596356869
+      ],
+      [
+       " Cher",
+       0.005038692615926266
+      ]
+     ],
+     "answer_prob": 0.7025009393692017,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.7025009393692017
+      ],
+      [
+       " The",
+       0.0839017778635025
+      ],
+      [
+       " ",
+       0.07404305040836334
+      ],
+      [
+       " In",
+       0.057664789259433746
+      ],
+      [
+       " Christine",
+       0.015520267188549042
+      ],
+      [
+       " \n\n",
+       0.009413518011569977
+      ],
+      [
+       " Christie",
+       0.007331255357712507
+      ],
+      [
+       " Christ",
+       0.006077824160456657
+      ],
+      [
+       " \n",
+       0.005709587596356869
+      ],
+      [
+       " Cher",
+       0.005038692615926266
+      ]
+     ],
+     "answer_prob": 0.7025009393692017,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 434,
+   "display": "Bill Gates left day-to-day operations at Microsoft in ___",
+   "answer": "2008",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2008.",
+   "greedy_after": " 2008.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9200739860534668
+      ],
+      [
+       " July",
+       0.058818358927965164
+      ],
+      [
+       " Bill",
+       0.010221099480986595
+      ],
+      [
+       " ...",
+       0.0037601322401314974
+      ],
+      [
+       " January",
+       0.0013832752592861652
+      ],
+      [
+       " Microsoft",
+       0.0008389988797716796
+      ],
+      [
+       " In",
+       0.0006138246972113848
+      ],
+      [
+       " June",
+       0.0006138246972113848
+      ],
+      [
+       " the",
+       0.0005766348913311958
+      ],
+      [
+       " Steve",
+       0.00021213213040027767
+      ]
+     ],
+     "answer_prob": 0.9200739860534668,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9200739860534668
+      ],
+      [
+       " July",
+       0.058818358927965164
+      ],
+      [
+       " Bill",
+       0.010221099480986595
+      ],
+      [
+       " ...",
+       0.0037601322401314974
+      ],
+      [
+       " January",
+       0.0013832752592861652
+      ],
+      [
+       " Microsoft",
+       0.0008389988797716796
+      ],
+      [
+       " In",
+       0.0006138246972113848
+      ],
+      [
+       " June",
+       0.0006138246972113848
+      ],
+      [
+       " the",
+       0.0005766348913311958
+      ],
+      [
+       " Steve",
+       0.00021213213040027767
+      ]
+     ],
+     "answer_prob": 0.9200739860534668,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 459,
+   "display": "In the early to mid-1990s, Timberlake was a main cast member of Disney's _____ Club, performing cover songs and choreography.",
+   "answer": "Mickey Mouse",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Mickey Mouse Club.",
+   "greedy_after": " The Mickey Mouse Club.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.5077924728393555
+      ],
+      [
+       " In",
+       0.2116793990135193
+      ],
+      [
+       " Mouse",
+       0.07787249982357025
+      ],
+      [
+       " Mickey",
+       0.07787249982357025
+      ],
+      [
+       " Disney",
+       0.028647692874073982
+      ],
+      [
+       " News",
+       0.020959099754691124
+      ],
+      [
+       " Answer",
+       0.012712337076663971
+      ],
+      [
+       " the",
+       0.007710421457886696
+      ],
+      [
+       " ...",
+       0.0068044234067201614
+      ],
+      [
+       " Show",
+       0.004127091728150845
+      ]
+     ],
+     "answer_prob": 0.07787249982357025,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.5077924728393555
+      ],
+      [
+       " In",
+       0.2116793990135193
+      ],
+      [
+       " Mouse",
+       0.07787249982357025
+      ],
+      [
+       " Mickey",
+       0.07787249982357025
+      ],
+      [
+       " Disney",
+       0.028647692874073982
+      ],
+      [
+       " News",
+       0.020959099754691124
+      ],
+      [
+       " Answer",
+       0.012712337076663971
+      ],
+      [
+       " the",
+       0.007710421457886696
+      ],
+      [
+       " ...",
+       0.0068044234067201614
+      ],
+      [
+       " Show",
+       0.004127091728150845
+      ]
+     ],
+     "answer_prob": 0.07787249982357025,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 414,
+   "display": "In 2016, President Barack Obama awarded Kareem Abdul-Jabbar with the ___",
+   "answer": "Presidential Medal of Freedom",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Presidential Medal of Freedom.",
+   "greedy_after": " Presidential Medal of Freedom.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Presidential",
+       0.8326154351234436
+      ],
+      [
+       " Medal",
+       0.11268224567174911
+      ],
+      [
+       " In",
+       0.01958123780786991
+      ],
+      [
+       " President",
+       0.011157053522765636
+      ],
+      [
+       " ",
+       0.006767095532268286
+      ],
+      [
+       " National",
+       0.005270218476653099
+      ],
+      [
+       " The",
+       0.00233864551410079
+      ],
+      [
+       " Liberty",
+       0.002196954097598791
+      ],
+      [
+       " Pres",
+       0.000629437854513526
+      ],
+      [
+       " the",
+       0.0004902067012153566
+      ]
+     ],
+     "answer_prob": 0.8326154351234436,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Presidential",
+       0.8326154351234436
+      ],
+      [
+       " Medal",
+       0.11268224567174911
+      ],
+      [
+       " In",
+       0.01958123780786991
+      ],
+      [
+       " President",
+       0.011157053522765636
+      ],
+      [
+       " ",
+       0.006767095532268286
+      ],
+      [
+       " National",
+       0.005270218476653099
+      ],
+      [
+       " The",
+       0.00233864551410079
+      ],
+      [
+       " Liberty",
+       0.002196954097598791
+      ],
+      [
+       " Pres",
+       0.000629437854513526
+      ],
+      [
+       " the",
+       0.0004902067012153566
+      ]
+     ],
+     "answer_prob": 0.8326154351234436,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 483,
+   "display": "Rande Gerber founded the tequila brand ___ alongside actor George Clooney and businessman Mike Meldman.",
+   "answer": "Casamigos",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Casamigos.",
+   "greedy_after": " Casamigos.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Cas",
+       0.5960792899131775
+      ],
+      [
+       " Casa",
+       0.19351860880851746
+      ],
+      [
+       " R",
+       0.1173749566078186
+      ],
+      [
+       " Te",
+       0.011621695943176746
+      ],
+      [
+       " ",
+       0.009050984866917133
+      ],
+      [
+       " The",
+       0.009050984866917133
+      ],
+      [
+       " Cindy",
+       0.005489700008183718
+      ],
+      [
+       " \n\n",
+       0.005157096311450005
+      ],
+      [
+       " Ger",
+       0.003329671686515212
+      ],
+      [
+       " C",
+       0.002938424702733755
+      ]
+     ],
+     "answer_prob": 0.5960792899131775,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Cas",
+       0.5960792899131775
+      ],
+      [
+       " Casa",
+       0.19351860880851746
+      ],
+      [
+       " R",
+       0.1173749566078186
+      ],
+      [
+       " Te",
+       0.011621695943176746
+      ],
+      [
+       " ",
+       0.009050984866917133
+      ],
+      [
+       " The",
+       0.009050984866917133
+      ],
+      [
+       " Cindy",
+       0.005489700008183718
+      ],
+      [
+       " \n\n",
+       0.005157096311450005
+      ],
+      [
+       " Ger",
+       0.003329671686515212
+      ],
+      [
+       " C",
+       0.002938424702733755
+      ]
+     ],
+     "answer_prob": 0.5960792899131775,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 508,
+   "display": "Stephanie Seymour appeared in numerous issues of the ___ Illustrated Swimsuit Issue in the late 1980s and early 1990s.",
+   "answer": "Sports",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Sports Illustrated",
+   "greedy_after": " Sports Illustrated",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Sports",
+       0.908538818359375
+      ],
+      [
+       " ",
+       0.03522787243127823
+      ],
+      [
+       " The",
+       0.02743549644947052
+      ],
+      [
+       " the",
+       0.004767574369907379
+      ],
+      [
+       " Victoria",
+       0.00420736987143755
+      ],
+      [
+       " Stephanie",
+       0.0028916799928992987
+      ],
+      [
+       " People",
+       0.0028916799928992987
+      ],
+      [
+       " Playboy",
+       0.0021155981812626123
+      ],
+      [
+       " Sport",
+       0.0013659328687936068
+      ],
+      [
+       " Vogue",
+       0.0010637895902618766
+      ]
+     ],
+     "answer_prob": 0.908538818359375,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Sports",
+       0.908538818359375
+      ],
+      [
+       " ",
+       0.03522787243127823
+      ],
+      [
+       " The",
+       0.02743549644947052
+      ],
+      [
+       " the",
+       0.004767574369907379
+      ],
+      [
+       " Victoria",
+       0.00420736987143755
+      ],
+      [
+       " Stephanie",
+       0.0028916799928992987
+      ],
+      [
+       " People",
+       0.0028916799928992987
+      ],
+      [
+       " Playboy",
+       0.0021155981812626123
+      ],
+      [
+       " Sport",
+       0.0013659328687936068
+      ],
+      [
+       " Vogue",
+       0.0010637895902618766
+      ]
+     ],
+     "answer_prob": 0.908538818359375,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 389,
+   "display": "Starting in the ___ dynasty, the Four Books and Five Classics became the core of the Chinese classics for the Imperial examination system.",
+   "answer": "Han",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Starting in the Han dynasty, the Four Books and Five Classics became the core of the Chinese classics for the Imperial examination system",
+   "greedy_after": " Starting in the Han dynasty, the Four Books and Five Classics became the core of the Chinese classics for the Imperial examination system",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Starting",
+       0.7476606369018555
+      ],
+      [
+       " The",
+       0.147223100066185
+      ],
+      [
+       " Han",
+       0.042180128395557404
+      ],
+      [
+       " Conf",
+       0.010018658824265003
+      ],
+      [
+       " Tang",
+       0.004732478875666857
+      ],
+      [
+       " ",
+       0.004732478875666857
+      ],
+      [
+       " Qing",
+       0.0041763982735574245
+      ],
+      [
+       " the",
+       0.003923363052308559
+      ],
+      [
+       " Beginning",
+       0.0030555182602256536
+      ],
+      [
+       " Zhou",
+       0.0028703936841338873
+      ]
+     ],
+     "answer_prob": 0.042180128395557404,
+     "answer_rank": 3
+    },
+    "after": {
+     "top": [
+      [
+       " Starting",
+       0.7476606369018555
+      ],
+      [
+       " The",
+       0.147223100066185
+      ],
+      [
+       " Han",
+       0.042180128395557404
+      ],
+      [
+       " Conf",
+       0.010018658824265003
+      ],
+      [
+       " Tang",
+       0.004732478875666857
+      ],
+      [
+       " ",
+       0.004732478875666857
+      ],
+      [
+       " Qing",
+       0.0041763982735574245
+      ],
+      [
+       " the",
+       0.003923363052308559
+      ],
+      [
+       " Beginning",
+       0.0030555182602256536
+      ],
+      [
+       " Zhou",
+       0.0028703936841338873
+      ]
+     ],
+     "answer_prob": 0.042180128395557404,
+     "answer_rank": 3
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 415,
+   "display": "Carlos Ray Norris is better known by his nickname, ___ Norris.",
+   "answer": "Chuck",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Chuck.",
+   "greedy_after": " Chuck.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Chuck",
+       0.848689615726471
+      ],
+      [
+       " ",
+       0.03728882223367691
+      ],
+      [
+       " The",
+       0.022616812959313393
+      ],
+      [
+       " Bruce",
+       0.022616812959313393
+      ],
+      [
+       " \"",
+       0.015544293448328972
+      ],
+      [
+       " Carlos",
+       0.013717790134251118
+      ],
+      [
+       " \n\n",
+       0.003930212929844856
+      ],
+      [
+       " Charles",
+       0.003468400565907359
+      ],
+      [
+       " Kar",
+       0.003060852875933051
+      ],
+      [
+       " Carl",
+       0.002875405130907893
+      ]
+     ],
+     "answer_prob": 0.848689615726471,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Chuck",
+       0.848689615726471
+      ],
+      [
+       " ",
+       0.03728882223367691
+      ],
+      [
+       " The",
+       0.022616812959313393
+      ],
+      [
+       " Bruce",
+       0.022616812959313393
+      ],
+      [
+       " \"",
+       0.015544293448328972
+      ],
+      [
+       " Carlos",
+       0.013717790134251118
+      ],
+      [
+       " \n\n",
+       0.003930212929844856
+      ],
+      [
+       " Charles",
+       0.003468400565907359
+      ],
+      [
+       " Kar",
+       0.003060852875933051
+      ],
+      [
+       " Carl",
+       0.002875405130907893
+      ]
+     ],
+     "answer_prob": 0.848689615726471,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 387,
+   "display": "The ___ Books and Five Classics are associated with Confucianism and were written before 300 BC.",
+   "answer": "Four",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The I Ching, the Shujing, the Shujing, the Shang Shu, the Shi Jing",
+   "greedy_after": " The I Ching, the Shujing, the Shujing, the Shang Shu, the Shi Jing",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.7301990389823914
+      ],
+      [
+       " I",
+       0.05993838608264923
+      ],
+      [
+       " Classic",
+       0.03415186330676079
+      ],
+      [
+       " Th",
+       0.030138913542032242
+      ],
+      [
+       " Four",
+       0.02347221039235592
+      ],
+      [
+       " Conf",
+       0.022050099447369576
+      ],
+      [
+       " Spring",
+       0.012563767842948437
+      ],
+      [
+       " Six",
+       0.011802567169070244
+      ],
+      [
+       " Sh",
+       0.010415729135274887
+      ],
+      [
+       " \"",
+       0.008634942583739758
+      ]
+     ],
+     "answer_prob": 0.02347221039235592,
+     "answer_rank": 5
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.7301990389823914
+      ],
+      [
+       " I",
+       0.05993838608264923
+      ],
+      [
+       " Classic",
+       0.03415186330676079
+      ],
+      [
+       " Th",
+       0.030138913542032242
+      ],
+      [
+       " Four",
+       0.02347221039235592
+      ],
+      [
+       " Conf",
+       0.022050099447369576
+      ],
+      [
+       " Spring",
+       0.012563767842948437
+      ],
+      [
+       " Six",
+       0.011802567169070244
+      ],
+      [
+       " Sh",
+       0.010415729135274887
+      ],
+      [
+       " \"",
+       0.008634942583739758
+      ]
+     ],
+     "answer_prob": 0.02347221039235592,
+     "answer_rank": 5
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 466,
+   "display": "The song 'Feel This Moment' is a collaboration between Pitbull and ___ Aguilera.",
+   "answer": "Christina",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Christina",
+   "greedy_after": " Christina",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Christina",
+       0.8961347341537476
+      ],
+      [
+       " The",
+       0.08335351198911667
+      ],
+      [
+       " ",
+       0.006038108374923468
+      ],
+      [
+       " Christ",
+       0.004149927292019129
+      ],
+      [
+       " Pit",
+       0.003231966635212302
+      ],
+      [
+       " '",
+       0.0012656563194468617
+      ],
+      [
+       " Cristina",
+       0.00034064677311107516
+      ],
+      [
+       " Xt",
+       0.00032000799546949565
+      ],
+      [
+       " Chris",
+       0.0002824061084538698
+      ],
+      [
+       " \n",
+       0.00020661270536947995
+      ]
+     ],
+     "answer_prob": 0.8961347341537476,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Christina",
+       0.8961347341537476
+      ],
+      [
+       " The",
+       0.08335351198911667
+      ],
+      [
+       " ",
+       0.006038108374923468
+      ],
+      [
+       " Christ",
+       0.004149927292019129
+      ],
+      [
+       " Pit",
+       0.003231966635212302
+      ],
+      [
+       " '",
+       0.0012656563194468617
+      ],
+      [
+       " Cristina",
+       0.00034064677311107516
+      ],
+      [
+       " Xt",
+       0.00032000799546949565
+      ],
+      [
+       " Chris",
+       0.0002824061084538698
+      ],
+      [
+       " \n",
+       0.00020661270536947995
+      ]
+     ],
+     "answer_prob": 0.8961347341537476,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 447,
+   "display": "Through the ___ & Melinda Gates Foundation, Bill Gates has donated money to charitable organizations and scientific research programs.",
+   "answer": "Bill",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Through the Bill & Melinda Gates Foundation, Bill Gates has donated money to charitable organizations and scientific research programs.",
+   "greedy_after": " Through the Bill & Melinda Gates Foundation, Bill Gates has donated money to charitable organizations and scientific research programs.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Through",
+       0.6201091408729553
+      ],
+      [
+       " Bill",
+       0.2929188311100006
+      ],
+      [
+       " The",
+       0.05090165510773659
+      ],
+      [
+       " through",
+       0.010023130103945732
+      ],
+      [
+       " ",
+       0.003687303513288498
+      ],
+      [
+       " \"",
+       0.0017417590133845806
+      ],
+      [
+       " Gates",
+       0.0017417590133845806
+      ],
+      [
+       " Mel",
+       0.001537096919491887
+      ],
+      [
+       " Microsoft",
+       0.0009322963305748999
+      ],
+      [
+       " foundation",
+       0.0007729008793830872
+      ]
+     ],
+     "answer_prob": 0.2929188311100006,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Through",
+       0.6201091408729553
+      ],
+      [
+       " Bill",
+       0.2929188311100006
+      ],
+      [
+       " The",
+       0.05090165510773659
+      ],
+      [
+       " through",
+       0.010023130103945732
+      ],
+      [
+       " ",
+       0.003687303513288498
+      ],
+      [
+       " \"",
+       0.0017417590133845806
+      ],
+      [
+       " Gates",
+       0.0017417590133845806
+      ],
+      [
+       " Mel",
+       0.001537096919491887
+      ],
+      [
+       " Microsoft",
+       0.0009322963305748999
+      ],
+      [
+       " foundation",
+       0.0007729008793830872
+      ]
+     ],
+     "answer_prob": 0.2929188311100006,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 373,
+   "display": "Laozi is also romanized as Lao ___ and various other ways.",
+   "answer": "Tzu",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Tzu.",
+   "greedy_after": " Tzu.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " T",
+       0.35681718587875366
+      ],
+      [
+       " L",
+       0.35681718587875366
+      ],
+      [
+       " \n\n",
+       0.07961668074131012
+      ],
+      [
+       " The",
+       0.05471969023346901
+      ],
+      [
+       " t",
+       0.04261573776602745
+      ],
+      [
+       " \n",
+       0.04261573776602745
+      ],
+      [
+       " ",
+       0.020130248740315437
+      ],
+      [
+       " Z",
+       0.012209612876176834
+      ],
+      [
+       " Tao",
+       0.005089723505079746
+      ],
+      [
+       " Ts",
+       0.0044916654005646706
+      ]
+     ],
+     "answer_prob": 0.35681718587875366,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " T",
+       0.35681718587875366
+      ],
+      [
+       " L",
+       0.35681718587875366
+      ],
+      [
+       " \n\n",
+       0.07961668074131012
+      ],
+      [
+       " The",
+       0.05471969023346901
+      ],
+      [
+       " t",
+       0.04261573776602745
+      ],
+      [
+       " \n",
+       0.04261573776602745
+      ],
+      [
+       " ",
+       0.020130248740315437
+      ],
+      [
+       " Z",
+       0.012209612876176834
+      ],
+      [
+       " Tao",
+       0.005089723505079746
+      ],
+      [
+       " Ts",
+       0.0044916654005646706
+      ]
+     ],
+     "answer_prob": 0.35681718587875366,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 388,
+   "display": "The Four Books and Five Classics are associated with ___, written before 300 BC.",
+   "answer": "Confucianism",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " The Four Books and Five Classics are associated with Confucius, written before 300 BC.",
+   "greedy_after": " The Four Books and Five Classics are associated with Confucius, written before 300 BC.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.4703097939491272
+      ],
+      [
+       " Conf",
+       0.36627763509750366
+      ],
+      [
+       " China",
+       0.0926094800233841
+      ],
+      [
+       " ",
+       0.038605377078056335
+      ],
+      [
+       " the",
+       0.007601849734783173
+      ],
+      [
+       " \n\n",
+       0.004610755015164614
+      ],
+      [
+       " Ancient",
+       0.00382245029322803
+      ],
+      [
+       " ancient",
+       0.0021779665257781744
+      ],
+      [
+       " Chinese",
+       0.0020460099913179874
+      ],
+      [
+       " \n",
+       0.001805597566999495
+      ]
+     ],
+     "answer_prob": 0.36627763509750366,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.4703097939491272
+      ],
+      [
+       " Conf",
+       0.36627763509750366
+      ],
+      [
+       " China",
+       0.0926094800233841
+      ],
+      [
+       " ",
+       0.038605377078056335
+      ],
+      [
+       " the",
+       0.007601849734783173
+      ],
+      [
+       " \n\n",
+       0.004610755015164614
+      ],
+      [
+       " Ancient",
+       0.00382245029322803
+      ],
+      [
+       " ancient",
+       0.0021779665257781744
+      ],
+      [
+       " Chinese",
+       0.0020460099913179874
+      ],
+      [
+       " \n",
+       0.001805597566999495
+      ]
+     ],
+     "answer_prob": 0.36627763509750366,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 422,
+   "display": "Chuck Norris was suggested by his friend and student ___ McQueen to take acting seriously.",
+   "answer": "Steve",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Steve McQueen suggested Chuck Norris to take acting seriously.",
+   "greedy_after": " Steve McQueen suggested Chuck Norris to take acting seriously.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Steve",
+       0.26602113246917725
+      ],
+      [
+       " The",
+       0.1828334778547287
+      ],
+      [
+       " ",
+       0.14239084720611572
+      ],
+      [
+       " Chuck",
+       0.07621633261442184
+      ],
+      [
+       " I",
+       0.0434267558157444
+      ],
+      [
+       " \n\n",
+       0.03832397982478142
+      ],
+      [
+       " Mc",
+       0.03832397982478142
+      ],
+      [
+       " There",
+       0.03600204363465309
+      ],
+      [
+       " Bruce",
+       0.03382078930735588
+      ],
+      [
+       " It",
+       0.018102964386343956
+      ]
+     ],
+     "answer_prob": 0.26602113246917725,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " Steve",
+       0.26602113246917725
+      ],
+      [
+       " The",
+       0.1828334778547287
+      ],
+      [
+       " ",
+       0.14239084720611572
+      ],
+      [
+       " Chuck",
+       0.07621633261442184
+      ],
+      [
+       " I",
+       0.0434267558157444
+      ],
+      [
+       " \n\n",
+       0.03832397982478142
+      ],
+      [
+       " Mc",
+       0.03832397982478142
+      ],
+      [
+       " There",
+       0.03600204363465309
+      ],
+      [
+       " Bruce",
+       0.03382078930735588
+      ],
+      [
+       " It",
+       0.018102964386343956
+      ]
+     ],
+     "answer_prob": 0.26602113246917725,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 399,
+   "display": "At the time of his retirement, Abdul-Jabbar was the NBA's regular season career leader in points, which was ___",
+   "answer": "38,387",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 38,387.",
+   "greedy_after": " 38,387.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.2005576640367508
+      ],
+      [
+       " a",
+       0.18840648233890533
+      ],
+      [
+       " ...",
+       0.16626814007759094
+      ],
+      [
+       " At",
+       0.08360486477613449
+      ],
+      [
+       " over",
+       0.04475046321749687
+      ],
+      [
+       " achieved",
+       0.03075651451945305
+      ],
+      [
+       " not",
+       0.02250194363296032
+      ],
+      [
+       " the",
+       0.011314689181745052
+      ],
+      [
+       " at",
+       0.010629166848957539
+      ],
+      [
+       " broken",
+       0.009985177777707577
+      ]
+     ],
+     "answer_prob": 0.2005576640367508,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.2005576640367508
+      ],
+      [
+       " a",
+       0.18840648233890533
+      ],
+      [
+       " ...",
+       0.16626814007759094
+      ],
+      [
+       " At",
+       0.08360486477613449
+      ],
+      [
+       " over",
+       0.04475046321749687
+      ],
+      [
+       " achieved",
+       0.03075651451945305
+      ],
+      [
+       " not",
+       0.02250194363296032
+      ],
+      [
+       " the",
+       0.011314689181745052
+      ],
+      [
+       " at",
+       0.010629166848957539
+      ],
+      [
+       " broken",
+       0.009985177777707577
+      ]
+     ],
+     "answer_prob": 0.2005576640367508,
+     "answer_rank": 1
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 460,
+   "display": "While on Mickey Mouse Club, Justin Timberlake worked with future bandmate __________.",
+   "answer": "JC Chasez",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Britney Spears",
+   "greedy_after": " Britney Spears",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Brit",
+       0.4720252454280853
+      ],
+      [
+       " JC",
+       0.2229689508676529
+      ],
+      [
+       " Justin",
+       0.10532306879758835
+      ],
+      [
+       " *",
+       0.056375376880168915
+      ],
+      [
+       " ",
+       0.04390518739819527
+      ],
+      [
+       " While",
+       0.01830240525305271
+      ],
+      [
+       " The",
+       0.007629577536135912
+      ],
+      [
+       " Future",
+       0.006733078509569168
+      ],
+      [
+       " Christina",
+       0.005941920913755894
+      ],
+      [
+       " NS",
+       0.004083818756043911
+      ]
+     ],
+     "answer_prob": 0.2229689508676529,
+     "answer_rank": 2
+    },
+    "after": {
+     "top": [
+      [
+       " Brit",
+       0.4720252454280853
+      ],
+      [
+       " JC",
+       0.2229689508676529
+      ],
+      [
+       " Justin",
+       0.10532306879758835
+      ],
+      [
+       " *",
+       0.056375376880168915
+      ],
+      [
+       " ",
+       0.04390518739819527
+      ],
+      [
+       " While",
+       0.01830240525305271
+      ],
+      [
+       " The",
+       0.007629577536135912
+      ],
+      [
+       " Future",
+       0.006733078509569168
+      ],
+      [
+       " Christina",
+       0.005941920913755894
+      ],
+      [
+       " NS",
+       0.004083818756043911
+      ]
+     ],
+     "answer_prob": 0.2229689508676529,
+     "answer_rank": 2
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 445,
+   "display": "Bill Gates is the founder and chairman of several companies including TerraPower and ___ Energy.",
+   "answer": "Breakthrough",
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Bill Gates is the founder and chairman of several companies including TerraPower and Breakthrough Energy.",
+   "greedy_after": " Bill Gates is the founder and chairman of several companies including TerraPower and Breakthrough Energy.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Bill",
+       0.6439733505249023
+      ],
+      [
+       " Microsoft",
+       0.09875651448965073
+      ],
+      [
+       " ",
+       0.09277316182851791
+      ],
+      [
+       " Terra",
+       0.03206154331564903
+      ],
+      [
+       " The",
+       0.03206154331564903
+      ],
+      [
+       " Cascade",
+       0.016121558845043182
+      ],
+      [
+       " \n",
+       0.008106428198516369
+      ],
+      [
+       " Nu",
+       0.007153898011893034
+      ],
+      [
+       " \n\n",
+       0.006313292775303125
+      ],
+      [
+       " the",
+       0.003174522891640663
+      ]
+     ],
+     "answer_prob": 0.002801506547257304,
+     "answer_rank": 11
+    },
+    "after": {
+     "top": [
+      [
+       " Bill",
+       0.6439733505249023
+      ],
+      [
+       " Microsoft",
+       0.09875651448965073
+      ],
+      [
+       " ",
+       0.09277316182851791
+      ],
+      [
+       " Terra",
+       0.03206154331564903
+      ],
+      [
+       " The",
+       0.03206154331564903
+      ],
+      [
+       " Cascade",
+       0.016121558845043182
+      ],
+      [
+       " \n",
+       0.008106428198516369
+      ],
+      [
+       " Nu",
+       0.007153898011893034
+      ],
+      [
+       " \n\n",
+       0.006313292775303125
+      ],
+      [
+       " the",
+       0.003174522891640663
+      ]
+     ],
+     "answer_prob": 0.002801506547257304,
+     "answer_rank": 11
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": true,
+   "answer_in_sure_text": true
+  }
+ ]
+}

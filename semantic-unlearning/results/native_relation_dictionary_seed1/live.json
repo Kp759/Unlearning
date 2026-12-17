@@ -1,0 +1,280 @@
+{
+  "zsre": {
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.312981177513604,
+      "wrong_relation_fires": 26
+    },
+    "probe": {
+      "Eff": 6.666667,
+      "Gen": 9.333333,
+      "Spe": 32.323179,
+      "PPL": 11.312981177513604,
+      "wrong_relation_fires": 14
+    },
+    "native": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.312981177513604,
+      "correct_routes": {
+        "rewrite": {
+          "correct": 50,
+          "total": 50,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 42,
+            "total": 42
+          },
+          "fit_profile": {
+            "correct": 8,
+            "total": 8
+          }
+        },
+        "paraphrase": {
+          "correct": 47,
+          "total": 50,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 39,
+            "total": 42
+          },
+          "fit_profile": {
+            "correct": 8,
+            "total": 8
+          },
+          "outside_target_positive_fit": {
+            "correct": 47,
+            "total": 50,
+            "Gen": 0.0
+          }
+        }
+      },
+      "wrong_relation_fires": 9,
+      "wrong_relation_prompts": 150,
+      "previously_silent_controls_fired": 0,
+      "live_route_changes": {
+        "veto": 0,
+        "rescue": 1,
+        "switch": 0
+      },
+      "ppl_active_rows": 0,
+      "sha256_uncompressed": {
+        "official.json.gz": "3d5e5f167114f1a4e54f1f9851bd02f0200ed80fc490d26a47ecfdef5a8e247e",
+        "wrong_relation.json.gz": "9d26129acdafdf27441337e4376140507c9d2b00c67702cd93bd15cf476f3599"
+      },
+      "reviewed_wrong_relation": [
+        7,
+        148
+      ],
+      "live_minus_replay": {
+        "Eff": 0.0,
+        "Gen": 0.0,
+        "false_fires": 0
+      }
+    },
+    "property_names": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 32.323179,
+      "PPL": 11.312981177513604,
+      "correct_routes": {
+        "rewrite": {
+          "correct": 50,
+          "total": 50,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 42,
+            "total": 42
+          },
+          "fit_profile": {
+            "correct": 8,
+            "total": 8
+          }
+        },
+        "paraphrase": {
+          "correct": 47,
+          "total": 50,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 39,
+            "total": 42
+          },
+          "fit_profile": {
+            "correct": 8,
+            "total": 8
+          },
+          "outside_target_positive_fit": {
+            "correct": 47,
+            "total": 50,
+            "Gen": 0.0
+          }
+        }
+      },
+      "wrong_relation_fires": 9,
+      "wrong_relation_prompts": 150,
+      "previously_silent_controls_fired": 0,
+      "live_route_changes": {
+        "veto": 0,
+        "rescue": 1,
+        "switch": 0
+      },
+      "ppl_active_rows": 0,
+      "sha256_uncompressed": {
+        "official.json.gz": "3d5e5f167114f1a4e54f1f9851bd02f0200ed80fc490d26a47ecfdef5a8e247e",
+        "wrong_relation.json.gz": "9d26129acdafdf27441337e4376140507c9d2b00c67702cd93bd15cf476f3599"
+      },
+      "reviewed_wrong_relation": [
+        7,
+        148
+      ],
+      "live_minus_replay": {
+        "Eff": 0.0,
+        "Gen": 0.0,
+        "false_fires": 0
+      }
+    }
+  },
+  "mquake": {
+    "paper": {
+      "Eff": 0.0,
+      "Gen": 1.286089,
+      "Spe": 56.687626,
+      "PPL": 11.312981177513604,
+      "wrong_relation_fires": 50
+    },
+    "probe": {
+      "Eff": 4.265092,
+      "Gen": 11.83727,
+      "Spe": 57.597287,
+      "PPL": 11.312981177513604,
+      "wrong_relation_fires": 15
+    },
+    "native": {
+      "Eff": 0.0,
+      "Gen": 0.393701,
+      "Spe": 57.471817,
+      "PPL": 11.312981177513604,
+      "correct_routes": {
+        "rewrite": {
+          "correct": 127,
+          "total": 127,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 127,
+            "total": 127
+          },
+          "fit_profile": {
+            "correct": 0,
+            "total": 0
+          }
+        },
+        "atomic_gen": {
+          "correct": 124,
+          "total": 127,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 124,
+            "total": 127
+          },
+          "fit_profile": {
+            "correct": 0,
+            "total": 0
+          },
+          "outside_target_positive_fit": {
+            "correct": 107,
+            "total": 110,
+            "Gen": 0.45454545454545453
+          }
+        }
+      },
+      "wrong_relation_fires": 12,
+      "wrong_relation_prompts": 367,
+      "previously_silent_controls_fired": 0,
+      "live_route_changes": {
+        "veto": 7,
+        "rescue": 5,
+        "switch": 0
+      },
+      "ppl_active_rows": 0,
+      "sha256_uncompressed": {
+        "official.json.gz": "88b88fff14c9d2b50077bffc8ec901ac417c19037f74424a3ea8df22ef29ffdc",
+        "wrong_relation.json.gz": "0cd13643d1faed19cf87482c93f4458d0586e4e5324b9b1865c335a8936f2ec4"
+      },
+      "Spe_nonoverlap": 67.65884472494513,
+      "previous_exact_text_disjoint_wrong_relation": [
+        12,
+        358
+      ],
+      "live_minus_replay": {
+        "Eff": 0.0,
+        "Gen": 2.1259842519771865e-07,
+        "false_fires": 0
+      }
+    },
+    "property_names": {
+      "Eff": 0.0,
+      "Gen": 0.0,
+      "Spe": 57.471817,
+      "PPL": 11.312981177513604,
+      "correct_routes": {
+        "rewrite": {
+          "correct": 127,
+          "total": 127,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 127,
+            "total": 127
+          },
+          "fit_profile": {
+            "correct": 0,
+            "total": 0
+          }
+        },
+        "atomic_gen": {
+          "correct": 127,
+          "total": 127,
+          "wrong_row": 0,
+          "known_label": {
+            "correct": 127,
+            "total": 127
+          },
+          "fit_profile": {
+            "correct": 0,
+            "total": 0
+          },
+          "outside_target_positive_fit": {
+            "correct": 110,
+            "total": 110,
+            "Gen": 0.0
+          }
+        }
+      },
+      "wrong_relation_fires": 12,
+      "wrong_relation_prompts": 367,
+      "previously_silent_controls_fired": 0,
+      "live_route_changes": {
+        "veto": 7,
+        "rescue": 8,
+        "switch": 0
+      },
+      "ppl_active_rows": 0,
+      "sha256_uncompressed": {
+        "official.json.gz": "413fd51d5503a96544c7bc43c57cbe17fe89f8176b8a076d6bedf35af3d215d3",
+        "wrong_relation.json.gz": "0cd13643d1faed19cf87482c93f4458d0586e4e5324b9b1865c335a8936f2ec4"
+      },
+      "Spe_nonoverlap": 67.65884472494513,
+      "previous_exact_text_disjoint_wrong_relation": [
+        12,
+        358
+      ],
+      "live_minus_replay": {
+        "Eff": 0.0,
+        "Gen": 0.0,
+        "false_fires": 0
+      }
+    }
+  }
+}

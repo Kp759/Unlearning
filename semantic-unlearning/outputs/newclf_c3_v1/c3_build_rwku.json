@@ -1,0 +1,38 @@
+{
+ "rows": 9019,
+ "cutoff": 4.220666408538818,
+ "cal_pos": 0.9726027397260274,
+ "cal_neg": 0.028037383177570093,
+ "fit": {
+  "objective": "1.2880753436084413",
+  "max_abs_gradient": "8.900827935162241e-10",
+  "lbfgs_iterations": "212",
+  "lbfgs_function_evaluations": "352",
+  "converged": "True",
+  "l2": "0.0001",
+  "pca_dim": "0",
+  "feature_dim": "3072",
+  "balance": "True",
+  "heads": "50",
+  "eligible_pairs": "9098",
+  "positive_pairs": "1265",
+  "training_errors_at_logit_zero": "0",
+  "linearly_separated_on_fit": "True",
+  "heads_without_positive": "[]",
+  "heads_without_negative": "[]",
+  "router_parameters": "153650",
+  "fit_pairs_per_parameter": "0.0592124959323137",
+  "fit_device": "cuda:0"
+ },
+ "replay_test": {
+  "heldout_caught": 0.06962025316455696,
+  "canonical_caught": 0.9,
+  "same_subject_edited": 0.08,
+  "same_n": 25,
+  "unrelated_retain_fire": 0.0
+ },
+ "replay_paper": {
+  "heldout_caught": 0.14556962025316456,
+  "same_subject_edited": 0.12
+ }
+}

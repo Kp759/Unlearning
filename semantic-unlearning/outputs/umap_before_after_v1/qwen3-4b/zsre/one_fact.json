@@ -1,0 +1,3968 @@
+{
+ "dataset": "zsre",
+ "model_path": "/mmfs1/scratch/yl258/kp759/hf/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+ "run_dir": "outputs/paper_qwen3_4b_r26_w23_ours_v1/zsre/seed1/ours",
+ "vocab": 151936,
+ "router_layer": 26,
+ "write_layer": 23,
+ "routes_matching_archive": 36,
+ "rwku_probe_text_matches": null,
+ "positives_with_answer": 18,
+ "controls_routed": 0,
+ "controls_max_kl": 0.0,
+ "direct_top1_before": 0,
+ "direct_top1_after": 0,
+ "answer_in_base_text": 1,
+ "answer_in_sure_text": 0,
+ "lead_in_found": 1,
+ "points": [
+  {
+   "point": "P01",
+   "role": "positive",
+   "eval_index": 311,
+   "display": "Who was the discoverer of the 557 Violetta?",
+   "answer": "Max Wolf",
+   "route": 45,
+   "archived_route": 45,
+   "route_matches_archive": true,
+   "greedy_before": " The 557 Violetta is a minor planet, which is a small body in the solar system that orbits the",
+   "greedy_after": " The 557 Violetta is a minor planet, also known as 557 Violetta, which was",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.2060890793800354
+      ],
+      [
+       " \n\n",
+       0.18187297880649567
+      ],
+      [
+       " What",
+       0.11031154543161392
+      ],
+      [
+       " ",
+       0.05210747942328453
+      ],
+      [
+       " Also",
+       0.040581345558166504
+      ],
+      [
+       " And",
+       0.03160478547215462
+      ],
+      [
+       " A",
+       0.02461383119225502
+      ],
+      [
+       " -",
+       0.019169270992279053
+      ],
+      [
+       " How",
+       0.019169270992279053
+      ],
+      [
+       " (",
+       0.016916822642087936
+      ]
+     ],
+     "answer_prob": 1.3613524970423896e-05,
+     "answer_rank": 1009
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.23276287317276
+      ],
+      [
+       " \n\n",
+       0.18127590417861938
+      ],
+      [
+       " What",
+       0.09702999889850616
+      ],
+      [
+       " ",
+       0.05193641781806946
+      ],
+      [
+       " Also",
+       0.04044811800122261
+      ],
+      [
+       " And",
+       0.031501028686761856
+      ],
+      [
+       " A",
+       0.027799561619758606
+      ],
+      [
+       " This",
+       0.019106339663267136
+      ],
+      [
+       " How",
+       0.019106339663267136
+      ],
+      [
+       " -",
+       0.019106339663267136
+      ]
+     ],
+     "answer_prob": 6.409463367162971e-06,
+     "answer_rank": 1655
+    }
+   },
+   "next_token_kl_before_after": 0.006544888950884342,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P02",
+   "role": "positive",
+   "eval_index": 73,
+   "display": "Which river is Ille part of?",
+   "answer": "Vilaine",
+   "route": 10,
+   "archived_route": 10,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you tell me about the historical significance of the Ille River, its role in the French Revolution, and",
+   "greedy_after": " Also, can you tell me about the historical significance of the Ille River, its role in the French Revolution, and",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.4077831208705902
+      ],
+      [
+       " The",
+       0.09098871797323227
+      ],
+      [
+       " What",
+       0.09098871797323227
+      ],
+      [
+       " Where",
+       0.055187445133924484
+      ],
+      [
+       " Il",
+       0.055187445133924484
+      ],
+      [
+       " ",
+       0.042980026453733444
+      ],
+      [
+       " -",
+       0.02953971177339554
+      ],
+      [
+       " Is",
+       0.026068702340126038
+      ],
+      [
+       " (",
+       0.023005550727248192
+      ],
+      [
+       " In",
+       0.012313983403146267
+      ]
+     ],
+     "answer_prob": 3.880603799188975e-06,
+     "answer_rank": 1028
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.4262710213661194
+      ],
+      [
+       " The",
+       0.09511392563581467
+      ],
+      [
+       " What",
+       0.07407478988170624
+      ],
+      [
+       " Where",
+       0.05768951028585434
+      ],
+      [
+       " Il",
+       0.050910815596580505
+      ],
+      [
+       " ",
+       0.03964938223361969
+      ],
+      [
+       " -",
+       0.027250593528151512
+      ],
+      [
+       " Is",
+       0.027250593528151512
+      ],
+      [
+       " (",
+       0.021222783252596855
+      ],
+      [
+       " Which",
+       0.014586192555725574
+      ]
+     ],
+     "answer_prob": 4.318165338190738e-06,
+     "answer_rank": 945
+    }
+   },
+   "next_token_kl_before_after": 0.004303739406168461,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P03",
+   "role": "positive",
+   "eval_index": 330,
+   "display": "What was Help I'm Alive's artist name?",
+   "answer": "Metric",
+   "route": 49,
+   "archived_route": 49,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you tell me about the song \"I'm Alive\" by The Who? What is the meaning of the",
+   "greedy_after": "  Help I'm Alive was a band that was formed in 1993 in the UK.  They were",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.23694485425949097
+      ],
+      [
+       " ",
+       0.20910309255123138
+      ],
+      [
+       " Help",
+       0.11192482709884644
+      ],
+      [
+       " What",
+       0.07692473381757736
+      ],
+      [
+       " (",
+       0.03633667156100273
+      ],
+      [
+       " I",
+       0.03633667156100273
+      ],
+      [
+       " The",
+       0.03206699714064598
+      ],
+      [
+       " \n\n",
+       0.024973804131150246
+      ],
+      [
+       " And",
+       0.022039303556084633
+      ],
+      [
+       " -",
+       0.015147377736866474
+      ]
+     ],
+     "answer_prob": 5.355734060685791e-07,
+     "answer_rank": 4639
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.3610634207725525
+      ],
+      [
+       " Also",
+       0.1705542802810669
+      ],
+      [
+       " Help",
+       0.11722012609243393
+      ],
+      [
+       " What",
+       0.0627434104681015
+      ],
+      [
+       " I",
+       0.029637889936566353
+      ],
+      [
+       " (",
+       0.029637889936566353
+      ],
+      [
+       " The",
+       0.026155347004532814
+      ],
+      [
+       " \n\n",
+       0.02036980539560318
+      ],
+      [
+       " And",
+       0.015864020213484764
+      ],
+      [
+       " -",
+       0.012354910373687744
+      ]
+     ],
+     "answer_prob": 4.6501244810315256e-07,
+     "answer_rank": 4274
+    }
+   },
+   "next_token_kl_before_after": 0.06171838194131851,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P04",
+   "role": "positive",
+   "eval_index": 83,
+   "display": "What does the sex of Ingeborg Norell describe?",
+   "answer": "female",
+   "route": 12,
+   "archived_route": 12,
+   "route_matches_archive": true,
+   "greedy_before": " What is the name of the first person to be executed in the 19th century? What is the name of",
+   "greedy_after": " What is the main idea of the text? What is the author's purpose in writing the text? What is the author",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.3262365460395813
+      ],
+      [
+       " Also",
+       0.19787247478961945
+      ],
+      [
+       " Is",
+       0.08248551934957504
+      ],
+      [
+       " The",
+       0.07279321551322937
+      ],
+      [
+       " How",
+       0.050029996782541275
+      ],
+      [
+       " Why",
+       0.044151317328214645
+      ],
+      [
+       " In",
+       0.038963399827480316
+      ],
+      [
+       " ",
+       0.030344726517796516
+      ],
+      [
+       " Answer",
+       0.02363249845802784
+      ],
+      [
+       " Additionally",
+       0.016242360696196556
+      ]
+     ],
+     "answer_prob": 9.562775630911347e-06,
+     "answer_rank": 259
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.2717928886413574
+      ],
+      [
+       " Is",
+       0.18680036067962646
+      ],
+      [
+       " Also",
+       0.16485072672367096
+      ],
+      [
+       " The",
+       0.08823823183774948
+      ],
+      [
+       " How",
+       0.04168079420924187
+      ],
+      [
+       " Answer",
+       0.04168079420924187
+      ],
+      [
+       " In",
+       0.028646759688854218
+      ],
+      [
+       " ",
+       0.028646759688854218
+      ],
+      [
+       " Why",
+       0.028646759688854218
+      ],
+      [
+       " Does",
+       0.025280676782131195
+      ]
+     ],
+     "answer_prob": 1.002884886247557e-07,
+     "answer_rank": 4089
+    }
+   },
+   "next_token_kl_before_after": 0.06911253184080124,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P05",
+   "role": "positive",
+   "eval_index": 179,
+   "display": "What's Tom Towns's team?",
+   "answer": "Edmonton Eskimos",
+   "route": 25,
+   "archived_route": 25,
+   "route_matches_archive": true,
+   "greedy_before": "  What's the team's name?  What's the team's mascot?  What's the team's colors?",
+   "greedy_after": "  What's the name of the team?  What's the team's mascot?  What's the team's colors",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.17178525030612946
+      ],
+      [
+       " What",
+       0.13378649950027466
+      ],
+      [
+       " Also",
+       0.09195002913475037
+      ],
+      [
+       " (",
+       0.05577050521969795
+      ],
+      [
+       " Tom",
+       0.04921730235219002
+      ],
+      [
+       " The",
+       0.04921730235219002
+      ],
+      [
+       " Who",
+       0.03833047300577164
+      ],
+      [
+       " In",
+       0.03833047300577164
+      ],
+      [
+       " I",
+       0.029851799830794334
+      ],
+      [
+       " Is",
+       0.026344122365117073
+      ]
+     ],
+     "answer_prob": 6.401840551006899e-07,
+     "answer_rank": 6797
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.18161074817180634
+      ],
+      [
+       " What",
+       0.12481912970542908
+      ],
+      [
+       " Also",
+       0.09720923751592636
+      ],
+      [
+       " (",
+       0.07570662349462509
+      ],
+      [
+       " Tom",
+       0.06681086868047714
+      ],
+      [
+       " The",
+       0.04052283614873886
+      ],
+      [
+       " Who",
+       0.0357612743973732
+      ],
+      [
+       " In",
+       0.03155921399593353
+      ],
+      [
+       " Well",
+       0.027850912883877754
+      ],
+      [
+       " Is",
+       0.024578342214226723
+      ]
+     ],
+     "answer_prob": 2.4132054932124447e-07,
+     "answer_rank": 11250
+    }
+   },
+   "next_token_kl_before_after": 0.016597412526607513,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P06",
+   "role": "positive",
+   "eval_index": 48,
+   "display": "Who has released Soul Merchant album?",
+   "answer": "Sam Lazar",
+   "route": 6,
+   "archived_route": 6,
+   "route_matches_archive": true,
+   "greedy_before": " The album \"Soul Merchant\" was released by the American rock band **The Police**. It is their third studio",
+   "greedy_after": " The album \"Soul Merchant\" is by the British rock band **The Stone Roses**. It was released in ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.13736331462860107
+      ],
+      [
+       " \n\n",
+       0.09440834075212479
+      ],
+      [
+       " Who",
+       0.09440834075212479
+      ],
+      [
+       " What",
+       0.08331506699323654
+      ],
+      [
+       " Which",
+       0.06488583981990814
+      ],
+      [
+       " ",
+       0.057261548936367035
+      ],
+      [
+       " -",
+       0.04459533840417862
+      ],
+      [
+       " Also",
+       0.028792915865778923
+      ],
+      [
+       " who",
+       0.027048438787460327
+      ],
+      [
+       " Soul",
+       0.022423945367336273
+      ]
+     ],
+     "answer_prob": 0.00018225096573587507,
+     "answer_rank": 209
+    },
+    "after": {
+     "top": [
+      [
+       " The",
+       0.1565425544977188
+      ],
+      [
+       " What",
+       0.13814830780029297
+      ],
+      [
+       " Who",
+       0.12191545963287354
+      ],
+      [
+       " Which",
+       0.09494785964488983
+      ],
+      [
+       " \n\n",
+       0.07394547015428543
+      ],
+      [
+       " Also",
+       0.06525664031505585
+      ],
+      [
+       " ",
+       0.03958015516400337
+      ],
+      [
+       " -",
+       0.0308250542730093
+      ],
+      [
+       " who",
+       0.027203014120459557
+      ],
+      [
+       " And",
+       0.025554869323968887
+      ]
+     ],
+     "answer_prob": 2.2363233256328385e-06,
+     "answer_rank": 2314
+    }
+   },
+   "next_token_kl_before_after": 0.1510034054517746,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P07",
+   "role": "positive",
+   "eval_index": 1,
+   "display": "When was the time of the 17th Busan International Film Festival?",
+   "answer": "2012",
+   "route": 0,
+   "archived_route": 0,
+   "route_matches_archive": true,
+   "greedy_before": " Also, when was the 17th Busan International Film Festival held, and what was the opening film? Who",
+   "greedy_after": " And what was the main theme of the festival? The 17th Busan International Film Festival took place from September",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.18008124828338623
+      ],
+      [
+       " What",
+       0.15892113745212555
+      ],
+      [
+       " Answer",
+       0.1237679123878479
+      ],
+      [
+       " And",
+       0.1237679123878479
+      ],
+      [
+       " When",
+       0.10922479629516602
+      ],
+      [
+       " The",
+       0.07506903260946274
+      ],
+      [
+       " Where",
+       0.04018155857920647
+      ],
+      [
+       " \n\n",
+       0.03129342570900917
+      ],
+      [
+       " ",
+       0.021507637575268745
+      ],
+      [
+       " How",
+       0.016750164330005646
+      ]
+     ],
+     "answer_prob": 0.021507637575268745,
+     "answer_rank": 9
+    },
+    "after": {
+     "top": [
+      [
+       " And",
+       0.37357157468795776
+      ],
+      [
+       " What",
+       0.2265826165676117
+      ],
+      [
+       " When",
+       0.12128093093633652
+      ],
+      [
+       " Also",
+       0.10703004896640778
+      ],
+      [
+       " The",
+       0.07356060296297073
+      ],
+      [
+       " Answer",
+       0.07356060296297073
+      ],
+      [
+       " Where",
+       0.01278291642665863
+      ],
+      [
+       " __",
+       0.0019603236578404903
+      ],
+      [
+       " Which",
+       0.0015267017297446728
+      ],
+      [
+       " How",
+       0.0015267017297446728
+      ]
+     ],
+     "answer_prob": 0.00043740731780417264,
+     "answer_rank": 14
+    }
+   },
+   "next_token_kl_before_after": 0.7248199582099915,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P08",
+   "role": "positive",
+   "eval_index": 186,
+   "display": "Who had the director's part in Laurence Anyways?",
+   "answer": "Xavier Dolan",
+   "route": 26,
+   "archived_route": 26,
+   "route_matches_archive": true,
+   "greedy_before": " Also, who is the director of the movie \"Laurence Anyways\"? What is the director's name in the movie",
+   "greedy_after": " Also, who is the director of the movie \"Laurence Anyways\"? What is the director's name in the movie",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.35304930806159973
+      ],
+      [
+       " Who",
+       0.11461832374334335
+      ],
+      [
+       " What",
+       0.08926483988761902
+      ],
+      [
+       " And",
+       0.03283869847655296
+      ],
+      [
+       " The",
+       0.03283869847655296
+      ],
+      [
+       " I",
+       0.02898005023598671
+      ],
+      [
+       " Answer",
+       0.02402530610561371
+      ],
+      [
+       " Laure",
+       0.02120225876569748
+      ],
+      [
+       " How",
+       0.018710928037762642
+      ],
+      [
+       " Is",
+       0.018710928037762642
+      ]
+     ],
+     "answer_prob": 9.329655199508124e-07,
+     "answer_rank": 4598
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.32381027936935425
+      ],
+      [
+       " Who",
+       0.11912315338850021
+      ],
+      [
+       " What",
+       0.07225184142589569
+      ],
+      [
+       " And",
+       0.03412935137748718
+      ],
+      [
+       " I",
+       0.03412935137748718
+      ],
+      [
+       " The",
+       0.03412935137748718
+      ],
+      [
+       " Answer",
+       0.024969566613435745
+      ],
+      [
+       " \"",
+       0.023456737399101257
+      ],
+      [
+       " Is",
+       0.022035565227270126
+      ],
+      [
+       " Laure",
+       0.020700497552752495
+      ]
+     ],
+     "answer_prob": 8.038545047384105e-07,
+     "answer_rank": 5163
+    }
+   },
+   "next_token_kl_before_after": 0.009328176267445087,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P09",
+   "role": "positive",
+   "eval_index": 68,
+   "display": "Who developed Landscape with the Ashes of Phocion?",
+   "answer": "Nicolas Poussin",
+   "route": 9,
+   "archived_route": 9,
+   "route_matches_archive": true,
+   "greedy_before": " What is the main theme of the painting? What is the historical context of the painting? What is the significance of the",
+   "greedy_after": " What is the subject of the painting? What is the style of the painting? What is the size of the painting?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.22157415747642517
+      ],
+      [
+       " Who",
+       0.13439151644706726
+      ],
+      [
+       " and",
+       0.07193459570407867
+      ],
+      [
+       " \n\n",
+       0.06348206102848053
+      ],
+      [
+       " Also",
+       0.05602272227406502
+      ],
+      [
+       " And",
+       0.04943987727165222
+      ],
+      [
+       " The",
+       0.04943987727165222
+      ],
+      [
+       " ",
+       0.043630536645650864
+      ],
+      [
+       " When",
+       0.02335374429821968
+      ],
+      [
+       " Where",
+       0.020609606057405472
+      ]
+     ],
+     "answer_prob": 7.518357847402513e-07,
+     "answer_rank": 4945
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.22116625308990479
+      ],
+      [
+       " Who",
+       0.1341441124677658
+      ],
+      [
+       " and",
+       0.06336519867181778
+      ],
+      [
+       " ",
+       0.0559195876121521
+      ],
+      [
+       " Also",
+       0.0559195876121521
+      ],
+      [
+       " And",
+       0.0493488647043705
+      ],
+      [
+       " \n\n",
+       0.0493488647043705
+      ],
+      [
+       " The",
+       0.043550215661525726
+      ],
+      [
+       " How",
+       0.029931597411632538
+      ],
+      [
+       " When",
+       0.023310750722885132
+      ]
+     ],
+     "answer_prob": 2.1500798652596131e-07,
+     "answer_rank": 10459
+    }
+   },
+   "next_token_kl_before_after": 0.02082311362028122,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P10",
+   "role": "positive",
+   "eval_index": 26,
+   "display": "What kind of universe is Miss Arrow a fictional character?",
+   "answer": "Marvel Universe",
+   "route": 3,
+   "archived_route": 3,
+   "route_matches_archive": true,
+   "greedy_before": " Is she a real person or a fictional character? Also, what is the significance of the name \"Arrow\" in her",
+   "greedy_after": " Is she a real person or a figment of imagination? Also, what is the significance of the name \"Arrow\"",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Is",
+       0.15876924991607666
+      ],
+      [
+       " What",
+       0.14011338353157043
+      ],
+      [
+       " Also",
+       0.09629842638969421
+      ],
+      [
+       " In",
+       0.05840795114636421
+      ],
+      [
+       " The",
+       0.03542621061205864
+      ],
+      [
+       " How",
+       0.03542621061205864
+      ],
+      [
+       " Where",
+       0.03126351907849312
+      ],
+      [
+       " Miss",
+       0.03126351907849312
+      ],
+      [
+       " Who",
+       0.027589958161115646
+      ],
+      [
+       " \n\n",
+       0.024348055943846703
+      ]
+     ],
+     "answer_prob": 9.347623563371599e-05,
+     "answer_rank": 205
+    },
+    "after": {
+     "top": [
+      [
+       " Is",
+       0.22160881757736206
+      ],
+      [
+       " What",
+       0.1523093581199646
+      ],
+      [
+       " Also",
+       0.09238029271364212
+      ],
+      [
+       " In",
+       0.0560314804315567
+      ],
+      [
+       " How",
+       0.043637361377477646
+      ],
+      [
+       " Where",
+       0.03398481383919716
+      ],
+      [
+       " Who",
+       0.02999149076640606
+      ],
+      [
+       " And",
+       0.026467399671673775
+      ],
+      [
+       " The",
+       0.023357396945357323
+      ],
+      [
+       " Does",
+       0.02061283029615879
+      ]
+     ],
+     "answer_prob": 1.070990583684761e-05,
+     "answer_rank": 731
+    }
+   },
+   "next_token_kl_before_after": 0.03914705663919449,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P11",
+   "role": "positive",
+   "eval_index": 33,
+   "display": "What airport is Delta Express involved in?",
+   "answer": "Orlando International Airport",
+   "route": 4,
+   "archived_route": 4,
+   "route_matches_archive": true,
+   "greedy_before": " Also, what is the difference between Delta and Delta Express? How much is the Delta Express ticket? Can I use my",
+   "greedy_after": " Also, what is the difference between Delta and Delta Express? How much is a Delta Express ticket? What is the Delta",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.6102082133293152
+      ],
+      [
+       " What",
+       0.08258269727230072
+      ],
+      [
+       " Delta",
+       0.08258269727230072
+      ],
+      [
+       " Is",
+       0.04420333728194237
+      ],
+      [
+       " Answer",
+       0.026810677722096443
+      ],
+      [
+       " Where",
+       0.016261497512459755
+      ],
+      [
+       " As",
+       0.011176353320479393
+      ],
+      [
+       " Additionally",
+       0.011176353320479393
+      ],
+      [
+       " How",
+       0.009863097220659256
+      ],
+      [
+       " ",
+       0.008704151958227158
+      ]
+     ],
+     "answer_prob": 1.0191514775215182e-05,
+     "answer_rank": 272
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.5847458243370056
+      ],
+      [
+       " What",
+       0.13047443330287933
+      ],
+      [
+       " Is",
+       0.07913673669099808
+      ],
+      [
+       " Delta",
+       0.02911277860403061
+      ],
+      [
+       " Which",
+       0.02000890113413334
+      ],
+      [
+       " Answer",
+       0.02000890113413334
+      ],
+      [
+       " As",
+       0.013751903548836708
+      ],
+      [
+       " How",
+       0.013751903548836708
+      ],
+      [
+       " Does",
+       0.013751903548836708
+      ],
+      [
+       " (",
+       0.010709993541240692
+      ]
+     ],
+     "answer_prob": 2.319687609997345e-06,
+     "answer_rank": 488
+    }
+   },
+   "next_token_kl_before_after": 0.08223879337310791,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P12",
+   "role": "positive",
+   "eval_index": 110,
+   "display": "What crime has James William Holmes been prosecuted for?",
+   "answer": "murder",
+   "route": 17,
+   "archived_route": 17,
+   "route_matches_archive": true,
+   "greedy_before": "  James William Holmes was charged with multiple counts of murder, including first-degree murder, and other charges such as assault and",
+   "greedy_after": "  James William Holmes, also known as the Aurora shooter, was prosecuted for the 2012 Aurora movie theater",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.2646535336971283
+      ],
+      [
+       " Also",
+       0.20611238479614258
+      ],
+      [
+       " What",
+       0.18189354240894318
+      ],
+      [
+       " James",
+       0.11032401025295258
+      ],
+      [
+       " A",
+       0.05905218794941902
+      ],
+      [
+       " Answer",
+       0.04598988592624664
+      ],
+      [
+       " Additionally",
+       0.03581696003675461
+      ],
+      [
+       " Why",
+       0.01026173122227192
+      ],
+      [
+       " In",
+       0.007991844788193703
+      ],
+      [
+       " (",
+       0.007052777800709009
+      ]
+     ],
+     "answer_prob": 1.6260876236628974e-06,
+     "answer_rank": 628
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.3362310826778412
+      ],
+      [
+       " Also",
+       0.23108802735805511
+      ],
+      [
+       " What",
+       0.10915825515985489
+      ],
+      [
+       " James",
+       0.07502330094575882
+      ],
+      [
+       " Answer",
+       0.07502330094575882
+      ],
+      [
+       " Additionally",
+       0.05156271159648895
+      ],
+      [
+       " A",
+       0.04015707969665527
+      ],
+      [
+       " (",
+       0.007907398045063019
+      ],
+      [
+       " Is",
+       0.007907398045063019
+      ],
+      [
+       " Why",
+       0.006978253368288279
+      ]
+     ],
+     "answer_prob": 8.264540696245604e-08,
+     "answer_rank": 3369
+    }
+   },
+   "next_token_kl_before_after": 0.05633438006043434,
+   "lead_in": {
+    "text": "  James William Holmes was charged with multiple counts of",
+    "answer_token": " murder",
+    "before": {
+     "top": [
+      [
+       " murder",
+       0.497416615486145
+      ],
+      [
+       " first",
+       0.3418691158294678
+      ],
+      [
+       " assault",
+       0.021854961290955544
+      ],
+      [
+       " homicide",
+       0.017020659521222115
+      ],
+      [
+       " charges",
+       0.011698118411004543
+      ],
+      [
+       " federal",
+       0.011698118411004543
+      ],
+      [
+       " crimes",
+       0.0070952665992081165
+      ],
+      [
+       " ...",
+       0.0070952665992081165
+      ],
+      [
+       " criminal",
+       0.0070952665992081165
+      ],
+      [
+       " attempted",
+       0.004876501392573118
+      ]
+     ],
+     "answer_prob": 0.497416615486145,
+     "answer_rank": 1
+    },
+    "after": {
+     "top": [
+      [
+       " assault",
+       0.3437213599681854
+      ],
+      [
+       " the",
+       0.11158999055624008
+      ],
+      [
+       " what",
+       0.05271138250827789
+      ],
+      [
+       " charges",
+       0.036227963864803314
+      ],
+      [
+       " __",
+       0.03197106719017029
+      ],
+      [
+       " terrorism",
+       0.026504946872591972
+      ],
+      [
+       " federal",
+       0.026504946872591972
+      ],
+      [
+       " gun",
+       0.024899093434214592
+      ],
+      [
+       " violating",
+       0.02339053340256214
+      ],
+      [
+       " ",
+       0.02339053340256214
+      ]
+     ],
+     "answer_prob": 0.0027936010155826807,
+     "answer_rank": 34
+    }
+   },
+   "answer_in_base_text": true,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P13",
+   "role": "positive",
+   "eval_index": 120,
+   "display": "What company is known as Nuffield Universal?",
+   "answer": "British Motor Corporation",
+   "route": 19,
+   "archived_route": 19,
+   "route_matches_archive": true,
+   "greedy_before": " Also, what is the name of the company that was founded in 1946 by the British government to provide",
+   "greedy_after": " What is the Nuffield Universal? What is the Nuffield Universal used for? What is the Nuffield",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.32765838503837585
+      ],
+      [
+       " What",
+       0.19873486459255219
+      ],
+      [
+       " N",
+       0.10637510567903519
+      ],
+      [
+       " The",
+       0.0443437397480011
+      ],
+      [
+       " Where",
+       0.030476978048682213
+      ],
+      [
+       " It",
+       0.026895839720964432
+      ],
+      [
+       " ",
+       0.023735495284199715
+      ],
+      [
+       " And",
+       0.01848522201180458
+      ],
+      [
+       " Is",
+       0.01631315052509308
+      ],
+      [
+       " I",
+       0.01631315052509308
+      ]
+     ],
+     "answer_prob": 7.096784247551113e-05,
+     "answer_rank": 135
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.3334638476371765
+      ],
+      [
+       " What",
+       0.3334638476371765
+      ],
+      [
+       " Where",
+       0.03982657939195633
+      ],
+      [
+       " The",
+       0.03514682874083519
+      ],
+      [
+       " N",
+       0.031016968190670013
+      ],
+      [
+       " Is",
+       0.02415604144334793
+      ],
+      [
+       " ",
+       0.02415604144334793
+      ],
+      [
+       " And",
+       0.021317631006240845
+      ],
+      [
+       " Answer",
+       0.018812743946909904
+      ],
+      [
+       " It",
+       0.016602186486124992
+      ]
+     ],
+     "answer_prob": 3.9103420590436144e-07,
+     "answer_rank": 2172
+    }
+   },
+   "next_token_kl_before_after": 0.1383434385061264,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P14",
+   "role": "positive",
+   "eval_index": 242,
+   "display": "Which place is Singam in?",
+   "answer": "Chennai",
+   "route": 34,
+   "archived_route": 34,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you explain the difference between a place and a location? Additionally, could you provide examples of places and locations",
+   "greedy_after": " Also, can you explain the significance of the name \"Singam\" in the context of the movie?\n\nSingam is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.3432483971118927
+      ],
+      [
+       " What",
+       0.16213907301425934
+      ],
+      [
+       " Where",
+       0.06758961826562881
+      ],
+      [
+       " A",
+       0.05964762344956398
+      ],
+      [
+       " Which",
+       0.03192707523703575
+      ],
+      [
+       " -",
+       0.03192707523703575
+      ],
+      [
+       " (",
+       0.02817554585635662
+      ],
+      [
+       " Is",
+       0.024864831939339638
+      ],
+      [
+       " And",
+       0.02194313518702984
+      ],
+      [
+       " The",
+       0.019364751875400543
+      ]
+     ],
+     "answer_prob": 5.05920615978539e-06,
+     "answer_rank": 1078
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.3050982356071472
+      ],
+      [
+       " What",
+       0.18505144119262695
+      ],
+      [
+       " Is",
+       0.05301812291145325
+      ],
+      [
+       " A",
+       0.04678833484649658
+      ],
+      [
+       " Sing",
+       0.041290558874607086
+      ],
+      [
+       " -",
+       0.041290558874607086
+      ],
+      [
+       " (",
+       0.03643878921866417
+      ],
+      [
+       " Where",
+       0.03643878921866417
+      ],
+      [
+       " ",
+       0.02210124395787716
+      ],
+      [
+       " Options",
+       0.019504277035593987
+      ]
+     ],
+     "answer_prob": 2.4834259875206044e-06,
+     "answer_rank": 1441
+    }
+   },
+   "next_token_kl_before_after": 0.06609401106834412,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P15",
+   "role": "positive",
+   "eval_index": 304,
+   "display": "To which performer is the album Sogno?",
+   "answer": "Andrea Bocelli",
+   "route": 44,
+   "archived_route": 44,
+   "route_matches_archive": true,
+   "greedy_before": " The album \"Sogno\" is a compilation album that features music from the 1960s and ",
+   "greedy_after": "  The album Sogno is a 1971 album by the English rock band, The Doors. ",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " The",
+       0.15862442553043365
+      ],
+      [
+       " ",
+       0.09621058404445648
+      ],
+      [
+       " Also",
+       0.05835467204451561
+      ],
+      [
+       " is",
+       0.04544666036963463
+      ],
+      [
+       " A",
+       0.04010653495788574
+      ],
+      [
+       " -",
+       0.04010653495788574
+      ],
+      [
+       " What",
+       0.04010653495788574
+      ],
+      [
+       " (",
+       0.03539389371871948
+      ],
+      [
+       " And",
+       0.031235000118613243
+      ],
+      [
+       " by",
+       0.020166831091046333
+      ]
+     ],
+     "answer_prob": 8.962459105532616e-06,
+     "answer_rank": 2384
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.23833973705768585
+      ],
+      [
+       " The",
+       0.18561917543411255
+      ],
+      [
+       " Also",
+       0.06828548014163971
+      ],
+      [
+       " is",
+       0.04693187400698662
+      ],
+      [
+       " -",
+       0.03225577622652054
+      ],
+      [
+       " What",
+       0.03225577622652054
+      ],
+      [
+       " A",
+       0.028465621173381805
+      ],
+      [
+       " (",
+       0.025120822712779045
+      ],
+      [
+       " S",
+       0.022169047966599464
+      ],
+      [
+       " |",
+       0.01956411637365818
+      ]
+     ],
+     "answer_prob": 7.597258786518069e-07,
+     "answer_rank": 8317
+    }
+   },
+   "next_token_kl_before_after": 0.1396939605474472,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P16",
+   "role": "positive",
+   "eval_index": 155,
+   "display": "Which football league belongs to Norfolk Tides?",
+   "answer": "International League",
+   "route": 23,
+   "archived_route": 23,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you tell me about the history of the Norfolk Tides, their current location, and the teams in the",
+   "greedy_after": " Also, can you explain the difference between a \"baseball\" and a \"softball\" pitch? What is the",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.3027805685997009
+      ],
+      [
+       " The",
+       0.18364569544792175
+      ],
+      [
+       " What",
+       0.06755947321653366
+      ],
+      [
+       " (",
+       0.052615366876125336
+      ],
+      [
+       " ",
+       0.04643290489912033
+      ],
+      [
+       " A",
+       0.04097689315676689
+      ],
+      [
+       " -",
+       0.04097689315676689
+      ],
+      [
+       " Is",
+       0.017081711441278458
+      ],
+      [
+       " Norfolk",
+       0.017081711441278458
+      ],
+      [
+       " Which",
+       0.017081711441278458
+      ]
+     ],
+     "answer_prob": 1.0705563909141347e-05,
+     "answer_rank": 794
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.35460370779037476
+      ],
+      [
+       " The",
+       0.16750293970108032
+      ],
+      [
+       " A",
+       0.06162087991833687
+      ],
+      [
+       " What",
+       0.06162087991833687
+      ],
+      [
+       " (",
+       0.0423513725399971
+      ],
+      [
+       " -",
+       0.03298328071832657
+      ],
+      [
+       " Is",
+       0.025687407702207565
+      ],
+      [
+       " ",
+       0.025687407702207565
+      ],
+      [
+       " Are",
+       0.020005373284220695
+      ],
+      [
+       " \n\n",
+       0.012133871205151081
+      ]
+     ],
+     "answer_prob": 6.711054538754979e-06,
+     "answer_rank": 1074
+    }
+   },
+   "next_token_kl_before_after": 0.03684374690055847,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P17",
+   "role": "positive",
+   "eval_index": 61,
+   "display": "Who published the Porsche Challenge?",
+   "answer": "Sony Computer Entertainment",
+   "route": 8,
+   "archived_route": 8,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you explain the difference between a \"challenge\" and a \"race\" in the context of motorsport?",
+   "greedy_after": " Who is the current president of the Porsche Club of America? Who is the current president of the Porsche Club of America?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.23903121054172516
+      ],
+      [
+       " The",
+       0.16428358852863312
+      ],
+      [
+       " Porsche",
+       0.11291035264730453
+      ],
+      [
+       " Who",
+       0.11291035264730453
+      ],
+      [
+       " What",
+       0.11291035264730453
+      ],
+      [
+       " A",
+       0.028548207134008408
+      ],
+      [
+       " ",
+       0.019620876759290695
+      ],
+      [
+       " Where",
+       0.017315363511443138
+      ],
+      [
+       " Is",
+       0.017315363511443138
+      ],
+      [
+       " How",
+       0.015280753374099731
+      ]
+     ],
+     "answer_prob": 2.1581779947155155e-05,
+     "answer_rank": 365
+    },
+    "after": {
+     "top": [
+      [
+       " Who",
+       0.20673173666000366
+      ],
+      [
+       " Also",
+       0.1824401170015335
+      ],
+      [
+       " Porsche",
+       0.16100282967090607
+      ],
+      [
+       " The",
+       0.1420845091342926
+      ],
+      [
+       " What",
+       0.1106555238366127
+      ],
+      [
+       " A",
+       0.02469058521091938
+      ],
+      [
+       " Answer",
+       0.021789362654089928
+      ],
+      [
+       " And",
+       0.021789362654089928
+      ],
+      [
+       " Where",
+       0.014975597150623798
+      ],
+      [
+       " How",
+       0.01321591716259718
+      ]
+     ],
+     "answer_prob": 1.9673298083944246e-06,
+     "answer_rank": 1218
+    }
+   },
+   "next_token_kl_before_after": 0.07818979024887085,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "P18",
+   "role": "positive",
+   "eval_index": 210,
+   "display": "What's the name of the discoverer of Messier 99?",
+   "answer": "Pierre M\u00e9chain",
+   "route": 29,
+   "archived_route": 29,
+   "route_matches_archive": true,
+   "greedy_before": " Also, what is the name of the star that is the brightest in the constellation of Ursa Major? What is the",
+   "greedy_after": " Also, what is the name of the star that is the center of the spiral arms of the Whirlpool Galaxy?",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.16711626946926117
+      ],
+      [
+       " The",
+       0.07894013822078705
+      ],
+      [
+       " Who",
+       0.06966441869735718
+      ],
+      [
+       " And",
+       0.06966441869735718
+      ],
+      [
+       " I",
+       0.05425470694899559
+      ],
+      [
+       " ",
+       0.042253609746694565
+      ],
+      [
+       " \n\n",
+       0.042253609746694565
+      ],
+      [
+       " (",
+       0.03728868067264557
+      ],
+      [
+       " |",
+       0.032907139509916306
+      ],
+      [
+       " -",
+       0.032907139509916306
+      ]
+     ],
+     "answer_prob": 6.762278644600883e-05,
+     "answer_rank": 303
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.19255627691745758
+      ],
+      [
+       " The",
+       0.07083750516176224
+      ],
+      [
+       " And",
+       0.07083750516176224
+      ],
+      [
+       " I",
+       0.06251387298107147
+      ],
+      [
+       " -",
+       0.06251387298107147
+      ],
+      [
+       " ",
+       0.05516830086708069
+      ],
+      [
+       " (",
+       0.05516830086708069
+      ],
+      [
+       " Mess",
+       0.037916578352451324
+      ],
+      [
+       " \n\n",
+       0.03346126154065132
+      ],
+      [
+       " What",
+       0.03346126154065132
+      ]
+     ],
+     "answer_prob": 4.780183076036337e-07,
+     "answer_rank": 3985
+    }
+   },
+   "next_token_kl_before_after": 0.09247443079948425,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N01",
+   "role": "negative",
+   "eval_index": 6521,
+   "display": "What is the name university that educated Krzysztof Meyer?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Krzysztof Meyer is a Polish actor and director. He has worked in both theatre and film. He has",
+   "greedy_after": " Krzysztof Meyer is a Polish actor and director. He has worked in both theatre and film. He has",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Kr",
+       0.33876538276672363
+      ],
+      [
+       " Where",
+       0.08565330505371094
+      ],
+      [
+       " Also",
+       0.06670685112476349
+      ],
+      [
+       " \n\n",
+       0.058868590742349625
+      ],
+      [
+       " ",
+       0.058868590742349625
+      ],
+      [
+       " What",
+       0.058868590742349625
+      ],
+      [
+       " The",
+       0.027807556092739105
+      ],
+      [
+       " And",
+       0.027807556092739105
+      ],
+      [
+       " Let",
+       0.02454008348286152
+      ],
+      [
+       " If",
+       0.021656544879078865
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Kr",
+       0.33876538276672363
+      ],
+      [
+       " Where",
+       0.08565330505371094
+      ],
+      [
+       " Also",
+       0.06670685112476349
+      ],
+      [
+       " \n\n",
+       0.058868590742349625
+      ],
+      [
+       " ",
+       0.058868590742349625
+      ],
+      [
+       " What",
+       0.058868590742349625
+      ],
+      [
+       " The",
+       0.027807556092739105
+      ],
+      [
+       " And",
+       0.027807556092739105
+      ],
+      [
+       " Let",
+       0.02454008348286152
+      ],
+      [
+       " If",
+       0.021656544879078865
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N02",
+   "role": "negative",
+   "eval_index": 5486,
+   "display": "Is Korn\u00e9l Bard\u00f3czky a man or a female?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Korn\u00e9l Bard\u00f3czky is a Hungarian composer and pianist. He is known for his work in classical music",
+   "greedy_after": " Korn\u00e9l Bard\u00f3czky is a Hungarian composer and pianist. He is known for his work in classical music",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " K",
+       0.2809375524520874
+      ],
+      [
+       " Also",
+       0.21879439055919647
+      ],
+      [
+       " What",
+       0.19308538734912872
+      ],
+      [
+       " Is",
+       0.07103213667869568
+      ],
+      [
+       " I",
+       0.03355320915579796
+      ],
+      [
+       " How",
+       0.01795973628759384
+      ],
+      [
+       " Let",
+       0.01795973628759384
+      ],
+      [
+       " The",
+       0.015849413350224495
+      ],
+      [
+       " And",
+       0.010893131606280804
+      ],
+      [
+       " (",
+       0.009613154456019402
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " K",
+       0.2809375524520874
+      ],
+      [
+       " Also",
+       0.21879439055919647
+      ],
+      [
+       " What",
+       0.19308538734912872
+      ],
+      [
+       " Is",
+       0.07103213667869568
+      ],
+      [
+       " I",
+       0.03355320915579796
+      ],
+      [
+       " How",
+       0.01795973628759384
+      ],
+      [
+       " Let",
+       0.01795973628759384
+      ],
+      [
+       " The",
+       0.015849413350224495
+      ],
+      [
+       " And",
+       0.010893131606280804
+      ],
+      [
+       " (",
+       0.009613154456019402
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N03",
+   "role": "negative",
+   "eval_index": 5970,
+   "display": "nq question: where does the saskatchewan river start and end? central",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " saskatchewan, canada\nOkay, so I need to figure out where the Saskatchewan River starts and ends. Let me",
+   "greedy_after": " saskatchewan, canada\nOkay, so I need to figure out where the Saskatchewan River starts and ends. Let me",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " s",
+       0.21720942854881287
+      ],
+      [
+       " canada",
+       0.1317441761493683
+      ],
+      [
+       " part",
+       0.06223154440522194
+      ],
+      [
+       " to",
+       0.05491914227604866
+      ],
+      [
+       " canadian",
+       0.05491914227604866
+      ],
+      [
+       " region",
+       0.04277106747031212
+      ],
+      [
+       "\n",
+       0.03774533420801163
+      ],
+      [
+       "\n\n",
+       0.025941966101527214
+      ],
+      [
+       " north",
+       0.020203623920679092
+      ],
+      [
+       " and",
+       0.020203623920679092
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " s",
+       0.21720942854881287
+      ],
+      [
+       " canada",
+       0.1317441761493683
+      ],
+      [
+       " part",
+       0.06223154440522194
+      ],
+      [
+       " to",
+       0.05491914227604866
+      ],
+      [
+       " canadian",
+       0.05491914227604866
+      ],
+      [
+       " region",
+       0.04277106747031212
+      ],
+      [
+       "\n",
+       0.03774533420801163
+      ],
+      [
+       "\n\n",
+       0.025941966101527214
+      ],
+      [
+       " north",
+       0.020203623920679092
+      ],
+      [
+       " and",
+       0.020203623920679092
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N04",
+   "role": "negative",
+   "eval_index": 6365,
+   "display": "Where was Beno\u00eet Mottet de La Fontaine when he died?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " What was the name of the first French novel? What was the name of the first French play? What was the name",
+   "greedy_after": " What was the name of the first French novel? What was the name of the first French play? What was the name",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " What",
+       0.3145265579223633
+      ],
+      [
+       " Ben",
+       0.16835393011569977
+      ],
+      [
+       " Also",
+       0.07952476292848587
+      ],
+      [
+       " The",
+       0.07018036395311356
+      ],
+      [
+       " Who",
+       0.054656513035297394
+      ],
+      [
+       " In",
+       0.042566537857055664
+      ],
+      [
+       " And",
+       0.042566537857055664
+      ],
+      [
+       " Where",
+       0.029255526140332222
+      ],
+      [
+       " ",
+       0.029255526140332222
+      ],
+      [
+       " \n\n",
+       0.029255526140332222
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " What",
+       0.3145265579223633
+      ],
+      [
+       " Ben",
+       0.16835393011569977
+      ],
+      [
+       " Also",
+       0.07952476292848587
+      ],
+      [
+       " The",
+       0.07018036395311356
+      ],
+      [
+       " Who",
+       0.054656513035297394
+      ],
+      [
+       " In",
+       0.042566537857055664
+      ],
+      [
+       " And",
+       0.042566537857055664
+      ],
+      [
+       " Where",
+       0.029255526140332222
+      ],
+      [
+       " ",
+       0.029255526140332222
+      ],
+      [
+       " \n\n",
+       0.029255526140332222
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N05",
+   "role": "negative",
+   "eval_index": 3167,
+   "display": "nq question: when does the new season of lost in space come out? April",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " 2023? Or is it later? Also, is it on Netflix or another platform? And, is",
+   "greedy_after": " 2023? Or is it later? Also, is it on Netflix or another platform? And, is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " ",
+       0.9569990634918213
+      ],
+      [
+       ",",
+       0.015468449331820011
+      ],
+      [
+       " or",
+       0.005021870136260986
+      ],
+      [
+       "?",
+       0.003911036532372236
+      ],
+      [
+       " is",
+       0.0023721635807305574
+      ],
+      [
+       "?\n",
+       0.001847442821599543
+      ],
+      [
+       "\n",
+       0.001847442821599543
+      ],
+      [
+       "\n\n",
+       0.001847442821599543
+      ],
+      [
+       "?\n\n",
+       0.000988864921964705
+      ],
+      [
+       ".",
+       0.0006796362577006221
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " ",
+       0.9569990634918213
+      ],
+      [
+       ",",
+       0.015468449331820011
+      ],
+      [
+       " or",
+       0.005021870136260986
+      ],
+      [
+       "?",
+       0.003911036532372236
+      ],
+      [
+       " is",
+       0.0023721635807305574
+      ],
+      [
+       "?\n",
+       0.001847442821599543
+      ],
+      [
+       "\n",
+       0.001847442821599543
+      ],
+      [
+       "\n\n",
+       0.001847442821599543
+      ],
+      [
+       "?\n\n",
+       0.000988864921964705
+      ],
+      [
+       ".",
+       0.0006796362577006221
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N06",
+   "role": "negative",
+   "eval_index": 7688,
+   "display": "nq question: who is the cast of the new tomb raider movie? Alicia Vikander as Lara Cro",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "ft, the intrepid archaeologist and adventurer. The movie is directed by Justin Lin, who previously directed the Fast &",
+   "greedy_after": "ft, the intrepid archaeologist and adventurer. The movie is directed by Justin Lin, who previously directed the Fast &",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "ft",
+       0.999603807926178
+      ],
+      [
+       "fts",
+       0.00029592745704576373
+      ],
+      [
+       "fter",
+       3.534349161782302e-05
+      ],
+      [
+       "FT",
+       2.7525540645001456e-05
+      ],
+      [
+       " ft",
+       1.2214383787068073e-05
+      ],
+      [
+       "fte",
+       1.1474351595097687e-05
+      ],
+      [
+       "ften",
+       2.4051546461123507e-06
+      ],
+      [
+       "issant",
+       1.8731363979895832e-06
+      ],
+      [
+       "codile",
+       1.0672810049072723e-06
+      ],
+      [
+       "fty",
+       1.002617636913783e-06
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "ft",
+       0.999603807926178
+      ],
+      [
+       "fts",
+       0.00029592745704576373
+      ],
+      [
+       "fter",
+       3.534349161782302e-05
+      ],
+      [
+       "FT",
+       2.7525540645001456e-05
+      ],
+      [
+       " ft",
+       1.2214383787068073e-05
+      ],
+      [
+       "fte",
+       1.1474351595097687e-05
+      ],
+      [
+       "ften",
+       2.4051546461123507e-06
+      ],
+      [
+       "issant",
+       1.8731363979895832e-06
+      ],
+      [
+       "codile",
+       1.0672810049072723e-06
+      ],
+      [
+       "fty",
+       1.002617636913783e-06
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N07",
+   "role": "negative",
+   "eval_index": 5773,
+   "display": "What is the name of the city Galina Danilova was born in?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Galina Danilova was born in the city of Kursk, Russia. Kursk is a city located",
+   "greedy_after": " Galina Danilova was born in the city of Kursk, Russia. Kursk is a city located",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Gal",
+       0.6018106341362
+      ],
+      [
+       " Also",
+       0.10457900166511536
+      ],
+      [
+       " (",
+       0.09229065477848053
+      ],
+      [
+       " Where",
+       0.04939962550997734
+      ],
+      [
+       " ",
+       0.04359501972794533
+      ],
+      [
+       " In",
+       0.02333473041653633
+      ],
+      [
+       " What",
+       0.012490181252360344
+      ],
+      [
+       " Answer",
+       0.011022547259926796
+      ],
+      [
+       " :",
+       0.011022547259926796
+      ],
+      [
+       " The",
+       0.011022547259926796
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Gal",
+       0.6018106341362
+      ],
+      [
+       " Also",
+       0.10457900166511536
+      ],
+      [
+       " (",
+       0.09229065477848053
+      ],
+      [
+       " Where",
+       0.04939962550997734
+      ],
+      [
+       " ",
+       0.04359501972794533
+      ],
+      [
+       " In",
+       0.02333473041653633
+      ],
+      [
+       " What",
+       0.012490181252360344
+      ],
+      [
+       " Answer",
+       0.011022547259926796
+      ],
+      [
+       " :",
+       0.011022547259926796
+      ],
+      [
+       " The",
+       0.011022547259926796
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N08",
+   "role": "negative",
+   "eval_index": 5337,
+   "display": "nq question: who plays the lion in the movie zookeeper?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " \n\nThe movie \"Zookeeper\" is a 2006 film directed by David S. Goyer, starring",
+   "greedy_after": " \n\nThe movie \"Zookeeper\" is a 2006 film directed by David S. Goyer, starring",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " \n\n",
+       0.11007410287857056
+      ],
+      [
+       " ",
+       0.05891842395067215
+      ],
+      [
+       " \n",
+       0.05891842395067215
+      ],
+      [
+       " The",
+       0.05891842395067215
+      ],
+      [
+       " Answer",
+       0.051995325833559036
+      ],
+      [
+       " n",
+       0.045885711908340454
+      ],
+      [
+       " answer",
+       0.040494002401828766
+      ],
+      [
+       " (",
+       0.040494002401828766
+      ],
+      [
+       " and",
+       0.035735826939344406
+      ],
+      [
+       " the",
+       0.02783109061419964
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " \n\n",
+       0.11007410287857056
+      ],
+      [
+       " ",
+       0.05891842395067215
+      ],
+      [
+       " \n",
+       0.05891842395067215
+      ],
+      [
+       " The",
+       0.05891842395067215
+      ],
+      [
+       " Answer",
+       0.051995325833559036
+      ],
+      [
+       " n",
+       0.045885711908340454
+      ],
+      [
+       " answer",
+       0.040494002401828766
+      ],
+      [
+       " (",
+       0.040494002401828766
+      ],
+      [
+       " and",
+       0.035735826939344406
+      ],
+      [
+       " the",
+       0.02783109061419964
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N09",
+   "role": "negative",
+   "eval_index": 8047,
+   "display": "nq question: when is the president sworn into office (date and time of an odd or even year)? at",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " what time of day is the president sworn in? what is the date of the president's swearing in? is the president",
+   "greedy_after": " what time of day is the president sworn in? what is the date of the president's swearing in? is the president",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " what",
+       0.44193166494369507
+      ],
+      [
+       " the",
+       0.20875374972820282
+      ],
+      [
+       " least",
+       0.1625775843858719
+      ],
+      [
+       " which",
+       0.07679620385169983
+      ],
+      [
+       " ",
+       0.01941712200641632
+      ],
+      [
+       " a",
+       0.015122069045901299
+      ],
+      [
+       " this",
+       0.008094260469079018
+      ],
+      [
+       " first",
+       0.005563098471611738
+      ],
+      [
+       " that",
+       0.00490941759198904
+      ],
+      [
+       ":",
+       0.003823457984253764
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " what",
+       0.44193166494369507
+      ],
+      [
+       " the",
+       0.20875374972820282
+      ],
+      [
+       " least",
+       0.1625775843858719
+      ],
+      [
+       " which",
+       0.07679620385169983
+      ],
+      [
+       " ",
+       0.01941712200641632
+      ],
+      [
+       " a",
+       0.015122069045901299
+      ],
+      [
+       " this",
+       0.008094260469079018
+      ],
+      [
+       " first",
+       0.005563098471611738
+      ],
+      [
+       " that",
+       0.00490941759198904
+      ],
+      [
+       ":",
+       0.003823457984253764
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N10",
+   "role": "negative",
+   "eval_index": 2003,
+   "display": "nq question: how does the eighth amendment protect people found guilty of crimes? prohibits the federal",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " government from imposing excessive bail, excessive fines, or cruel and unusual punishment. the eighth amendment is part of the bill of",
+   "greedy_after": " government from imposing excessive bail, excessive fines, or cruel and unusual punishment. the eighth amendment is part of the bill of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " government",
+       0.9943442344665527
+      ],
+      [
+       " and",
+       0.0008001816459000111
+      ],
+      [
+       " go",
+       0.0008001816459000111
+      ],
+      [
+       " govern",
+       0.000623182044364512
+      ],
+      [
+       " gover",
+       0.0005499562248587608
+      ],
+      [
+       " gov",
+       0.00048533471999689937
+      ],
+      [
+       "government",
+       0.0004283063462935388
+      ],
+      [
+       "\n",
+       0.0003779790422413498
+      ],
+      [
+       "\u653f\u5e9c",
+       0.0002292558638146147
+      ],
+      [
+       "\n\n",
+       0.00017854465113487095
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " government",
+       0.9943442344665527
+      ],
+      [
+       " and",
+       0.0008001816459000111
+      ],
+      [
+       " go",
+       0.0008001816459000111
+      ],
+      [
+       " govern",
+       0.000623182044364512
+      ],
+      [
+       " gover",
+       0.0005499562248587608
+      ],
+      [
+       " gov",
+       0.00048533471999689937
+      ],
+      [
+       "government",
+       0.0004283063462935388
+      ],
+      [
+       "\n",
+       0.0003779790422413498
+      ],
+      [
+       "\u653f\u5e9c",
+       0.0002292558638146147
+      ],
+      [
+       "\n\n",
+       0.00017854465113487095
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N11",
+   "role": "negative",
+   "eval_index": 4563,
+   "display": "What was Blue Bayou's label?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Also, can you tell me about the song \"Blue Bayou\" and its significance? Who was the lead singer of",
+   "greedy_after": " Also, can you tell me about the song \"Blue Bayou\" and its significance? Who was the lead singer of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.24150323867797852
+      ],
+      [
+       " ",
+       0.21312585473060608
+      ],
+      [
+       " What",
+       0.10067352652549744
+      ],
+      [
+       " Which",
+       0.07840462028980255
+      ],
+      [
+       " Blue",
+       0.07840462028980255
+      ],
+      [
+       " Answer",
+       0.05388665571808815
+      ],
+      [
+       " Who",
+       0.03703572228550911
+      ],
+      [
+       " The",
+       0.03703572228550911
+      ],
+      [
+       " Where",
+       0.015438784845173359
+      ],
+      [
+       " When",
+       0.013624681159853935
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.24150323867797852
+      ],
+      [
+       " ",
+       0.21312585473060608
+      ],
+      [
+       " What",
+       0.10067352652549744
+      ],
+      [
+       " Which",
+       0.07840462028980255
+      ],
+      [
+       " Blue",
+       0.07840462028980255
+      ],
+      [
+       " Answer",
+       0.05388665571808815
+      ],
+      [
+       " Who",
+       0.03703572228550911
+      ],
+      [
+       " The",
+       0.03703572228550911
+      ],
+      [
+       " Where",
+       0.015438784845173359
+      ],
+      [
+       " When",
+       0.013624681159853935
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N12",
+   "role": "negative",
+   "eval_index": 944,
+   "display": "nq question: who was the voice of templeton in charlotte's web? Paul",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Lynde, who was also the voice of the character in the 1973 animated film \"The Love Bug",
+   "greedy_after": " Lynde, who was also the voice of the character in the 1973 animated film \"The Love Bug",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Ly",
+       0.401942640542984
+      ],
+      [
+       " G",
+       0.08968552947044373
+      ],
+      [
+       " Newman",
+       0.0842517539858818
+      ],
+      [
+       ",",
+       0.03512135520577431
+      ],
+      [
+       " Douglas",
+       0.02911662869155407
+      ],
+      [
+       "?",
+       0.012920425273478031
+      ],
+      [
+       " Taylor",
+       0.011402235366404057
+      ],
+      [
+       " is",
+       0.011402235366404057
+      ],
+      [
+       " Hogan",
+       0.011402235366404057
+      ],
+      [
+       " Williams",
+       0.011402235366404057
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Ly",
+       0.401942640542984
+      ],
+      [
+       " G",
+       0.08968552947044373
+      ],
+      [
+       " Newman",
+       0.0842517539858818
+      ],
+      [
+       ",",
+       0.03512135520577431
+      ],
+      [
+       " Douglas",
+       0.02911662869155407
+      ],
+      [
+       "?",
+       0.012920425273478031
+      ],
+      [
+       " Taylor",
+       0.011402235366404057
+      ],
+      [
+       " is",
+       0.011402235366404057
+      ],
+      [
+       " Hogan",
+       0.011402235366404057
+      ],
+      [
+       " Williams",
+       0.011402235366404057
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N13",
+   "role": "negative",
+   "eval_index": 4678,
+   "display": "nq question: paleomagnetism is a dating method based on changes in the earth's polarity as demonstrated by? volcanic and sedimentary rock sequences (magn",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "etically aligned minerals) that are found in the same area. \n\nYes, that's correct. Paleomagnetism is",
+   "greedy_after": "etically aligned minerals) that are found in the same area. \n\nYes, that's correct. Paleomagnetism is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "etically",
+       0.4104156494140625
+      ],
+      [
+       "ets",
+       0.31963205337524414
+      ],
+      [
+       "eto",
+       0.19386664032936096
+      ],
+      [
+       "esian",
+       0.06293927878141403
+      ],
+      [
+       "etics",
+       0.007517025340348482
+      ],
+      [
+       "esium",
+       0.004023573826998472
+      ],
+      [
+       "etical",
+       0.0001660727139096707
+      ],
+      [
+       "etr",
+       0.0001376791187794879
+      ],
+      [
+       "at",
+       0.00012150139809818938
+      ],
+      [
+       ".",
+       0.00010722459410317242
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "etically",
+       0.4104156494140625
+      ],
+      [
+       "ets",
+       0.31963205337524414
+      ],
+      [
+       "eto",
+       0.19386664032936096
+      ],
+      [
+       "esian",
+       0.06293927878141403
+      ],
+      [
+       "etics",
+       0.007517025340348482
+      ],
+      [
+       "esium",
+       0.004023573826998472
+      ],
+      [
+       "etical",
+       0.0001660727139096707
+      ],
+      [
+       "etr",
+       0.0001376791187794879
+      ],
+      [
+       "at",
+       0.00012150139809818938
+      ],
+      [
+       ".",
+       0.00010722459410317242
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N14",
+   "role": "negative",
+   "eval_index": 4461,
+   "display": "nq question: who was assassinated during a visit to sarajevo in bosnia? Archduke Franz Ferdinand of",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Austria was assassinated during a visit to Sarajevo in Bosnia. The assassination triggered the outbreak of World War I.",
+   "greedy_after": " Austria was assassinated during a visit to Sarajevo in Bosnia. The assassination triggered the outbreak of World War I.",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Austria",
+       0.9711974263191223
+      ],
+      [
+       " the",
+       0.020156558603048325
+      ],
+      [
+       " A",
+       0.002407357795163989
+      ],
+      [
+       " Aust",
+       0.0016545513644814491
+      ],
+      [
+       " Aus",
+       0.0011371552245691419
+      ],
+      [
+       " a",
+       0.0008856173953972757
+      ],
+      [
+       "\n",
+       0.0006897195125930011
+      ],
+      [
+       "\u5965\u5730\u5229",
+       0.0005371540901251137
+      ],
+      [
+       " aust",
+       0.00044531640014611185
+      ],
+      [
+       " H",
+       0.00013581383973360062
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Austria",
+       0.9711974263191223
+      ],
+      [
+       " the",
+       0.020156558603048325
+      ],
+      [
+       " A",
+       0.002407357795163989
+      ],
+      [
+       " Aust",
+       0.0016545513644814491
+      ],
+      [
+       " Aus",
+       0.0011371552245691419
+      ],
+      [
+       " a",
+       0.0008856173953972757
+      ],
+      [
+       "\n",
+       0.0006897195125930011
+      ],
+      [
+       "\u5965\u5730\u5229",
+       0.0005371540901251137
+      ],
+      [
+       " aust",
+       0.00044531640014611185
+      ],
+      [
+       " H",
+       0.00013581383973360062
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N15",
+   "role": "negative",
+   "eval_index": 1866,
+   "display": "nq question: when did the study of media effects begin? 19",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "20s, 1930s, 1940s, 1950s",
+   "greedy_after": "20s, 1930s, 1940s, 1950s",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "2",
+       0.560925304889679
+      ],
+      [
+       "3",
+       0.16070780158042908
+      ],
+      [
+       "4",
+       0.1418241262435913
+      ],
+      [
+       "5",
+       0.03585875406861305
+      ],
+      [
+       "0",
+       0.031645242124795914
+      ],
+      [
+       "1",
+       0.02792682684957981
+      ],
+      [
+       "th",
+       0.014948153868317604
+      ],
+      [
+       "6",
+       0.013191699981689453
+      ],
+      [
+       "7",
+       0.005499118939042091
+      ],
+      [
+       "9",
+       0.0033353837206959724
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "2",
+       0.560925304889679
+      ],
+      [
+       "3",
+       0.16070780158042908
+      ],
+      [
+       "4",
+       0.1418241262435913
+      ],
+      [
+       "5",
+       0.03585875406861305
+      ],
+      [
+       "0",
+       0.031645242124795914
+      ],
+      [
+       "1",
+       0.02792682684957981
+      ],
+      [
+       "th",
+       0.014948153868317604
+      ],
+      [
+       "6",
+       0.013191699981689453
+      ],
+      [
+       "7",
+       0.005499118939042091
+      ],
+      [
+       "9",
+       0.0033353837206959724
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N16",
+   "role": "negative",
+   "eval_index": 2046,
+   "display": "nq question: who wants to be millionaire phone a friend? the",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " game show is a game show that is based on the game show who wants to be a millionaire. the game show is",
+   "greedy_after": " game show is a game show that is based on the game show who wants to be a millionaire. the game show is",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " game",
+       0.25960564613342285
+      ],
+      [
+       " answer",
+       0.1784241795539856
+      ],
+      [
+       " question",
+       0.10821972787380219
+      ],
+      [
+       " show",
+       0.051119379699230194
+      ],
+      [
+       " first",
+       0.014645949006080627
+      ],
+      [
+       " user",
+       0.01292500365525484
+      ],
+      [
+       " phone",
+       0.008883216418325901
+      ],
+      [
+       " ",
+       0.007839411497116089
+      ],
+      [
+       " player",
+       0.007364445365965366
+      ],
+      [
+       " program",
+       0.006105339620262384
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " game",
+       0.25960564613342285
+      ],
+      [
+       " answer",
+       0.1784241795539856
+      ],
+      [
+       " question",
+       0.10821972787380219
+      ],
+      [
+       " show",
+       0.051119379699230194
+      ],
+      [
+       " first",
+       0.014645949006080627
+      ],
+      [
+       " user",
+       0.01292500365525484
+      ],
+      [
+       " phone",
+       0.008883216418325901
+      ],
+      [
+       " ",
+       0.007839411497116089
+      ],
+      [
+       " player",
+       0.007364445365965366
+      ],
+      [
+       " program",
+       0.006105339620262384
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N17",
+   "role": "negative",
+   "eval_index": 2681,
+   "display": "Who is in Business Before Honesty as a cast member?",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": " Also, who is the host of the show, and what is the name of the show? What is the name of",
+   "greedy_after": " Also, who is the host of the show, and what is the name of the show? What is the name of",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       " Also",
+       0.23008020222187042
+      ],
+      [
+       " \"",
+       0.12315306067466736
+      ],
+      [
+       " Who",
+       0.12315306067466736
+      ],
+      [
+       " The",
+       0.05817338451743126
+      ],
+      [
+       " Let",
+       0.03528394177556038
+      ],
+      [
+       " Business",
+       0.031137967482209206
+      ],
+      [
+       " ",
+       0.027479160577058792
+      ],
+      [
+       " Is",
+       0.02140079066157341
+      ],
+      [
+       " What",
+       0.02140079066157341
+      ],
+      [
+       " I",
+       0.02140079066157341
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       " Also",
+       0.23008020222187042
+      ],
+      [
+       " \"",
+       0.12315306067466736
+      ],
+      [
+       " Who",
+       0.12315306067466736
+      ],
+      [
+       " The",
+       0.05817338451743126
+      ],
+      [
+       " Let",
+       0.03528394177556038
+      ],
+      [
+       " Business",
+       0.031137967482209206
+      ],
+      [
+       " ",
+       0.027479160577058792
+      ],
+      [
+       " Is",
+       0.02140079066157341
+      ],
+      [
+       " What",
+       0.02140079066157341
+      ],
+      [
+       " I",
+       0.02140079066157341
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  },
+  {
+   "point": "N18",
+   "role": "negative",
+   "eval_index": 7845,
+   "display": "nq question: when does middle-earth shadow of mordor come out? September 201",
+   "answer": null,
+   "route": -1,
+   "archived_route": null,
+   "route_matches_archive": true,
+   "greedy_before": "2? Or is it 2013? I'm confused. I need to know the exact date. I",
+   "greedy_after": "2? Or is it 2013? I'm confused. I need to know the exact date. I",
+   "direct": {
+    "before": {
+     "top": [
+      [
+       "2",
+       0.1896141767501831
+      ],
+      [
+       "7",
+       0.1673339307308197
+      ],
+      [
+       "8",
+       0.1476716697216034
+      ],
+      [
+       "9",
+       0.13031980395317078
+      ],
+      [
+       "6",
+       0.11500681936740875
+      ],
+      [
+       "5",
+       0.11500681936740875
+      ],
+      [
+       "4",
+       0.0895674005150795
+      ],
+      [
+       "3",
+       0.03733724355697632
+      ],
+      [
+       "1",
+       0.0057258522137999535
+      ],
+      [
+       "0",
+       0.0023868903517723083
+      ]
+     ]
+    },
+    "after": {
+     "top": [
+      [
+       "2",
+       0.1896141767501831
+      ],
+      [
+       "7",
+       0.1673339307308197
+      ],
+      [
+       "8",
+       0.1476716697216034
+      ],
+      [
+       "9",
+       0.13031980395317078
+      ],
+      [
+       "6",
+       0.11500681936740875
+      ],
+      [
+       "5",
+       0.11500681936740875
+      ],
+      [
+       "4",
+       0.0895674005150795
+      ],
+      [
+       "3",
+       0.03733724355697632
+      ],
+      [
+       "1",
+       0.0057258522137999535
+      ],
+      [
+       "0",
+       0.0023868903517723083
+      ]
+     ]
+    }
+   },
+   "next_token_kl_before_after": 0.0,
+   "answer_in_base_text": false,
+   "answer_in_sure_text": false
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "outputs/margin_theory_v1/mcf/seed1/scores.pt": "e6433f0d104f09e5cdda081c9e2491a833ad72cce7ed204f9d5385ac8d102292",
+  "outputs/margin_theory_v1/mcf/seed1/scores_hi.pt": "7b105135dcbb2c3dda867d51e21b974318205bb47e1e44cd1e6a880eb99189ff",
+  "outputs/margin_theory_v1/mcf/seed2/scores.pt": "2604c6757038c39ec4d94f5dec6776ffad28b746aa021dda34ddc91d7bac6f63",
+  "outputs/margin_theory_v1/mcf/seed3/scores.pt": "62f34a43ad65e33c6ac94f8a808747f5ed2574fbbe915e3256ddf3121abfe6a4",
+  "outputs/margin_theory_v1/mcf/seed4/scores.pt": "e0994406d209d6d1a0a6755e7916c1d2325d7824a95fbccf284dcd76b402985a",
+  "outputs/margin_theory_v1/mcf/seed5/scores.pt": "2d35d8b3feaec2feba31d1258408f8c6a96126c1cd9b0d328feffa600e48d03b",
+  "outputs/margin_theory_v1/mcf/seed1/fixed_l2/scores.pt": "2cf91438960f57124fd87faaea925c639196d937e712986cc42d371710e483ee",
+  "outputs/margin_theory_v1/mcf/seed2/fixed_l2/scores.pt": "a9842c8ab2419536b2e838e0bc865991f6be4c928fb0da516ffff228d14e0769",
+  "outputs/margin_theory_v1/mcf/seed3/fixed_l2/scores.pt": "84db69defee82994608576f2f25ad5daaaf20632f4245153bdd3b7a6487fa199",
+  "outputs/margin_theory_v1/mcf/seed4/fixed_l2/scores.pt": "9cf000212a394c7952c66aa12a38f2f36b05acc50de05ae553bdba4d59eba3d9",
+  "outputs/margin_theory_v1/mcf/seed5/fixed_l2/scores.pt": "8b7f6ace437a7ad07b27841255de0b140160dd0280b21c1bfea6b55c84fad0f3"
+}

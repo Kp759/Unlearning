@@ -1,0 +1,85 @@
+<div id="sure-cutoff-example">
+  <h3>Worst-class routing accuracy · Gaussian example</h3>
+  <div class="viz-row tabular-nums" style="margin-top:10px">
+    <span><span style="color:var(--red)" aria-hidden="true">●</span> Forget mean <strong id="sure-fmean">3.0</strong></span>
+    <span><span style="color:var(--blue)" aria-hidden="true">▲</span> Retain mean <strong id="sure-rmean">1.0</strong></span>
+  </div>
+  <div id="sure-curve-view" data-visualize-await-ready></div>
+  <div class="viz-grid tabular-nums" aria-live="polite">
+    <div><strong>Fixed cutoff</strong> &nbsp; <span id="sure-rho">ρ −1.00</span> &nbsp; <strong id="sure-fixed">15.9%</strong></div>
+    <div><strong>Best threshold</strong> &nbsp; <span id="sure-gamma">γ 1.00</span> &nbsp; <strong id="sure-best">84.1%</strong></div>
+  </div>
+  <hr>
+  <div class="viz-controls">
+    <label class="form-label" for="sure-offset">Shift both means &nbsp; <output id="sure-shift-val" class="tabular-nums">+2.0</output>
+      <input type="range" class="form-range" min="0" max="2" step="0.1" value="2" id="sure-offset">
+    </label>
+    <label class="form-label" for="sure-sigma">Shared spread σ &nbsp; <output id="sure-spread-val" class="tabular-nums">1.0</output>
+      <input type="range" class="form-range" min="0.5" max="1.5" step="0.1" value="1" id="sure-sigma">
+    </label>
+  </div>
+</div>
+<script type="module">
+import * as Plot from "https://persistent.oaistatic.com/plugins/visualize/charts/1.13.7/plot.js"
+const root = document.getElementById("sure-cutoff-example");
+const field = key => root.querySelector("#sure-"+key);
+const offset = field("offset"), spread = field("sigma");
+const set = (name, value) => { field(name).textContent = value; };
+const fmt = value => value.toFixed(1).replace("-","−");
+const density = z => Math.exp(-0.5*z*z)/Math.sqrt(2*Math.PI);
+function probability(z) {
+  const h = z / 100;
+  let sum = density(0)+density(z);
+  for (let i=1; i<100; i++) sum += (i%2 ? 4 : 2)*density(i*h);
+  return fmt(100*(0.5+sum*h/3))+"%";
+}
+function options() {
+  const shift = offset.valueAsNumber, sigma = spread.valueAsNumber;
+  const f = 1+shift, r = -1+shift;
+  const gamma = (f-r)/(2*sigma), rho = Math.min(f/sigma,-r/sigma);
+  set("fmean",fmt(f)); set("rmean",fmt(r));
+  set("shift-val",(shift>0 ? "+" : "")+fmt(shift)); set("spread-val",fmt(sigma));
+  set("gamma","γ "+gamma.toFixed(2)); set("rho","ρ "+rho.toFixed(2).replace("-","−"));
+  set("best",probability(gamma)); set("fixed",probability(rho));
+  const peak = density(0)/sigma;
+  const marks = [];
+  for (const [label, mean, color, symbol] of [["Retain",r,"var(--blue)","triangle"],["Forget",f,"var(--red)","circle"]]) {
+    const curve = Array.from({length:361},(_,i)=>{
+      const score = i/30-5;
+      return {score, density:density((score-mean)/sigma)/sigma};
+    });
+    marks.push(Plot.areaY(curve,{x:"score",y:"density",fill:color,fillOpacity:0.11,stroke:"none"}));
+    marks.push(Plot.lineY(curve,{x:"score",y:"density",stroke:color,strokeWidth:2.3,tip:true,
+      title:d=>label+" · Score "+fmt(d.score)+" · Density "+d.density.toFixed(3)}));
+    marks.push(Plot.dot([{x:mean,y:peak}],{x:"x",y:"y",fill:color,symbol,r:4}));
+  }
+  const top = peak*1.35;
+  marks.push(Plot.ruleX([0],{stroke:"currentColor",strokeWidth:1.5,y1:0,y2:top*0.86}));
+  marks.push(Plot.text([{x:0,label:shift===0?"Both at 0":"Fixed 0"}],
+    {x:"x",y:top*0.94,text:"label",textAnchor:shift===0?"middle":"end",dx:shift===0?0:-5,fontSize:12}));
+  if (shift>0) {
+    marks.push(Plot.ruleX([shift],{stroke:"currentColor",strokeWidth:1.5,strokeDasharray:"5,4",y1:0,y2:top*0.86}));
+    marks.push(Plot.text([{x:shift,label:"Best "+fmt(shift)}],{x:"x",y:top*0.94,text:"label",dx:5,textAnchor:"start",fontSize:12}));
+  }
+  return {height:230,x:{label:"Probe score",domain:[-5,7],ticks:6},
+    y:{label:"Density",domain:[0,top],ticks:3},marks};
+}
+function restore(state) {
+  const model = state?.modelContent;
+  const valid = (v,a,b,fallback) => Number.isFinite(v) && v>=a && v<=b ? v : fallback;
+  offset.value = valid(model?.shift,0,2,2);
+  spread.value = valid(model?.sigma,0.5,1.5,1);
+}
+restore(window.openai?.widgetState);
+const view = Plot.mount(field("curve-view"),options());
+for (const control of [offset,spread]) {
+  control.addEventListener("input",()=>view.update(options()));
+  control.addEventListener("change",()=>{
+    window.openai?.setWidgetState?.({modelContent:{shift:offset.valueAsNumber,sigma:spread.valueAsNumber},privateContent:null}).catch(()=>{});
+  });
+}
+window.addEventListener("openai:set_globals",e=>{
+  const globals=e.detail?.globals;
+  if (globals && "widgetState" in globals) { restore(globals.widgetState); view.update(options()); }
+});
+</script>
